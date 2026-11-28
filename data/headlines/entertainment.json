@@ -1,367 +1,325 @@
 {
-  "updated": "2026-11-28T17:53:43.434Z",
-  "source": "GDELT",
+  "updated": "2026-11-28T23:11:32.118Z",
+  "source": "Google News RSS fallback",
   "category": "entertainment",
   "articles": [
     {
-      "title": "What to Watch Thanksgiving Weekend : New Movies and Must - See Streaming Shows | KFI AM 640",
-      "url": "https://kfiam640.iheart.com/featured/heather-brooker/content/2026-11-28-what-to-watch-thanksgiving-weekend-2026-new-movies-and-must-see-streaming-shows/",
-      "domain": "kfiam640.iheart.com",
-      "seendate": "20261128T171500Z"
+      "title": "The town that inspired the film 'Cars,' celebrates the centennial of Route 66",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0J6YkdXLWZRdDZUV2ptcC1pbzN1ajRPVmkxUWlvejlIMUtFb2lJNTFwUkh2ZVRLQ2kxekNOYm5VSnQtbXdWNmo1ZWVrWU1xbFhiVEhtY1A2WlhQc21mX3VqMG4tS1Y4Tll1QjdLeGFHTkdHb2VteWY2ZENVY3F3U3pTc28tZkMxNmZHZ3pRSmVIMm5uQVZFSEdBRWZXbE4xSjRlT1RhLThXTVVFNjc0bHFnckx5eXdQOGNZ?oc=5",
+      "domain": "npr.org",
+      "seendate": "20261128223109"
     },
     {
-      "title": "Rob Lowe reveals legendary director Tony Richardson encouraged entire cast to have sex with each other",
-      "url": "https://www.dailymail.com/tvshowbiz/article-16327777/Rob-Lowe-Tony-Richardson-Nastassja-Kinski.html",
-      "domain": "dailymail.com",
-      "seendate": "20261127T234500Z"
+      "title": "Streaming services are raising prices, but these 5+ are having sales for Black Friday",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRm1XNDdIdTRKUnRmQmQxVVVWT3VibDExQnlSX2U4WkF6NklieHZCOEVPamFDQVlmUUJtWDJQUEMzaUlpNkJVUkRpZjlVclFnZVIxM19XeDNvOTlBLUU5MHNxZXdCQXMtY2RxOGI4Qmc5MHlIQlFkbTBBVUNSM0NLM1FKMVpHYWJuUzRpWHp2U1c?oc=5",
+      "domain": "nbcnews.com",
+      "seendate": "20261128175021"
     },
     {
-      "title": "Tom Hiddleston 88 % Rated Thriller Series Is a Perfect Prime Video Binge Before Season 3",
-      "url": "https://movieweb.com/the-night-manager-streaming-recommendation/",
-      "domain": "movieweb.com",
-      "seendate": "20261128T151500Z"
+      "title": "“The Sound of Music” Milwaukee reviewed by Frank Meccia",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS3o3XzBod1ZPcUVPNWx1MkZQbXB4NWo4QU9oRDNOWTFQWkFEY3J0Z3YwZVNSV1g5QjhsaUtycVRLbEZ3U1pjdGdmWG04RkEwNEhqYThxSWRVeWZBREZhUENMVVk2U2MyejR2MVhJandnaURMMzFiUWhPMDNyaTRwX3dwaGRvNDFIaDRPalhXMDBnZG5qbFlHSVpFa1RPbnhRc0lES293?oc=5",
+      "domain": "aroundthetownchicago.com",
+      "seendate": "20261128183052"
     },
     {
-      "title": "Bearded Blessings : 30 Beautifully Bearded Baes Giving Us Another Reason To Be Thankful In 2026",
-      "url": "https://92q.com/5920974/fine-black-celebs-with-beards/",
-      "domain": "92q.com",
-      "seendate": "20261127T224500Z"
+      "title": "'Hexed' Movie Review: Disney's Witchy Adventure is Disappointing From Start to Finish -",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUlRCXzU2blhvUTVFUDJwNExkUUtrOVVJd09OelFmVnpXYXNhRFdNZjdjaFJUM3U2TlBVaXNHZWtmcTZHdTVvNk9Bc2NWc09jeWNnbEItaEZ3SGRSREVEYkhfUFBmVXBaNUR5a3ZxQ1RWVnVxbjVnT1hPOWRzMDNhUUM0VVhZZTFnZDRfcURkbVVVUDZINEQ3enlmQTV3SE1WUWdEeG1KcE1pSEEyVWpETG5rVkY?oc=5",
+      "domain": "movieswetextedabout.com",
+      "seendate": "20261128195457"
     },
     {
-      "title": "Sydney Sweeney Leaves Little To The Imagination On Lingerie Line Ad Amid Rumors She The Next Bond Girl",
-      "url": "https://www.boredpanda.com/sydney-sweeney-promotes-syrn-lingerie-bond-girl-rumors/",
-      "domain": "boredpanda.com",
-      "seendate": "20261128T014500Z"
+      "title": "Vehicle crashes into gas pump, sparks fire in West Hollywood",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUtOWHE4YktaSGhLZHdGcTlUWWc3bWV1RTlsM2szSjV5VmdPbGVDc3c5eUF0SWk1SUhOd25zbVU5QmQxVUxiT05IamdFMHBCZ2FldTBFWGVsWmh5Q1lXQVM5MjhkbkhZN0F2NXFsVHh2UWc0N0d0ZnJLMVRCdXVUQnlyZUpyN2c5RkYxVmdVbHJpdF9SZ0xUYWt2UVpyWUF3TERGY1FlTTFGR0RsX1ZWUA?oc=5",
+      "domain": "latimes.com",
+      "seendate": "20261128160831"
     },
     {
-      "title": "Justin Timberlake Says He Was Really Reluctant to Make New Apple TV Documentary",
-      "url": "https://www.enstarz.com/articles/246780/20261127/justin-timberlake-apple-tv-documentary-private-life.htm",
-      "domain": "enstarz.com",
-      "seendate": "20261127T224500Z"
+      "title": "Review: ‘Hershey’ is a feel-good movie with a message worth hearing",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLVJEb05NLTY3d3lxbWVTM3BRT0lMdUtYd0E2ZTEweExlaTBFNDg1NUlocDV2ZGNfZV9ZWks1NjBZdktqdXVoakluSkRUR0Q1SkJfaGtxcnJzdElmRktJcC1manNGQ3J6aTh0Mk1rMnhkUnhYWmhaN2x5aU9EWmhBOW5tcmpDbmh1MjM3UE85cWxsMUxxY3Y3NS1OeklyQXA0c1J1VUVR?oc=5",
+      "domain": "eastidahonews.com",
+      "seendate": "20261128194900"
     },
     {
-      "title": "70s Child Star , 57 , Looks Unrecognizable During Rare L . A . Outing",
-      "url": "https://radaronline.com/p/70s-child-star-looks-unrecognizable-rare-la-outing-danielle-brisebois/",
-      "domain": "radaronline.com",
-      "seendate": "20261128T014500Z"
+      "title": "Deck the halls with jazz, Bach and a little crunk: Holiday music preview, part 1",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUy0tTmk1LVZRU2Y4amxrVHFQc1BVSnRFZjR1Q0J1TmQta1U5MTN1TGJEMEJERU5nSTlEVWNlTzgwa2YxNGdKNzhocEptUmtXcmh4TlNpeWtrYXV6bHFqTGNfOGZEVGZlNzZHSFliQ2p0X1dzOHF1dlpxMWJRR29oZTVOSExBWjg2MjhUdWFFcU5xWUNNUWtuOUxtZUExeVZpZ1g1SE0zYjZOVDgwMUkwU2RKaElUVG0yVjNCWA?oc=5",
+      "domain": "evanstonroundtable.com",
+      "seendate": "20261128153049"
     },
     {
-      "title": "What happened to the cast of Rocky ?",
-      "url": "https://www.dailymail.com/tvshowbiz/article-16305645/What-happened-cast-Rocky.html",
-      "domain": "dailymail.com",
-      "seendate": "20261128T164500Z"
+      "title": "Netflix’s Best New Movie Has A 90% Rotten Tomatoes Audience Score",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRWVsWUMxS09LcGdYR1dmMWZ3ZXFKNVpwOUlFVWZRVFRhTnZ1YmtmbzJGR1hyVnBaa0tWWTlYa1VsNWg4MGl0bkhoMkhsdnJuZzlVMndlNExXVEFieEtoQ3VYQ3BTTTUyNmxWcVViaTIyWFZqV1A4djQtMFo2R3hjSkVCckpIUGpNNHUwbENyb2Jaak9pRWpfbUE5MnNwbUxfWUhNaXlzelhaYTNNVkUwMEluaVQ?oc=5",
+      "domain": "forbes.com",
+      "seendate": "20261128164237"
     },
     {
-      "title": "Emma Roberts and Nina Jacobson Talk Fashion , Film at Tory Burch",
-      "url": "https://www.thewrap.com/culture-lifestyle/fashion/wrapstyle-emma-roberts-nina-jacobson-tory-burch/",
-      "domain": "thewrap.com",
-      "seendate": "20261128T001500Z"
+      "title": "The Eminence in Shadow: Lost Echoes Anime Film Confirms May 2027 Premiere and Cast Addition in New Visual and Trailer",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZWJUMEJ0T3JLUlJRMWlkV2JFWUNSZFZsWHp2N0E3X0g2WElDR2NyOEd6cVdmbklSNU5YbnphRjVuRVA2NWt4cEJ2bjBRR2t2SHFZb0NTM2NCYXVDRGpPS3NJWTFORkR1SnY4d0NWUWtpWmF1ZmpjY1JSd2VjLWFselBIWnNvejV5NFZqZ1B1bzlMZGhNekx1QUY3QzJMRDdJaUpjUzR4dUI0X1lLdzdqZE9GaVlYeWl2bVlwVmRVZmFoZmJFbGlDRzNEazZCMGs?oc=5",
+      "domain": "crunchyroll.com",
+      "seendate": "20261128145600"
     },
     {
-      "title": "Christmas Everyday : Married & Bright Lifetime Movie Watch Online Free",
-      "url": "https://www.billboard.com/culture/product-recommendations/watch-brandy-christmas-everyday-married-and-bright-lifetime-online-1236390444/",
-      "domain": "billboard.com",
-      "seendate": "20261128T014500Z"
+      "title": "Guided Tour: Hirshhorn Highlights, Saturday, November 28, 2026, 11:30am - 12:30pm EST - Smithsonian Event",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQckhZMFVmeGVEZnFGWGxqZmpjV0VDQWpmSGJkd0J3ZUI2aldPdUt4VEJqeFJEQXlkM21QalR0MzVLUURrSU4ycm5qR0ZPSzBod0ZERkNlY040S2ItR1RNVkpQeGZSdm1PaWFLT2NYMmMyVHJKNnAxMkJaY2ZESzV1WFluT1RDX0k?oc=5",
+      "domain": "si.edu",
+      "seendate": "20261128123444"
     },
     {
-      "title": "David Fincher Is Known For An Insane Number Of Takes . The Sweet Way Brad Pitt Dealt With It On Cliff Booth",
-      "url": "https://www.cinemablend.com/movies/david-fincher-known-insane-number-takes-brad-pitt-dealt-cliff-booth-carla-gugino-interview",
-      "domain": "cinemablend.com",
-      "seendate": "20261127T224500Z"
+      "title": "House, techno, trance and beyond: A guide to electronic music",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ibDdyQ0c1c21acnliZ0h0STljNGtwczlEQk1iUkxGMjdiM2J0LUJxRXJvYzgtQ1BtUXJtekFyUzhCb1BSUmUwdkVUeUl4NXlUdzZ5UXFFZlJGSTkwX3k4THpKWkdzc3ZlQ25PUXphNHE?oc=5",
+      "domain": "redbull.com",
+      "seendate": "20261128175901"
     },
     {
-      "title": "Exclusive | Dustin Hoffman accusers slam his memoir and claim more women have privately alleged sexual misconduct",
-      "url": "https://pagesix.com/2026/11/28/celebrity-news/dustin-hoffmans-accusers-slam-his-memoir-and-claim-more-women-have-privately-alleged-sexual-misconduct/",
-      "domain": "pagesix.com",
-      "seendate": "20261128T133000Z"
+      "title": "Romeo Beckham Compares Film Debut In Gay Tennis Romance To ‘Call Me by Your Name’: “The Classic”",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd3BjejFaVzVXNGZkR2x1bkpUWGJUWkk1dXRzZmxvYzJxVmxxTVU2eVRkaW9qMF95a0VvdTN0MEg3Y1l2eUk2Mm9KWlRaVGZiQ1FZRWJiVnpqYlVhYlRGM1B0WV9RczhrblQyTGljZjdETVpfTEY1dXhqMGJCdEhtdW1tRVh6Mmk4M29JM3hkRmVZQkY2ZUd3RWxZUQ?oc=5",
+      "domain": "deadline.com",
+      "seendate": "20261128215300"
     },
     {
-      "title": "Colman Domingo Is Hollywood Fashion King | Instinct Magazine",
-      "url": "https://instinctmagazine.com/colman-domingo-is-hollywoods-fashion-king/",
-      "domain": "instinctmagazine.com",
-      "seendate": "20261128T151500Z"
+      "title": "A Big Bookstore Arrives Near a Shop on the Corner. This Isn’t a Movie.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNjQ2VGJHeGZiRkVXempIRUYwZW5FRW1rbHF5UWJlNTNudXZyYm0yekRPQjJYb3M5VnJUOTV1eGJhTXc4NDRXS0p2bTFFZXRWNlVCMGRNd0FoUWlHMzNCUDFVb0tYZF93RDZ3RWt2MFBIY3dGOUVqVEw1eEIzTWdjZUw0TmF4dks5?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261128205118"
     },
     {
-      "title": "The Best New Movies on Streaming This Weekend",
-      "url": "https://tasteofcountry.com/ixp/442/p/new-movies-streaming-this-weekend-112526/",
-      "domain": "tasteofcountry.com",
-      "seendate": "20261128T081500Z"
+      "title": "How to Watch U2 Live at the Tate Modern Streaming Online Free In the U.S.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWFBOODZ0NUJQU3JyZFY2VGdSejNiUy1DajlvaUxfZmdmaFN5MmJsSW4xcU1NS0NsXzEydExnQUJCcVZWQS1TSDZkQlFJMTNkXzdKa1hoc3FUTlVBWk44bFVNNE1jOGh0YkV1YXViemZtdUNCcWI1bXVNUlNqQ2xkeS1QdzA4MUk1dEJOazByTXJJRl9tbEkwSnN4S1ZaSjJ1ZV9URnhKVXJqYmpLYWQtbW1JYlZWZw?oc=5",
+      "domain": "rollingstone.com",
+      "seendate": "20261128172959"
     },
     {
-      "title": "Anthony Ramos Noches de Familia Tickets | Brooklyn Vegan NYC",
-      "url": "http://nyc-shows.brooklynvegan.com/events/2026/12/2/anthony-ramos-noches-de-familia-tickets-tickets",
-      "domain": "nyc-shows.brooklynvegan.com",
-      "seendate": "20261128T141500Z"
+      "title": "What are your family holiday movie favorites? Here are some of ours",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcE5Rb3Q1SzM2NmdXdDhSeEZXY2xNS3VrTlJJb1VpRXN4aTYtSmhiZ3hVelJYN1puX2ZDN001XzQ2Rk1KVjhHdk95TmItRmUybVpIV3o5OEhWOG5zVGNLWmlDLUZuVk14emZDaDdneC1kVk05SHhhS1pWdWxmVnpXS0NTblMwY1Z0N3d1b0pHaUFtWTk2eVlYdFprdHA5Y3lORm5QMUhoQzRlbTY3RVk3VTNfSWE?oc=5",
+      "domain": "npr.org",
+      "seendate": "20261128223112"
     },
     {
-      "title": "Now That The Elizabeth Holmes Doc Is Streaming , The Director Original Plea Is As Important As Ever",
-      "url": "https://www.cinemablend.com/streaming-news/now-that-elizabeth-holmes-doc-streaming-directors-original-plea-important-ever-you-can-see-everything-lance-oppenheim-nathan-fielder",
-      "domain": "cinemablend.com",
-      "seendate": "20261127T224500Z"
-    },
-    {
-      "title": "The 7 Best New Movies on Netflix in November",
-      "url": "https://www.thewrap.com/creative-content/what-to-watch/7-best-new-movies-netflix-november-2026/",
-      "domain": "thewrap.com",
-      "seendate": "20261128T001500Z"
-    },
-    {
-      "title": "Producer of Schindler List and The Other Side of Heaven dies at 91",
-      "url": "https://www.sltrib.com/artsliving/2026/11/28/producer-schindlers-list-the-other/",
-      "domain": "sltrib.com",
-      "seendate": "20261128T153000Z"
-    },
-    {
-      "title": "His Weakest Creature Director Offers Hope in Feel - Good Crime Comedy",
-      "url": "https://variety.com/2026/film/global/his-weakest-creatures-crime-comedy-ahmed-helmy-hend-sabry-1236959991/",
+      "title": "Marrakech Film Festival’s Melita Toscan du Plantier on Defying Geopolitical Turmoil and Embracing a New Generation of Filmmakers and Audiences",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeWxGMldSb2JrYnR2SFJRR3VLd1l5T3NKZlNXekttZEZKY2RsS1Rpby10Tlg1TGpfT25MczFlYWg3RnJBbDhXZnBDYlZWWFFSZHpMYWNGdkxFd0QwU2ZFMmprTnJwR0hGSEFkMDUtRTJhR243Z1Z1VHhFdjZjYm9uWnBDcHBRR2xmNWRIU09RTnJMTEpDOUdLNVNhUnBkaHpI?oc=5",
       "domain": "variety.com",
-      "seendate": "20261128T164500Z"
+      "seendate": "20261128194900"
     },
     {
-      "title": "JoJo Siwa Splits From Chris Hughes As A Friend Spills Details About What Went On Behind Closed Doors : New Rebrand Is Coming",
-      "url": "https://www.boredpanda.com/jojo-siwa-splits-boyfriend-chris-hughes-friend-reveals-rebrand/",
-      "domain": "boredpanda.com",
-      "seendate": "20261128T014500Z"
+      "title": "Dear Annie: I know my siblings gossip about me when I’m not around, and on social media",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXN3RGJ5aldXRk1aY20xQUVlMEJvY0ZtTGg4VWJoR1VObEM2ek9zc2k1d1k1Z19jRlZsRGhOQ2x3c01wYzF5QWNtSnE4dkt5ekRJQkhpRjUxdVIzTF84M3dWb3pBMjY2U3RPMjM2ZmwzTVo4cGUzcHhfUTdjVTNpbFFVQVpKTmd3amgzenZQcjMtMXA3UXE0UjJWZkk4bHBUdWZJdEVGUGJvc2VVZ2NlRm9SdUNiUGZ4Z0IyV1JxZXFjMXl50gHYAUFVX3lxTE90bUM4bU9EOEZ3dTZaY1hHdXR3Nm5mRTFzMzA0R3gyc2d2NU5PRGVnRGRNdXY1clFaVFc2NzYzNEZsRDVoVk1HZG1DbVdLcXNfX1NZaTl5THVuQ3duaU92eG1Odm84dVRxbWVGX3pjb2p2WHlPTUxQRmxlN1k0aFhpZVFxMnNCXzVvY0lOZ05LVzlNTy1zcUg3YnNmOC1NSTR1NFR0NEJCTG9UbmdoM2IyMHlqQzVaT0JZdkpZV1o3b3ZYdS12djJ2ZUdDQk5FZUdSajBFanJMMw?oc=5",
+      "domain": "mlive.com",
+      "seendate": "20261128160000"
     },
     {
-      "title": "Club Kid child actor Reggie Absolom takes swipe at JK Rowling after losing Harry Potter role",
-      "url": "https://pagesix.com/2026/11/28/entertainment/club-kid-child-actor-reggie-absolom-takes-swipe-at-jk-rowling-after-losing-harry-potter-role/",
-      "domain": "pagesix.com",
-      "seendate": "20261128T084500Z"
+      "title": "Jodie Foster’s surprising pick for her favorite movie of all time is a Disney classic",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObDNqWWowZERscWN6YWRFUU96bWRRSTdlblhNQU54MUZIeW9iYVlBcUhZWktWa0RRdEhUTUVDSV9tdlRkMjVodWdZNWlPWHIzZlE5Q2VZenBrUTZ1ZFY5U1ZSUDRVeXZ2SW5WT0dOWjNVMmpCcFVqX2Zlc3VBZFJiZlNhSWRRQWs?oc=5",
+      "domain": "ew.com",
+      "seendate": "20261128210000"
     },
     {
-      "title": "Quote Of The Day : Rob Reiner On Relationships",
-      "url": "https://www.tvline.com/2327486/quote-of-the-day-rob-reiner-marriage-and-relationships/",
-      "domain": "tvline.com",
-      "seendate": "20261128T133000Z"
+      "title": "Suicide Silence Guitarist Chris Garza Exits Band Mid-Tour – See Statement",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYm1MY0R4RDZ1OUN6aFNOVXFGRnk2U1hFWkF5MXpSbXpiZC1yOFF0Y29nNkUxQjVoekJJbHFwWWdwYWNQUTg2YThENkY5LXhqaEk3bXY0djlKREZJMW9KOFlKdjlKOHVmMV93S2Y2dm10dzNuWXpnNWdLZEEyLURaekd0NWhDUQ?oc=5",
+      "domain": "loudwire.com",
+      "seendate": "20261128215840"
     },
     {
-      "title": "Nekoda Garrett is a strong contender to be the next Bond girl",
-      "url": "https://www.dailymail.com/tvshowbiz/article-16328959/Nekoda-Garrett-strong-contender-Bond-girl-actress-seen-arriving-Pinewood-Studios-chemistry-screen-tests-following-Robert-Pattinsons-casting.html",
-      "domain": "dailymail.com",
-      "seendate": "20261128T164500Z"
+      "title": "Downtown Hollywood Businesses Support Each Other on Small Business Saturday",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVWpBaXY0ZS1WSWRMMm9xZWFlTHNuT3VYdkhTZU5PdWhMSGRaRFIzbFVuekNOaHNPRTNuQUFuWmxkNzdWbWFIb1NzN0wyTUtFWk1QRXdoRmRLQ0V0am9BaENoanpJdmxOQWJCV2QtMnVka0FacG1NeWEzaUtoWC1WdHpsb3E0RW5JNmNYVkF3VkV5WW1feEhaOHJlYTJ3T1RiVExQWUppRHJUQTVhLWpZblM0QW1ZVlFYVFRjMVZVVQ?oc=5",
+      "domain": "local10.com",
+      "seendate": "20261128222231"
     },
     {
-      "title": "Netflix Has Its True Rival To Disney & Pixar (& It Bigger Than Anything Either Of Them Have Right Now )",
-      "url": "https://screenrant.com/netflix-disney-pixar-rival-kpop-demon-hunters/",
-      "domain": "screenrant.com",
-      "seendate": "20261128T144500Z"
-    },
-    {
-      "title": "3 More New Anime to Watch If You Miss 1990s Anime",
-      "url": "https://comicbook.com/anime/list/3-more-new-anime-to-watch-if-you-miss-1990s-anime/",
-      "domain": "comicbook.com",
-      "seendate": "20261128T063000Z"
-    },
-    {
-      "title": "Chiwetel Ejiofor $400 Million Movie Began With One Big Doubt About Director",
-      "url": "https://www.realitytea.com/2026/11/27/chiwetel-ejiofor-had-one-big-doubt-about-backrooms/",
-      "domain": "realitytea.com",
-      "seendate": "20261128T001500Z"
-    },
-    {
-      "title": "Charlize Theron ( Very ) R - Rated 115 - Minute Action Thriller Hits New Streaming Home Next Week",
-      "url": "https://movieweb.com/atomic-blonde-charlize-theron-action-thriller-stream-november-2026/",
-      "domain": "movieweb.com",
-      "seendate": "20261128T151500Z"
-    },
-    {
-      "title": "8 Biggest Questions After The Further Mis - Adventures of Cliff Booth , Explained",
-      "url": "https://movieweb.com/further-misadventures-cliff-booth-ending-questions/",
-      "domain": "movieweb.com",
-      "seendate": "20261128T014500Z"
-    },
-    {
-      "title": "Ana de Arma ( Very ) R - Rated 99 - Minute Thriller Remake Is Being Cut From Streaming Next Week",
-      "url": "https://movieweb.com/knock-knock-leaving-streaming-november-2026/",
-      "domain": "movieweb.com",
-      "seendate": "20261128T151500Z"
-    },
-    {
-      "title": "John Travolta Recalls JFKs Death Before His Controversial Role",
-      "url": "https://closerweekly.com/john-travolta-72-recalls-watching-jfks-death-as-a-child-before-taking-on-controversial-new-role/",
-      "domain": "closerweekly.com",
-      "seendate": "20261127T224500Z"
-    },
-    {
-      "title": "IFFI 2026 closing ceremony : Hanuman Ansh filmmaker Vishal Chaturvedi wins Best Debut Director",
-      "url": "http://www.bignewsnetwork.com/news/279471272/iffi-2026-closing-ceremony-hanuman-ansh-filmmaker-vishal-chaturvedi-wins-best-debut-director",
-      "domain": "bignewsnetwork.com",
-      "seendate": "20261128T173000Z"
-    },
-    {
-      "title": "The New Hunger Games Prequel Achieving A Milestone Franchise Comeback As It Continues Box Office Dominance Over Thanksgiving",
-      "url": "https://comicbook.com/movies/news/the-hunger-games-sunrise-on-the-reaping-achieving-a-major-franchise-comeback-win-as-it-continues-box-office-dominance-over-thanksgiving/",
-      "domain": "comicbook.com",
-      "seendate": "20261128T001500Z"
-    },
-    {
-      "title": "Actress , 71 , who starred in a popular 80s TV series and worked with Pierce Brosnan emerges on rare outing ... can you guess who ?",
-      "url": "https://www.dailymail.com/tvshowbiz/article-16325495/shanna-reed-major-dad-actress-guess-who.html",
-      "domain": "dailymail.com",
-      "seendate": "20261128T164500Z"
-    },
-    {
-      "title": "Jamie Miller Babydoll holds united kingdom No . 1 for 6th week",
-      "url": "https://www.inquisitr.com/jamie-miller-babydoll-uk-chart/",
-      "domain": "inquisitr.com",
-      "seendate": "20261128T134500Z"
-    },
-    {
-      "title": "I Play Rocky Is a Massive Winner",
-      "url": "https://townhall.com/news/amy-curtis/2026/11/27/friday-vip-cost-of-hollywood-n2686924",
-      "domain": "townhall.com",
-      "seendate": "20261128T014500Z"
-    },
-    {
-      "title": "Latest Hunger Game Movie Is Very Good , If Not Quite Great",
-      "url": "https://townhall.com/news/frank-camp/2026/11/27/latest-hunger-games-movie-is-very-good-if-not-quite-great-n2687139",
-      "domain": "townhall.com",
-      "seendate": "20261128T014500Z"
-    },
-    {
-      "title": "The biggest franchise of all time against us : Filmmaker Denis Villeneuve on Dune 3 , Avengers : Doomsday clash",
-      "url": "http://www.sandiegosun.com/news/279468282/the-biggest-franchise-of-all-time-against-us-filmmaker-denis-villeneuve-on-dune-3-avengers-doomsday-clash",
-      "domain": "sandiegosun.com",
-      "seendate": "20261127T223000Z"
-    },
-    {
-      "title": "How Glee Changed the Music Industry",
-      "url": "https://www.rollingstone.com/music/music-features/glee-reboot-music-business-trends-1235661911/",
-      "domain": "rollingstone.com",
-      "seendate": "20261127T203000Z"
-    },
-    {
-      "title": "JoJo Siwa mom shades Chris Hughes after daughter split",
-      "url": "https://pagesix.com/2026/11/28/celebrity-news/jojo-siwas-mom-shades-chris-hughes-after-daughters-split/",
-      "domain": "pagesix.com",
-      "seendate": "20261128T153000Z"
-    },
-    {
-      "title": "Stephen Baldwin says Hollywood celebrities are embracing Christianity",
-      "url": "https://www.foxnews.com/entertainment/stephen-baldwin-hollywood-mind-blowing-shift-celebrities-embrace-christianity",
+      "title": "Stephen Baldwin says Hollywood is seeing 'mind-blowing' shift as more celebrities embrace Christianity",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYTlVWXIxNkhvRjQ3Y0FMSFFyamdKdnZIaXdvMTNraEJYMEZINUhMLUIweExnVDZ1Z3N0MzQ3ZGt0QWRfSGNnSnNFRW5HVl9vd3MtSFdXb1RqZENMcEpmRE56UmdsSmEwb2pJeDBIOC1Sc3VIX1hHUmdPRXJZeHJtaXRTWWhXMU44U0RpWEdPRzE3VXBBOG5SNlR4UE1NV3pSVnpNR3BPRkp0cHdzbzlMZzB2dTRoUdIBuwFBVV95cUxOclpBT2NsOS02dXpnWGtZcTgyQ0hKQmhGb0ROVi1XOVUwOGJrcEN6RlVVbWJ0VW9aU2NvWXlJVmlwYXZ1T19zZGtFNmhVTnZ6UDNDRlVqMldTQ1prWjdSSEsyU0FGSFNlMFVtMnJtQ2NhaVRKdkpyZ0FqTENCcmxxM1ZBUmxVZTlDN0tHSDR4ai1NMFJDSDQwZWpCRWVyUnA3eDNrYTlITkNUWXpFZTU2MDdwUWJxcElTZHJJ?oc=5",
       "domain": "foxnews.com",
-      "seendate": "20261128T164500Z"
+      "seendate": "20261128160046"
     },
     {
-      "title": "Disney $200 Million Hexed Is Missing Its Thanksgiving Box Office Targets",
-      "url": "https://247wallst.com/investing/2026/11/28/disneys-200-million-hexed-is-missing-its-thanksgiving-box-office-targets/",
-      "domain": "247wallst.com",
-      "seendate": "20261128T173000Z"
+      "title": "Music & the Spoken Word: ‘Jesus bids us shine’",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUXQ3NERrRlBER21STjEyekE4SEE4N1BTU1FDRTJmbzN1amlkcHdDWU9HUUpjY0Q3d29qaGNfX0FVSzF3VXN3U3ROalphTm1ONktNUzlOYmhLQzZncGlaVS1FbjljMlRwRmtlOG9KS0VGMVYtQ1JnZ2FSQmhMdFhIYUZRdGhSbHUyZm9fcXBGZm5uY0VzcWp5Q1dCZjVWb2J2X283VkZVb0pkbzM3bkJNOUV4V3BQMmVSLTRkNzFqSWFyOHJKLVUzbVVvbER0dw?oc=5",
+      "domain": "thechurchnews.com",
+      "seendate": "20261128200000"
     },
     {
-      "title": "In Praise of Andrew Scott",
-      "url": "https://www.rollingstone.com/tv-movies/tv-movie-features/andrew-scott-elsinore-oscar-1235659700/",
-      "domain": "rollingstone.com",
-      "seendate": "20261127T203000Z"
+      "title": "Rock music world rocked by deaths of 6 stars on Thanksgiving week: Here’s what we know",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbzdoYjVYaGIxS1h1Q3F0NGE5TS1ZVVdRNjdvNERiUDY1Y0RNbTdmV1Q3R1JocGc1endtbi1zb3Uyc1BOT3Z5OWtNa0NMQ1VkTjZQN0tVNFdlbW1kaUw3MkNTZU9pVk40LW9UN1ZRaXNHRVpOT0hiVzJlZmh1cGR2SncxVFpva0RzQXRLMldYeC1LNjQ3OWs5ZVg0SlNQWk1LR0E2Z0xRbmtaVlc2VHh6YS1OSUZEOFREbkZjTm43QWpXT3Y1U2R4RkQzVVExRmlXR2fSAeYBQVVfeXFMUE9ZalkzbWlEN3BiUGJicWVIUFRaRlg4ckdQT2hUM2hXTzJIZ1JqbERJMHVjeUN3TDYwcmpONER1Z1Uwek9mWmZvc1VUVEplQ244elhwWnFCbkpISTBpV1RfUUphUTVrSGU2ZWgyS05lVVJ1U05RWFVrOTZSYlRtR0t1THFXNTdxNXdNSS1CaHptamkwY0NFRWdaRmpWbEFkMDhOcXlrNlJSdXFaTGk1TFVHY09MZDRUQ2FudmN6QTVwQjNNQkxPYlh2UGMteGs1WmJtZ0Y4UVBIZnJjMGpuSmNXMGFkNGc?oc=5",
+      "domain": "pennlive.com",
+      "seendate": "20261128110000"
     },
     {
-      "title": "Fantastic Four Reboot Suffers Major Box Office Blow Ahead of the MCU Big Reset",
-      "url": "https://movieweb.com/fantastic-four-first-steps-box-office-loss/",
-      "domain": "movieweb.com",
-      "seendate": "20261128T014500Z"
+      "title": "Princess Kate’s new film talks about cancer and mortality. Here’s what to know.",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjd2UlljOHpNNXM3SGFPTmR4dHNqS1FNaEM3akowWTM3VnZ5ekFVOGx1WmQ2dWFUNF9SZjFjcUVVbWZnYkpsRVZTSmVoUEhCRkhRdjc1TDdJMDlQa09VMXpVTmJlNDhYX0FDNkdnanNpUmFlZmoxZExWWHNUbTA1bjVtTl9jaWo4SGJXMzdrdnpxQzRrUUJKc2VjS2hzWGF6UkhtV1FLTV9LM25QU0FzNXdQUVFiMUMxUzJBN0JDRkVUWTBYTG80?oc=5",
+      "domain": "washingtonpost.com",
+      "seendate": "20261128213339"
     },
     {
-      "title": "The $353M Superhero Movie That Saved a Marvel Franchise Is Going to Be Harder to Watch in America Ahead of Avengers : Doomsday",
-      "url": "https://comicbook.com/movies/news/the-353m-superhero-movie-that-saved-a-marvel-franchise-is-going-to-be-harder-to-watch-in-america-ahead-of-avengers-doomsday/",
-      "domain": "comicbook.com",
-      "seendate": "20261128T134500Z"
+      "title": "Chad Lowe’s daughter Fiona makes poignant cameo in Chris Pratt’s new movie 2 months after her death at 13",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV2RncVJQaWZVblVwRDR2bTJjbzF5RlptX2k1eFpRaGdxbXhBaE9QOXY3VmhNVVRpMG45OEJDLTNEbGlfQ3JrLThDUTg0bjRXV2o5UHkwV0pEbFNiUHVNQzllTjZCRnQzT29tNFFFNmwtVmZNbEFLUlBmd05mQVhnclVIU2U1WDFnRENmMDBvSmhra2hVSDQ3VERxbnRDQV9Oc3ZBNmswQ2k?oc=5",
+      "domain": "pagesix.com",
+      "seendate": "20261128194200"
     },
     {
-      "title": "Tom Cruise 138 - Minute 90s Classic Sets New Release After 30 Years",
-      "url": "https://movieweb.com/jerry-maguire-tom-cruise-blu-ray-release/",
-      "domain": "movieweb.com",
-      "seendate": "20261128T014500Z"
+      "title": "Film Study: Indiana Hoosiers",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZndmYU1HcjJlWjQ0cDZUcDJ4eVUxV2J1VUVfcWxWcG1DVUtEbDloOGxqUlBQM1RWOF9IN0FfLWR4bFBVcWxEMWxZYTNtTkVpS290TW94a3dIbG5lMjBCc0MtM2cwQzZwVmJ0OTR4VVlvNUZMRGp5UXREaWY4NmJkQXVDekhiS29S?oc=5",
+      "domain": "uwdawgpound.com",
+      "seendate": "20261128200004"
     },
     {
-      "title": "6 Years Later , Demon Slayer Star Breaks Silence on Anime Most Iconic Moment Ever",
-      "url": "https://comicbook.com/anime/news/6-years-later-demon-slayer-star-breaks-silence-on-animes-most-iconic-moment-ever/",
-      "domain": "comicbook.com",
-      "seendate": "20261128T063000Z"
+      "title": "Jordan Spieth Right To Slam PGA Tour Pros Over Exemption Backlash",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVzNEcmk3YmplSmplMG1BaDhuQm1EUy01X05ZUEZxMGpicTdycGNjZVFSZ0RRV2NCaUFqaVJwWGFYWnkwNFFjQnc0RVBSYjNKQlNSTDZqR2NJUEFSYlMtbW1QRkVaVEJuLVNyQUh6NEtqSzZHc2FIaXlCdnBpUDdUMHdsZHNxVjlP?oc=5",
+      "domain": "sports.yahoo.com",
+      "seendate": "20261128210427"
     },
     {
-      "title": "3 Best Movies To Watch On Disney+ This Weekend ( November 28 - 29 )",
-      "url": "https://screenrant.com/best-disney-plus-movies-watch-weekend-november-28/",
-      "domain": "screenrant.com",
-      "seendate": "20261127T223000Z"
+      "title": "Former LIV player, John Daly II among big names set for PGA Tour Q School",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OWTdHMHFKWkR3MnNrdVdqV1VyXzdRR2J4LVdtaV9nb2ZZdTk4SF81bEZ0TVdqX1J5T29oVUZsbUhzcngzdkRrRU9wV0RDcWFOY29FRkNPdXRicGg4azV3?oc=5",
+      "domain": "golf.com",
+      "seendate": "20261128195700"
     },
     {
-      "title": "11 movies were looking forward to this holiday season | Tribune",
-      "url": "https://www.dailygazette.com/leader_herald/tribune/movies-holiday-season/article_478880a4-32bf-52f5-bacf-15bc1e2735cb.html",
-      "domain": "dailygazette.com",
-      "seendate": "20261128T014500Z"
+      "title": "Free movie for seniors on Dec. 8 in Rosendale",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSW1YeERiQl9fX2x3SFJ6ZUhEMkYyYkNXWGFTV2xjc3NWVkRrX244WjQ0RmpUcXB0Uk5JUFpGVldmSlRxT1NGLUVpeGQta3B5cHA5c1hQN0g4aXJCZnp2TWFmOU1DajVxUDFTbUlTYzRwNjhEM2N1S251X1c5Z05hdjZLMDFUTG91TzY3T3hn?oc=5",
+      "domain": "dailyfreeman.com",
+      "seendate": "20261128230608"
     },
     {
-      "title": "Valley native finds success in film , television",
-      "url": "https://www.vindy.com/news/2026/11/valley-native-finds-success-in-film-television/",
-      "domain": "vindy.com",
-      "seendate": "20261128T091500Z"
+      "title": "Utah couple a step closer to finding new permanent home for film society",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORDRyMzVnZjBaRm9CLXNJOFpBcGpWbnNPN0NDaGMyekpKME14WlF0anJMaHRkRmtSYkYxcFNkc3g0ZFAwWW1kUzYzTFhQT0FPcDFndmRIU1Q4TzFwZHpNZHZIV0VaRG43OFJPazh2SXFkNHphcXRJTURMVzVJZDVPRTEtU2ZQZmRrb0N0VlRHcDFZNXZvMmNLYUxURmlhV3J0UE9abGJJUGlMcHd5U2c?oc=5",
+      "domain": "ksl.com",
+      "seendate": "20261128190400"
     },
     {
-      "title": "Best movies to watch on planes in 2026 : Crazy Rich Asians , more",
-      "url": "https://decider.com/2026/11/28/movies-to-watch-on-planes-2026-best-plane-movies-for-flights-crazy-rich-asians/",
-      "domain": "decider.com",
-      "seendate": "20261128T133000Z"
+      "title": "If I Could Experience 5 Legendary Concerts in Music History, These Would Be My Picks",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNUM1NGtISUFfZDFib2ZKSFJyRjcxV3ZPXzFieFJlNFpsLWlmSmNtUG5aSlBfMjM4ZjNmZzdTWE5XRW1ZdDRZdWJ4QWtGeTdlVGpnZGpSQWJsS1ByemItSGI0M0pncnpzWEFzWnRpaWFRVzA5QTFKS0tJTWUxaXBUa0RLVDJEMEptMVlhZ2g3VjkwRkRiRUk4c3V4WlN1RmgxMDJONWp0aXJhdFBqY01GTF93NlN2QQ?oc=5",
+      "domain": "americansongwriter.com",
+      "seendate": "20261128120000"
     },
     {
-      "title": "Kitchen Table Kibitzing Friday : Jane Austenism",
-      "url": "https://www.dailykos.com/stories/2026/11/27/800119848/community/kitchen-table-kibitzing-friday-jane-austenism/",
-      "domain": "dailykos.com",
-      "seendate": "20261128T014500Z"
+      "title": "Bo Nix film breakdown vs. Steelers",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YTTdqOW9EWHowTDBhU3o4SDg5cHMzY29UMlRyV05zNi1yVG1xMlktd1RVN2tBTHNEOU1CMDNWRDZ3Ul9GVjU3UjM4VzNobUpMR29EU1NrVDdOci1B?oc=5",
+      "domain": "milehighreport.com",
+      "seendate": "20261128173341"
     },
     {
-      "title": "It a Wonderful Life star makes special appearance at screening at The Morris",
-      "url": "https://wsbt.com/news/local/its-a-wonderful-life-star-karolyn-grimes-zuzu-talk-speech-question-answer-autographs-screening-christmas-family-friendly-event-chocolate-company-dinosaur-museum-market-south-bend-indiana",
-      "domain": "wsbt.com",
-      "seendate": "20261128T161500Z"
+      "title": "Justin Thomas Forces PGA Tour Slow-Play Crackdown",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVUI2TklNWFUyVzJHWmF2bURycnA5aXM1WmwzVEhOclhMTjU0TFNuR1dlT2t6bk9Gb1JBQWR5YXVkRWpJX3lOTnlJaTJtOWFLYWNTTnJYVE1ZR004M1pFZUJHdjZlNTdUTzV6QXBfeUswNl9jV0U5WjBfX2kxb0ZXdmwyVV9ZMVJWRjVJ?oc=5",
+      "domain": "sports.yahoo.com",
+      "seendate": "20261128205007"
     },
     {
-      "title": "AJ McLean Expands His Solo Career With New Album Sex , Love & Music",
-      "url": "https://www.92profm.com/2026/11/28/aj-mclean-expands-his-solo-career-with-new-album-sex-love-music/",
-      "domain": "92profm.com",
-      "seendate": "20261128T083000Z"
+      "title": "‘Celebrity Rehab’ star says Johnny Depp cleared out the cash register at the Viper Room to help him",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORjNlOHlXT2RCWl9oQWJmcG9hUU96VG1nZDhpZ04zN18wVXJuRHJtZXF4X0FIUUdySktmRXBlMExCbmVNS25mTmhQdWptNjNubWFxa0JOZWt4WHJUZ1JrVmRjaWtIM285NkJ4czNLV0t2aFUwLVdFTWlzdXpiN3R6eHlTb1hhQWotRkU1eVNROTJ6Sm8?oc=5",
+      "domain": "ew.com",
+      "seendate": "20261128190000"
     },
     {
-      "title": "The Bear Star Social Network Successor Is Officially a Streaming Hit",
-      "url": "https://collider.com/jeremy-allen-white-the-social-reckoning-streaming-hit-apple-tv-november-2026/",
+      "title": "Just announced concerts: Stone Temple Pilots, Katseye, Big Turn Music Fest",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMHhyNHpHcy1oNHhNWGI4LTVTUE9WRlFRcENBZGQyWUoxSlBlWngyakpmbTFqazRCcFpKcm5LMG1lWjlzRkExbW5Day1vWm5fcjNlWEh5QnFIanJnN3FwaFdJN2UwZ25RZHBPVUlhVmlhSWxCN0owbG02Y09ncVpVcXd2eC1CYWoteEhjNTFFWVF1eG1OeGk3T2w4QnhoV1NaNHJqOTY1MUd0eG5ZbkFQRlAtQVVDdERpWWc?oc=5",
+      "domain": "bringmethenews.com",
+      "seendate": "20261128200015"
+    },
+    {
+      "title": "TBDBITL performs the music of AC/DC during the halftime show",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPdllOdDdKNlBaMXpud1kyejBsODVjblB0MEtJNWhoODVpMWtrNzE4akRldE1JWHBwSERpaUFmNnNudk14SzRyV0QyYVpvSjNtVUlXcUc3WTVyTjFnRExQVjg1NG9QZXBCeXhmZ0VjTzl0X202NVczd25rVkx5U1BOMmhvX1J2U3ZPUkhDM2o2UzZ0Z0hFWEg2Z1Vzcmg2T0pOelVGS1BHRVVXQ1VMenJ6Zk1fWEVFb2VUN0JQQ2ZoSmJVOUdpWnRaQlNaZFlCazk5Rjk1TVlEWEgzNVZIQWF4UnFVaGpwNldhR09KS0xkZG1CR2pWdS04YW9rZFY2OVZkbUI1dzdRemFaWkJlWnl6b19aaDIzNk5ZQVl5bXhYeTlCbV9wV0I1RDY0WmF4NnJMSnRr?oc=5",
+      "domain": "10tv.com",
+      "seendate": "20261128195000"
+    },
+    {
+      "title": "Album Review: Sikth – Death Of A Dead Day MMXXVI",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yQ3R1NUk1VnBqSWcwbHo1VVhZTE1rRHBzQkRZNnozMktqbnNWYVVYN2VJWXZMNk1lOFBvTkxGcGRqX2wwMGl1eXgzbjE0QkxnM0V3RzFMcFRROWtnQWVSRG1ScVltUQ?oc=5",
+      "domain": "therazorsedge.rocks",
+      "seendate": "20261128223058"
+    },
+    {
+      "title": "BookTok Is Taking Over Hollywood—But Are These Adaptations What Readers Want?",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzUEYwU3NhODdJWTUxcmstX3pEdjZCS040SHdfWm5NZjRKYkNwWFljOEozcmtsNXVvaXZDYUNCZTRUY1pjd3VqWEtFZW9MTkhzb0M0dDdUU05JTERwb09LZkZWb1ZBS3BqT0dxOWpmcnZ1YmJvRVVF?oc=5",
+      "domain": "realsimple.com",
+      "seendate": "20261128203500"
+    },
+    {
+      "title": "‘Hunger Games: Sunrise on the Reaping’ Carts Away $22.5M at Black Friday Box Office as ‘Hexed’ Fizzles",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaEZSRUxVaFRwNTdQOWU0UkFYOERzU2h6SFhWNE1TNTNtVzRsQWRPdlB1aFgxb01fWFMxUlpPR1d6SHVkMEJWdjV1OWRjcDlYNkRMRExSbG1ieHVDLTZObVRKRS1SeDNrUGRiVVBzdF85T3dVSDdZUW4zdGFxazU0cXRBQzZmZXp6TjAzVGd1U0plcDIwanQzdG9GSno0bUNVdGlPc2hjb1BzdS15NGEyNnctaldNMmhraFZKV1JCMA?oc=5",
+      "domain": "hollywoodreporter.com",
+      "seendate": "20261128183939"
+    },
+    {
+      "title": "BYU QB Bear Bachmeier Covers Elvis Presley Christmas Song in New Music Video",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRlV0UWpqNGIyam9mUHcxMHJnSW1wajZaMGNqemphNEtZWW5nVUNKc0RyUC1ZWXZpNmtoMVljZ09XVGpHMDFjUjhfaVExV28wWFltTzhESG5hZVJWemVPbmpReFpXa2VGZHgyTjRDOXB3WnVzXzRUellsX3V5eXVMLUMyZGd0ZV8wUW8ycE9HZmhNN1A0RnRaSTVhQlR3OHlVNEFsUWg2UzlhYkdkSU5NeG50ai1HZ2RQLVE?oc=5",
+      "domain": "bleacherreport.com",
+      "seendate": "20261128183617"
+    },
+    {
+      "title": "WTOL 11 News Weekend | STREAMING LIVE",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdnNOa1NPTGVCc2RTWjJDYTRTR2lmMVI3RUZTYk1FVGplNldkWkdMcVZyVFJ3TzRYd044a1RMdzQ0SFBKV25ITUI3UTlWOVpNWldJQ0VPQmlSNXI0TWVRUW92LUIyLTJWbDB6U3J4MjRqRzhqVVdxcW12U3lHMFdEWUxqS3J6OGhKVTlmMVU3bFVKem9NX3FzalRkcG0tLTlOQ29ldHJhSFZiVEh4MF9fUThzLUNWMlJrVkl0SQ?oc=5",
+      "domain": "wtol.com",
+      "seendate": "20261128230000"
+    },
+    {
+      "title": "How to watch Oilers vs. Kraken: TV channel and streaming options for November 28",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLWhHaEE3aEYxcENRa09zUVBRU2FNbnNJMkgyendFVVlPNnFkeldDemxqdkV0MlZiQTlpOHRKa19EcjlPeDh5dmlWTDBidzBVMTFWSUlueFpPN2lTZ0tjX3BCUFMybkNmQmZqQUpRT3BGU2luMGhheGJXc2dEZGhtNmFjZVJUbndkNldvXzEwUFdJQTk5TzN3cml0UDk?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261128204420"
+    },
+    {
+      "title": "NEGATIVE APPROACH announce Winter 2027 European tour",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX1lXYnc3a3NycThfZUZUbWlXdXhRdFRyZDhNak1TNEgzWG9yNmtQUUtlZktlbnFEYkpyUWhQWTB1WXhDdXhaZ3NLQlFBcXZlNkNVb1E2MExrTTlfdnhRelpzNjJ3bkZLcGNxU0k5ejAxX3NNZE0ybFNneUxQd21yalFDc3Y0dk9NRHZ2WU5n?oc=5",
+      "domain": "lambgoat.com",
+      "seendate": "20261128203000"
+    },
+    {
+      "title": "Iran's flogging of singer was warning from anxious hardliners, insiders say",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHEwNVJXaUs1bXFUR0FoQUQ2TTJWNThDakwyUkMxZk41VlYwYUthWVdNck1vT3pIY1BZdjQ4S3RIOFZuUlRjRUZoRUxxTmRaOVI1ZjU2RURfVzJMSGo0RVpnZ29XTmlXeV9zbExvOWMwdEZ6a0ozQzBZNkhsQWpsamFrTnlLMUgwTnpHd2htUTdrRUw3a0F5V1lTUDI2dDRTbjQ1UjBObzdKUm50N2hfTHNzVE1hSDNGMng0?oc=5",
+      "domain": "reuters.com",
+      "seendate": "20261128071400"
+    },
+    {
+      "title": "Ron Howard wishes he had met this Hollywood legend: ‘It sounds crazy’",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTTB3SU9kS1UwSW1KLWJJN3B4S2hGaXVnNHQzMHhWNUpZTE5IVlFtQlVRRmZXcjdHMFBhbzdSdVhhQW5aeUtwZG9ydVJHN2t2RnVQZ2h5MzNEckM2UW1MT1pOR0c2MGFXOG5sQXJpTjkzMEp2NW1ScWZxcndZWlZsdm03OGVPUWQ0MmNqVkQxSy1uQV9DaDMxd0hkUFlDbjVGb1QxYjV6U0N0dw?oc=5",
+      "domain": "yahoo.com",
+      "seendate": "20261128200000"
+    },
+    {
+      "title": "The 10 Worst Period Movies in Film History, Ranked",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYanpRSC1sZ2h4Y2JLQWh4N1l6dmNEUnhoNUN3Z2lzZC1NOWo3SnNlVS1tYXJqOHJ3akxsS01JZ0tvRE1UOER0cGN1bi0xaWRyMTNr?oc=5",
       "domain": "collider.com",
-      "seendate": "20261128T144500Z"
+      "seendate": "20261128221512"
     },
     {
-      "title": "Watch Holiday Ever After : A Disney World Wish Come True Online Free",
-      "url": "https://wwd.com/shop/shop-home/watch-holiday-ever-after-disney-world-wish-come-true-online-1239467704/",
-      "domain": "wwd.com",
-      "seendate": "20261127T223000Z"
+      "title": "Hollywood’s Jumanji Comes to Life in Colorado Families Step Into the Jungle Together December 4",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ1gxV0RxVnV0NHhfdF9uYm43SVlObXEzaHdJRXAteUFZcUw1b282VDFodThSYkQzZXhMUnJCRG5IRXZmSGs1WGl2b0xObUtiV3JRS3FRbzdFaENwV1FfZzk5S3REenlaNkhkN21OV1pKZjA0Z0VKdTVKZnNhU0hHLTlOemxQcFZKRnJ4TVp3T0tCdllBQzBGVXRKNHNmd0owNVVvQk11czdKYmhlX2I3OTlwTEZaNkI0ZWxwNFlmVnhzYTkycjUyUmh3?oc=5",
+      "domain": "yellowscene.com",
+      "seendate": "20261128181833"
     },
     {
-      "title": "Blondie : Parallel Lines : Deluxe Edition",
-      "url": "https://pitchfork.com/reviews/albums/12058-parallel-lines-deluxe-edition/",
-      "domain": "pitchfork.com",
-      "seendate": "20261128T001500Z"
+      "title": "Caroline Rhea Says Daughter Ava, 18, Also ‘Wants to Be an Actress’ (Exclusive)",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTVpqUjFReDBjc2NxeVQ3dFdlVjNlQVhTVExZNERpanNpamVBZWhYUjNxblFXRGJGWTBadXlWZTVjSHg1UzcwdXFlSmlldmRvZUNNOVE3WTlzLW1YeEFCUFdsT25PQzVSekJOS291bWRyVDVqUEhqMmQ3VnowMk5FdXp5dGVCTFE4T3g2d2QxZ0tMWG95NmRqZmF3amxlYUZxX1I4Q0pfUGxzbTBMTUpGdHAwaE9jYXhZLWdoS2F6ZEdBOUFuUzVpU2pmcEk?oc=5",
+      "domain": "people.com",
+      "seendate": "20261128193000"
     },
     {
-      "title": "AP Entertainment SummaryBrief at 2 : 18 p . m . EST",
-      "url": "https://santamariatimes.com/ap/entertainment/ap-entertainment-summarybrief-at-2-18-p-m-est/article_29e2284d-9d56-55da-996a-f4bb23b7c5be.html",
-      "domain": "santamariatimes.com",
-      "seendate": "20261127T203000Z"
+      "title": "I turned my Plex library into a 24-hour holiday movie channel, and it feels like cable used to - How-To Geek",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNXV4LXBSc2M2MzdTVm9ZVUdTZGZwOHRHOFhPQXVxaExUQUNKWHBkODFKWDd4SHpQejdMbGZOSkUzWURPcmRCSzV3QmV4RFZvWTBOaG9pTzNQZEQ4MUphVnFuQktJTUpoaV9JUnNMX0FuNTNHVGdKVG8wbjV1SENILS1VNGhKc0lPY0VCRVhjNVh6ckdZUGdSYWNJNTFibFZ3Q3M5R2xQMlgwQmJGVTQ0VWRpM0ZnV0E5ZktqaA?oc=5",
+      "domain": "howtogeek.com",
+      "seendate": "20261128183015"
     },
     {
-      "title": "5 2010s Superhero Movies I Wish I Could See All Over Again , Like the Best Spider - Man Film Ever",
-      "url": "https://comicbook.com/movies/list/5-2010s-superhero-movies-i-wish-i-could-see-all-over-again-like-the-best-spider-man-film-ever/",
-      "domain": "comicbook.com",
-      "seendate": "20261128T134500Z"
+      "title": "Hollywood Park upgrades weapons screening technology on Inglewood campus",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORVd3RXFCLUdHdG9zQmpLR2puT3B1MGJ4OThHX2MxYU9wbUJhR0h1Qjl0VW04MHowTmFSYkJKLUU4V25RMWpqTFg1cE1EYVJrczlfaXFvbXBqWk0zcVhtUlA5cjhtUFNqUWdZd3Y1eDVHTUstdkR3aHpiemhCbV9KQ29zR1ZvejlWS0dRajQyZGdBYktvOG9jOExxdHlxRXl1N0prTnhLR2w?oc=5",
+      "domain": "2urbangirls.com",
+      "seendate": "20261128211044"
     },
     {
-      "title": "PJ Gallagher Dead : Irish Comedian and Broadcaster Was 51",
-      "url": "https://www.usmagazine.com/celebrity-news/news/pj-gallagher-dead-irish-comedian-and-broadcaster-was-51/",
-      "domain": "usmagazine.com",
-      "seendate": "20261128T173000Z"
+      "title": "The Ultimate Hollywood Holiday Gift Guide",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR0Nxa3gwVUZXcDlqTkp0MTBWOXdLVUxzUFB0M0NpdzlPSThWR1NpZU9WTXdNWVM1RnE0aUpuZUNFcHFzQXlVdlJEOE00cW5JRVg1dEVseDFpU2QwR2NacTczQkdXU0JGdzlKWmdUVFhFeTZ6U19hN0dnVHcwYmRCanNpVXlTTHNtTFVqSDhxaDJmdFN2TlBkMnV1Vm9XX3lfLTVSTw?oc=5",
+      "domain": "hollywoodreporter.com",
+      "seendate": "20261128160014"
     },
     {
-      "title": "Hailee Steinfeld Reveals Isnt She Lovely Played While Giving Birth",
-      "url": "https://www.eonline.com/news/1438457/hailee-steinfeld-reveals-isnt-she-lovely-played-while-giving-birth",
-      "domain": "eonline.com",
-      "seendate": "20261128T171500Z"
+      "title": "Box Office: 'Hunger Games: Sunrise on the Reaping' Continues Its Rule",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQV9xTlNUbXh3UjkyMEFDV0FOQjJnRFBkY25NNDNJLVJuLS1JclJmV2VSdnlyc2tWSjgxQTFTSkk0TGg5VkRtdTlNdkxETmFoZzRfa0xfNHlTNFZCRHoxZWhQRVJHRFZwNzZYcGhjTU8xWWp3VXNzdEtSWkVTdy1qNnhLQnF5REVnRVlaVndORjJFUDNJRGdsV3ptRDVjWjVfc0lUY2VRRjU3RldMY1ZTMlNWaw?oc=5",
+      "domain": "variety.com",
+      "seendate": "20261128173500"
+    },
+    {
+      "title": "Lloyd Banks Previews More 'Money in the Bank' Music With New Track \"Dímelo\"",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY1ZsUXpTRzVOX1Q5N0ctTWREbEw4U3duNEpWV1U5QmcxeUNYd3dySjlUcnRBMEJ6ZW9sQUpjb0NkSE1nQzVIX1E3SDh3TGR1QUNmMWhBNUl2endJX1VGV2Q1LXNSb0FQb2dXNWJtN3liLVJkS3BzUnZCSjhUZGRlWVFBRU5za0ZoXzdTMG9DOVJHd0U4b2RN?oc=5",
+      "domain": "complex.com",
+      "seendate": "20261128194522"
     }
   ]
 }
