@@ -31,7 +31,8 @@
         "2026-12-09": "Why don’t birds use social media? Because they already tweet enough.",
         "2026-12-10": "What do you call a dog on the beach? A hot dog.",
         "2026-12-11": "Why did the cow in the pasture get promoted at work? Because he is OUT-STANDING in his field!",
-        "2026-12-12": "Why did the math book look sad? Because it had too many problems."
+        "2026-12-12": "Why did the math book look sad? Because it had too many problems.",
+        "2026-12-13": "What’s the most patriotic sport? Flag football."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -138,7 +139,15 @@
         "I just watched a documentary about beavers. It was the best dam show I ever saw!",
         "Who was the fattest knight at King Arthur’s round table? Sir Cumference.",
         "Why can’t you give Elsa a balloon? Because she’ll let it go.",
-        "I just read a book about Stockholm syndrome. It was pretty bad at first, but by the end I liked it."
+        "I just read a book about Stockholm syndrome. It was pretty bad at first, but by the end I liked it.",
+        "I like telling Dad jokes… sometimes he laughs.",
+        "I startled my next-door neighbor with my new electric power tool. I had to calm him down by saying “Don’t worry, this is just a drill!”.",
+        "Which U.S. state is known for its especially small soft drinks? Minnesota.",
+        "When is a door not a door? When it's ajar.",
+        "I told my doctor I heard buzzing. but he said it’s just a bug going around.",
+        "Why don't eggs tell jokes? They'd crack each other up.",
+        "Why do cows make great musicians? Because they have perfect moosic timing.",
+        "What did one wall say to the other wall? I'll meet you at the corner."
       ]
     },
     "would-you-rather": {
@@ -171,7 +180,8 @@
         "2026-12-09": "Would you rather make a great first impression or be someone people like more over time?",
         "2026-12-10": "Would you rather spend a rainy day in a museum or spend a snowy day in a cabin?",
         "2026-12-11": "Would you rather have a holiday home near a forest or have a holiday home near a market square?",
-        "2026-12-12": "Would you rather spend a month traveling by bicycle or spend a month traveling by train?"
+        "2026-12-12": "Would you rather spend a month traveling by bicycle or spend a month traveling by train?",
+        "2026-12-13": "Would you rather spend a day on a working farm or spend a day on a working fishing boat?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -284,7 +294,13 @@
         "Would you rather have a very short winter or have a very long autumn?",
         "Would you rather get a handwritten recipe from your favorite cook or get a handwritten poem from your favorite poet?",
         "Would you rather have a phone that translates menus or have glasses that translate street signs?",
-        "Would you rather know everyone on your street or know everyone in your favorite café?"
+        "Would you rather know everyone on your street or know everyone in your favorite café?",
+        "Would you rather have a pet that never sheds or have a pet that never wakes you early?",
+        "Would you rather ride a sleeper train or take an overnight ferry?",
+        "Would you rather have a private beach for a day or have a private museum for a night?",
+        "Would you rather live in a town with great public transport or live in a town with great public gardens?",
+        "Would you rather have a tiny cinema in your house or have a tiny café in your garden?",
+        "Would you rather always have matching socks or always have sharp pencils?"
       ]
     },
     "excuse": {
@@ -1960,7 +1976,14 @@
         "I was busy looking busy.",
         "I got emotionally involved in a nature documentary.",
         "I got distracted by how much dust was on the lamp.",
-        "I got distracted by a good bit in a bad film."
+        "I got distracted by a good bit in a bad film.",
+        "I was too far into a jigsaw puzzle to retreat.",
+        "My umbrella chose that moment to become a satellite dish.",
+        "I was busy making tomorrow easier.",
+        "I needed to clear space on my phone to photograph the problem.",
+        "I had to find the receipt for something bought with great confidence.",
+        "I needed to get a splinter out before thinking about anything else.",
+        "I needed to wait for the ice tray to release its prisoners."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -2726,7 +2749,8 @@
         "2026-12-09": "Tonga has issued banana-shaped postage stamps.",
         "2026-12-10": "Neptune has clumps within its rings called arcs, with names including Liberty, Equality, and Fraternity.",
         "2026-12-11": "A prehensile-tailed porcupine is born with its eyes open and is already able to climb.",
-        "2026-12-12": "January takes its name from Janus, the Roman god associated with doorways and transitions."
+        "2026-12-12": "January takes its name from Janus, the Roman god associated with doorways and transitions.",
+        "2026-12-13": "Triton was discovered just 17 days after Neptune."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -2835,7 +2859,11 @@
         "Apollo astronauts trained in Iceland because it was felt that the terrain would most resemble the surface of the moon.",
         "Seeds carried around the Moon on Apollo 14 were later planted on Earth as Moon Trees.",
         "Naked mole-rats have sensory hairs despite their name, including hairs that help sweep soil with their feet.",
-        "Sandy Island appeared on maps of the Coral Sea until a 2012 expedition found no island at its supposed location."
+        "Sandy Island appeared on maps of the Coral Sea until a 2012 expedition found no island at its supposed location.",
+        "Electric eels can swim backward and hover using a long fin along their undersides.",
+        "Titan has rivers and lakes of liquid methane and ethane instead of liquid water.",
+        "Male Komodo dragons wrestle upright, using their tails for support.",
+        "Neptune was the first planet in our solar system to be discovered by mathematics."
       ]
     },
     "fortune": {
@@ -7523,5 +7551,5 @@
       }
     }
   },
-  "updated": "2026-11-28T14:23:07.037Z"
+  "updated": "2026-11-29T14:26:14.313Z"
 }
