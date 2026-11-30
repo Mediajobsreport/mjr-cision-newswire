@@ -1,301 +1,319 @@
 {
-  "updated": "2026-11-30T02:49:38.840Z",
+  "updated": "2026-11-30T12:45:11.508Z",
   "source": "Google News RSS fallback",
   "category": "entertainment",
   "articles": [
     {
-      "title": "Music enthusiasts add classic vinyl to their collection during 'Record Riots' event",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE40QmdTR2JpdmxqX21VLXJTWW5uUXB2UE1uR2NJZDlXeVYwUDZlRlA1NTNNVmRLUmdvZVgxVzlqaDJ4M1VfR1Z2SnJYWFg?oc=5",
-      "domain": "6abc.com",
-      "seendate": "20261129231725"
+      "title": "Film Review: Hexed",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zYXlUeXpZMlhYX1VrSlVLakxpQkVwUXg0d3pHNlpWYVZiX1B2VG5vcmY2bTRUN0RmeDcyUjVBZm1yQ2xVY21ybG00djFUejBPQ25RYVh1OUdNUjQ4QTJBX0tn?oc=5",
+      "domain": "simondillon.substack.com",
+      "seendate": "20261130090533"
+    },
+    {
+      "title": "5 Questions to D-Composed (chamber music collective)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFlJREFybzltRUowT3NLTV9rOHluOG92dWk5eE12RU05ZE5vYXB0eEpjTVR2SkxuY1pzUzctb05uVk5LbUVQVmhqWVFjWkxRdGVoT19jOXNBZjUwR3c1VWs1UDNSSlJLdEdGUGlDMkZpMGZ6ZEpMQnVnd2Uyek5jMkpCR0ZTeEt6eWxLQzlOLTNrUQ?oc=5",
+      "domain": "icareifyoulisten.com",
+      "seendate": "20261130100229"
+    },
+    {
+      "title": "Celebrate the Season with Music and Treats at the 2026 Duke Holiday Reception",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZnVIa0d2MjduUk1rcUh5NV9FUXRlVDBrQ2pkZHlJd3FjbzZzWUdGSEFVVVZ4YUFRYm0wSEdBbFJtbG1Vb1Awc2dVd25HUVhYUUI2QzFXemp1WjlQSEY4bmtBU04tejZKckhBdllNNFE4ZXA3MXExaGpCSVBtWHk0YmxmYTB4T2NTbTBESWVaNS1hakFOVjEw?oc=5",
+      "domain": "today.duke.edu",
+      "seendate": "20261130123229"
+    },
+    {
+      "title": "Trump says he is working on legislation to bring film, TV production back to US",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZnBBSENzdjU0SFBzdGJyMTFwNVgtVU9vblZSYXF3VU5STHNsaHhTcnFTOTZMampXQnQzS2JIazQ3X3NOazNyWUJrcHZNbEk0bHBZZzlQUENHSmNiTF84ZDZTbE16bzNKM1dES09WQzA2OXlyUU9UXzNrbVVqU2tWTjhSY0MwMnV0ellkMHRMQ3licVZ0V1J6MkNDV1N4amxKN0lQNEp1YU9IVW5SUHR5cnNGSkNESWVvRTl5VHhXOXlHbzE3Tnlj?oc=5",
+      "domain": "reuters.com",
+      "seendate": "20261130041100"
+    },
+    {
+      "title": "Ford Racing's Return to Le Mans Brought to Life by Zack Snyder and Matt Damon in New Anthem Film",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVmRmWTROdDM2QU04a08zSVpXT28yRjBZdW5COEk0cUNBdHJPdXlEWU5sODZIWWMwOVNQdzdkb2ZHeVUzUFdOMTVaZ1E0dmF4TVg4dWdIWE53cHZYMkF6cnZVTE54UThjX3pzdXl5TFNoNDZhdzJBZXBkbEF0QjA1NTVDUlo0cVJVQzQ2VWZqYXVMWlBrNzJ0SllSLTNLN1pW?oc=5",
+      "domain": "fromtheroad.ford.com",
+      "seendate": "20261130024545"
+    },
+    {
+      "title": "“Hollywood, Ending”: Beginning difficult discussions through fiction",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa0ZSR2NzdUljak1lemkyT3BiX2RoVEdZbTZ2emswVVdJVTBscmtnUGlSVFc0X2Ztdk12REdDS2N1X29PaWRHZ3dUVXJUa0lxWkhVRV8yVERBcU15dERHamFOVWtMTFdwUTZmMmp4Tmo0MUVlejlOaVRaZ08zN1hMempMWWxjZWpmYkFnenQ3dFdpM2k3bV81VERDZGh3T0pzcVYzSGJPN2YtX2tVbk5paDNnQmw?oc=5",
+      "domain": "mainecampus.com",
+      "seendate": "20261130071106"
+    },
+    {
+      "title": "GTA VI Soundtrack Makes History as First Video Game Album to Top Billboard 200",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMzJ0dzgtMF9qcXVvV2c1Q2Q1OXBWdndWQzBNSFVDMExmNDd5MzEzU1F0aXlJVkh3MF8zT3dWQjNOcjRSTEZoQUxTNXhXMHdxUmRweDZrUHdBeWlfaU5JMUpnWUVxUEwwVDFkOWNla01kS3pxdE9MTFNzYmNCUU5BbTJyNlA3b1BQdkZSVjg5Nl9mQ2w0aDhqWEt1Zy1md3A1aXdvRE5YbUN5TUtwVkpMVDNfLVpaMmRx?oc=5",
+      "domain": "indieboulevard.com",
+      "seendate": "20261130121326"
+    },
+    {
+      "title": "Trump Posts That He’s “Working On Legislation To Bring Back Film & TV To United States”",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUpSS28yVEJydXY5VldLSVBiUXNucDFBQUtLOWZENzZ1dGlXQU5DU2lqNzEtdUlXcV9lM2hoNFhudzFRZEo0dmFFOGNpQzMwMDNKM3hMZF9zQVRqNHNjbjBVbFQ1Z2F1ajEwRy1qdDRQbl9Cd0xCTVd5Z2xaakhkb1BFQU91bWszWC0xNjYtY3R2bmZ6RndGUXBxSUw?oc=5",
+      "domain": "deadline.com",
+      "seendate": "20261130123100"
+    },
+    {
+      "title": "Puro Ritmo! The Musical Journey of Salsa Exhibition Highlights Tour",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYy02U2R1bnR3UVBST1Y1dE1KcUk0dzZTVTRFWnNTVGFTaGppYmlvQmtjVW5ENHY5ZWtEMkEwUUwtU2VQMl8zWkQxVXJMOU05NHdyVWltTkhDTWRrOTNENjFWN0FsT3VtZmFodGhITkdfcjdFOGpBWlZVYkZMQmdZR2d1MG1Fdw?oc=5",
+      "domain": "si.edu",
+      "seendate": "20261130074951"
+    },
+    {
+      "title": "Smashing Pumpkins announce Rats In A Cage European tour",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYVmU5TE5YenlRQW5mVjZjX3FHSTVRX2dGWmE1ZzB0bE9meWh5QUc2ZzZPN0NJQ1lZZjloNXdZQUJkZDB6STlNc0NfUDFtN3YwckYzUmNmcXlIMG5QWlFOR21Cak90ZUwxXzhRV0VldEFEQURQYkE?oc=5",
+      "domain": "loudersound.com",
+      "seendate": "20261130110302"
+    },
+    {
+      "title": "Overcrowding, overserving, understaffing: Live music patrons on venues and sexual safety",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZlNRM1hxb2FDTHk4YVc3VFJIcG55WV9lRkZ4cnk3RkhqdjRfM0xaUXRraVhzUG0xczJQRlRSaUJrTXEwY2RWbTd6XzlabHl1MU5iSU9tMjQwUmlNVk9HOHNjU2lzRTFKZmdIQ2JQRUNfUS1BNkRCVGdSaWpxa3RycTZZRjJtSDU1aXVtQ2tWU1M?oc=5",
+      "domain": "phys.org",
+      "seendate": "20261130122007"
+    },
+    {
+      "title": "‘Cute & Anxiety:’ Short and sweet with multiple music genres",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalpmMW9TaE1xd2V4UU4ycVhPaVQyUUFaRndXY0tnVk9QZ0ZVMkVORVdCM2tFUVhtdWNmcVRlVmd0UkN2dkNpVkZCdGJqZHhEN3A4clBXdlhVWFA5dnZ5V1ZXNUtaVXNBSGlMVnJpdGlzbEN6SjhKbDJlYWNqX2ZhR1JEa3FFdFdHVVBtcldtaDFhbTZLZFE?oc=5",
+      "domain": "dailycampus.com",
+      "seendate": "20261130110000"
+    },
+    {
+      "title": "Musical Notes: A Merry Month of Music",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZeUtZNXBkVXpWaldiVW42bXAwUDdHYTFMT1REZS13azNlTHVWMVZCTmQ4NUxQS1kzNlFiSjZOX1RsWTJ3YTNDd1RNNXhoc2dDSTVHdlFLWW9WV3QtQ0FKMXk2NUpfTndadkhRTDd5U0NablJ6Y0NJ?oc=5",
+      "domain": "theburgnews.com",
+      "seendate": "20261130122608"
+    },
+    {
+      "title": "New album by Don Was takes the Grateful Dead's 'Blues for Allah' and runs with it",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenhPd0dCcnFKeWYzaV9TNmFHVVNHdWNOUGdxYUZLS0VzRmNYWV9QN2lFV0ZudXI0Vy1ZLS02b2F3WmNHWXBsQzBraU5oYjU2bkZZU0JyZk5yakNGd1FMUGF6WERlZ0N1aC1ydHpEOWh5clhYWUNxbTJlbVpyMll3MlhsRERfeHNBVzhBSEY5WVhYUzlXVEFqY2hTNkJmQlZubU5TV3FsOUpoY2RsWndqUjYtQ0JQZGRZWjAxdzRkRTQ?oc=5",
+      "domain": "npr.org",
+      "seendate": "20261129222045"
+    },
+    {
+      "title": "The Enduring Appeal of the Appointment Holiday Movie",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rUEEydW84cTlnclJHMVRtb3U0VkJ1WGNRM1B5VjRXamI5U2VNUUhFVHhoczJ6VWN2VlY0dWg3dm5vYzFuRzdCdG8xdDBVeU4tNnY1YVp0Ums2MU9jWEhsXy1KNnVsbGpNSkpNWkFRVHBneGxndmdzS2lvam4?oc=5",
+      "domain": "omnivorous.substack.com",
+      "seendate": "20261130113111"
+    },
+    {
+      "title": "Sky Hires Dan Borrelli As First YouTube Chief From Universal Music",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeTVERG5IRHNPdUJnbk5CdW9mdjVUMlVVSmpqOUVnWmhaRzJfVFBkMzJJQUNXalEzUDVLMWRKY3A5WDZWTTB0NVZzaG9zWmRwdjFzMEJjN3Rua2pPSE9ydXlVTGR6VkZrNW00aG1paUZDY3RrMUdJS24tc19WVFlWQ2wycTNEc2RlNks1SDRnbG0zUTlEc01UVA?oc=5",
+      "domain": "deadline.com",
+      "seendate": "20261130101200"
+    },
+    {
+      "title": "What’s Your Favorite Good-Bad Movie? We Want to Know.",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42ZkZPcUZzNllXamFEOVkzdUNoZVd4X2ZvcHhWZTR6V3VnUVJCOXJLcE9qQXZPTGJYUmJfOUtwY0VRWWFQVXE1VWFQRWxudlF3dXJSQTV5VzJjSk1VTHc4dFpWZGNuLUtyX09LWmcyel9tbzcycndUTQ?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261130100254"
+    },
+    {
+      "title": "‘GTA 6’ Rejected Hollywood. ‘Red Dead Redemption’ Is in Play — for $100M+",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMkh6Wjl1OWJnNVlES24wSjVKS2Q2cEtJSm03RGpQQ1EwTk9wYkR3WVdqSDd4N04yc0xxSTJmRGNKZUtLN0N4YTdBWnFRZDdEN2tMZFlYTkxPczk4MTkzd1JMZ3pWVnhMRV9PV1JZRUtwbjYwS1Zld091VW9RUnNFS3RLWG9oX0tkSGYtNl9rZGo?oc=5",
+      "domain": "theankler.com",
+      "seendate": "20261130034253"
+    },
+    {
+      "title": "Amy Grant on her Christmas music and returning to the Ryman",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS0ltUDB3MTcxVVFEZXdKcEtuU0djSkVBM0JFY0xQUTJMRktmS3ZHOVhDNkZ0N2ZEbE1yWmhKcmdiY1pEQ01wM2N1YTJicXAxeF9rNXNBYXBpbDVWUDlvc0lIN2Y2bnI5bWFrN2h6WS0zcGpLLXdsU1lFc1IwUlNVR285TkJmcFk?oc=5",
+      "domain": "axios.com",
+      "seendate": "20261130122410"
+    },
+    {
+      "title": "What Ryan Gosling’s ‘Project Hail Mary’ sweater can teach us about film marketing",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVk1Oa2cwSUN6NXFGYlk2ZFZRZjVWcFczeGtQTDNGdzJXeUV1TnZnbG5ieXFVaW1GUUxoaGNlV0JnNkhVZ2dlUGp1dHRyOUFZQ3NhOXBoUks5aGlEM0VLLWNGYmhfRWlvRk9udkhJZHVUdzZtUHVkRGxLemNFVjc3ZkoxZXhxQUEwOHlsLWd1LXZLeDlJUnZubVpIQ3d3dWQ3OWRLSThjT242S2N4NHc?oc=5",
+      "domain": "latimes.com",
+      "seendate": "20261130110000"
+    },
+    {
+      "title": "Tuning in: Contemplating the value of interviews on a music station",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUkRxRHNfdWl6ZURNWXcyeHNGREdMUmcxQWVCa1JaNTAyYmItQnhWWXBFSDlVeWwwOUZxNjJiODRkM2RhYVAyQ29vdHNOVmVKUDZYNUY1aVp4ZXBtS1h3VWVWVkgwNE1TT0dUR1ZYTTc2WWI0Xy1YQzRXX0FfV0dsUXV0UFNpVjRKVGFrMG03VnVPQWtfVy1tV3IxYWdwUG1JVkZoYkZUVkVJeXZ4RnhyTFlMWlNYeGs?oc=5",
+      "domain": "interlochenpublicradio.org",
+      "seendate": "20261130115400"
+    },
+    {
+      "title": "Sky Names Music Exec Dan Borrelli First Head of YouTube for Entertainment Group",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMXdRQ0p1TjJvSUNkRmVUX0dBTWxZbGFIcm16dDlfYVBFUVlWMGZWNTNRNC1xSXRlaXpNdGh4a0VPLVRJV2RVdmRGQ25WV0laX29NLW5pSDFIdnAxdFJOX25KZE41VDQ4VkpMRmQ5TmttQXE4cHdWQk53SEF3eTdvTnViRGxlc0phYm40ZzhUVlFxOVNCQks2SFJpN2l1bk8ycUJOV2JOWFVVQkJxQ0RXb0VVTXUtNTVEYXd2eEJmYmNWT1hZ?oc=5",
+      "domain": "hollywoodreporter.com",
+      "seendate": "20261130105917"
+    },
+    {
+      "title": "The Literary Film & TV You Need to Stream in December",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTjNpRmVPM3BaWWMwb2hsdlJhclJOV0E0eUo4WVRCWlJUSGhaRi02SV8yTTBKcHFUa3JDUUJMaWlFQWtveGQyLW1hemg2cWZlN2tfUklfTlkwSkVWSDAycnJobHkxYlNrRl95OHp1SEExbU92ZzBDcm5LVlBIMFo0MjBR?oc=5",
+      "domain": "lithub.com",
+      "seendate": "20261130085047"
+    },
+    {
+      "title": "‘New Wave’ Docuseries Makes A Case For The Music’s Cultural Signficance",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTnRTT2pQSm5DRUphWjV3bEM4MUgyYlRjMDRsaExjR3lMS0laT1lNRVB5ZkExbUt6UFRGdTdHSl9IemlSbndBczZpaXBVOHVGeDl3cW1UOFItVlgxOXpyekNTeEVLRWpyMGFWSFRfR0gtS1NuUUoyNjdfT0pMX3VFaWFrRjdOQmdjaXhROFUtZUVPQ2dWUTBTYlJhVVRFTThuU2NzOWVVSFF4QjBlSEpfTnBIWGFuUmQ1c0c0?oc=5",
+      "domain": "forbes.com",
+      "seendate": "20261130123036"
+    },
+    {
+      "title": "The Mars Volta release its first live album in 21 years",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2tGSENMTEN5Y1lmZ2xHclZNb0lad3BlV3ZNU25ReWQtNVBZTGNJeHZfcGl1YVExUlVBMWJUQXJoQzFoaWxyOGZtWTZDVjA0TnhaT3h1aXFxMU9GMGI1Nm1CVmJ1YUJOeFFjU3Zhb1JPYXRKbkc2Z1o2TkxQaDdzREJKcmNtSVZPN2FwUWl5NmNCZDk3aVE?oc=5",
+      "domain": "dailycampus.com",
+      "seendate": "20261130110000"
+    },
+    {
+      "title": "Weird Era: How Pitchfork Changed Music Forever",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1duVFQ1akpGX2hmaDE4MmhGRjY5X244ZHk0c09IczBwd2dTUTJ0dVhwNFhFWjVJaHpWN3dyNDJxNzFYRVg4eDdBdm94UzNEY21HSl95bmtzeC1PdUEwYkQyei1vVVc4QVNDRHhXX3JvNVR0a1RQVVE1aXFJOHhnU1ZvMkh0aVpRNXN3VVlUaHVONEQ5cmZ3aE9NbHVkOXl2WnZCM2plSXRVZFk?oc=5",
+      "domain": "washingtonindependentreviewofbooks.com",
+      "seendate": "20261130083000"
+    },
+    {
+      "title": "The Best Cyber Monday Streaming Deals: Get Peacock, Prime Video & Paramount+ for Less - K-Jewel 99.3 FM",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVVzRVpKTVNxTUlFREpSSFkycGpiUGdrQkVUN0xvSS0ycTRWUXRyNHlTQzV0aUpjMTNQWHNydDVNa0ZhQTNabEVHbmgzU3V5a1JWSEptdklWbHNhSFBxQTcza1dfZE5FTlNUM05BRTcyc3VRaFdoamg5RVltS3hJNk44bjlUcmRhbXdCTHFCWlZUaXktdEh2M2hzVDRqYkNTSWFLR3p3elRtb05oQmIwOUZWWQ?oc=5",
+      "domain": "kjwl.com",
+      "seendate": "20261130122131"
+    },
+    {
+      "title": "Rock music world reeling after deaths of 7 performers in a week. Here’s who was lost",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNmRfcHNwcjJ4V0pBOFZSeXV6aVJ1eHhhZy14Q1pNalN5bDg1WTJMbVF5TTdqQ3ZqN3psaEFIaHQ3aUxFMFVGdjk3MDRsQWRIUFE2RjZCVE9RTzVhU2ROR25KaVJlZmdLSm41TndqSG8teGhsakdhUXc0ZEZqMUF2bnJvdVhXTUpvV2RFWElITkNSaWRLU0VuU1pUNUpTblhQbnBVRmRhRkNudzg2MVRtbDB3dnJpOFpaQTA3VFdObVRPdnFVUzg1UFV3dTl4SXc?oc=5",
+      "domain": "pennlive.com",
+      "seendate": "20261130100000"
+    },
+    {
+      "title": "Streaming services are raising prices, but these 15+ are on sale right now",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc0xua1ZxdXJNU3dXeFJNQ3N0dmFHd1FGUDdEeUh6dm5oejhNQjRTLXV3VmJEX0dUdVNhT0ttd1BGc2VLbGpZUUJzZWFUWHMtSzltb1BXUU5acTBMcnJxc1EwWjVKTDY3RDRCQjN5Tk9aaDdwMjFPYVY2TUFMN1l1UDROX2JJUl9DNUpoNw?oc=5",
+      "domain": "nbcnews.com",
+      "seendate": "20261130110657"
+    },
+    {
+      "title": "AI-Generated Song Reignites AI Debate After Winning Korean Music Show",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUNUN0NLYUthVXhSZ3N4dzg1blBkVFlLOWd5Nm83YklzZjFSX05EQzFQUGpBWHZ3cVYwTEYwdTdkdGRkVktiZHozNUNRODlHSGtDS041eTJPU1VLcDdWMk1SSlQ2bFVDNGtlYXA2aVJ3aHJaRzZyb3QzNjAtY2NLQ0lMeEY0OTY1N1JGNll3VnVuR1JSRUNObjFyWkwzRFdhZUtuNUczbG84SDNUdVhmYmpmb3FNbTJlU2FheUIwNW8?oc=5",
+      "domain": "forbes.com",
+      "seendate": "20261130092430"
+    },
+    {
+      "title": "American Currents: State of the Music",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2hwV0VybkI0REx1b2twQ0UyUTFhX0pFQmgxSmhpQkQ4UTZMWV9XY0hpYjdIRTY1bjl1SGRwQ3BhR3pPUy1zY1ZvbmQtc3dKcE8yM2RHVDFvLWhoNjdmMzhBSzc5b0xLdXF5RFVIWEE5Wlh2UWN2NEM0YlNxYnlVdE5XQWticE5yR09jSnBoT05MY0NsU1ZoWHZ4ZlFsdG92dV96ZDBOS3BHbUFLY1VjZ1JfeGo?oc=5",
+      "domain": "countrymusichalloffame.org",
+      "seendate": "20261130020258"
+    },
+    {
+      "title": "Film Screening \"Aalto: Architect of Emotions\"",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CcEY2UFB0dVhqWU9aYXdKSzE1bnBTRnRUaHdIc2twVDBhTlE0QzRHeUxnaWcxcGgtOTR0MDVNNVpfSjhkVHB0QlJwYnZ2dDc2R2VYUkpBQkpGUXpaOTlmRWJIY2NIZ3NfTFlNbE9HU3Fac3REY19r?oc=5",
+      "domain": "washington.org",
+      "seendate": "20261130110731"
     },
     {
       "title": "Journey closes farewell tour in S.F., but fans are ready for more: ‘We’ll see them at the Sphere’",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0NxMm5JeVR3QnhtUlJhc3BsakROSXl6TktDSmRBbmdudDJSVlRZSGtkNE5mTk5GRGUxRE9ISUhSaTVQY1FaelJCVGs4R05lYnB4RVp2UkpueDhGOGVKY0s0ZGN5Vi15N19OYjkwNk5LUWx5WDZWZ0p2WERCelNUdWZIY1lMVVZwXy1nS3AybEF4UE1yQkdoV2QyS3Jta25EZkE?oc=5",
       "domain": "sfchronicle.com",
-      "seendate": "20261129222905"
+      "seendate": "20261130030618"
     },
     {
-      "title": "94th Hollywood Christmas Parade Set for Sunday evening",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMUU4V2s5SWM4cnI3NklaRWpvVnQyS1pHcVRVb2NUZzBNUTd4NW1NR0FITk1xWEwyMkhqMXphbUxQcENZc0FkQlU5a3gyelFWcFVHU21wb1ViVXJiUmY0WmtCb1JlclZvQU42dWNZYTM1OXFhY20xR0I0dVFBSHQ5LUlaR3JwZXMtWklLbmZxY0JhRUJSM1hVdGtKUjJVZjJ3ejI0?oc=5",
-      "domain": "mynewsla.com",
-      "seendate": "20261129232905"
+      "title": "GTA VI tattoos, AI music, Céline Dion home",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQazcwVmRQbnJyWVY3TTNKTncyR3lnZGF6T2d4YVZadXRYUERsdGdkdjNuN0xQbWM1UkFqQXRuYjhGbExmSFI5NV9PTHRXbldHeV8xNktLVkZ2TVVpcDQzZ1R2VkJoN0swSXBGWWpEOENnTnhta2JHdG85dXQ3V1o5RTNwejRFRDlsVG5ZQXVjX0w0RnA2VG01Z3BEQ0ZCZ1JGWk8wVy0tekFEZXA4STB5ZXVKRVZ4V2dCRHVDa2VabFY?oc=5",
+      "domain": "floridatoday.com",
+      "seendate": "20261130100200"
     },
     {
-      "title": "‘Grand Theft Auto VI: The Album’ Becomes First Game Soundtrack to Hit No. 1 on Billboard 200",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZnJ3TkdpY3V5QmVidDZyR0UyZFVWWFdSd0dKUGV3aWZTVTRxWm5nb3phLXZnZWNRT2hMSUhCWEg0NkN6MDVPME0tRUxMeGFiN0ZmU25HWDVkZG8tcUREUGVjeVNaQU9JMF8tT2Q0WkU0Q1V4QjR0MkdyOHJFNWR0MVlUZGR6M0JZZVJ6aW9LLXhzRDY0eWdsQVNoazFQNHJQa3lXdExtYllrZ3hrLU5qUGRrcw?oc=5",
+      "title": "Indigenous Marketplace returns to Portland with art, music, celebration of community",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmFQRUpySThJVmt4RUZ3MGVyMTEyQy14R1hkSU9OWnVhWXI4WnNwU1lWc2podFBfUTZocmxuNkNkb0VWTnVDaTJocklFWmRMLU55LVlJUzdFNWFURlRYR2pfNmttQ2FucF83YUFibnZscWQ0bGJJcjhrcnBjMUpWd2RNWjBjWXRPTjVYWFZHUm9QT09NSklYOXlVTlJqZmNZZTdHU19iTXVRX01idEHSAcIBQVVfeXFMTng2dGI1U08tbUVKakNQUGVpX01ETk1nSzFISTg4ejhpZzdWYmcyUXdDSzFfOVpHOHZkY3E2a1BjdGIwUnU1RnR6MGw0STRaRnVGM2RLT05PU09GcVdhQmRDRU5FRW95dmZuYTJSTHhmVjg3dmRBQ1hjM2xoSkVrTHJkWk9hQUh4MlZxczNVYUt5Q0F4S3VjRUtDNmpONnZTTVlvRS1oN2dLSk5mN29FZngwNmtrbzhmal9XOFZRT0VDM2c?oc=5",
+      "domain": "kptv.com",
+      "seendate": "20261130065200"
+    },
+    {
+      "title": "'Champions of Nowhere,' Refugee Camp Soccer Film Doc, First Teaser",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNW8yTUdBQkpWcHdGa2N4c3FSQXhvUkFCMmI0dXM0TVJOVXJHb2h5alRrR2J1MW1ZWFBEc2hoWW40V0lNZE1HaU83RjdXLUdja2JVTmZoNTVlR3VJQlplQVQxdV9WMnRvckNzTzdub3lIcTdsRmNNUzNna1k5emY4R2Nja0RHd2hDWTJKeVctNlJvQ1BGbGpROTZHRkE2QVo3eGhTRVFpOFVKTktuRUpxS1dHVlZwZ09PNUVXbWtwSQ?oc=5",
+      "domain": "hollywoodreporter.com",
+      "seendate": "20261130103020"
+    },
+    {
+      "title": "Jimmy Barnes Sets 2027 Australian ‘Behind the Songs’ Tour",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWpTTFRnTDhFN2F5M1ZlYS15TlZCbncwazlmbm1xTzY4R2JkbDZ6VVdZbzZGX0ZXdDFtM25CVkF1ZndQQmRvd2RMMmxlNG1QX0ZnYnRZbl82SDdGbEFQeUtqNXg0czdicFdBRHdnUG03Y0xzajBVR3ZHenJaWU1PWEhVQzJyN09NM2ZhYklyWjlFeEg3QXFQYjFPaFBpakU?oc=5",
       "domain": "billboard.com",
-      "seendate": "20261129203557"
+      "seendate": "20261130063835"
     },
     {
-      "title": "Film Show 077: Park Syeyoung",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OeW9UUkdtTFNpZ0NuN3lhWEtoOE5nR280VmxwdDVmenVLYmx3dDJaYXFyV29UNGdsQ0Y5OERveDQ1eXhMdFJkWjhpUWhub1FEUmZpMm9EMk51SkRMMU11aGRMU2FncFVBS0w0?oc=5",
-      "domain": "toneglow.substack.com",
-      "seendate": "20261129194140"
+      "title": "See Don Toliver’s video for “Party With the Boys” from upcoming album, ‘NITROUS’",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSjBlZnRSM0tjX1NTeUhnZ0l4YXRMTEN5dm0wNEhCUF9xbHR4SmlLa0hzaGFiY2hnQ1hoTVlreWJlMmdoaXZHT21ySDVRRjZReUtOVDI0V3A1U3RTTVJQbC1jTThDQkFLQkJNbVg5VkZKcGVVUjVSSHpHVU9lclo2T0xUb2RFZElGajBnQ01xTFJpN1g1amFScE1MaFNXZm1lazBjNEIxWHUwc0s5THFHNUZ1Nkctc0E?oc=5",
+      "domain": "bigcountrynewsconnection.com",
+      "seendate": "20261130112124"
     },
     {
-      "title": "The best Cyber Monday streaming deals: Hulu, Disney+, Apple TV, Peacock, Paramount+, HBO Max, and more",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaHNWbUY1MFZsQmpBZTZybmlLcWNLZTV6dExuNE9KVktEUzNUaXB1b3hpWE9oNkFmdHd5aWVjcXcyWk5MSEtfTUk0QXJRZFoxZFpOQkh0cldXUVQzTm1YMFFvNVNxTTRoNlYxbmMzTFNZajloZnAyeF93NmZtV3hVRnA4ZnlzLWVBbk5oUk8ydzFPQnM?oc=5",
-      "domain": "businessinsider.com",
-      "seendate": "20261129230100"
+      "title": "Street food tour through Istanbul",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93S1kwd2l5eVk2ZXVFYVJkT2FWc1FqY1dHQ1B2REZ6QzBITGkwNi1yaFpMbjVNenNaZlFLZXUwb1JURnN3ck4xQkZvdzNkXzBLcTRoZHRIY05yMVZPT3ZlZXR3QUlJMUszNFBTLWFVYi1waEo2QW4td2VB?oc=5",
+      "domain": "amp.dw.com",
+      "seendate": "20261130111732"
     },
     {
-      "title": "Baltimore-native singer Gabby Samone is on tour in a starring in \"The Wiz\" - WBAL-TV",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRkVUSEtHVjJIUmdySVhiUlBKN0lxOXBnOHVaZTV6bmtpZ2F6dmgwV3FEVzZvV0hyMzZvSlNuUFA0WU92TE03VXRoRG9NTUxfQ0hNYkpuamlKTE5BbFNiZTNRS0F2MEJrX3dOSVpSSmN0VmNqV20tZFVJaXg4UDg2QlhkYmtSQWJTNWRSRk53NGdhdw?oc=5",
-      "domain": "wbaltv.com",
-      "seendate": "20261130005500"
+      "title": "Movie review: 'Behemoth!' squanders Pedro Pascal performance",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTkdKNnotbjN2Y3JuQTByZ0Q3bmNJSkIwRU1oRDhpZkVTNndHQzM1WmdyMC11em80WkdZRDJWWnREQS02eXV5X2pqX29KajdzcEVZWVFhR29qTUtwcjJWMzZFNXgtSTJRR2laTnJwNGJ6RTQ5c3VvTkFwYUVZWTFwMnpYQUFXUFQ3RmpmX3dlRC1uUl95RDdvaFpvSnJCWVdKR2gxQ21qa1XSAa4BQVVfeXFMTl9NRHZXdlZYWWl1YmVmT3VacmI1OTN6VEtwckV4WWo1M1FfdFZhVTFtXzVfVGg2dE5hZ0lnMVFlR1FERUI2TU5kM2VzUTJVZDdpMVEyTF81ZDJuX3Z3VWtRTC1JRG05SDZpMU9UMVk0WW14cUppS1A4dXFzOHNKa2p1QWt6Z0FLWUFSMGJfOVNGcFpMbWdFM09oYlQxTTJaRENpUUtCQ0dyN1I2UVR3?oc=5",
+      "domain": "upi.com",
+      "seendate": "20261130100006"
     },
     {
-      "title": "Zentli hosts night of Peruvian music, culture",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObVk2V3FFZER5Q3Vib0JFQ3NJaENWSWhpQU90T1V1NEJ3LTdzdGJsYjdKMldfUDFTc3FEVlNodmY1czQ5VGQ1UnVKOU1SRFhiNkExZkgyUkFRQ2dlbE14SEt3NUNlbVRwcEo4Rnd5UDJhbFJGLVZnVERteHVOMmxwQ0Z4bHJBaXNiZlhCZTB0Rnc?oc=5",
-      "domain": "evanstonroundtable.com",
-      "seendate": "20261130014658"
+      "title": "Thrown: This Is The Setlist From The Start Of Their 2026 European Tour",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUC1ZcDNKcmlQc2xSeVhWalExSUFtR1dNSWVKT2RaRlFhYklLVUlBYVQzWVBaVk83dlZncEgzQWhta3M1LUhEM3luVTBPQkdNd3BxbEMxQXR1VVZZRHBNNXFwZXFnemVoakZuazBSV2s1VU9HdkZMUzEycTAyajM0TUFDNVRadm93Y3YzaUFhWFRDRTVPNGs4bHpaSmJKcjl3TVFoUkhiYXJHc2huTDBr?oc=5",
+      "domain": "impericon.com",
+      "seendate": "20261130100530"
     },
     {
-      "title": "Celebrity Row: Sunday, November 29 vs. Atlanta Hawks",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMlRmZVdKTW5MZ0I5YlNLZ0U0TllRZ2dFQlZkRzZRcTl2R3JaT1VwZ3BkZmU5VF9KdHlTV3pOTm5NMWlULTJNbUxJM2pxUFY3MXRhWFBobVhpeHF1RGg2RS1WUmhhMTM5U3hueGZlNGFvZXp3aHdrRHFpVUJRenlvREtNMXJNdDdDeWJZ?oc=5",
-      "domain": "nba.com",
-      "seendate": "20261130013630"
+      "title": "Jenna Ortega and Adam Driver to star in Léos Carax's new film",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcGRhYXV1UkdmbFZ3VDE0djF2X3luY3diTldZTHg4N1VrX3JIVnBTbHJJak1wVW00cW96a2ZfeEZlbzN0TGhGOUxJZGxYTkZQeUZZV2g5b2x1UnZQLVBKWGlGSXowalZYdk9ZVDBHU1N4VlZMNkhGcmd4TnZ1bFVwSnl0NG1IMVMzeV9mMnRwMVI?oc=5",
+      "domain": "numero.com",
+      "seendate": "20261130114957"
     },
     {
-      "title": "Seminole Hard Rock Hollywood Poker",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QcW5jTGJvU05LYlVFRzFBOUxfNTl4MDZkWkdMS0VxZXZiM2FUeVFnRFR5dk9oMmdlZW1tWnNkNS01bXQtczV3cHM4bkJoNnlDMmVOUg?oc=5",
-      "domain": "seminolehardrockpokeropen.com",
-      "seendate": "20261129224652"
+      "title": "Best Cyber Monday streaming deals: Up to 83% off Disney+ and Hulu, Paramount+, Peacock, & more",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR1NjUmd4YWhPZzBKckVrNVNkOHFMMzk0Y01wZjZqUnF5VWhnQWVZb0s1ZkJLb3NOY3ROS3BuZjRCRzRxd1ROcUhMT3RrVDdELVNYcmxuYXdSMkg5Q3lqa1V1V1lPUTFvVG5jbld3SDd5SDF6T0VQTWFTcTYzTi04dUl3RQ?oc=5",
+      "domain": "zdnet.com",
+      "seendate": "20261130121715"
     },
     {
-      "title": "‘Grand Theft Auto IV’ Soundtrack Debuts at No. 1 … and It’s the First Videogame ST Album to Even Reach the Top 20",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjBaVmU5R2pSbXozZlNTZWR2dFpuZkg4a093dDZXc3luclpnWFRRSGdBMnV1WnI3dWxORzN3N3hrVUN5cGJoeUJQYnJqV2V1dXgwTTRuT3NYZmI4N2U1ejlidmFVVGQtcGhDMTVHdU5YaldMODM0Y2l3clRLeHh1b3Z1Uk9NMWNRMkw0bWNuTFZCRldTQ1pmWC1JbFhLRi1OcXBZ?oc=5",
-      "domain": "variety.com",
-      "seendate": "20261130002100"
+      "title": "Slipknot Tease Risky, Experimental New Album for 2027",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM0ZPdTYxVHo4SUFLNUVhWWZqSHZEWWlkRl9LbGY5QjV6aWR1VFlDNlNBUWlEZk5LUHAyNlpKRmVmRWhmU21qdmRqWWg0X3Y3SGxuR2N0LXFTNDF1cUlQeHZxbzBpS3gxbnNYREtpMHpSWTZab3R3bkh5THktUmh6V19TSVgxUktncUUyMnd2Wkx1SS1oLXc?oc=5",
+      "domain": "indieboulevard.com",
+      "seendate": "20261130121931"
     },
     {
-      "title": "How to watch Patriots vs. Chargers: TV channel and streaming options for November 29 - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObkNEYjBoWjlabjdqck5SMlFoMFlBb0lJV1VfSjF2WWJkYmJ3aDlZal92UzN2bFJxYUY5UEtxYnNRcm5WQXNXX3lRXzlRd3JnSFVHSFowWkwtbDE1OS1ZOWx5LTdqdEhHYnQwZWV4WjJoTmdSaW9mRDhYWFloMkctRG5DNXdyZWNJdGRSUUR3SnpCZUJLcGl2TnJvLWFfVVhVN3c?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261129223105"
+      "title": "The Genius Secrets Behind Old Movie Stunts: From Silent Comedy to Early Disney Films",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdFpLS2RlNzJzMTA5amoxMFFKV3ZmWDVUVXhTT0gtbDRlWGpwZ2JCbGN5NDdwQXJPbWtieG5VVE9rNFJqOXpZTTRNeWNqYWxvcVp2WjFqN0FyS3Vrdkh2LWZFTXJobDFFS2dsbUcxRzkzc20wLWJqemRfODZmYmV0QlF5bVdDdzB5U2VF?oc=5",
+      "domain": "openculture.com",
+      "seendate": "20261130101232"
     },
     {
-      "title": "Disney Flops at Holiday Box Office. Movie Studios Are Still Eyeing a Record Year.",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFJaNEJWR1l3SG5Ra2tLdDRNSlU5cHJ1ZWp5R1BwSjF4TkNuS2tGYk41Ym1fUUR1bjl5RV84WWVnY0pneGRYYWhEQVJ2Q0J6ZWMzM3JocUhCYXJmZkw5b3I3MXhVQWZtdlhEYWpmSElNZmU0S1g3ZTdPZ29UeWh5Vzh6My0wMUZKZkh5NXhCOA?oc=5",
-      "domain": "barrons.com",
-      "seendate": "20261129230900"
+      "title": "Proletariat Long Gone Once Again in Hollywood Derby",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS2c0NVlySjYtRjF4dFpYVm5fR2taa1JqaU9QVVNiWDRYekNaRmdHSVd1a2xHYm1WYXZ4dWRIZm9CM1dudExyRGxVMlVSXzRGQXpOc3VVNHdDUmxPdC1lUzlzeUtEQnRfbHhveVBqWWlKSjFjN0xQcldoRUdqdi1CQlF4QlpUNnFxUkJHVzlzb0dyTFVjVWtURzBxQkVpcW1ObVJmYWxwQXFmckE?oc=5",
+      "domain": "bloodhorse.com",
+      "seendate": "20261130080607"
     },
     {
-      "title": "Baltimore-native singer Gabby Samone is on tour in a starring in “The Wiz”",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbUNuS0xJUms4SWJWWDVvb1MtSUhFajNZS1NVc3BQTGJ5VTF4UzV1OWhQUWtKS2JVVlctQ0VkM0FDQVRNRG1PZGdiSHc2VTlTdExyd0lfMHM3ZWhqQ2VCTjVHWlZqLUNEQXVpTU11UnVGendYeUdobEV0NjM2RTlMTXlFNzhHME11dFNIYmRscEZxSTJ5QmdVaA?oc=5",
-      "domain": "wbal.com",
-      "seendate": "20261130011252"
+      "title": "‘I find immense comfort’: why Uncut Gems is my feelgood movie",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcXZHRkRYRWRGRDlVTk8zd0l3RW93eFpyek4xLTF2aTUtLWZwRkI2ck1icEdPU3o5MXNyRldDUlh5cTROaExJSmVhNlhJWVpSYWplLUFsR0tNSVlPZ0FxSVp2RGUyVUQzSkZWOHJNbkJ5cGhYdFhYc19KeUVBQXpLZnRNWW8tdVVHYXF3Wmoxdw?oc=5",
+      "domain": "theguardian.com",
+      "seendate": "20261130100300"
     },
     {
-      "title": "Every Album by The Killers, Ranked",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uNkw4QnRMb0RMWVhHMk9yVU00bjhoMTFMOURaN3paOUc5bmdmMDItUlA1MV9qOTROYzMtREVUUEFUbm1hY0RCa2M4OERuczN1YnVGRUdIYzNWRDQ?oc=5",
-      "domain": "collider.com",
-      "seendate": "20261129225512"
+      "title": "While production has wrapped on the 'LOTR' film, 'Outlander' star Sam Heughan has been announced as part of the cast. Read more below.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ1dRMmd4dGl2T3VZNFk0TWxHZFcyNVh5aGVCTGNpUlBUTFZ2Mnk0Q0V6ZWxRNTdxUEg0Nm9NTWdlUmZ0RzRGUGVoWnlMZVJaYTFxY2w3RzN2SDk3YWpMeW0tdnZHbnhlQ1M0eWsyNHdPSklIdk8zVklJbU0zRTEtV3JjWVZhVm8zckFMU2Jja3c3dWVtTjlKeUpRRHVTUl9kZlhhaTVZWkhCZE1rSmVvSFNaVkVKbjFnQ2lrMWd5Wndac0hDX1pLUE9iTEotNmZQYlNXN3JR?oc=5",
+      "domain": "facebook.com",
+      "seendate": "20261130110015"
     },
     {
-      "title": "Video: Mike Love, Beach Boys Singer, Is Dead at 85",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR2QyOExDZUFDdzlHNmt3SU9nNlBEdkQ3a05GLThFdjd6SXRHbngzNjN4MVJDOHo5TndQbVdQLUtsSHB2dGx3MTNwc1BqaFdXT1ZHVjNZWU5VM1h3amd3MzJDM1pzcFV2SjJBMGpYVzltMUV2Tkc2QkpJY013ekw4TDVn?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261129223303"
+      "title": "Louisiana's film and television soundstages fight for survival: 'The bottom fell out'",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQUFhMcExucVZTNGtfSWFfNTNKWkZvc010X0UzVFZGY1BLVUVlUUFFb3VfanByTXgzd05BZ0xHOVYwdkxZT3hVLWRUbC1oZ2JLejkyUDA3clJpNm0xSS15MG5FOEprZTNxcHA4ZXgxUk04T25KQnFtR0NSM1p3Q2FLakF1UWxUMGcybDNXVkozU04yOUtZbFdieXh5X3RuUmdCQ2NlamJ2TjlWSElwbmxpWTVFWG9zS2xCSlVIbENUMlBqWWNnOUlKQ2p0Xzh3eFNiR0FuRU5HM2UxRFdPUkZEVm8yWmJ3bExueHZVa2VYX2JIV0NkcERKc2RaVUV6XzRkS2VZeWZJNUJuSXhLSWRabk5QalpNSkpmM0FINjZkdjFkcFIwUU1rZ3F2ZGJGS01Id0x1Q9IBugJBVV95cUxNRHZ3dTJHUG9FSU1ycEI5eDdkelBhODQyUE1ZeEtLdDFMb01sRFU1cUtreTN0eG5rUVJydHFBQ1F5YWdjb1ZvRElUaDN3OEdhaGp4bElWV2lmTWpwLUUwN3JjMmdiajF2RTRITmZBeFVfRVpYSEN1WmtEUGJ1aGxBb2N3eW1LSnhHWEpfYXhaZkd5ZU80RVg4ZENpb0Vkb2VVREZuRTJKTDZoMHJYaVRCSDViZGtrN1AxTVd6SkhPekZ2dDFIbzJZMzNEWlo1dWVKNU1yRzJnZDR0R293SjNNZGh0NjVhTzBHVXJMSU4wWVZCaXlEYjMwVk5ndjUxb0hMcDYwSy1PSXJXZ2pWTmM0aHhHbHNmaUNTMmJqaVFqOHBUQ3ZLQy1LNUM3N3ljMi1OV1dLY3JtQzcwQQ?oc=5",
+      "domain": "nola.com",
+      "seendate": "20261130100000"
     },
     {
-      "title": "GTA VI: The Album Tops Billboard 200, a First for Game Music",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rTDRLclYteVFIdWlCX0ROM0s2dmNKM3VsdGV4eTZTSmNrbGU2SVNRRHgtWnNXZFBtcnljTklfaFJveGRBWHNjWnVVOF95aTQzdzdaOVNhQllERl9jQU5sMkJlVUZLTGswdldhVVdGQURBZGM?oc=5",
-      "domain": "kazimagazine.com",
-      "seendate": "20261130010439"
+      "title": "Monday's Rockets-Lakers game isn't on regular TV platform. How to watch it.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRG5FYjQ4UzhfTWZlVHRrU24tOHVTd0dtZTBiQnhDOXN2QkF6NTV6b3JwbVYyeXdIZzVmcklLSDRiU1NCRm9QeXg0bXVuRFN4NGYxOHN2eUg2aHJhVGRBY0Faa3A1cURadXh2RkVldkI0WDlxbDN1enB0TTN0cWZpYm52NGZKQmRZTU5EckxIRXlvalhBLVc4eWY4R1lVVDVmeUZISEZTc0d6SkhYNEU4?oc=5",
+      "domain": "houstonchronicle.com",
+      "seendate": "20261130113452"
     },
     {
-      "title": "Concert Review: Blue October Foiled 20th Anniversary Tour at The Pavilion at Toyota Music Factory",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMnIzLXAtaGZIamN0ampJczZ4emhZVGl5X1M1NkQ5aUNMYm9CM01lX3lhYUdYcEowRHBsMUNKX3VPR2RoX01GMU9zUndCY3ZjSzNVVlo2ZmdpLVdSZnF2bTNzamJnM0gxd1Z5YXJwc0lab285c3ZKYWhSM29oblZGdm5tV2d6TUk?oc=5",
-      "domain": "rockdnamag.com",
-      "seendate": "20261130003335"
+      "title": "Watch: Director Daniel Chong, Producer Nicole Paradis Grindle, and Voice Actress Piper Curda Look Back at the ‘Hoppers’ Experience",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONURIazJiTEZvekZNWmx6anlvdmdfYnVObkVmUE8wZHRkR2lTZHBIZ0FJMmJQVG1acVEzQ0hPdm5mNmNaaTJTOWlWSTFGdE9LaUJyUENDM1kxaE93a3Nqc3ozZkN5MFR0a1hLWHNrMlZzVXA1WGFTWU44ODJ4N25za1dBemswNnFxdXhJaGNVQXBmRW1HWnpraTgxeHlPVFEyVEVuSEVIVDdISHVGTGFIY2lWa3ZzbkRscHNQS3VfcGppNUQtVThPY2VtZXE0SzMxMHc0QTg1cm05NjhPM05GZlVWelMtVzl5dDFQLVhDTGdPQmtleHR2S2RSOWE?oc=5",
+      "domain": "animationmagazine.net",
+      "seendate": "20261130122205"
     },
     {
-      "title": "How to watch Commanders vs. Cardinals: TV channel and streaming options for November 29 - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObE4yR2ozaGpUWG96bFFBbTNTZDRORXQ4aFdVYTFNQWxFV1F3U2VXUElpX2RPZ3hMOXY5RUNOTWtrMW1qRmNSMTFRMUZTbHFDT2lTcHpyNVotRUhuQ0F0bHRGSnBRWWwyaHlaczZRWXdfcm5WVkVBSDBLYWVoZk9LR3FVNFVGOVR1S3hLakhjUmRucXBVd1VtRkxObjliYXktUzlReGRR?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261129222946"
-    },
-    {
-      "title": "How to watch Timberwolves vs. Kings: TV channel and streaming options for November 29",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVkFkdXJiYzlKdktSc0lEZE9tR25LclpmUFF4ZGN5Q2tJc1c5cEtVc3VVdUZvdTRvQzdVMWUxUWY4REUyWkt2ZjYxR29MQUMtOFg3WVhrc1FVZFg3YjIxZWxRSkowbHhRRGR5V0lGQmV1YkdjOS13SjQzanF2MDE4YnV0LW53c3o5QjB4R01NLVhXZEFEa2EzYlAtWDdrWU5rWlpR?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261130020401"
-    },
-    {
-      "title": "How to watch Clippers vs. Warriors: TV channel and streaming options for November 29",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWVhjNGVCV2JlNF83M1dVMGN4Um5BZ0tfV1BMcUpobDFCa1J2bXhiRU5ObXhvWk51bGJxbERBMUMxWXI2M1ZXU2hPb0c3ZjZOSjN6blZ1aUdqTm50TU41UGpMTlFWZWhEYV9DSml1Z2JnYTlldkpGSUEwbDJfRXdIUHFOYWdDU1JkTU4yR1JTRUswMWw1eEcwNVZzNEV3VGVsSlE?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261130020439"
-    },
-    {
-      "title": "Mile of Music holiday merchandise market helps keep the music going year-round",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNzhOak1MZjBUdmNNMllZR0wzMHE2eUVjSXRlS2pweHhlTm8xTFA4RkxsYi04c3o2OUlMV1dfRXRkOWRzOVE1N3RHb1BCTnNSWkV0bmtzZ3ZEdjV1dnJpN215bk84YWF1dDI3QlJKR0M3SkJjeVB1c0xvVGZnel9ZMENDR24zVl93akZTMkJMc1puaGJWa0NzeDhTRE1VY3VXRzhYc2g4Z3NlZzNDU1E?oc=5",
-      "domain": "nbc26.com",
-      "seendate": "20261130005854"
-    },
-    {
-      "title": "What Music Feeds You During Advent?",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU0ZBRFpMM1FCb296R0stT0owYzhJVkR1azg2bFR0Sjd2R28xVDFNR3AtVDJ2RjdnWW95eXJPQU1CWVo0d3JUUVlHanpNanFuN0l1dXJYUGdmZ0dSY0V4R255Z0ZfNjdrX1B4Vl9LV2VkWVlSRXNITzJVcDdRMzFwcGJuMDNWS1MzeUhkY2M0TENSY1U?oc=5",
-      "domain": "patheos.com",
-      "seendate": "20261129230955"
-    },
-    {
-      "title": "‘All Of A Sudden’ Arrives, ‘Elsinore’ Expands In Dense Indie Weekend Ahead Of Gotham Awards — Specialty Box Office",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOHhmRFphSTJ2c2lJVUNhUGRLYUVTWjlzUzM0Nzg4eTlGNXRaM0NRdkhHeXlwclVwSjhYYW5uV0RYdFRxUi0ydkN0YVRDQ2xZdXVBRW5MNHljRHFfcWIwa0pBNUh4QXNOTlJXSnBraTc2TTNtQmI4VzBJRTFHZEFpTjRRRFVzYllEejlMRDJSZjY?oc=5",
-      "domain": "deadline.com",
-      "seendate": "20261129203000"
-    },
-    {
-      "title": "Next in Queue: Music from the Instagram algorithm",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Ia0UzWG1sVVlSOGtMN0FYRVRZa1lNZXd5N093WDdIU0prUzRBOUwyekRteGpxM3FnTHNxbXZlMmo2NURSTzhlV0ExX1UzZDVGZWVkdVpqSWtOT1VBSXpadTJ2Q01UTl9ucFNnaVVrOUNjb1VxQURsMlBnMVU?oc=5",
-      "domain": "brockpress.com",
-      "seendate": "20261130023847"
-    },
-    {
-      "title": "Makonnen No Longer Feels ‘Useful’ In Music: ‘Being Real Is Not Awarded’",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVmduT2Vyam52dUZHS3Q1T05Va3VhWnh3eVFpVnVKRDAtcldJY2NDdkdxNDFtem5NVEpqYnFPTVlGM3pfZnB2RU0yMVQwdktEWVlsMzgwZDhMVFlzRU93NXBKWGVCcklpQWRUSWZhZndvbFpCZndlU0M0MDU1cWNMcDNqNFUyYzUtdFUzRTJYdnNaRDc2a2hlRGxEMHFZdw?oc=5",
-      "domain": "yahoo.com",
-      "seendate": "20261130002800"
-    },
-    {
-      "title": "Fredo Bang \"They Hate My\": A Fast Follow-Up to His Album",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBc0J4TktvLUR1Yk90cU9KLWc4OWpzSnY3RHJyS3o5ZWJCNWVHM3VFYzY2a2hRTFJxcXNIYnJoLW51bm9rZ1JnWFF4ZGlZN2xvd013Y1RGYjZIdEdzU0NHMTNRYw?oc=5",
-      "domain": "kazimagazine.com",
-      "seendate": "20261130010436"
-    },
-    {
-      "title": "Disco Club Announces New All-Female Music Festival for 2027",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTNNRHFmMXhidWpDal9ONWYyU20yZ0pVcmxhTkRuakZmYnBsY0FYeXhvSzRhMFBKZlVacXZMNXQtSGFPMWNoNEpGNWdLa2xncUxILVN5WGdYQndCcFRCZE9MYm14RlVsY1dsSkJuakdMQkdCWlM5Mm9RUi1nVXAybUxWbGl2MmFnX2dOMWxuSXB2Wi1zcTFsZDM2VmhtME1oVnh5RzdtdkE4ZjhkY0hVS0tn?oc=5",
-      "domain": "au.rollingstone.com",
-      "seendate": "20261130000833"
-    },
-    {
-      "title": "Johnny Depp’s ‘Ebenezer’ Breaks Rotten Tomatoes Record No Movie Wants",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQckxjYktDdVdXbGtYZzN1YXRobmhJc19pbWk0dTNMN3ZxM0g3V2lZaDNYcll6NTU5YzhCaE1iNlIzeUl5RjZzQUpCQ1RyX29Bb05NRFkwWWdfQmZNY0gzNkVHT3NiNnBLUGZUdkgwMllFWkJJb2ZZbUdVQTBPRm5DZThxdDNwMS1qZERFVWhFeTlnbVBrU0ZkQmNScEg1VE1a?oc=5",
-      "domain": "mensjournal.com",
-      "seendate": "20261130000500"
-    },
-    {
-      "title": "2027 PDC Darts World Championship tour card holder qualifier entries",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPazVub25wd3JhVTZYc2hiUW1VQ0tFYl9rc2xjUTZZaVpkNzF4ZnQwenFSUmlQZm4tWU10LXp3dUFVY1MtVHFMbEEtVkRlUXFPTXRSZnNxbzF0aEdIUzduWVpkUXNPbUIzV0VRZ0l0WHB2X2ZBNTA2eUk5ZzJMeEFhMXd4RzhzVVFLaS00MDlvbFhHQm5k?oc=5",
-      "domain": "sports.yahoo.com",
-      "seendate": "20261130020400"
-    },
-    {
-      "title": "John Wayne’s Name May Be Removed From Orange County Airport; Actor’s Son Responds",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbEQwa0N3OHBncGxaakppbC1WTUdYOGtWeEw5cEN2bzIzamM0anhwNlJZeFB3dVJtUVlYZm84a2gxREhYWld6bXhKdFg1T05EYTc4RG9SVmRDeHNfLUU4eElWWXJuY0ZWUTFONjFGYVk2cl9RcHZxZ1hVQkR5WGJmeHVzWQ?oc=5",
-      "domain": "deadline.com",
-      "seendate": "20261130010400"
-    },
-    {
-      "title": "Guided Tour: Big Things for Big Rooms, Sunday, November 29, 2026, 2:30 - 3:30pm EST - Smithsonian Event",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN3JQaTdJQUwwQkV2dkZfMXpNN0RORnVadVdtLWNpM2RMSms5ZEVyY0MyeDhZVEZ5azFFMkZhdXRKUFktcEszaXcybTgyREZrMjZjYjY0VWJuVDFISDRCV2hvalRSaW1IX3pCZUFZN3NBYjc3Z1QzcFpLaXc1bTJuZDdnUXJnaXc?oc=5",
-      "domain": "si.edu",
-      "seendate": "20261129131252"
-    },
-    {
-      "title": "No Label Would Pay for Metallica's First Album So a New Jersey Record Store Owner Spent His Mortgage Money",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZUUwR3FQNEw5Z0xHWG9ncGJhbE1Xb2hMT01tejhFVlNJclVnLTliakUxa1Rxdk1aSklNUEpNdGQ1alhhS3dWTTZSbm5aR2xyblJMV3BaMHNPOTNMRlp6Q0RuTDVCdFFxa3J6azNzSjFPUkNoNVd6MTFkTGdFUGcyRkZrQ2FlOTl2V3FGVFZLV3hkVjZ1RlRsalpPM2drUFpUa0tYWE03NHRoVWpGempDUDM1TU9Ndl81NWVmNlNNTkpHMGliVTE4WThka3JyZVQ3SGVYZ0Q0aFVrOWd3SDJHeXNFZw?oc=5",
-      "domain": "ultimate-guitar.com",
-      "seendate": "20261130002502"
-    },
-    {
-      "title": "Tour | Art & Architecture, Sunday, November 29, 2026, 11am - 12pm EST - Smithsonian Event",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYnRGdGpGQnY3WkpKX3dPaEE1Q21DaExXRnJaMlNVYmUzMXJOZ3FlUGZNUmtfOFAtMEhtdEhBRE1IOVZhVWlEbUt1a2w5cDRKTW5YWm9Xck1OS3MyaVNiN0lXTnlXb183TjJJaUIxWVdjNGJjekZ4WjdUUmFVR1l0Y2c5TmIxR0U?oc=5",
-      "domain": "si.edu",
-      "seendate": "20261129131019"
-    },
-    {
-      "title": "The Greatest Hand-Drawn Album Covers Of All Time, Ranked",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcDNWeEhnSlp5WHRRNWF4YS1kcDBWUXB1NWVoLUhhSmtieXNiSEVjWDRmWmVodV9lal9RTnBSd2NOcTJmTmM3OVM1OFpybW1zREg1QWpnaDFfRnozalpfekh0dV9fSjJRcTVOVDNpQVh6OWpDOXRvSlM4TkpzTjBMQXRrdU1TdFU?oc=5",
-      "domain": "grunge.com",
-      "seendate": "20261130013700"
-    },
-    {
-      "title": "4 Top-Tier Music Videos That Went Above and Beyond in 1984",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSy1kcm5sN3U2RTFuTnlYRUdQdWxUcC0zX2Vvc2diYkJQNkJmaEdWMHBOUDhNekw5NTNlOXZKS3NCQlRHUHN6R0tmNEZoNEM4MFg5dlpvXzV2YUtySlRtWGpITDE3Ym0yTVVzeHFQbEIzd2pSU3ZaQXFmUm5nUE14UHhFUGNFMU1SX2hLQ3c4SkdrVDNI?oc=5",
-      "domain": "americansongwriter.com",
-      "seendate": "20261129223000"
-    },
-    {
-      "title": "Mike Love, The Beach Boys Singer and Lyricist, Dies at 85",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BOGhjRU1vTS04eFRYRnVJQU1ZT09fX2dUUlhkTEdQNEs4UEVjbUVRVzNjbzNENEpZU3c4VEJxX2ZHSTI1Q2kwd0MzZXJpcFg0aXRxLUZnazFiVGZJTDFrY0ZR?oc=5",
-      "domain": "people.com",
-      "seendate": "20261129191200"
-    },
-    {
-      "title": "Olivia Wilde’s Acclaimed New Film Is Officially a 30-Day Streaming Sensation",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2FWLWlvMlNhVnBjRnYweFFuSGxWMGxSRmJjdm52cDhjOENhaFpqLVVjRjlfUENmY1BMV284R241VVpON0Fsb05CYl9VbmZsYlpzN3RjSUZVbXdBX3hxSHRTQ0lmeXJaWkd2Yjhsd2ZlRWtGYmt0SnAxVlVqX2hyNWNkV3drOVJDc0owMEFqQVM1dw?oc=5",
-      "domain": "collider.com",
-      "seendate": "20261130010100"
-    },
-    {
-      "title": "4 Songs From 1998 That Even Modern Music Fans Can Get Behind",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR0x2bmZUYk9aWXhTblBCanZNS2xvaWdMeDBiLXNtaVpIQ0pjTnR6LVdVeVRuQXRfLUNoU1kyQ2RLVHhRRzIyTlI5bWYzT2VxdXp3YmFhSDlwUE1iUHRWWlRsOW5SOGFKSGVNNUhCeU1aS3JYMG5hcWJrWkZ1QUhiU3lYWS1BWnRqUkRBOWlPR09BT1gyVUdF?oc=5",
-      "domain": "americansongwriter.com",
-      "seendate": "20261129230000"
-    },
-    {
-      "title": "The ‘Fast & Furious’ Sequel Vin Diesel Rejected Is Officially Changing Streaming Homes",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfczZQX1FiSGNzVlNfZnM1cWh0a2I2dF9EOGwtY2VVbmYwNnUwMzF4aDBjcW9fTkF0alFPdlRxQWRRR3lsa0RJMEVGT1hwbndSRXozMWRuZW9YRmUxRHo2dXdFaWVoajlCV3hyYkZWS0xNM1hqaUtV?oc=5",
-      "domain": "collider.com",
-      "seendate": "20261130020100"
-    },
-    {
-      "title": "How to Watch Lifetime's Lesbian Love Story, 'A Firefighter's Christmas Calendar,' Streaming Online Free",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamtxRjFROV9GbWtzY0poMmlZZ09POXZBMFU0T0JrTTlzY2RYSWM0dVI3dHZqbjI1WUxvaXotRC13c2Z0bGFidmN5ZDZYYTlYRkI5emRaMjBhbDJjYU9CUUdkVHlvTTZIYUxVZF9TbzJGakhxdFZNUVRXRWViS2tBMmpteUJONFFfUF9ZVkpfaFlQOWU4YXNXRVY3algtLU9BWVM4TQ?oc=5",
-      "domain": "wwd.com",
-      "seendate": "20261129225620"
-    },
-    {
-      "title": "First Listen: Lakeside is back with new music for the dance floor",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41SFFzRnRKRmp2TWNDLW5DWGVxZTNWd01nOUFmcWxCeFpXRnRIOElJSFpBQ0F4LUFtTWtpRnVQN1d2LUMxTWREa1MzaUhjNUROeEM5RzhLc0lDa25hOVRlRnB4RnVJSlc0dUZPSw?oc=5",
-      "domain": "soultracks.com",
-      "seendate": "20261130005207"
-    },
-    {
-      "title": "5 thoughts after film: Auburn takes down Alabama in the Iron Bowl",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeVhzamR6N1NSRDhZMnQ2R2E1VTUyR0plb0dkSlJHSWtwc0JCUV8zanNlZm9KMVRFdVpmNjgwb3pmZFRrLTV4VDYwRm9naHFaeVRTUXRqMXMyMlJBLUJUNHFkeHdmMUhFUkZWOGM0Sng3YzFQd2d4dU1ON2VRcmlqSVpCVmJ6dC1MdGdlS3QwOFU1UmVyNlhqTEczbjhUR1h5cW1RQmNkMGFBM0lGazZIUQ?oc=5",
-      "domain": "al.com",
-      "seendate": "20261129231900"
-    },
-    {
-      "title": "Disney’s ‘Hexed’ Is Hollywood’s Latest Original Animated Film to Flop",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbjk3enl6Y0dERlh6RHpxcFRwWGJIVXI0VGxmS084ZFM5TFBETklrNzhySzlGY292WGhCNE4zYWdtYTBFd0pyazNlOTJUOHMzS2s1VVcwYUdHTUZ4elVvTTJFd21FRXRobXhON1NpWnk0Y3RXdWlSbTVyV2d0UHVxUF8wWnpWNUdiU3J0S3FGR05VbFNISTZsNUZhem9EVkw0a0RpWTVvSUIyRWlweVE?oc=5",
-      "domain": "wsj.com",
-      "seendate": "20261129175200"
-    },
-    {
-      "title": "Hawks at Knicks: start time, TV, streaming, radio, game thread",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0N6N2Iyc2t3LW8tYVlyMmlINndlM3ZmTjZzYmYzZjZmNjZVRG1XbjZ5SnlsRjA3Y045NWl6bkVWcmdQUGVlQ0hWNjdZYkctbm1ZeUFCM0M0SnFSaG1nc2hMMmV6ajVlTzlvQV9aVHdONFFCLXA3TWpRYVMzSmhxZlloVV9ZZw?oc=5",
-      "domain": "sports.yahoo.com",
-      "seendate": "20261129220000"
-    },
-    {
-      "title": "Concert-goers faking enjoyment of music, poll finds",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNmVlZFpXazZnZllVTmZhdDBoeVo5dldwVDFaOHJTaU5FUWk2WmJzbm9QMUNVZlFPRTVraDc4VXlsdTZVYzZRdjBvdGdDTnFjcmJ6S1hPNDNMMXpucUx0TDB0VzUyYWswNzlXVHpBNTVlU25leFVGTnJvOUh3Wk5mTXBzbFNfT204cjVyajNoTVBSUGgyOGc3d19qWEZTM2t2bjJ1dXF0M1ItaVVQQ2JaZg?oc=5",
-      "domain": "yahoo.com",
-      "seendate": "20261130012200"
-    },
-    {
-      "title": "Chris Hemsworth’s Action Thriller Is Prime Video’s Biggest Movie of 2026",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMW5BVjdneU1BbDBMaWgtMHFEZkp1TmsxbVV3RzR2bHFvSGNnbGM5RDd0b0pkZURtWVg4ZVZFd2k4ekNpcHdmekwwNmtXUlZyQnFaU1NCQlcwTno2c0cxNXNZRmotMGhPYXZiWkNsUnE5T0FrMVJIU2JPUmNxelRwMUhVdEs0enNJSlhHQTlfRHppS2ROdmFpTlV5S2FhRFhObThFYjBn?oc=5",
-      "domain": "mensjournal.com",
-      "seendate": "20261130003400"
-    },
-    {
-      "title": "Detroit Indie Film Festival",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zRTNzbFd4R0Zjd0pRMkN4TGoxLXNQNkxEbUJrTTVKUUhJYk1iNlNscms4TDBQWm9Fd1c0MzFpSzM4RDhlRHhoZjFpandDS21WTGVvM2ZYczNhSUEyOXdtWFVwVmjSAWpBVV95cUxPak9OWGRZSnEyamZ3eENNaXpTbWk1aWpfZjFBYjAxOEJRSEJDYnQyTFhiNzctUkktWU1Vbm5BWGlhcjNOQ2d5cVVOckUwWlhhbGtXVkRQR3lXMFdvU1VPbUdrbWp3QzlvUWtn?oc=5",
-      "domain": "fox2detroit.com",
-      "seendate": "20261129235909"
-    },
-    {
-      "title": "This Gen Z Actor From Azerbaijan Is Awards Season’s Biggest Surprise",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMG5UN2djN28wVWxQbHRFUlhEYllzMHY0ODA3SWI5cTVScDhMR3NqLVlfNzd6T1dlWFNiTVVyVUExeVJSUWFzeFY0SkJybThGZ1FjNmxMbzREZW9IMXIyZ3JaMTlETWsxZ2RfS1oyazhJR2ZTZmdEejNyOEZvRnBuTG9QbUxQWnNPTjVGdjRXVlhwb0dDR211MHJIU1FSdGMtOFR1QVdiWEFzVl9YVU5lOGY5XzVuUQ?oc=5",
-      "domain": "variety.com",
-      "seendate": "20261129170000"
+      "title": "Charleston Town Center loses another longtime tenant as Music Hall of Fame announces move",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPY0xkNnNCVDFZNVd6eVNOWXlTZTJjbENkcEFfcVBjNEtiMWtiWnYyT29QTTlTSFE0X3pSZE0yTGU5djJpR0JkVFFjc0tmQzZiMmZHSFNweUs4Zko2RFNvOVlOQ21aOXFwalFuRzByUmg2dXJqclpiSkdsSXZnMjFackxMeVRNdG42bDRMY0ZCVm9FRmNsQVhESXZybk5faVduVGptR3FwdTFpZHNQMk40OGozeE1oUEUwY3FtcVU1NFRSaW94Q2JqM2NmSVQ0VU1vanFDbjZ6amxodjY0bXR5QXBEZ1E2U3lpVEw2RlF5Vkg5Y0tOa1J6RkczLV9VcEJxeGZUYg?oc=5",
+      "domain": "wvnews.com",
+      "seendate": "20261130120600"
     }
   ]
 }
