@@ -33,7 +33,8 @@
         "2026-12-11": "Why did the cow in the pasture get promoted at work? Because he is OUT-STANDING in his field!",
         "2026-12-12": "Why did the math book look sad? Because it had too many problems.",
         "2026-12-13": "What’s the most patriotic sport? Flag football.",
-        "2026-12-14": "What did one elevator say to the other elevator? I think I'm coming down with something!"
+        "2026-12-14": "What did one elevator say to the other elevator? I think I'm coming down with something!",
+        "2026-12-15": "Why didn’t the melons get married? Because they cantaloupe."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -155,7 +156,11 @@
         "What happens when a frogs car dies? He needs a jump. If that doesn't work he has to get it toad.",
         "When does a joke become a dad joke? When it becomes apparent.",
         "Did you hear about the restaurant on the moon? Great food, no atmosphere.",
-        "Last night me and my girlfriend watched three DVDs back to back. Luckily I was the one facing the TV."
+        "Last night me and my girlfriend watched three DVDs back to back. Luckily I was the one facing the TV.",
+        "What do you call an artist who only paints ducks? A quack artist.",
+        "Why couldn’t the leopard hide? Because he was always spotted.",
+        "Why are oranges the smartest fruit? Because they are made to concentrate.",
+        "What is the difference between ignorance and apathy? I don't know and I don't care."
       ]
     },
     "would-you-rather": {
@@ -190,7 +195,8 @@
         "2026-12-11": "Would you rather have a holiday home near a forest or have a holiday home near a market square?",
         "2026-12-12": "Would you rather spend a month traveling by bicycle or spend a month traveling by train?",
         "2026-12-13": "Would you rather spend a day on a working farm or spend a day on a working fishing boat?",
-        "2026-12-14": "Would you rather have a job with a short commute or have a job with long lunch breaks?"
+        "2026-12-14": "Would you rather have a job with a short commute or have a job with long lunch breaks?",
+        "2026-12-15": "Would you rather have a ladder to your roof or have a staircase to a secret basement?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -316,7 +322,14 @@
         "Would you rather be able to hear every instrument in a song separately or be able to see every brushstroke in a painting separately?",
         "Would you rather get surprise concert tickets or get surprise plane tickets?",
         "Would you rather only be allowed to use keyboard shortcuts or only be allowed to use a mouse?",
-        "Would you rather be able to carry every shopping bag at once or be able to open every jar on the first try?"
+        "Would you rather be able to carry every shopping bag at once or be able to open every jar on the first try?",
+        "Would you rather own an old map collection or own an old camera collection?",
+        "Would you rather only eat fruit in pies or only eat vegetables in soup?",
+        "Would you rather have dinner with your great-grandparents or have dinner with your great-grandchildren?",
+        "Would you rather make an excellent cup of tea or make an excellent cup of coffee?",
+        "Would you rather never need to defrost the freezer or never need to descale the kettle?",
+        "Would you rather have a fireplace in every room or have a skylight in every room?",
+        "Would you rather have an endless supply of fresh bread or have an endless supply of fresh fruit?"
       ]
     },
     "excuse": {
@@ -2006,7 +2019,11 @@
         "There was a dog in the lift and introductions took a while.",
         "I had to restart the router in the correct ceremonial order.",
         "I needed to transfer something from a small bowl into a slightly larger bowl.",
-        "I took the bins out and met a talkative neighbor."
+        "I took the bins out and met a talkative neighbor.",
+        "I was trying to find the one item that qualified for free shipping.",
+        "I couldn't stop the microwave on an odd number.",
+        "I couldn't get the shopping bag to open.",
+        "I needed to wait for the contactless reader to forgive me."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -2774,7 +2791,8 @@
         "2026-12-11": "A prehensile-tailed porcupine is born with its eyes open and is already able to climb.",
         "2026-12-12": "January takes its name from Janus, the Roman god associated with doorways and transitions.",
         "2026-12-13": "Triton was discovered just 17 days after Neptune.",
-        "2026-12-14": "The melody of The Star-Spangled Banner originally belonged to a British song called To Anacreon in Heaven."
+        "2026-12-14": "The melody of The Star-Spangled Banner originally belonged to a British song called To Anacreon in Heaven.",
+        "2026-12-15": "The Sun's equator rotates faster than its poles."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -2892,7 +2910,13 @@
         "Male ring-tailed lemurs have wrist spurs that help scratch branches before scent-marking them.",
         "About a quarter of a naked mole-rat's muscle mass is in its jaws.",
         "Mercury's thin exosphere includes sodium and potassium blasted from its surface.",
-        "Nebraska is separated from the ocean by at least three other U.S. states or Canadian provinces in every direction."
+        "Nebraska is separated from the ocean by at least three other U.S. states or Canadian provinces in every direction.",
+        "A fishing cat's claws still protrude slightly when retracted.",
+        "Naked mole-rats obtain their water from food rather than drinking it.",
+        "Giant pandas may spend ten to sixteen hours a day foraging and eating.",
+        "Uranus was the first planet discovered with a telescope.",
+        "A comet's tails are pushed away from the Sun rather than simply trailing behind its motion.",
+        "Fennec foxes can get enough moisture from food to go long periods without drinking."
       ]
     },
     "fortune": {
@@ -7580,5 +7604,5 @@
       }
     }
   },
-  "updated": "2026-11-30T17:11:19.634Z"
+  "updated": "2026-12-02T00:03:26.641Z"
 }
