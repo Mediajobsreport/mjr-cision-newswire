@@ -1,11 +1,97 @@
 {
-  "generated_at": "2026-12-03T13:29:29.112Z",
+  "generated_at": "2026-12-03T13:31:48.589Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "advertising",
   "page_url": "https://www.mediajobsreport.com/advertising_news",
-  "count": 21,
+  "count": 22,
   "releases": [
+    {
+      "company": [
+        "Interactive Advertising Bureau (IAB)"
+      ],
+      "date": "20261203T133000+0000",
+      "dateline": "NEW YORK, Dec. 3, 2026",
+      "feed": [
+        "PRNUS_NO_ELD",
+        "prncom_prnj",
+        "PRNUS",
+        "APPLE_NEWS"
+      ],
+      "geography": [
+        "NYK",
+        "UNE",
+        "USA",
+        "NAM"
+      ],
+      "industry": [
+        "MLM",
+        "CPR",
+        "REA",
+        "ECM",
+        "ADV",
+        "DTA"
+      ],
+      "language": "en-US",
+      "multimedia": [
+        {
+          "caption": "",
+          "seq": "1",
+          "thumbnailurl": "https://mmx.prnewswire.com/media/MS906902/IAB-Logov1.jpg?id=OA3112035&p=thumbnail",
+          "type": "photo",
+          "url": "https://mmx.prnewswire.com/media/MS906902/IAB-Logov1.jpg?id=OA3112035&p=publish"
+        }
+      ],
+      "release_id": "20261203NY11233",
+      "status": "PUBLISHED",
+      "subject": [
+        "SVY"
+      ],
+      "summary": "<p class=\"prntac\"><i>Advertisers Are Collecting More Data Than Ever, Yet 78% Say AI Chat Is Disrupting How Sales Are Tracked; 65% See AI Discovery as an Opportunity</i></p><p><span class=\"legendSpanClass\">NEW YORK</span>, <span class=\"legendSpanClass\">Dec. 3, 2026</span> /PRNewswire/ -- Shoppers are increasingly asking AI agents to compare products before they buy, and advertisers are losing the ability to understand what happens beyond the prompt. New research from IAB, conducted with Advertiser Perceptions, finds that 78% of U.S. advertisers report at least some disruption to how they track the path to purchase as a result of AI chat-based discovery.</p>\n    ",
+      "ticker": [],
+      "title": "AI Is Disrupting the Path to Purchase: 39% of Advertisers Report Losing Search Query Data, the Largest Signal Loss, New IAB Research Finds",
+      "url": "https://contentapi.cision.com/api/v1.0/releases/20261203NY11233",
+      "body": "\n<p class=\"prntac\"><i>Advertisers Are Collecting More Data Than Ever, Yet 78% Say AI Chat Is Disrupting How Sales Are Tracked; 65% See AI Discovery as an Opportunity</i></p><p><span class=\"legendSpanClass\">NEW YORK</span>, <span class=\"legendSpanClass\">Dec. 3, 2026</span> /PRNewswire/ -- Shoppers are increasingly asking AI agents to compare products before they buy, and advertisers are losing the ability to understand what happens beyond the prompt. New research from IAB, conducted with Advertiser Perceptions, finds that 78% of U.S. advertisers report at least some disruption to how they track the path to purchase as a result of AI chat-based discovery.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS906902/IAB-Logov1.jpg?id=OA3112035\" title=\"\" alt=\"\"></img>\n                </p>\n    </div>\n<p>IAB's <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4835736-1&amp;h=2474824220&amp;u=https%3A%2F%2Fwww.iab.com%2Finsights%2Fai-chat-is-clouding-attribution-advertisers-see-the-sale-not-what-drove-it%2F&amp;a=AI+Impact+on+Attribution+Study\" target=\"_blank\" rel=\"nofollow\">AI Impact on Attribution Study</a> reveals a growing disconnect as advertisers track more data overall, yet struggle to understand which channels deserve credit for a sale. The findings carry real financial consequences, since attribution decides where marketing dollars go. When AI's influence is invisible, advertisers risk under-crediting AI-assisted interactions and over-crediting the channels that capture the final click.</p><p>The first in a series, this report examines how AI-powered discovery is reshaping the signals advertisers rely on. Top findings include:</p><ul type=\"disc\"><li><b>More data, less clarity:</b><ul type=\"disc\"><li>Although advertisers report collecting more data than before, 78% say AI chat-based discovery has disrupted their ability to connect that data into a clear path from first interaction to purchase. Measurement approaches that rely on connecting multiple customer interactions, including multi-touch attribution and last-click conversion attribution, are particularly vulnerable.</li></ul></li><li><b>Search is going dark:</b><ul type=\"disc\"><li>39% of advertisers report losing search query data, the largest loss of any signal. Conversion data, the most valuable signal, is the most resilient, with 19% reporting a decline. Advertisers can still count the sale, but are losing sight of what led shoppers there.</li></ul></li><li><b>Engagement metrics lose value: </b><ul type=\"disc\"><li>63% say signals such as time on site and pages viewed are becoming less reliable. A shopper who has already researched with an AI agent may arrive ready to buy, making a short visit look disengaged even when intent is high.</li></ul></li><li><b>The gap sits on both sides:</b><ul type=\"disc\"><li>Among those who lost referral source data, 61% say AI platforms strip it out or fail to pass it along. But part of the visibility gap may be closer to home: 38% of advertisers who lost conversion or ad engagement data say their own tracking systems don't capture it. AI-powered discovery is adding pressure to a measurement system that already had blind spots, highlighting the need for improvements on both sides.</li></ul></li><li><b>Traditional Search channels are most at risk:</b><ul type=\"disc\"><li>Paid search (56%) and organic search (54%) are ranked the most vulnerable to tracking losses as AI chat-based discovery grows, followed by social media (32%).</li></ul></li><li><b>Advertisers see opportunity:</b><ul type=\"disc\"><li>65% view AI-powered discovery as an opportunity for measurement and attribution, including 21% who call it a major opportunity. Only 7% see it as a major disruption.</li></ul></li></ul><p>\"AI is changing how people discover products faster than the industry is changing how it measures them,\" said David Cohen, CEO, IAB. \"Attribution has always been challenging.  Now a growing share of the consumer journey is happening in conversational interfaces that advertisers can't see. This isn't a reason to pull back, it's a clarion call for the ecosystem to work together and build measurement that reflects how people actually shop today.\"</p><p><b>Why Search Data Matters More Than the Sale</b></p><p>The study ranked six signal types on a value index combining their usefulness for optimization and attribution, current reliance, difficulty of replacement, and expected future importance. Conversion signals ranked highest (79%), followed by search query data (72%). While conversion data confirms that a purchase happened, search terms show advertisers what consumers were looking for before they ever reached a website, and that is the visibility advertisers are losing as product research shifts to AI agents.</p><p>\"The most important finding isn't that advertisers are losing data. It's which data they're losing,\" said Jack Koch, SVP, Research &amp; Insights, IAB. \"Conversion tracking is holding up, but nearly 40% of advertisers report less access to search query data that reveals what shoppers were looking for. Knowing a sale happened isn't the same as knowing what led to it. To adapt, advertisers can close gaps in their own measurement, while AI platforms can help with clearer referral and conversion data. Shared standards would help advertisers understand AI's role in the purchase journey and invest with greater confidence.\"</p><p>Click <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4835736-1&amp;h=516474756&amp;u=https%3A%2F%2Fwww.iab.com%2Finsights%2Fai-chat-is-clouding-attribution-advertisers-see-the-sale-not-what-drove-it%2F&amp;a=here\" target=\"_blank\" rel=\"nofollow\">here</a> to read the full findings and stay tuned for the next part of the series to be released in 2027, which will focus on how advertisers plan to adapt their measurement strategies.</p><p><b>Methodology:</b></p><p>The IAB <i>AI Impact on Attribution Study</i> was conducted by Advertiser Perceptions among 350 measurement decision makers at U.S. agencies and brands with annual advertising budgets of $1M or more. The survey was fielded online from July 30 to August 19, 2026, with samples drawn from the Advertiser Perceptions AdPROs Community and trusted third-party partners.</p><p><b>About IAB</b></p><p>The Interactive Advertising Bureau (IAB) empowers the media and marketing industries to thrive in the digital economy. Its membership comprises more than 700 leading media companies, brands, agencies, and the technology firms responsible for selling, delivering, and optimizing digital ad marketing campaigns. The trade group fields critical research on interactive advertising, while also educating brands, agencies, and the wider business community on the importance of digital marketing. In affiliation with the IAB Tech Lab, IAB develops technical standards and solutions. IAB is committed to professional development and elevating the knowledge, skills, expertise, and collaboration of the workforce across the industry. Through the work of its public policy office in Washington, D.C., the trade association advocates for its members and promotes the value of the interactive advertising industry to legislators and policymakers. Founded in 1996, IAB is headquartered in New York City.</p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=NY11233&amp;sd=2026-12-03\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/ai-is-disrupting-the-path-to-purchase-39-of-advertisers-report-losing-search-query-data-the-largest-signal-loss-new-iab-research-finds-302956113.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/ai-is-disrupting-the-path-to-purchase-39-of-advertisers-report-losing-search-query-data-the-largest-signal-loss-new-iab-research-finds-302956113.html</a></p><p>SOURCE Interactive Advertising Bureau (IAB)</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=NY11233&amp;Transmission_Id=202612030830PR_NEWS_USPR_____NY11233&amp;DateId=20261203\" style=\"border:0px; width:1px; height:1px;\"></img>",
+      "source_company": "Interactive Advertising Bureau (IAB)",
+      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prntac{\nTEXT-ALIGN: CENTER\n}\n\n",
+      "sub_title": [],
+      "websiteurl": [],
+      "mjr_categories": [
+        "advertising"
+      ],
+      "mjr_review": false,
+      "mjr_classification": {
+        "categories": [
+          "advertising"
+        ],
+        "review": false,
+        "scores": {
+          "college": 0,
+          "advertising": 6,
+          "digital": 2,
+          "engineering": 0,
+          "entertainment": 0,
+          "management": 0,
+          "radio": 0,
+          "television": 0,
+          "podcast": 0,
+          "tradeshow": 0
+        },
+        "reasons": {
+          "advertising": [
+            "advertising",
+            "advertiser",
+            "industry:ADV"
+          ],
+          "digital": [
+            "industry:MLM"
+          ]
+        },
+        "news_score": 0,
+        "excluded": false
+      },
+      "imported_at": "2026-12-03T13:31:49.564Z"
+    },
     {
       "company": [
         "Refresh - Aesthetics & Wellness"
