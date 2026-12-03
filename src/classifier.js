@@ -204,7 +204,7 @@ export function classifyRelease(release) {
     const nonCollegeEducatorAward = /high school|k-12|secondary school|skilled trades educators|trade school educators/i.test(primary) && /educator|teacher|awards|honors/i.test(primary) && !/college|university|higher education|community college|postsecondary/i.test(primary);
     const unrelatedInsurance = /life insurance planning|life insurance coverage|insurance expert/i.test(primary) && !/student insurance|student health coverage/i.test(primary);
     if (collegeScope && !constructionIndustryPromotion && studentAudience && studentIssue && !corporatePersonnel && !commercialHousing && !housingProjectAnnouncement && !unrelatedStudentHousingProduct && !unrelatedInsurance && !consumerDebtPromotion && !nonCollegeEducatorAward) categories.push("college");
-    if (collegeScope && !constructionIndustryPromotion && !corporatePersonnel && scores.college >= 2 && /college radio|campus radio|student radio|college television|campus television|student television|student newspaper|student journalism|journalism school|school of journalism|broadcast journalism program|student media|campus media|media scholarship|journalism scholarship|broadcasting scholarship|media internship|journalism internship|student newsroom|college broadcasting|university broadcasting|college media|university media|communications students|journalism students/i.test(studentText)) categories.push("college");
+    if (collegeScope && !constructionIndustryPromotion && !corporatePersonnel && !unrelatedStudentHousingProduct && scores.college >= 2 && /college radio|campus radio|student radio|college television|campus television|student television|student newspaper|student journalism|journalism school|school of journalism|broadcast journalism program|student media|campus media|media scholarship|journalism scholarship|broadcasting scholarship|media internship|journalism internship|student newsroom|college broadcasting|university broadcasting|college media|university media|communications students|journalism students/i.test(studentText)) categories.push("college");
     if (primaryAdvertisingSignal(primary)) categories.push("advertising");
     if (scores.digital >= 2 && primaryDigitalSignal(primary)) categories.push("digital");
     if (scores.engineering >= 5 && primaryEngineeringSignal(primary)) categories.push("engineering");
@@ -345,11 +345,11 @@ function managementMediaSignal(text) {
 function isUnrelatedStudentHousingProduct(primary, studentText) {
   // Dorms listed as a customer market do not make a commercial HVAC product
   // announcement relevant to students or college media.
-  const studentHousingMarket = /\\b(?:student housing|student accommodation|dormitories|dorms|student residence halls?)\\b/i.test(studentText);
-  const commercialPropertyMarket = /\\b(?:hotels?|multifamily|apartments?|commercial.{0,30}residential retrofits?|property operators|property owners|facility managers)\\b/i.test(studentText);
-  const hvacProduct = /\\b(?:hvac|heat pumps?|packaged terminal air conditioners?|ptacs?|air conditioners?|refrigerants?)\\b/i.test(studentText);
-  const productAnnouncement = /\\b(?:introduces?|launches?|unveils?|debut(?:s|ed)?|new)\\b/i.test(primary);
-  const educationOrMediaSubject = /\\b(?:college media|student media|campus media|student newspaper|student journalism|journalism school|college radio|campus radio|student newsroom|university broadcasting)\\b/i.test(primary);
+  const studentHousingMarket = /\b(?:student housing|student accommodation|dormitories|dorms|student residence halls?)\b/i.test(studentText);
+  const commercialPropertyMarket = /\b(?:hotels?|multifamily|apartments?|commercial.{0,30}residential retrofits?|property operators|property owners|facility managers)\b/i.test(studentText);
+  const hvacProduct = /\b(?:hvac|heat pumps?|packaged terminal air conditioners?|ptacs?|air conditioners?|refrigerants?)\b/i.test(studentText);
+  const productAnnouncement = /\b(?:introduces?|launches?|unveils?|debut(?:s|ed)?|new)\b/i.test(primary);
+  const educationOrMediaSubject = /\b(?:college media|student media|campus media|student newspaper|student journalism|journalism school|college radio|campus radio|student newsroom|university broadcasting)\b/i.test(primary);
   return studentHousingMarket && commercialPropertyMarket && hvacProduct && productAnnouncement && !educationOrMediaSubject;
 }
 
@@ -362,8 +362,8 @@ function collegeScopeSignal(primary, summary) {
   if (scholarship) {
     // Eligibility tied to health, income or background is not a career restriction.
     const unrelatedField = "(?:nursing|medicine|medical|healthcare|health care|dentistry|dental|pharmacy|pharmaceutical|engineering|computer science|cybersecurity|accounting|finance|law|legal|agriculture|construction|skilled trades|manufacturing|aluminum|hospitality|culinary|aviation)";
-    const fieldScholarship = new RegExp("\\b" + unrelatedField + "(?: students?| majors?)? scholarships?\\b|\\bscholarships? (?:for|in|to support) (?:aspiring |future |undergraduate |graduate )?" + unrelatedField + "\\b", "i");
-    const restrictedStudy = new RegExp("\\b(?:pursuing|studying|majoring in|enrolled in|degree in|degrees in|careers? in) (?:a |an |the )?(?:degree in |degrees in |careers? in )?" + unrelatedField + "\\b", "i");
+    const fieldScholarship = new RegExp("\b" + unrelatedField + "(?: students?| majors?)? scholarships?\b|\bscholarships? (?:for|in|to support) (?:aspiring |future |undergraduate |graduate )?" + unrelatedField + "\b", "i");
+    const restrictedStudy = new RegExp("\b(?:pursuing|studying|majoring in|enrolled in|degree in|degrees in|careers? in) (?:a |an |the )?(?:degree in |degrees in |careers? in )?" + unrelatedField + "\b", "i");
     return !fieldScholarship.test(text) && !restrictedStudy.test(text);
   }
   // Broad student life, affordability and safety remain eligible; generic
