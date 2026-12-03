@@ -199,10 +199,11 @@ export function classifyRelease(release) {
     const studentIssue = /scholarship|financial aid|tuition|student debt|student loan|housing|food insecurity|basic needs|mental health|stress|anxiety|wellness|safety|career|internship|suicide prevention/i.test(studentText);
     const commercialHousing = /student housing|student accommodation|student living/i.test(studentText) && /contractor|construction|property sale|real estate investment|development offers|disposition|acquisition|portfolio|capital management|investment platform|property management company|property management firm|private equity|asset management/i.test(primary);
     const housingProjectAnnouncement = /student housing|student living|student residences/i.test(studentText) && /groundbreaking|breaks ground|close financing|closes financing|construction begins|development project|development in|housing development|real estate development|new development|property investment/i.test(primary);
+    const unrelatedStudentHousingProduct = isUnrelatedStudentHousingProduct(primary, studentText);
     const consumerDebtPromotion = /debt relief|debt settlement|unsecured debt|credit card debt|debt clear|personal loans/i.test(primary) && !/student loans|student loan relief|college debt|tuition debt/i.test(primary);
     const nonCollegeEducatorAward = /high school|k-12|secondary school|skilled trades educators|trade school educators/i.test(primary) && /educator|teacher|awards|honors/i.test(primary) && !/college|university|higher education|community college|postsecondary/i.test(primary);
     const unrelatedInsurance = /life insurance planning|life insurance coverage|insurance expert/i.test(primary) && !/student insurance|student health coverage/i.test(primary);
-    if (collegeScope && !constructionIndustryPromotion && studentAudience && studentIssue && !corporatePersonnel && !commercialHousing && !housingProjectAnnouncement && !unrelatedInsurance && !consumerDebtPromotion && !nonCollegeEducatorAward) categories.push("college");
+    if (collegeScope && !constructionIndustryPromotion && studentAudience && studentIssue && !corporatePersonnel && !commercialHousing && !housingProjectAnnouncement && !unrelatedStudentHousingProduct && !unrelatedInsurance && !consumerDebtPromotion && !nonCollegeEducatorAward) categories.push("college");
     if (collegeScope && !constructionIndustryPromotion && !corporatePersonnel && scores.college >= 2 && /college radio|campus radio|student radio|college television|campus television|student television|student newspaper|student journalism|journalism school|school of journalism|broadcast journalism program|student media|campus media|media scholarship|journalism scholarship|broadcasting scholarship|media internship|journalism internship|student newsroom|college broadcasting|university broadcasting|college media|university media|communications students|journalism students/i.test(studentText)) categories.push("college");
     if (primaryAdvertisingSignal(primary)) categories.push("advertising");
     if (scores.digital >= 2 && primaryDigitalSignal(primary)) categories.push("digital");
@@ -339,6 +340,17 @@ function managementMediaSignal(text) {
   // Media industry metadata and executives quoted in a release are insufficient.
   return /\b(?:media|broadcast(?:ing)?|radio|television|tv|podcasts?|newspapers?|journalism|newsrooms?|publishing|publishers?|record labels?|music|film studios?|movie studios?|production group|production company|advertising|adtech|ad sales|media buying|media planning|cumulus|audacy|siriusxm|iheartradio|tegna|nexstar|scripps|monks|ansira|qorvis)\b/i.test(text) &&
     !/\b(?:entertainment software|video game|gaming|crypto|cryptocurrency)\b/i.test(text);
+}
+
+function isUnrelatedStudentHousingProduct(primary, studentText) {
+  // Dorms listed as a customer market do not make a commercial HVAC product
+  // announcement relevant to students or college media.
+  const studentHousingMarket = /\\b(?:student housing|student accommodation|dormitories|dorms|student residence halls?)\\b/i.test(studentText);
+  const commercialPropertyMarket = /\\b(?:hotels?|multifamily|apartments?|commercial.{0,30}residential retrofits?|property operators|property owners|facility managers)\\b/i.test(studentText);
+  const hvacProduct = /\\b(?:hvac|heat pumps?|packaged terminal air conditioners?|ptacs?|air conditioners?|refrigerants?)\\b/i.test(studentText);
+  const productAnnouncement = /\\b(?:introduces?|launches?|unveils?|debut(?:s|ed)?|new)\\b/i.test(primary);
+  const educationOrMediaSubject = /\\b(?:college media|student media|campus media|student newspaper|student journalism|journalism school|college radio|campus radio|student newsroom|university broadcasting)\\b/i.test(primary);
+  return studentHousingMarket && commercialPropertyMarket && hvacProduct && productAnnouncement && !educationOrMediaSubject;
 }
 
 function collegeScopeSignal(primary, summary) {
