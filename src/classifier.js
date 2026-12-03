@@ -362,8 +362,8 @@ function collegeScopeSignal(primary, summary) {
   if (scholarship) {
     // Eligibility tied to health, income or background is not a career restriction.
     const unrelatedField = "(?:nursing|medicine|medical|healthcare|health care|dentistry|dental|pharmacy|pharmaceutical|engineering|computer science|cybersecurity|accounting|finance|law|legal|agriculture|construction|skilled trades|manufacturing|aluminum|hospitality|culinary|aviation)";
-    const fieldScholarship = new RegExp("\b" + unrelatedField + "(?: students?| majors?)? scholarships?\b|\bscholarships? (?:for|in|to support) (?:aspiring |future |undergraduate |graduate )?" + unrelatedField + "\b", "i");
-    const restrictedStudy = new RegExp("\b(?:pursuing|studying|majoring in|enrolled in|degree in|degrees in|careers? in) (?:a |an |the )?(?:degree in |degrees in |careers? in )?" + unrelatedField + "\b", "i");
+    const fieldScholarship = new RegExp("\\b" + unrelatedField + "(?: students?| majors?)? scholarships?\\b|\\bscholarships? (?:for|in|to support) (?:aspiring |future |undergraduate |graduate )?" + unrelatedField + "\\b", "i");
+    const restrictedStudy = new RegExp("\\b(?:pursuing|studying|majoring in|enrolled in|degree in|degrees in|careers? in) (?:a |an |the )?(?:degree in |degrees in |careers? in )?" + unrelatedField + "\\b", "i");
     return !fieldScholarship.test(text) && !restrictedStudy.test(text);
   }
   // Broad student life, affordability and safety remain eligible; generic
