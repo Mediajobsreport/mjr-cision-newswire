@@ -36,7 +36,8 @@
         "2026-12-14": "What did one elevator say to the other elevator? I think I'm coming down with something!",
         "2026-12-15": "Why didn’t the melons get married? Because they cantaloupe.",
         "2026-12-16": "What is a child guilty of if they refuse to nap? Resisting a rest.",
-        "2026-12-17": "Why was the belt arrested? Because it held up some pants!"
+        "2026-12-17": "Why was the belt arrested? Because it held up some pants!",
+        "2026-12-18": "What do you call a snowman party? A snowball."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -165,7 +166,13 @@
         "What is the difference between ignorance and apathy? I don't know and I don't care.",
         "I’m only familiar with 25 letters in the English language. I don’t know why.",
         "What do you call a factory that makes okay products? A satisfactory.",
-        "What did the baby corn say to the mama corn? Where’s popcorn?"
+        "What did the baby corn say to the mama corn? Where’s popcorn?",
+        "Why don’t eggs tell jokes? Because they might crack up.",
+        "I'll tell you what often gets over looked... garden fences.",
+        "What did the digital clock say to the grandfather clock? Look, no hands!",
+        "How do mountains stay warm in the winter? They wear snowcaps.",
+        "What do you call a pig that knows karate? A pork chop.",
+        "What do you call a dinosaur that crashes its car? Tyrannosaurus Wrecks."
       ]
     },
     "would-you-rather": {
@@ -203,7 +210,8 @@
         "2026-12-14": "Would you rather have a job with a short commute or have a job with long lunch breaks?",
         "2026-12-15": "Would you rather have a ladder to your roof or have a staircase to a secret basement?",
         "2026-12-16": "Would you rather be able to undo one accidental send a day or be able to recover one deleted file a day?",
-        "2026-12-17": "Would you rather be able to summon a chair anywhere or be able to summon a cup of tea anywhere?"
+        "2026-12-17": "Would you rather be able to summon a chair anywhere or be able to summon a cup of tea anywhere?",
+        "2026-12-18": "Would you rather have every cake you bake lean slightly or have every pizza you make turn out square?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -339,7 +347,10 @@
         "Would you rather have an endless supply of fresh bread or have an endless supply of fresh fruit?",
         "Would you rather have one skill you can teach everyone or have one question you can ask anyone?",
         "Would you rather get an email whenever someone thinks of you or get a postcard whenever someone dreams about you?",
-        "Would you rather cook for your favorite chef or play a song for your favorite musician?"
+        "Would you rather cook for your favorite chef or play a song for your favorite musician?",
+        "Would you rather find a secret room in your house or find a secret garden behind it?",
+        "Would you rather have a tap that dispenses sparkling water or have a tap that dispenses soup?",
+        "Would you rather spend a weekend without plans or spend a weekend with everything booked?"
       ]
     },
     "excuse": {
@@ -2039,7 +2050,12 @@
         "I was waiting for the person who said just a second.",
         "I was waiting for the loading circle to make an announcement.",
         "I had to watch someone reverse a trailer.",
-        "I needed to settle a very low-stakes argument."
+        "I needed to settle a very low-stakes argument.",
+        "I couldn't leave before hearing the answer to the quiz question.",
+        "I couldn't remember whether the good scissors were kitchen scissors.",
+        "I had to put the entire cupboard back in a different order.",
+        "I was checking whether the stain had always been there.",
+        "I had to go back for the present after remembering the card."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -2810,7 +2826,8 @@
         "2026-12-14": "The melody of The Star-Spangled Banner originally belonged to a British song called To Anacreon in Heaven.",
         "2026-12-15": "The Sun's equator rotates faster than its poles.",
         "2026-12-16": "A comet can have two distinct tails: one of dust and one of electrically charged gas.",
-        "2026-12-17": "A naked mole-rat colony's tunnels can extend for several kilometers."
+        "2026-12-17": "A naked mole-rat colony's tunnels can extend for several kilometers.",
+        "2026-12-18": "About 50 kilometers above Venus's surface, atmospheric pressure is similar to Earth's sea-level pressure."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -2939,7 +2956,12 @@
         "Practical can openers appeared decades after canned food was patented.",
         "Ganymede may have alternating layers of ice and liquid water deep inside, like a layered sandwich.",
         "Tokay geckos can lighten or darken their skin to blend into their surroundings.",
-        "Platypuses lack the acid-secreting stomach found in many other mammals."
+        "Platypuses lack the acid-secreting stomach found in many other mammals.",
+        "Researchers have used echoes from fin whale songs to image layers beneath the seafloor.",
+        "Neptune's moon Galatea helps keep its ring arcs from spreading evenly around the planet.",
+        "Electric eels use weak electrical pulses to communicate and navigate, as well as stronger ones to hunt.",
+        "Despite its name and appearance, the maned wolf is neither a true wolf nor a fox.",
+        "Kermit the Frog delivered a commencement address at Southampton College in 1996."
       ]
     },
     "fortune": {
@@ -7627,5 +7649,5 @@
       }
     }
   },
-  "updated": "2026-12-03T05:20:51.163Z"
+  "updated": "2026-12-04T06:08:41.616Z"
 }
