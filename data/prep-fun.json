@@ -37,7 +37,8 @@
         "2026-12-15": "Why didn’t the melons get married? Because they cantaloupe.",
         "2026-12-16": "What is a child guilty of if they refuse to nap? Resisting a rest.",
         "2026-12-17": "Why was the belt arrested? Because it held up some pants!",
-        "2026-12-18": "What do you call a snowman party? A snowball."
+        "2026-12-18": "What do you call a snowman party? A snowball.",
+        "2026-12-19": "What’s a computer’s favorite snack? Microchips!"
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -172,7 +173,11 @@
         "What did the digital clock say to the grandfather clock? Look, no hands!",
         "How do mountains stay warm in the winter? They wear snowcaps.",
         "What do you call a pig that knows karate? A pork chop.",
-        "What do you call a dinosaur that crashes its car? Tyrannosaurus Wrecks."
+        "What do you call a dinosaur that crashes its car? Tyrannosaurus Wrecks.",
+        "What do you call a monkey that loves potato chips? A chipmunk.",
+        "I used to have a job at a calendar factory. but I got the sack because I took a couple of days off.",
+        "Why couldn't the bike standup by itself? It was two tired.",
+        "What's the difference between a TV and a newspaper? Ever tried swatting a fly with a TV?"
       ]
     },
     "would-you-rather": {
@@ -211,7 +216,8 @@
         "2026-12-15": "Would you rather have a ladder to your roof or have a staircase to a secret basement?",
         "2026-12-16": "Would you rather be able to undo one accidental send a day or be able to recover one deleted file a day?",
         "2026-12-17": "Would you rather be able to summon a chair anywhere or be able to summon a cup of tea anywhere?",
-        "2026-12-18": "Would you rather have every cake you bake lean slightly or have every pizza you make turn out square?"
+        "2026-12-18": "Would you rather have every cake you bake lean slightly or have every pizza you make turn out square?",
+        "2026-12-19": "Would you rather open presents one at a time or open them all at once?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -350,7 +356,11 @@
         "Would you rather cook for your favorite chef or play a song for your favorite musician?",
         "Would you rather find a secret room in your house or find a secret garden behind it?",
         "Would you rather have a tap that dispenses sparkling water or have a tap that dispenses soup?",
-        "Would you rather spend a weekend without plans or spend a weekend with everything booked?"
+        "Would you rather spend a weekend without plans or spend a weekend with everything booked?",
+        "Would you rather travel with someone who packs too much or travel with someone who forgets everything?",
+        "Would you rather live on a street with a great café or live on a street with a great community garden?",
+        "Would you rather eat your favorite food with the wrong utensil or eat your least favorite food with perfect cutlery?",
+        "Would you rather take a class with your favorite writer or take a walk with your favorite musician?"
       ]
     },
     "excuse": {
@@ -2055,7 +2065,14 @@
         "I couldn't remember whether the good scissors were kitchen scissors.",
         "I had to put the entire cupboard back in a different order.",
         "I was checking whether the stain had always been there.",
-        "I had to go back for the present after remembering the card."
+        "I had to go back for the present after remembering the card.",
+        "I was letting the paint dry emotionally.",
+        "I was trying to remember where I parked using landmarks that moved.",
+        "I needed to wait for the ice cream to soften.",
+        "I was making the error message go away one click at a time.",
+        "I was trying to fold a fitted sheet.",
+        "I was supervising the toast.",
+        "The charger was in the bag inside the other bag."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -2827,7 +2844,8 @@
         "2026-12-15": "The Sun's equator rotates faster than its poles.",
         "2026-12-16": "A comet can have two distinct tails: one of dust and one of electrically charged gas.",
         "2026-12-17": "A naked mole-rat colony's tunnels can extend for several kilometers.",
-        "2026-12-18": "About 50 kilometers above Venus's surface, atmospheric pressure is similar to Earth's sea-level pressure."
+        "2026-12-18": "About 50 kilometers above Venus's surface, atmospheric pressure is similar to Earth's sea-level pressure.",
+        "2026-12-19": "Despite being called bearcats, binturongs are neither bears nor cats."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -2961,7 +2979,13 @@
         "Neptune's moon Galatea helps keep its ring arcs from spreading evenly around the planet.",
         "Electric eels use weak electrical pulses to communicate and navigate, as well as stronger ones to hunt.",
         "Despite its name and appearance, the maned wolf is neither a true wolf nor a fox.",
-        "Kermit the Frog delivered a commencement address at Southampton College in 1996."
+        "Kermit the Frog delivered a commencement address at Southampton College in 1996.",
+        "Newborn giant pandas are pink, nearly hairless, and blind.",
+        "Naked mole-rat colonies usually have just one breeding female, the queen.",
+        "Neptune is the densest of the solar system's four giant planets.",
+        "Iran's spider-tailed horned viper uses a spider-shaped tail tip to lure birds.",
+        "Uranus's magnetic field is offset from the planet's center by about a third of its radius.",
+        "Titan's sand dunes are made of organic grains rather than the silicate sand familiar on Earth."
       ]
     },
     "fortune": {
@@ -7649,5 +7673,5 @@
       }
     }
   },
-  "updated": "2026-12-04T06:08:41.616Z"
+  "updated": "2026-12-05T14:33:17.983Z"
 }
