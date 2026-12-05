@@ -1,367 +1,211 @@
 {
-  "updated": "2026-12-05T01:29:29.570Z",
-  "source": "GDELT",
+  "updated": "2026-12-05T09:39:29.069Z",
+  "source": "Google News RSS fallback",
   "category": "all",
   "articles": [
     {
-      "title": "Friday jobs report is expected to show a labor market that back to slow growth",
-      "url": "https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html",
-      "domain": "finance.yahoo.com",
-      "seendate": "20261204T043000Z"
+      "title": "Trump Chooses Michael Waltz to Be White House Press Secretary",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeVRDWlJFOXRxR3lFT2JPNXRTeDkwMHJfWFJKS3YwQnY1SVFDeFFKZkllUXllbmVDeUF0LWNHRUNoalZJOTdfN0Z4OXdNNHdMZS1lTTNSZ1NPRXlyeUJTemNjWEhqQWlMMEdacjBUNHFtME1IRndGUVRYYVFxRFR6cHNvcUdKOWRXRnAxRUFlZTc2d1pZbElVeE1zSFRzM0Ut?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261205054509"
     },
     {
-      "title": "Free WordPress MCP on WordPress . com for ChatGPT and Claude",
-      "url": "https://wordpress.com/blog/2026/12/04/free-wordpress-mcp/",
-      "domain": "wordpress.com",
-      "seendate": "20261204T023000Z"
+      "title": "President Trump renames San Bernardino National Forest after John Wayne",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVZES3VwRlUyeTk5dG80cUFyVGdJMWtBdkVfVHZSUVpzTzNsWEhuWWVjZk1PZ2RFbkcxYWxZaWpjd2ZBYUt5cFFWR0RKUTBnYlg2SlEzWUI3bWdoYzRnTWpZeTRVRmRMLXJEaUNORFJlbmV2TUF2czVCUWpfQVlBdGM5eFVxUFRFY182TEFkTDJVUWtmME1pVXJLSWxWNzB5Y1NEczRVbUJma1NkM3QyLS1LMnJsS09BZHZaanZVLVk?oc=5",
+      "domain": "latimes.com",
+      "seendate": "20261205033300"
     },
     {
-      "title": "Ohio passes bill permitting Ten Commandments in classrooms and Charlie Kirk Day",
-      "url": "https://www.foxnews.com/politics/ohio-lawmakers-pass-bill-allowing-ten-commandments-schools-charlie-kirk-day",
-      "domain": "foxnews.com",
-      "seendate": "20261204T063000Z"
+      "title": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzFDVmhfUHJYMHBfcUNxalFrX0xqZ01QemlhUEpPRGRKWWhOUE5FZGg3ZnBKaXVHSVVpY2JvQzZnUmJRNk1mMFhtU2x3U2d1NHZzZlR0MXo5Y2tOakdhcndIdGgxd3RNcmZNQ2pNcXBNUjZaOWt4dF9ycF9aeTRGVnNSTQ?oc=5",
+      "domain": "cbsnews.com",
+      "seendate": "20261205080733"
     },
     {
-      "title": "Obama - appointed Omar judge treated case against Trump differently than probe : DOJ",
-      "url": "https://www.foxnews.com/politics/doj-accuses-obama-appointed-judge-treating-ilhan-omar-case-differently-than-high-profile-case-against-trump",
-      "domain": "foxnews.com",
-      "seendate": "20261204T023000Z"
+      "title": "New York City chef dies after being beaten by teens in subway station",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVWZSaUJQZW9YTDdLVk1seEJYUjVLNzg3YmxUamI0eVdibHNjWjBualc3WmZBUFpPWVVfLWFQcER0NUlsYjdFYVJncXVTMTdxZUNycGFEb0ZtNnNJZ2NiREJuN0lrbzkxRV9BS082MENtaFlYTGExSjZ6QmhjcVhNdVd4ekVQdkxuV0RTLWoxZzdSYWlob1ZhTw?oc=5",
+      "domain": "theguardian.com",
+      "seendate": "20261204221700"
     },
     {
-      "title": "Hawaii Five - O star Chi McBride dies at 66 in Los Angeles , ex - wife confirms",
-      "url": "https://www.foxnews.com/entertainment/hawaii-five-o-star-chi-mcbride-dead-66",
-      "domain": "foxnews.com",
-      "seendate": "20261204T023000Z"
+      "title": "Supreme Court clears way for first U.S. military execution in 65 years",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDAydWFxSWdmVEpTcldoZURwLUVLUVlMNi1lTnYtcklDQm92d015YkI0aWdLMUhvOTdTaDNFemNrVVJvek40RW8zRkFyU20yaVlrSFprSGpkWUdfN01iMl9oV29uOVhUUE9CQ2ZSZnBId0pWZXpneVFsSGJRVDRweFJ2QVU?oc=5",
+      "domain": "axios.com",
+      "seendate": "20261205010527"
     },
     {
-      "title": "The View panel rips Jon Ossoff for abstaining on Senate leader vote",
-      "url": "https://www.foxnews.com/media/the-view-hosts-call-out-jon-ossoff-not-showing-backbone-senate-majority-leader-vote",
-      "domain": "foxnews.com",
-      "seendate": "20261204T023000Z"
+      "title": "John Bolton, Trump's ex-national security adviser, is sentenced in classified docs case",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFBYdjJHc3o4VHV5cTc5cjlITlBIZ2pQanAxV1J2Z2F2QUR0Z0RfYl9XWnlYVFcyS1E5ZllRNXpPU2tsd0tkdUxYUFlQU01xV1ZvN2VORGc5djdTelRQVWprLW9wRU8wWlBvSHZMelV2ajRTeF8zNEtGSXVONl8tMG9sX1pnSTZiVTMwWW02NU1NZHVZYlFRRXRwOG4ySTB5X0JTTUFmX1NqME5tb1FVaDZZLUd0YnBCbUVlUVNDNWNlVXplMUJOUQ?oc=5",
+      "domain": "npr.org",
+      "seendate": "20261204224313"
     },
     {
-      "title": "Department of Justice says schools cant hide gender transitions from parents",
-      "url": "https://www.foxnews.com/politics/doj-warns-public-schools-could-lose-federal-funding-hiding-student-gender-transitions-parents",
-      "domain": "foxnews.com",
-      "seendate": "20261204T023000Z"
+      "title": "Man shot by ICE agent in San Antonio identified",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWE2QV94aDdVMGhXYWpGQ1g2cDZQZWpVOGJxakF2ak9VOTFabElUaTBKbzAxcHFUbXAxT3JZT290eWwtd2p6ZWZoRVJXOWppTDRNRkZuMjNDZ3ZOR0hPWmJBVVoyQ0lhS1pMYWtaZ0Y5OGgyQnNweGdzTmRzRTZKTTJEZlR5T05hNWo1ajV6UFU5TXpzSndqQ3NTclpQZGs?oc=5",
+      "domain": "tpr.org",
+      "seendate": "20261205020757"
     },
     {
-      "title": "Florida charter captain convicted of burglary , assault after viral confrontation",
-      "url": "https://www.foxnews.com/us/florida-charter-boat-captain-faces-coast-guard-license-fallout-viral-boat-confrontation-felony-verdict",
-      "domain": "foxnews.com",
-      "seendate": "20261204T023000Z"
+      "title": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUR6bFl1NmNZNFU2bVh2enQ0ZVFFYnh6SnluOTZ6enVDM3ZTNUtvZEJHQmt5akpVXzJwQktCanhJTldST1NGNmxGRU5QNUFJRlFYRU5leFRLeDI5VU5wODB3cFcwZzFuWWc3cVZjZlNyQ2habUVKSEJjbG9BLWlmeVNWM2xXX0c3TVVsYkhKQ1RkQzZFQ1pHZ0FB?oc=5",
+      "domain": "apnews.com",
+      "seendate": "20261205022400"
     },
     {
-      "title": "Sen Tim Scott says Nvidia CEO Jensen Huang didnt tell whole story",
-      "url": "https://www.foxnews.com/media/sen-tim-scott-accuses-nvidia-jensen-huang-not-telling-whole-story-fiery-hearing",
-      "domain": "foxnews.com",
-      "seendate": "20261204T023000Z"
+      "title": "Arrests made in Minneapolis shooting that killed off-duty Elko New Market police chief",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdzlUYTBmVTFFWldlZnU5eFhNaERkYjlWbFcxcDFuMExvd2JmeEFjT2IycVFScXJXNkNDWG5CNU4xd0lrZjlxbGgtVG1MOXhoVV9DV3dLdzVvSU9oYlNHSkI4VHJDaklwWk51NnhSeHowUG13VzBseVZfdkp3aVN2Qkt1QUVVaHlaRUtkSE5nSnNiNV8waFNyMGhPZy12czdIc2xBbTVHRjdtelFNeDVmbXdSMkVweU55OF9RN0R0WHdZX0k1V25EcTZ3?oc=5",
+      "domain": "kstp.com",
+      "seendate": "20261205005248"
     },
     {
-      "title": "Trump Defends Nvidia CEO Jensen Huang as Babe Ruth of Chip Industry",
-      "url": "https://www.breitbart.com/politics/2026/12/03/trump-defends-nvidia-ceo-jensen-huang-as-babe-ruth-of-chip-industry-calls-out-warren-blumenthal-warnock/",
-      "domain": "breitbart.com",
-      "seendate": "20261204T023000Z"
+      "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWFiaFBfWHdfWjZhRzlGbFFCQnJsNWNuVFV6d25ucTR6VlFyM0JQbERaVzFDdTBXQm1SMWI4T05JZGVWcWpEaDliUFRINnpjU2FvdVpwNXc0Yi14Y2pubm5kLVlPMWtKRG9aU2JzeUtySG12NzBMSU9pejJYZDM2X1lUandfbnd1dEROWXhncHJDLTdULVHSAZsBQVVfeXFMT214Mk9vdmpBT01qVVZ6QkhpYU45NGNMU0JTRTVwaEQxemM2aVdEOFo4Qm9GbDBQS1l2dXJFVjhKZHZ1cHNQZjkybWRERng2c1JUclJKMUtwM3p1UlQtTFVSUDVoUURla3A2UDBXOTAxX0NYNEhiNGpJNUtwQWNEMF9ZdjFhVC1QSDF0aGJWeFNPcm45ckNtb0l2N1U?oc=5",
+      "domain": "aljazeera.com",
+      "seendate": "20261205074859"
     },
     {
-      "title": "Breitbart Business Digest : How the U . S . Bankrolls China Exports",
-      "url": "https://www.breitbart.com/economy/2026/12/03/breitbart-business-digest-how-the-u-s-bankrolls-chinas-exports/",
-      "domain": "breitbart.com",
-      "seendate": "20261204T023000Z"
+      "title": "Russia: At least 5 killed in nuclear research center blast. What really happened?",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDk5S19QVjlZTzZuX3JreGVjajdKclc3UDZVb0pPLWt1LWF6UnVkR2E3MzJqTjNhWjdELWVSdjBxRFkxbHhodFVwVHZSbFFVQU82R3UwYlJELWNNYWwweC13WmVfYVd2M0x2LXFpVzlnMFlIdGtJRV9obHN2Z2thbkM0MEp0Wlpid29GaUYySjJBUGQza2xZUVpsdUVXUdIBngFBVV95cUxNQ0dMWUtlek9qZUl6cU0xSTQ2N2tBQ0MzeGRyWnEzcTdXSXlQcjFZSm5TWldxV3hEQmoxYVpqa2ljb1dVNTZEMDhWUTBiQ2IyWXNQRzUtbnpJR0RTSTEwSkpUWmNCYXByb0VuTENmSnBXMXIwMmtIMGlCcDdLdUp2NWdlbjZCTWFxdEZEbUw2czlIZGY2LW9tTGhSU2NOUQ?oc=5",
+      "domain": "dw.com",
+      "seendate": "20261205062745"
     },
     {
-      "title": "Jensen Huang Doubles Down on Claim That Megaspeed Was Clean",
-      "url": "https://www.breitbart.com/tech/2026/12/03/nvidia-ceo-jensen-huang-doubles-down-on-claim-that-megaspeed-was-clean-citing-site-visits/",
-      "domain": "breitbart.com",
-      "seendate": "20261204T023000Z"
+      "title": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn?oc=5",
+      "domain": "kyivindependent.com",
+      "seendate": "20261205051845"
     },
     {
-      "title": "Prison Time for Mexican National Who Smuggled Aliens from Terror - Linked Countries into Texas",
-      "url": "https://www.breitbart.com/border/2026/12/03/prison-time-for-mexican-national-sentenced-who-smuggled-aliens-from-terror-linked-countries-into-texas/",
-      "domain": "breitbart.com",
-      "seendate": "20261204T023000Z"
+      "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVTZkZEx5MktGcUR3RXMxOFRnc3ZaZHZxX1VoejlMZjV0Nm8tNkVvaUVOcTBsUjdXajVKMnlYUHd0VklULUc2M2FEc2ZPajR5UDAtYWxadGQ5dnhzWVVWZWM1anpHTTdiMndBX3pVM2wxaHdKeEozcGNFSVRwSnlQcjJzczdyTEU?oc=5",
+      "domain": "npr.org",
+      "seendate": "20261205034954"
     },
     {
-      "title": "Cuba Boosts Persecution of Pastors as Christmas Season Arrives",
-      "url": "https://www.breitbart.com/faith/2026/12/03/cuban-police-repress-christian-pastor-in-attempt-to-prevent-him-from-travelling-to-havana/",
-      "domain": "breitbart.com",
-      "seendate": "20261204T023000Z"
+      "title": "Warren Buffett was buried in a small ceremony, his son tells the AP",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTVzT3JNQ2xsTExiOTJRSjQzcTFWZ09nXzlvN0pKb192enFrcUtpUThqSTAySmpKWEhiNHpVOWNJbUpaamlRNnlmUGlXVTJOTTU4Q0FrTHV6YVZyWVpPaW5PWmMxb1IwUTFyclFWellfU2NnekVHbVlfTmJIVlExZ1h5ZEpjNFB5OURncmk3TVo?oc=5",
+      "domain": "apnews.com",
+      "seendate": "20261205055600"
     },
     {
-      "title": "Poll : Majority Disapprove of How Chuck Schumer Has Handled His Job",
-      "url": "https://www.breitbart.com/politics/2026/12/03/poll-majority-disapprove-of-how-chuck-schumer-has-handled-his-job/",
-      "domain": "breitbart.com",
-      "seendate": "20261204T023000Z"
+      "title": "TSMC says it has not increased investment in Arizona factory",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5",
+      "domain": "reuters.com",
+      "seendate": "20261205063513"
     },
     {
-      "title": "Trump Rips Washington Post for FALSE Report About Replacing Pete Hegseth",
-      "url": "https://www.breitbart.com/politics/2026/12/03/trump-rips-washington-post-over-false-report-about-replacing-hegseth/",
-      "domain": "breitbart.com",
-      "seendate": "20261204T023000Z"
+      "title": "Nvidia delays SEC filing after Jensen Huang probe uncovered reporting failures",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ1Z3Um00TlFtSERKeWk3bnhBdGZTdExVZEFFMm5WNUlHdDd6N3JoQTFsd0pUZ2ljbjdFV1NXNVM4QmpBMlpyaW43TzZzQWNSczVLNnNlV0ZvQzB2SjFuU0N0VHEyczhmZEpXcTRnS21zaml5SHJDUDJqUEJld3lvN3hfTHh2aUxNRjk0WkFxTmd0OEhfYUNSYnF6b1JmQk44eXFHSlFLZkVicWtVdFliWQ?oc=5",
+      "domain": "businessinsider.com",
+      "seendate": "20261204225000"
     },
     {
-      "title": "Texas Sen . John Cornyn Endorses Mass Migration in Exit Speech",
-      "url": "https://www.breitbart.com/politics/2026/12/03/tdefeated-texas-sen-john-cornyn-endorses-mass-migration-in-exit-speech/",
-      "domain": "breitbart.com",
-      "seendate": "20261204T023000Z"
+      "title": "How to install the Android 18 Beta on Google Pixel",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMzAtWVhheWt6STNSenhfZFhUNTJvRGVDYXJBNXh1bFhuY0I4ZTlZX0pNTnVJSVRFTGZxQUNxVE11NG5JQThwN3NOaGlfX3V5aXZENXJYRnhqaXB4dS1Za3dNbjNiTU51NU83b2Y4YmpRQ2ZSdXZncWVqVlBuR3NCV1BJNTI?oc=5",
+      "domain": "9to5google.com",
+      "seendate": "20261204215000"
     },
     {
-      "title": "Jensen Huang : I Dont Believe Alice Huang Is Chinese Intelligence Asset",
-      "url": "https://www.breitbart.com/politics/2026/12/03/jensen-huang-i-dont-believe-alice-huang-is-a-chinese-intelligence-asset/",
-      "domain": "breitbart.com",
-      "seendate": "20261204T023000Z"
+      "title": "Apple Raises AppleCare+ Prices for Several Macs",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BNXJ0bThGV0w5b0dNWFZVRFo2Vzk1SEdRWlFJaC1icGQxTGh2UC10UElaaFVvYTRtcHZvMDlNUlJRNG5pdUJrSXYzMGE2TzNkWkpTcjVIckVVQnVNMklmLU5OU2pwQS1nVGF5UG51d1ItdTdXZ0E?oc=5",
+      "domain": "macrumors.com",
+      "seendate": "20261204214828"
     },
     {
-      "title": "19 of 23 Senators at Huang Hearing Received Anthropic Money",
-      "url": "https://www.breitbart.com/politics/2026/12/03/19-of-23-senators-who-questioned-huang-have-received-money-from-anthropic/",
-      "domain": "breitbart.com",
-      "seendate": "20261204T023000Z"
+      "title": "Google Health Update Adds 7 Big Changes",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb09lWmJqSkxuMVFURlJhbTVReUxCUnBUSlNmQ3J2blExblpiZXFkRnAxTWRrT2dnMWF3NWNqbDZZa2h3bFk1S2R0X282eXBPUUlyRDkwYV9mQmxMc2lhSjJRMkJGTHYtYm9PNUdQUzN3ZS0zXzFzVUgtbndUTDNWTDg5TEc?oc=5",
+      "domain": "droid-life.com",
+      "seendate": "20261204211857"
     },
     {
-      "title": "WATCH : Sen . Warren Says Jensen Huang Lied to Congress",
-      "url": "https://www.breitbart.com/tech/2026/12/03/watch-democrat-sen-elizabeth-warren-claims-nvidia-ceo-jensen-huang-demonstrably-lied-congress-that-is-felony/",
-      "domain": "breitbart.com",
-      "seendate": "20261204T023000Z"
+      "title": "APOD: 2026 December 5 - MESSENGER's First Day",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFhENm5hSVFOLVA5TDFUYlhpdU83a2M0UnREazdjWXRIOGFJdjRrT0dXR2pfd2pjMnZUYkVHRkhWMDRLLVJCQjZtdDFud0xTWjZsWTl3eHVLQW9yMFlQTEFncDJkT2FnMFE3cFNpU1NyRzhpcTZkVGQ0ZXNnalVSTGRlZmJJaG5ub2c?oc=5",
+      "domain": "science.nasa.gov",
+      "seendate": "20261205050500"
     },
     {
-      "title": "37 Products For Your Im Too Old For This Era",
-      "url": "https://www.buzzfeed.com/emmalord9/no-please-old-era-products",
-      "domain": "buzzfeed.com",
-      "seendate": "20261204T023000Z"
+      "title": "Amanda Seyfried Heard Her Chapped Lips Are ‘Slightly Iconic’",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkswLU44MHFHa1V0d0E5SnczZXNhZ1VXQUIwaXhGaGVXV2U0dzNKbmlETThJcGI0ZHpXTDJUeFpiSm13Nkx1c1NTbzMtSTdkRVJKbEVRQ243WTlqS0kxTmM0UmlhVlM2MW9nWWI2MExqR2xYVHZrcHdxeEY4RHhKMEhjVEswdXZoVzdTVmNza1kzMjRHSnc?oc=5",
+      "domain": "thecut.com",
+      "seendate": "20261204214458"
     },
     {
-      "title": "Lady Gaga Faces Backlash Over Haus Labs Rice Packaging",
-      "url": "https://www.buzzfeed.com/mariamsharia/lady-gaga-haus-labs-backlash-rice",
-      "domain": "buzzfeed.com",
-      "seendate": "20261204T023000Z"
+      "title": "Forrest Frank bringing 'Jesus Generation' tour to Jack Trice Stadium",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHA1dW8yRWdXMTZDNTNBQTVRQnhCMEhVejdJN2RFR2pXeng2aXRwTlFibGNkT053azEzTUd3UU9PcHJFM2hMTkgyYTREaTFIX0VPZVljeHNmY3l6aWhwbUZfVmhiOG1GQzl6Z29jeEhzel9vUV8yV21UN1BxMkJjTFIwMlJPaXp3Y2FkcnV5eEdfM2VJT0ExekNMdTNENDJKTndMQXJidFNtTlAwcl93?oc=5",
+      "domain": "kcci.com",
+      "seendate": "20261204190400"
     },
     {
-      "title": "Out - Of - Touch Celebrity Moments 2026",
-      "url": "https://www.buzzfeed.com/kristenharris1/out-of-touch-celebrity-moments-2026",
-      "domain": "buzzfeed.com",
-      "seendate": "20261204T043000Z"
+      "title": "Utah comes back from 19 points down to win Big 12 championship over Texas Tech",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORGRFMXRhNUNZVGlHYXJWNkFDSzF3N3VtLWU2azYwQ2lfeTZVbkI0MW9LbzZERGQtTmlKY0R6NGNYUTVHemJXalpsc19kcmtBSlBmWDRqb2dVOS15VFpsTWwzZzZJZ3VaSmtESllYQ1dJaHg5cTNXNUdyZFYyY09kS1ZsTUM1ZzdrODZ4Xw?oc=5",
+      "domain": "sltrib.com",
+      "seendate": "20261205082615"
     },
     {
-      "title": "Mireddys González hints at untold story after Daddy Yankee split",
-      "url": "https://www.hola.com/us/celebrities/20261203938945/mireddys-gonzalez-hints-untold-story-daddy-yankee-split/",
-      "domain": "hola.com",
-      "seendate": "20261204T033000Z"
+      "title": "Rob Manfred Discusses Lockout, Salary Cap, Broadcast Contracts",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcWJ0WWVmMXJnRWY2WFVwLXcyM21SRFk2LW9sbjRvN3ROVjdWdFBBajV2TEd4LWppaFMyS2xBT3pSVmZwUmlwVDU4STZQb0wzdXViZ3RWRXROODdQN0lyWVMwRXZ3SXJJTXlPUDFiajhDZUNHQjhfN2RNNmRXczB0WmRwT2hLMUpFanFCNFFMdUhPSzE2RWJicDJzMTFiQ21pZlJNc0IxUQ?oc=5",
+      "domain": "mlbtraderumors.com",
+      "seendate": "20261204194029"
     },
     {
-      "title": "Princess Amalia channels Grace Kelly as Princess Rajwa goes minimalist for their first royal meeting",
-      "url": "https://www.hola.com/us/royals/20261203938944/princess-amalia-grace-kelly-princess-rajwa-minimalist-royal-meeting/",
-      "domain": "hola.com",
-      "seendate": "20261204T033000Z"
+      "title": "North Dakota State vs New Mexico Prediction, Top Picks Tonight: College Football Mountain West Championship",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOGRqZXcyLWhEZ281WkN6SDVHUWs3SG9Hdkt5N2VHWkM4aTBZRDdoMTRXcDZ0QnhfVWZGV1AzUmtRUVRmaWlTMXpweTk5d1Vab29Fc3JkVkZNWXFSSDRRRzF3dmRDeGlMaEhxYmF6cXQ1RDdSTU5NREM0TDYyaVFNMEZaN1ZnSWVCRjhFOXFManZVVkNyRWVYUTNWbVNKX2REaU8xTnhqb1c0MjA?oc=5",
+      "domain": "covers.com",
+      "seendate": "20261204222800"
     },
     {
-      "title": "Kate Middleton and Prince William trade playful banter on rare joint visit to military base",
-      "url": "https://www.hola.com/us/royals/20261203938946/kate-middleton-prince-william-rare-joint-military-visit/",
-      "domain": "hola.com",
-      "seendate": "20261204T033000Z"
+      "title": "Aaron Rodgers’ Appearance at McCarthy’s Parents House Adds Twist to Split",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMFZJbmJxTXRxRDVCSHpIUXlFS29aUTZfM3VoT0FHZVFKZnQxU3JYY0hSODExRWQ5emIxMGJUemZXeDRvSGlDVVdETHNkaGtGQmhKeG1VVzFoTVd4dXVMRUhhVzItbnk5c3ZLOHV4UmswaUdfckRoYjR1c185SlVqVGdnMVVaSktuTHhTcnB2XzhTRThEb1k1bWlB?oc=5",
+      "domain": "sports.yahoo.com",
+      "seendate": "20261205023528"
     },
     {
-      "title": "Judge orders immediate release of Princeton student detained by ICE",
-      "url": "https://www.aol.com/articles/judge-orders-immediate-release-princeton-005700000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T023000Z"
+      "title": "SpaceX Falcon 9 rocket launches from Florida's Space Coast",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYjlaTzNKblA2YUpQeF95bW9BUGVyN2JzMG1uZnhmWU9nLTByZUMwNmxJSWRFWDh4T2VSVFlDeTlVUmw5RjJ4X0FPT3F5dzRZMDdnaENXMjRzT0FYVGYyanBXekNjQndkelJXMHVOUEVtbGVqUGNtNFpIWG1vbW1aNUFYaDQ4ckJsT0dzT0NoZGZ2M3FUdWFreEVhMUdvZG8?oc=5",
+      "domain": "wesh.com",
+      "seendate": "20261204133200"
     },
     {
-      "title": "How Airlines Make Their Boarding Groups ( And How To Ensure Youre In The Best One )",
-      "url": "https://www.aol.com/articles/airlines-boarding-groups-ensure-youre-004500000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T023000Z"
+      "title": "Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RMVlmOGppRkZkODdsSnJoR2FBTm9mYUJRbUZreEZxNlFBWnNOdmh5b2k3a1dzeGVKRWlXcHRzWi1QYy1HZDZBSkV2N0hOdmgzbTdXMHh5TlFsbWRYZ1F3OQ?oc=5",
+      "domain": "science.org",
+      "seendate": "20261203190717"
     },
     {
-      "title": "It Bath & Body Works Candle Day and the best scents are already selling out",
-      "url": "https://www.aol.com/shopping/it-s-bath-body-works-candle-day-and-the-best-scents-are-already-selling-out-010028000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T013000Z"
+      "title": "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObXZlRGt0T3J0RFFMeWlwTlAzNlZ1TnA2RUhlQ2Z5NDhFbk1EV2ZNVmphYk5yNXF1VHZzbXNuR3ZLbjRmTGZZVzdYR0F0VjdRQ0M5Zk9Nc1pnaUQzdU5wS1ZKN0kzSzRSYk0xeEJzQnJxXzJCRV8zUWdhaWJ1S002Y2JuUXZyMHU2R3RKYnB1SUc4WnNGU2xUSmF4UERHOWJoSWQ2aGs2SFkxVDRxSFR6X1Jic1VNeE82MXRIWTQxcDJLM0VHcjJTeFhQaFA5S0hwNF9TdHNaVnphenRRRWdYVVRBOFI?oc=5",
+      "domain": "space.com",
+      "seendate": "20261204110000"
     },
     {
-      "title": "Buyer power improving as housing market hits turning point",
-      "url": "https://www.aol.com/articles/buyer-power-improving-housing-market-004306000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T033000Z"
+      "title": "What caused that mysterious flash over Oregon?",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1RxY2t4MThEd1pHMGIycGFDRG5vSWxPSDRVZVlyQVR5TzJzWV9RUWlhcTlyWjdBaXZpWnMyOWxaY2REMkNsYk4weFdXbF9KeVBYaFU4TW94Y0RwTEpSWTN6SmNfZTYwcTVteENFaDVmV2pCTWtfTWRGQXRkY2lGbFMwc1REWmUtZGM4S0Q4b0lyMk9LTmlHaTU0NFA2UE1Od1dPLQ?oc=5",
+      "domain": "oregonlive.com",
+      "seendate": "20261204231400"
     },
     {
-      "title": "Meta Stock Could Post Only Its 3rd Full - Year Loss as a Public Company . History Says What Came Next .",
-      "url": "https://www.aol.com/articles/meta-stock-could-post-only-021302000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T033000Z"
+      "title": "Second child in New York State dies from measles outbreak",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdE5jdjkxR2JKSkF3NTNBMXQxR1BNdTVzNFkwZUZ2N19DV09tdkM3UXdIZ1pFNG9fdFB2ZzVuX1hlRnlSVmhCcU5PbkNZbzg5VkFRbWdEbnJXS2lnQUM5eXNpWjhxZndkYTViNHZGUTVTNW4tcXZjTGR0WnhBMmFjSEVDeG50aHBDRjBOU3UtRlpVano3U3c?oc=5",
+      "domain": "cnycentral.com",
+      "seendate": "20261205051642"
     },
     {
-      "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
-      "url": "https://www.aol.com/articles/dollar-heads-sixth-weekly-gain-021529000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T033000Z"
+      "title": "Map Shows Where COVID Cases Surging Amid Perijove Variant Spread",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWEwVnBvdllVT1pVcTNSY3BLbFFjWjRLcFdxQnBwQVhuR3dGSng4UDZHcHFfbW5CdjgtTVZUenVIaWVLNXBCYXhvdll4Q3ZjU0VuaFBONmRpbE1LRGszZG05Z09lSmRNWExTTHFEcXd1OU1IblpDYUZxLUN1ejdiUWtCM2dpekRlRU5ROTZxZnRfS1JkNWlsOFE2cFJWRDQ?oc=5",
+      "domain": "newsweek.com",
+      "seendate": "20261204181600"
     },
     {
-      "title": "Elizabeth Warren wont tell Bitcoin investors not to worry",
-      "url": "https://www.aol.com/articles/elizabeth-warren-wont-tell-bitcoin-233000000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T033000Z"
+      "title": "Flu is surging across the US, fueled by shopping and holiday gatherings - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMFBTZVlhUHFCRjAyU0hDc0YzY1M5ckctX3lTQ3Z2bktXc3hiU1Fqa1hTbFhhRjFPemlfdjRhZVhfVW9FM3JiY2dxWk5RMldzQU9yMnBkWUI4S18yYm5NbG9YVm5tdzByU3l5dndsbEVyZ2NpX0NBOHl2Ni1zWTFRbE5IenZEUl9qbmlvekg1UGQ2cWVlTS1YMVpmVU7SAaIBQVVfeXFMTXB2SzItTkZ0RGVXaTRkY24wMEdQWGt6YWRNOWVOMENxZEhKTExIYlhsbHRJaFJndUJYN25KNnRQM3kwajZsblhRT216VEdQWi1YblFnOEFfVjl6N1Btd2t2X2hRRmJvXzBzanBSQkdpSjQxWllMM25HWGo0RlU0Z3ZRQmg0cWRrUXpCN2FQc3V2b0NrNWZhMU5ITFlCamtrWjNR?oc=5",
+      "domain": "abcnews.com",
+      "seendate": "20261204204851"
     },
     {
-      "title": "3 Quantum Computing Stocks That Could Help Make You a Millionaire",
-      "url": "https://www.aol.com/articles/3-quantum-computing-stocks-could-025102000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T033000Z"
-    },
-    {
-      "title": "The NSA Just Issued the Most Dire Warning of This Year . 2 Cybersecurity Stocks Poised to Profit From the Panic .",
-      "url": "https://www.aol.com/articles/nsa-just-issued-most-dire-020612000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T033000Z"
-    },
-    {
-      "title": "Chinese cybersecurity stocks surge amid growing fears about data security",
-      "url": "https://www.aol.com/articles/chinese-cybersecurity-stocks-surge-amid-015639000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T033000Z"
-    },
-    {
-      "title": "Democrat Jake Johnson wins Minnesota US House district following recount , flipping GOP - held seat",
-      "url": "https://www.aol.com/articles/democrat-jake-johnson-wins-minnesota-005605000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T023000Z"
-    },
-    {
-      "title": "Protect your pets from common holiday dangers",
-      "url": "https://www.aol.com/articles/protect-pets-common-holiday-dangers-233606000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T023000Z"
-    },
-    {
-      "title": "Taylor Swift Daisy Bloom Manicure Has a Tiny Detail You Might Miss",
-      "url": "https://www.aol.com/articles/taylor-swift-daisy-bloom-manicure-235646000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T023000Z"
-    },
-    {
-      "title": "Trump says he could very easily change his mind on Jensen Huang",
-      "url": "https://www.aol.com/articles/trump-says-could-very-easily-011842000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T023000Z"
-    },
-    {
-      "title": "Robot gun dog sent into combat against gangs",
-      "url": "https://www.aol.com/articles/robot-gun-dogs-sent-combat-192500000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T023000Z"
-    },
-    {
-      "title": "Nick Emmanwori appears to take swipe at Kristin Juszczyk with loaded TikTok caption",
-      "url": "https://www.aol.com/articles/nick-emmanwori-appears-swipe-kristin-133000000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T033000Z"
-    },
-    {
-      "title": "American Airlines Flight Forced to Detour After AC Blew 104°F Air Into Cabin : Reports",
-      "url": "https://www.aol.com/articles/american-airlines-flight-forced-detour-004546000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T013000Z"
-    },
-    {
-      "title": "Russell Brand lodges appeal against rape conviction , prison sentence",
-      "url": "https://www.aol.com/articles/russell-brand-lodges-appeal-against-235816000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T013000Z"
-    },
-    {
-      "title": "15 Easy Dinners That Start With a $1 Box of Spaghetti",
-      "url": "https://www.aol.com/articles/15-easy-dinners-start-1-230000000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T013000Z"
-    },
-    {
-      "title": "This NYC Fine - dining Landmark Has Been Named Best Restaurant in the U . S . for the 10th Year in a Row",
-      "url": "https://www.aol.com/articles/iconic-york-city-restaurant-named-150500000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T013000Z"
-    },
-    {
-      "title": "Natalie Portman Proved This Dated Heel Style Is Actually Incredibly Chic",
-      "url": "https://www.aol.com/articles/natalie-portman-proved-dated-heel-223011000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T013000Z"
-    },
-    {
-      "title": "Huang in the hot seat : From the Politics Desk",
-      "url": "https://www.aol.com/articles/huang-hot-seat-politics-desk-233709000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T013000Z"
-    },
-    {
-      "title": "Royal family left furiou as Prince Harry and Meghan Markle cash in on titles in united kingdom",
-      "url": "https://www.aol.com/articles/royal-family-left-furious-prince-225400000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T013000Z"
-    },
-    {
-      "title": "DoorDash says it was hit by cyberattack that used AI",
-      "url": "https://www.aol.com/articles/doordash-says-hit-cyberattack-used-004427000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T013000Z"
-    },
-    {
-      "title": "Should You Buy SpaceX Stock in December ?",
-      "url": "https://www.aol.com/articles/buy-spacex-stock-december-022202000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T033000Z"
-    },
-    {
-      "title": "Asian shares rise on tech rally , bitcoin extends fall on encryption fear",
-      "url": "https://www.aol.com/articles/asian-shares-rise-tech-rally-021848000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T033000Z"
-    },
-    {
-      "title": "Epstein files vote reveals Trump losing grip on GOP : Marjorie Taylor Greene",
-      "url": "https://www.aol.com/articles/epstein-files-vote-reveals-trump-011032000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T033000Z"
-    },
-    {
-      "title": "Number of billionaires hits record high , banking giant says",
-      "url": "https://www.aol.com/articles/number-billionaires-hits-record-high-015200000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T033000Z"
-    },
-    {
-      "title": "Warren Buffett passing exposes a problem for 74 % of Americans",
-      "url": "https://www.aol.com/articles/warren-buffett-passing-exposes-problem-000300000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T033000Z"
-    },
-    {
-      "title": "Providence Boomers Are Moving To This Charming New England City Known As The Insurance Capital Of The World",
-      "url": "https://www.aol.com/articles/providence-boomers-moving-charming-england-002500000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T033000Z"
-    },
-    {
-      "title": "President Trump Investment Team Buys 2 Ultra - Popular Artificial Intelligence ( AI ) Stocks",
-      "url": "https://www.aol.com/articles/president-trumps-investment-team-buys-101701000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T110000Z"
-    },
-    {
-      "title": "Wild Jesper Wallstedt becomes 19th NHL goalie to score a goal",
-      "url": "https://www.aol.com/articles/wilds-jesper-wallstedt-becomes-19th-072101000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T110000Z"
-    },
-    {
-      "title": "Delaying your state pension should not be a gamble",
-      "url": "https://www.aol.com/articles/delaying-state-pension-not-gamble-080000000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T110000Z"
-    },
-    {
-      "title": "2 Beaten - Down Dividend Stocks to Buy and Hold Forever",
-      "url": "https://www.aol.com/articles/2-beaten-down-dividend-stocks-090502000.html",
-      "domain": "aol.com",
-      "seendate": "20261204T110000Z"
+      "title": "CDC Director Schwartz lays out 5-point plan for measles",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRHdJVUZfLXF5ZGx1WV9KSEpnSkpDWWpSOWZpT1JtN0IxYUxkbFBoYmdnZDRSWXNKWUZfaDZxczlFcUNZWFV6eUZBbDVZNWI2eEtkVUk1aFlyTU42NVQyRFZ2MUpHVXpndlRrc3BRbWhVZEJROFViNW9oWTVNZzRxUEh6UdIBiAFBVV95cUxQUUpvY2N1czE5UEhkejQ2Q3hEckFhQk5qcjgtUVk5cU1nSmZaWGVYcUh5bkN2cTA1NTRyNU5EbFJ2V0lZcEJ0Y1pHM3hwbkZvQVI3SU4xSGdPZnZBWUxuZ1pxaG0zZWEtT19oYXB2NGRMSFlmVDRpVnJORWZ5VkFTbUdQT09ibWVM?oc=5",
+      "domain": "thehill.com",
+      "seendate": "20261204005200"
     }
   ]
 }
