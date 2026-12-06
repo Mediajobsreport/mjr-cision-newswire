@@ -1,367 +1,331 @@
 {
-  "updated": "2026-12-06T08:26:08.980Z",
-  "source": "GDELT",
+  "updated": "2026-12-06T17:21:28.163Z",
+  "source": "Google News RSS fallback",
   "category": "entertainment",
   "articles": [
     {
-      "title": "It Red Carpet Season , And Sabrina Carpenter Is Out Here Doing Her Thing In The Cutest Dior Fit",
-      "url": "https://www.cinemablend.com/streaming-news/red-carpet-season-sabrina-carpenter-doing-thing-cutest-dior-fit",
-      "domain": "cinemablend.com",
-      "seendate": "20261205T213000Z"
+      "title": "Hero World Challenge: How to watch, TV times, leaderboard updates",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd1Jqb0k4R280WFBBRDJFMVJGNGlzTVNaRE9Cb1hoZHhERUxZb0wxazlqZlZRSTZUaUYzZDl4OEs4QlFfaGVvbEx0Zkt6Zm5aVW8xQnVfU0l4Qkowd0VDb0VYM2hDajhNMVZvcTl4ckd2VE9NeTkwR19iNW1UOTRSR0JOQktmb1E3QzA0OWg0ZzFlOXE4SjM1YWZxZXI4RGZFZ3hwd0tnS053bHc2UHQyVThmcGVocWpMOUF5SVNoeWhXV1VTTkcyUDJfLWVseHI5cHFFOV8tUUt1X1pn?oc=5",
+      "domain": "pgatour.com",
+      "seendate": "20261206141117"
     },
     {
-      "title": "Trump pardons Billie Holiday for 1947 federal narcotics conviction",
-      "url": "https://www.foxnews.com/entertainment/billie-holiday-pardoned-president-donald-trump-nearly-80-years-notorious-hotel-room-drug-raid",
-      "domain": "foxnews.com",
-      "seendate": "20261205T213000Z"
+      "title": "From Zero to $250 Million: Linkin Park’s Comeback Tour Was the Biggest of the Band’s Career",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPemdjV3lSVkJzRVFGWDJ4b0pidWVxckpVYnBMa0VqaExnRGQ3cFNibFpfTXB6bUpqN2puRTNxN0RNdlZtZWpISVRaSy1wRktlRDhFVEFXeC1PWmFzRno3RmtuS0ZEd3kwTDBGTDI3WjI1aEVtaTgydDdZWnAydVZ1b19UMHRyY3I4NWFONEd3aw?oc=5",
+      "domain": "billboard.com",
+      "seendate": "20261206130645"
     },
     {
-      "title": "Chris Pratt Says Director Saved His Hollywood Career",
-      "url": "https://radaronline.com/p/chris-pratt-director-saved-hollywood-career/",
-      "domain": "radaronline.com",
-      "seendate": "20261205T123000Z"
+      "title": "Grammy-winning musician Mya discusses her new album 'Retrospect'",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMTlSNTZib3l2Q3FCZDNtcWNMV3NWWnlzMk1fZWs5R0lRZjk2b1lBUDl2dWVEZW43T1lRMGdmVFQxRVRqckFkLXZhLXFsYW91aDdSeXRxb0lJTFBRYVVrY1VLclhFRV8wMnNEaTVULUlqamNaV2FMb2pwMGRJVFViVjE2QmlXNEtaaWU3c3pudGFnMTZZeTJSSjNOcTE4ci1kMWNBZU83c29rR1EwSXdR?oc=5",
+      "domain": "npr.org",
+      "seendate": "20261206134314"
     },
     {
-      "title": "AMBER ALERT : Johnny Depp retakes Hollywood as mud - slinging ex goes MIA",
-      "url": "https://www.theblaze.com/lifestyle/amber-alert-johnny-depp-retakes-hollywood-as-mud-slinging-ex-goes-mia",
-      "domain": "theblaze.com",
-      "seendate": "20261205T213000Z"
-    },
-    {
-      "title": "Jesse Eisenberg blasts working with blowhard co - star : Famous for all the wrong reasons",
-      "url": "https://pagesix.com/2026/12/06/celebrity-news/jesse-eisenberg-blasts-working-with-blowhard-co-star-famous-for-all-the-wrong-reasons/",
-      "domain": "pagesix.com",
-      "seendate": "20261206T073000Z"
-    },
-    {
-      "title": "I Didnt Expect Zendaya To Give Punk Rock With A Leather Jacket Bodysuit And Thigh - High Boots ( But Im Obsessed )",
-      "url": "https://www.cinemablend.com/movies/didnt-expect-zendaya-punk-rock-leather-jacket-bodysuit-thigh-high-boots-obsessed-dune-3",
-      "domain": "cinemablend.com",
-      "seendate": "20261205T213000Z"
-    },
-    {
-      "title": "Robert Downey Jr . Avengers : Doomsday Tease Adds Fuel To Major Iron Man Theory",
-      "url": "https://screenrant.com/robert-downey-jr-avengers-doomsday-tease-iron-man-theory/",
-      "domain": "screenrant.com",
-      "seendate": "20261206T041500Z"
-    },
-    {
-      "title": "USC business school to teach course on Beyoncé",
-      "url": "https://nypost.com/2026/12/05/us-news/uscs-business-school-to-teach-course-on-beyonce/",
-      "domain": "nypost.com",
-      "seendate": "20261205T213000Z"
-    },
-    {
-      "title": "As Disney Lays Another Box - Office Stinkbomb , Apple Studios Sees Light for Conservative Moviegoers",
-      "url": "https://redstate.com/ben-sellers/2026/12/05/apple-studios-sees-the-light-for-conservative-moviegoers-as-disney-lays-another-box-office-stinkbomb-n2210138",
-      "domain": "redstate.com",
-      "seendate": "20261205T123000Z"
-    },
-    {
-      "title": "What these vicious award snubs and shakeups mean for the Oscars : Tom Cruise , The Debut",
-      "url": "https://nypost.com/2026/12/05/entertainment/what-these-vicious-award-snubs-and-shakeups-mean-for-the-oscars-tom-cruise-the-debut/",
-      "domain": "nypost.com",
-      "seendate": "20261205T213000Z"
-    },
-    {
-      "title": "Madonna opens up about her sexuality alongside bold photoshoot",
-      "url": "https://www.hola.com/us/celebrities/20261205939265/madonna-opens-up-about-her-sexuality-alongside-bold-photoshoot/",
-      "domain": "hola.com",
-      "seendate": "20261205T213000Z"
-    },
-    {
-      "title": "For Karen Gillan Latest Jumanji Look , She Ditched The Shorts For Sheer Pants",
-      "url": "https://www.cinemablend.com/movies/karen-gillans-jumanji-look-ditched-shorts-sheer-pants",
-      "domain": "cinemablend.com",
-      "seendate": "20261205T213000Z"
-    },
-    {
-      "title": "Olivia Rodrigo KIIS FM Jingle Ball 2026 Setlist : Every Song She Performed | Magic 107 . 7",
-      "url": "https://magic107.iheart.com/content/2026-12-05-olivia-rodrigos-kiis-fm-jingle-ball-2026-setlist-every-song-she-performed/",
-      "domain": "magic107.iheart.com",
-      "seendate": "20261205T213000Z"
-    },
-    {
-      "title": "Olivia Rodrigo KIIS FM Jingle Ball 2026 Setlist : Every Song She Performed",
-      "url": "https://now933fm.iheart.com/content/2026-12-05-olivia-rodrigos-kiis-fm-jingle-ball-2026-setlist-every-song-she-performed/",
-      "domain": "now933fm.iheart.com",
-      "seendate": "20261205T213000Z"
-    },
-    {
-      "title": "Slayyyter Revives the Recession - Pop Anthem",
-      "url": "https://www.newyorker.com/culture/pop-music/slayyyter-revives-the-recession-pop-anthem",
-      "domain": "newyorker.com",
-      "seendate": "20261205T123000Z"
-    },
-    {
-      "title": "I framed it ...: Gwyneth Paltrow reveals Madonna once wrote her a letter to quit smoking",
-      "url": "http://www.bignewsnetwork.com/news/279485139/i-framed-it-gwyneth-paltrow-reveals-madonna-once-wrote-her-a-letter-to-quit-smoking",
-      "domain": "bignewsnetwork.com",
-      "seendate": "20261205T123000Z"
-    },
-    {
-      "title": "Justine Bateman rips Taylor Swift gender inequality claims in Hollywood",
-      "url": "https://www.foxnews.com/media/actress-justine-bateman-calls-taylor-swifts-hollywood-sexism-claims-utter-bulls",
-      "domain": "foxnews.com",
-      "seendate": "20261205T213000Z"
-    },
-    {
-      "title": "Trump Names Mike Waltz of Signalgate Fame as Press Sec",
-      "url": "https://www.newser.com/story/401147/mike-waltz-of-signalgate-fame-named-wh-press-secretary.html",
-      "domain": "newser.com",
-      "seendate": "20261205T123000Z"
-    },
-    {
-      "title": "Denzel Washington New Netflix Crime Thriller Flips The Premise Of Inside Man",
-      "url": "https://screenrant.com/denzel-washington-the-take-netflix-inside-man-role-reversal/",
-      "domain": "screenrant.com",
-      "seendate": "20261205T123000Z"
-    },
-    {
-      "title": "Emma Watson spotted making out with mystery man in LA",
-      "url": "https://pagesix.com/2026/12/05/celebrity-news/emma-watson-spotted-making-out-with-mystery-man-in-la/",
-      "domain": "pagesix.com",
-      "seendate": "20261205T213000Z"
-    },
-    {
-      "title": "Charles de Gaulle biopic is a tour de force at French box offices",
-      "url": "https://www.ypradio.org/2026-12-05/charles-de-gaulle-biopic-is-a-tour-de-force-at-french-box-offices",
-      "domain": "ypradio.org",
-      "seendate": "20261206T041500Z"
-    },
-    {
-      "title": "Taylor Swift Women in Entertainment Speech : Full Transcript",
-      "url": "https://1025kiss.com/ixp/252/p/taylor-swift-women-in-entertainment-speech-full-transcript/",
-      "domain": "1025kiss.com",
-      "seendate": "20261206T073000Z"
-    },
-    {
-      "title": "Mick Levine , who owned Chicago alt - rock institution the Ninety Ninth Floor clothing store , has died at 66",
-      "url": "https://chicago.suntimes.com/obituaries/2026/12/05/mick-levine-ninety-ninth-floor-clothing-store-alt-rock-institution-halsted-street",
-      "domain": "chicago.suntimes.com",
-      "seendate": "20261205T123000Z"
-    },
-    {
-      "title": "The Taylor Swift pregnancy discourse is finally here",
-      "url": "https://krdo.com/entertainment/cnn-entertainment/2026/12/05/the-taylor-swift-pregnancy-discourse-is-finally-here/",
-      "domain": "krdo.com",
-      "seendate": "20261205T213000Z"
-    },
-    {
-      "title": "7 Movies From 2026 That Are Even Better Than Project Hail Mary",
-      "url": "https://screenrant.com/2026-movies-better-than-project-hail-mary/",
-      "domain": "screenrant.com",
-      "seendate": "20261205T123000Z"
-    },
-    {
-      "title": "Star Wars Director Clarifies Whether Ryan Gosling New Starfighter Character Echoes Han Solo",
-      "url": "https://screenrant.com/star-wars-starfighter-ryan-gosling-han-solo-type-role-shawn-levy/",
-      "domain": "screenrant.com",
-      "seendate": "20261206T041500Z"
-    },
-    {
-      "title": "The Essex Files : Trump Billie Holiday Pardon Challenges the Left Racism Narrative",
-      "url": "https://redstate.com/brad-essex/2026/12/05/the-essex-files-trumps-billie-holiday-pardon-undercuts-the-racism-label-that-libs-swear-trump-does-n2210133",
-      "domain": "redstate.com",
-      "seendate": "20261205T123000Z"
-    },
-    {
-      "title": "Bellarmine vs . Kentucky TV & Stream – Dec . 6",
-      "url": "https://790louisville.iheart.com/content/2026-12-06-bellarmine-vs-kentucky-tv-stream-dec-6/",
-      "domain": "790louisville.iheart.com",
-      "seendate": "20261206T041500Z"
-    },
-    {
-      "title": "McKenna Grace Was Told She Was Too Old for Scooby - Doo Origins",
-      "url": "https://variety.com/2026/tv/news/mckenna-grace-too-old-daphne-scooby-doo-origins-1236966652/",
+      "title": "Rocky on Rocky: Sylvester Stallone Meets Anthony Ippolito to Unpack Why the Movie Could Never Be Made Today and Acting With 140-Pound Dogs",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcHBSTU5ubEs5ZHU5b1kwSmp3YnQ1NENOd3RCT1l6MWVuQmxPZkhhZ0M0X0NDYkJHQ0NLeFFGeTNYclRBdXJVZkVMU2NXQmFaVTF0QWRoVDktRVlvVWxYeFBPXzR6Tjk0NmM0dk91UUlvdHRidm94ZXE2Q1VOR0RvT2gtdlJ4TlZpc0tfdkNmd3o1Wm9WUTF2N1VUbi1jYXZJaWdJUg?oc=5",
       "domain": "variety.com",
-      "seendate": "20261205T211500Z"
+      "seendate": "20261206140000"
     },
     {
-      "title": "Today in History : December 5 , Michigan Democrat resigns after # MeToo movement hits Capitol Hill",
-      "url": "https://www.pressdemocrat.com/2026/12/05/today-in-history-december-5-michigan-democrat-resigns-after-metoo-movement-hits-capitol-hill/",
-      "domain": "pressdemocrat.com",
-      "seendate": "20261205T123000Z"
+      "title": "Hollywood Superheroesの科学",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80TVNQQUFfNmVkNl9aVlJwQlA5N1R3NkJ1WEw3MURaRUUxTWNuN0wySEZnWUpNNWktS25WOXVVVEYweWRvbkZQUTVUVi1DZ1RPNnlEellTUUNWeEpVRmZUQ3VmVzVPOWo4N2xDSUhMRkRrSTdhcXItTA?oc=5",
+      "domain": "oscars.org",
+      "seendate": "20261206125941"
     },
     {
-      "title": "I like John Wayne : Trump renames California national forest in honor of late movie star",
-      "url": "https://wset.com/news/nation-world/i-like-john-wayne-trump-renames-california-national-forest-in-honor-of-late-movie-star-actor-country-western-films-orange-county-airport-san-bernardino-national-forest",
-      "domain": "wset.com",
-      "seendate": "20261205T211500Z"
+      "title": "Contenders Film Documentary 2026 Movie Lineup",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUi15MDRjQzlYeFlmMnRqa0owbWZkQjdpT0hldVNkXzlCd1o5cG1nRUVzczRzNEJ3YjRMMlNtUV9xWDNfVm1OX1BrRV9yVHE5cUJHMXJyOExJdlpzM0p2b0hsOTRLMGxBd2JMbUhzSlM1d3V2cHQxbzEzTk01OEN3REk5THFFR2M?oc=5",
+      "domain": "deadline.com",
+      "seendate": "20261206164500"
     },
     {
-      "title": "Bernie Sander Pulled - Up - by - His - Own - Bootstraps American Success Story",
-      "url": "https://redstate.com/adam-turner/2026/12/05/bernie-sanders-a-pulled-up-by-his-own-bootstraps-american-success-story-n2210102",
-      "domain": "redstate.com",
-      "seendate": "20261205T123000Z"
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdlJDVlhzWUF5WEMzTzBIUTVRVllhX3VDNzJ0Mkt0R2RabjRXREtuQUxtVXRUNUxNZW5oTUFLeU5MdVJyYS1TWE02dExZSjRUNTRGM3JSeG5CbEpzRllvTEhJMzhCb1FLQWtaVWlQaTUwRWhMMzlEbmQ1VXljbUlQeW92Tnc?oc=5",
+      "domain": "wired.com",
+      "seendate": "20261206120000"
     },
     {
-      "title": "Claire Foy Reads the Fine Print",
-      "url": "https://www.newyorker.com/magazine/2026/12/14/claire-foy-reads-the-fine-print",
-      "domain": "newyorker.com",
-      "seendate": "20261205T123000Z"
+      "title": "Wausau Conservatory of Music to host ‘Winter Serenade’ event",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcnRxcnBzQTJuN25uVzVjQlNQa3ZWS0NKRGZhUDRONzlaeWlQODAzY21LWmlnNGtSVWRpcUlBOW9QQ0d2UjJnRjg1NWxOeTNQNk5CblR1d3FyN2Vxa2sxeGpKUEluVjQ5azZHM290MHFuelkxUnA2Q3gzTHJOMVh0cTU0WFRFdVBwY1h6eUlR0gGiAUFVX3lxTE5GOGotTFA0bWdQb1dtTlRMZ0VaY0x3QzlVWTg3R2tUR3hoOWRYLTFuNUtSR2ZqS3lRR2VnUG9fdGpmaGU0RWNoZy1IbTk2U1NUa0NqR1hwcnFtREdSMzBvV09VeVIxRUhMZ2Y3OWhlMlI5ZlE0enk3ZXFIQW9qRk9SZTM0UEdjdG9QYkJSR0pEamFRbXZvQzVzbHVfN3dJM2lidw?oc=5",
+      "domain": "wsaw.com",
+      "seendate": "20261206155500"
     },
     {
-      "title": "Chicago Med Marlyne Barrett Dies at 48 After a Brief Illness , 2 Years After Entering Remission for Uterine , Ovarian Cancer",
-      "url": "https://www.aol.com/articles/chicago-med-marlyne-barrett-dies-200000000.html",
-      "domain": "aol.com",
-      "seendate": "20261205T211500Z"
+      "title": "Marlyne Barrett, Chicago Med actor, dies at 48",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbzVzdHpmcVpvYU11TFg0bW10am5vSVpISXVUZVYtRWhORUNVY1JmLW1RQWwybHR4cjBISlFmaktrQlI2MzNXb2cyRzY5b21TTXhVUnpTWlk1XzF0elQ1NVhlRi1TVzh2UE9uelV3dmNJdk1ZMXBnc3owOEF3TkpTNEZVSzBPUFhLLThoTktUcmo5NVBEWWQ5bmg0Q3JLRExs?oc=5",
+      "domain": "theguardian.com",
+      "seendate": "20261206072800"
     },
     {
-      "title": "WESH 2 honored with 6 Suncoast Emmys",
-      "url": "https://www.wesh.com/article/wesh-2-honored-with-6-suncoast-emmys/74621312",
-      "domain": "wesh.com",
-      "seendate": "20261206T073000Z"
+      "title": "Music City Bowl still viewed as most likely destination for UK after SEC shakeup",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcWhaRzU0dWg5YnZzQ1U0NHZPeXdrU3RVYmkzNWNMa3gxeTNiQ29PQnJKWjNuYnk5NTJuLVRrc2RDUnJQbzZqSF9KY1dfTUZwcV9nSTdBaWdIdUZudVlXcDcxNlZRZzBpa0h4RWFYbkF2cmZsQUZJbXJzcDRCcHRjQ1VMM2o3Qy1RU3JjYVg2WVExdW_SAZMBQVVfeXFMTnZHR3JwZFo2NlQ3YndhZ253ZG9XZC1Xcjd4OHhTdFdXUXJUdlRQazloTzRyMlBrYXhoREdEWXlHWlBTcWQ1OHhuWjlSQkY2TVh0RTFEcFlmamRaRm9nckNQRFNoakxVVHN3QS1obkg4dUNqU1hBTkEwRWtKSWozR1picEJ1RktOSWNlNVhjTE5SVzM4?oc=5",
+      "domain": "kentucky.com",
+      "seendate": "20261206110100"
     },
     {
-      "title": "Toy Story 5 director Andrew Stanton says Jessie journey inspired franchise return , reveals how Taylor Swift came on board",
-      "url": "http://www.bignewsnetwork.com/news/279485245/toy-story-5-director-andrew-stanton-says-jessie-journey-inspired-franchise-return-reveals-how-taylor-swift-came-on-board",
-      "domain": "bignewsnetwork.com",
-      "seendate": "20261205T123000Z"
+      "title": "#DeadlineContenders Film: Documentary is now starting! Follow along and read more about the films and panelists here: https://issuu.com/deadlinehollywood/docs/120626_-_contenders_film_documentary?fr=sNjFhNTkzNDM0NjY",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQUQtaElXUFRQR01Ka1hxMGVaTG1LX3dvWTVjYlV1b0d3ZHBZREwwa3ZNR0ZyVHNaNkYybEc0bkw3SDQ5eEdBZkRWcE5YNVpNWkRzR19DWUIzQm44czFfbEJtVmhUMUZKT2RQU1kwanhCeGZsLWk5ZGE3dmZ3a0lKWTM3RUFRZHJlcmRKMjBUQnJHQUFoUzZXWDhLM0NScGtiWFlvQ3hTeXhqcnQzbzNHZFp3ZFVFMmUyZXJQOF9CUG85NnhaQi1yd3NOVlRpdVFjNFIzZTJ3?oc=5",
+      "domain": "facebook.com",
+      "seendate": "20261206170005"
     },
     {
-      "title": "Alan Ritchson , Who Can Sing , Has Some Thoughts About Dueting Arnold Schwarzenegger , Who Cannot , In Man With The Bag",
-      "url": "https://www.cinemablend.com/streaming-news/alan-ritchson-can-sing-thoughts-dueting-arnold-schwarzenegger-cannot-man-with-bag",
-      "domain": "cinemablend.com",
-      "seendate": "20261205T213000Z"
+      "title": "‘The Chosen’ actress Zhaleh Vossough finds her own story reflected in St. Veronica",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdnllV2FrcENJMldPVnFnaWtPMUNYVlY4Z0tKemxreEZOcWRUTXhZd3FmRm9ZOGpaN2RMZmJsWktVTUxHbzdjZkx6akFvbHloZXJLV3k4c2lBWWJDdi1JUVZNQzhscmhXZVBJN2VzRC1UQkV5SHhFVkhOanlKbHp3WXlpT3NMMW53eTRMM0FyNW45d2RSaEJ1bGtWbjhINHFIQ1oyelhOYVhCZ1dOY09ZZkxtVQ?oc=5",
+      "domain": "ewtnnews.com",
+      "seendate": "20261206140000"
     },
     {
-      "title": "Trump pardons jazz singer Billie Holiday , dozens of others",
-      "url": "https://www.houstonpublicmedia.org/npr/2026/12/05/nx-s1-6066474/trump-pardons-jazz-singer-billie-holiday-dozens-of-others/",
-      "domain": "houstonpublicmedia.org",
-      "seendate": "20261205T213000Z"
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY3pSa1YyVnhoaVQwOHppRUx0dVFKSlgzTkhHY19XdGVteWtnRjg4UU53RmJvX1dIV1RKOUF3dUNIeWQycXk4Y01SNDdYc05oVXZkSkpMTHhsUHVmVmhKMWJFVWFOVVplajh6NWh5dXhRUDVWbzJ2X2lKQldOb29sc2NWRmpMdGh2RWVKdE5XdF9ScTg?oc=5",
+      "domain": "theverge.com",
+      "seendate": "20261206162115"
     },
     {
-      "title": "AP Entertainment SummaryBrief at 3 : 54 a . m . EST",
-      "url": "https://santamariatimes.com/ap/entertainment/ap-entertainment-summarybrief-at-3-54-a-m-est/article_bf968a21-9872-569f-b324-ac3f18aa4a25.html",
-      "domain": "santamariatimes.com",
-      "seendate": "20261205T123000Z"
+      "title": "DP World Tour: David Puig pips Justin Rose to Nedbank Golf Challenge win as Bryson DeChambeau finishes four back",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQlRUaDZtUDRfYUlSNEppeUMzWjhmSmJ4RFBUdEZwLXlwZjltOHNwNTVXMDhFSlVzZHdRQjZMRFAtcjBMYnpNWkVPZllxNGlVX195dml5T2NDS2VDZmY2dHNTaGZEWG95QTZsaDJ3X0RJdnQ5UEN3eTAyOUcxREFfbTJNTVhBNkJmS3VWODUzSkFoT1BuNnJzVDVwb19icW02NGg1QzVMZEQ0QUtGcnBXVVZNanJsaGhwRFkyUVFodkdSSkd1dE9KVkkwM0NvLVBlTUpKVkIydHpnX3R0UE9md3JWOXkwV0NwcWk0Uw?oc=5",
+      "domain": "skysports.com",
+      "seendate": "20261206154707"
     },
     {
-      "title": "Big Short Michael Burry echoes Warren Buffett amid Bitcoin crash",
-      "url": "https://www.aol.com/articles/big-short-michael-burry-echoes-180202000.html",
-      "domain": "aol.com",
-      "seendate": "20261205T213000Z"
+      "title": "Hollywood Candy Cane Parade brings floats through Hollywood Broadwalk in festive celebration",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMLUEyYjltSjJDZ1VrOExBcF9PaHQ0Y1pJeVFTNHRmS1M5VkF6dFpFQW9QejRwTTdnX2F3X211RThSM3FLQ2Fqa3dGYXFCQXhYNC0wZ1kydkFoSmp0Y1ktMnhGbmRLMFBZV19DdnMwQTIydw?oc=5",
+      "domain": "wsvn.com",
+      "seendate": "20261206135746"
     },
     {
-      "title": "It All About Expectations | Silver And Black Pride",
-      "url": "https://www.silverandblackpride.com/post/yBaVBiKSg-GI",
-      "domain": "silverandblackpride.com",
-      "seendate": "20261205T213000Z"
+      "title": "Cardi B Confirms a Third Album and Tour, Says She Has No Plans to Act: ‘I Just Don’t Like Doing It’",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZTNWVk1SUmpaaExXNHRzSnktTlV2TC1RaWxFdlp4WTROajJWWld6Q192MS1hMHJOTjNYUERQd1hWNFBFUDlXaGItYVlXRC1EMURSdldvTHRzU2E5SVJTd3lHbVQzeWFyNllDWk9DVkdFY0otQXl3bmplUEFLczNtUGlFZGNhOWdvVEc4ZHBHbmFOcElybVQxbjVhQnlIWTAxUkpWejhBNVdpbHc?oc=5",
+      "domain": "variety.com",
+      "seendate": "20261206011700"
     },
     {
-      "title": "Netflix Yellowstone Replacement Officially Plummets After Clocking 25 Million Views",
-      "url": "https://collider.com/heartland-yellowstone-replacement-streaming-drop-netflix-december-2026/",
+      "title": "Opinion | Giving Thanks for the Beach Boys’ Relatable Teen Music",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYXVENF9MLXlQOHBLR0xxQ3lZWEYyMXFDYndFSFdwQ2tKRFNBZXFhanFyX1l5YWpZZk1xelFBR1V1T2NUOUF2RmVYdVExQ1JjbFNzaGdVc1dUOFRUZXJjZ202dWxfTXlraEI1X1FYX0xId3IwbnY3dXlPVDdkOUttMEVkZ2Mzelc1aHZ1QjNXNzhEVDlN?oc=5",
+      "domain": "wsj.com",
+      "seendate": "20261206164700"
+    },
+    {
+      "title": "AI-generated song hits #1 on pop charts as South Korea’s music industry confronts a new reality",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVHg5cXYxRGZqa1NzdkJEZjUwNFdZSFBIcU9qN09WRjZRNWdycmthc3haLWFjMEU2UlBCV0I0MnNjR2ZMNTVIZTV1RW01bTRHbG9hRTFscV82M0J3OVIzRWpOZ1RCenI5NmlTa2FpclZEb3hxSWdHeGNxb3F4c19wV0czVGo3bUx6NFFWZjNRLXNsR0tEcHFnc09IbDhiNjhZSUp3TUNaUU8zRnhTTkYtb05vZHhFdEUxSXRhMnFHdjM3NllkR01iaFdFM29NaDg?oc=5",
+      "domain": "milwaukeeindependent.com",
+      "seendate": "20261206110040"
+    },
+    {
+      "title": "Music Feature: Local Guitar Hero Johnny Williams Ups His Game",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX3dqOUtaSHRWZ3o1VW5kR0JlYUc5QWQ3a0psamhWWThLazBsVy1DNFU1MkFzbEpZVnFfTEt2WkZPaTgyNjhKQndMUW4yZDMxYzFNSjJfRmJCRDBSU3VxblRJR1FyTWNSWGRxNmZyamRWWFVpd1ZSQjIwRThiMVR0T2FHNnR5YmpzcGc4LTN5d0liZ28?oc=5",
+      "domain": "artsfuse.org",
+      "seendate": "20261206120006"
+    },
+    {
+      "title": "Grammy-nominated hitmaker Ella Langley of ‘Choosin’ Texas’ fame to make Sacramento stop",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DRlVPQmdRTHlOc0NldU5sR3ZRS0ZGVWlWTmhITnZkRVFTZ05VN0Vhc3NXdENsV28tSGxHN29NZ1RHeGpJdFQ2S3BLcXg4d1hNNVotQ1ZjcmVSRE50UUdvbTRBWHN3UGFZbkHSAWpBVV95cUxQdDhlU2R3R2tPTmpPWGRIUmxyLUp1eWMzR0VfcXNlMnNuTEVVMFlQUmk5TlFxaGZEZWlMNHFORFQxMlhRbVZGandndWJhakwzT2pmOE5fc3dvSUpyU1ZJMTdBQ2lIdWlTd05B?oc=5",
+      "domain": "sacbee.com",
+      "seendate": "20261206143000"
+    },
+    {
+      "title": "“PINKY UP” | Katseye: Wild Hearts Music Video",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU3pPSFVvQlctWTZ1Z2p1bWNxbmx1V0JJa05mTzVyTGVHbXAyUnFBSkZUa2pFZUhSby1mTnhSaE9PRjJFdEt4MUVEUXdVdENnZ1FLZ3hRMVY3V1pYOVJIeXc5NVN4OXZ2ZW5vWmZiLURHdnJlVWhWeWUzU1Rvbm51N3hhTU12OUJwaE1F?oc=5",
+      "domain": "disneyplus.com",
+      "seendate": "20261206111444"
+    },
+    {
+      "title": "Punk band returns with first new album in 24 years: ‘It’s a Christmas miracle’",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb1ZuQ0YyUW03b0l1VGJqQmtQTlZzWGVFSVdkOENaS2ZYaDlHUUlacDMzbk9EUHdSNllNbG1hUHRwalBpUDUzZkl6aXhuMDdaSmY0MkJJZVRJSHluOGFUNnNjSkV5OFlsQnZsU0haUV9iemtVcllBVnZpeGFlckFZZThJQ1dNdm1sdEM0cjNXOTV2OFVmbEVEdm15SW1DYmRNNmhlQUpDakY5LTYzME1sNmNrcHZZZjFVRmpsRS0waUx2b0tu0gHYAUFVX3lxTE12VmVDZmJ5Y2h0V3F3T3Vlakc1YV9EU29zYnRLY0RGRWg1MzZXOG9TZ0ZhVkVId0NCRG5Lenh4UG5PWVNuNjZEWEE2MDB3YXNvMkFkaDRRcFpzQlJfRTRQMGpzVXBuWm13dzYyZEhNaXhXNzczbWd1SHg5OXhxX1VrMzhKbUhCOFYxXzMwRDN4UElrMmFMMXBic0IxM1RFRVdYM0paM2xnMFBWWlNfSHRTVFRhTEI5VEVJcjJMM0RtZVZzOUhNR3BUdWM0UW9vTWxyOERydTBKVw?oc=5",
+      "domain": "syracuse.com",
+      "seendate": "20261206111500"
+    },
+    {
+      "title": "15 former teen idols who became Christmas movie regulars",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5dU02eDdGXzN1RHlsYi0tWjZ0NF9xS2NvYTNveGM1ajdWc2oxNmxNcTNyRExvTmJTc2VYRnhYNVNlXzFGVE9vdmVKZlRHWElOOHBRV1cxQmtGTHZTLTJrLTF0S0lnZ0V4YmVxQWxVNzRJdw?oc=5",
+      "domain": "ew.com",
+      "seendate": "20261206151500"
+    },
+    {
+      "title": "Los Angeles Film Critics Awards 2026: Winners List (Updating Live)",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSkwweEpwZEViMllYdXk2dkZRT1lCcVpUc3ZmTk0yV2xhYW96bllpNmtrbjdMSHZIZHZKZGpsTmJSVE1tbnVkSEpEaXFNc2piQmtubWlJenYwRmozVEJLUkdMdVA5SWtNdl8zeUMyMGFNdFlLWXU5c2NIQTllb1BvOTV4dG50b2pUTGtrV1FqWHJWQW1iYjBZ?oc=5",
+      "domain": "variety.com",
+      "seendate": "20261206172000"
+    },
+    {
+      "title": "Louvain Demps discusses her book and under-credited career as a Motown backup singer",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNmdHazkyWXRxckRjdFliRUFOLVd4YXNiTzd1cGZZYXQ3aUN4U19iU1lMcndHNVFLWjdNZk5ubGM2UTFXVHY2RmZvejJWeDZ2X2ZYTnA1X25DOEZlUGExY3dHMFE5bTNmS1E1SU9wdlpVbWIyTU9LU3pMbjRvQ0RMNG9UVG5Rd3d3VVNHSUVBMmNzNzk5STZKY3FJdU9RZFF0TEZENlNVVjFnbzdxdUVYdWtISjRhdzhzYzRIMk1lOGw0NVZKd2hzNg?oc=5",
+      "domain": "npr.org",
+      "seendate": "20261206131338"
+    },
+    {
+      "title": "Film Review: Wake Forest 34 - Miami 31, ACC Championship Game",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVTdXM1VTbDJxZjBTakJvUWFMdjhIVHZKRHlZSFN1SFNEMjhkem5ndmRVNmRyX1V4MFItekdQV2ZSMzRwUVlDcVlQbWJpRXQ5SUQzUzNDZHFXZ2lORzVoaGZYYlhTS2lDbWZMbW5zb2hib0xyMmFKNFlwUTlzX0ZMX2Fqb3JFR0hoNWVDOXcyWDQyT20zV29vTXFBdUlaQjZKNEZ6S1RkV1dGUmxZeENUdnVJQ2NTbjEy?oc=5",
+      "domain": "stateoftheu.com",
+      "seendate": "20261206141555"
+    },
+    {
+      "title": "Dave Koz & Friends Christmas Tour, Dave Burrell & Steve Swell",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSm5hLXl4RFdEcHQ1YWZWTkkydFlrX0hUZGlMSWRUdERrMVJlcW9XMmNtbi0tZ3c3WVVwcm9GSlRNZ0FGbDN3RG11c3pPSmVUWnBUNk5oZ2hqSlNzcXlMTTlKYnFwWUpBb1hOSjlJbUlhMFE0M0ZKYUI3NUx6NFRURHR1S092TnE5RDdnT0I5QmZyVUhiN0lkVnVZTmF3RTZjV3YzUXpR?oc=5",
+      "domain": "wrti.org",
+      "seendate": "20261206120000"
+    },
+    {
+      "title": "How to watch Kansas vs. Missouri men’s basketball: TV channel and streaming options for December 6",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX2M2LUpfd1VDWGdIcTQ3MEJaa25oR1BjdlREWklmcF9aM28zWFhsUy1abmtmR0txQ2hJUzI0eTlxRWU3a3RWUkFpMjFqRGFycEI2MzgyZGtCaURVYk54R21YSkxxLXc1Q2xwMUdFWnI2Q2JsVE1pOHpKVVRiR3lfZ1dzREFYelZpRlJPcFNIX1ktYlNlMjZzaWY3elgtUQ?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261206145015"
+    },
+    {
+      "title": "Marlyne Barrett's 'Chicago Med' castmates pay tribute to late actress after her tragic death at 48",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbUpVc0E0ck0tV0dhYmdiNExSZklFcGU1Y3lkelVKeW1SbElaeDFVV1oxVi1pWVg4eVZlNWRfdEFsT0FHbURlTjVFcW1CMTM3Zm9Rb1I5ckVKazUzX0dtWkFxc2Zwc1BGLS1BSGFQa0JpVmZpQ1dYcndidExYMG15dDhVQlY4S3RPbkJyaGxwSnpuU1NGSV9SMURHb3FXYVJZYndXSk5tVERaQW1FeVVZRmVrcldNWFpZVFkxWnFBQXgzLU9hZzVsZVhRbFY5cElXX0NqMzZjUHlEdw?oc=5",
+      "domain": "pagesix.com",
+      "seendate": "20261206144500"
+    },
+    {
+      "title": "‘Family Ties’ Star Justine Bateman Tears Into Taylor Swift Over ‘Demeaning’ Hollywood Sexism Claims",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX254by1kUngwSWd6QUlQV1BPeF9odjFfNlc2Vm9ZbmROZjlTNWY5Yl9mSXdrTy1NUjVwRmVpOVV4SEgxNVVGTjJQTEpxU0NTazRwVEFvNC1PVUFmVmJPRW1TbG5TaXRFaF9ZcnZaMEhxSXVYSTZDbkN2TWgxLTNHVlgwbUdUV2ZVNDMzOVZ1QkdfX183WGRuN1NJWDE3WXM5YjFsdg?oc=5",
+      "domain": "yahoo.com",
+      "seendate": "20261206074400"
+    },
+    {
+      "title": "Watch Indiana vs UCLA Big Ten Championship Game Live: Streaming, TV Channel & Start Time",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGl5VzRjMktfVjRadl9xa0dtX1laV1pScG8yeU16VzdKY3Y0d1pEenBBYjBwWlZVdDh5c0lBUTNldVVRZ01NMGhieGpZMUFPbG5NYkNKYXV6ZW9tRGFCTV95ZnZoM1FWLUlZeTliQTMtdHNjalFraWV3MUZBeTZBVEpnYXByVmxTOHEwV3pEWDJmVDFick1kdzZQbEJBemdKQ08zQnk0MEJqNU9pV204d2ln?oc=5",
+      "domain": "fox.com",
+      "seendate": "20261206070744"
+    },
+    {
+      "title": "Italian American Pianist Claims Best-Selling Jazz Album of All Time",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLXlIT19rRFpORG5iX0htdW5VZVdVUXkzWHpmVnFmV1FNblktaTdUMkltWHVZMkRQMzd2ZEJSR0EwT3I5UzRqVDl1d0h4YUlOMVprRGRaMkdkczZSSDNzS0xsSFFkSkZCVkNlYlNoaFo1dWU2ZU1QZTZQazJNN2FlanFnWjh0MGZrM01ybTRwT1pFOEo3UWFIOE5QaG9yclRydFU4dE5xbw?oc=5",
+      "domain": "orderisda.org",
+      "seendate": "20261206170437"
+    },
+    {
+      "title": "Lighthouse International Film Society to screen \"The Choice\"",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmMxMjBwTzJuTXdrY2RFdE9ldFo1TFQxUzVSY2Zic2VsRXM2ZE5iWG9uWW5CQ1U3cTZQcWdJRHgzZnNHNUJ3Y1B5Vlo3Ykt4TzByVWZSV1UtMFl6NHg5NFpfdFpEanM1ZTR3eXo4R0RuMEZsaFpDcUFjbzl6a0NhOG1CSjR1azM1cC1IVW5YM3ZxaUtCcFZfYWlaXzBCc0REbDJ1UzlyZTdxLUs2SWNoSw?oc=5",
+      "domain": "newjerseystage.com",
+      "seendate": "20261206143747"
+    },
+    {
+      "title": "How to watch Predators vs. Blues: TV channel and streaming options for December 6",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY21EcWZlcDN3VzZ5MFBrVXdnYm45cTY3d0x5SWxRWGEzZ094UEtxVFlCM2dJNTE0bDdPejJrbGNSUVAxay1pWDU0ZDFMMVJuVUJ0UWZ4SUpxZ293bzBzeW5mUjJMX1Q1elRhYno0Ti0zQ0VsUlBydkdzQkxNX1I0cDNiRXQ3eE11X0phQTVOSXBXNTdWRnVYQmwtcmpzdw?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261206144618"
+    },
+    {
+      "title": "Why Music Bowl has emerged as favorite for Kentucky's bowl destination",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMkpyOTZVUWx2NWlkY0FDUXlsMGMwYnBUeGRna3J1T2xHZTdpYmFack9XUXFzSTY2STBHUnZFcXJ0RkdOeFRucUktVjZaM3pXeF9CUlBSRkY0bWc4UVhsLTZyRGh6eWJSZVNoRzlyNDdoUWQ2MVJvWWdKLS1rSHlzcHlGRTBIcTFJLTVYVXhVcVQyazdDSFE?oc=5",
+      "domain": "on3.com",
+      "seendate": "20261206160355"
+    },
+    {
+      "title": "Remembering Michael Caine, an Actor of Great Gifts and No Pretense",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVzV1Nzc1THhUZ0hkcDlDLWZvX0hfVjA2akJ1TjRENnlIQTdMYmtBRmoxRHcyZ192T2Z0QjUzWXpTeVQtWG0za2ZHZ2FUdnNreHFTUUFLcWF4cm02TkpzWGZnVllDQlhGV3ltM3hRNThOdVFHelJBbElxVlJ3ekRwZHN4d0VfLU5BaXZ2MU0ycFNkTVUwM1pWTlE4cjVtdnc0Mk1nNWw4QlUtcVZja0U1ZHVB?oc=5",
+      "domain": "wsj.com",
+      "seendate": "20261206120224"
+    },
+    {
+      "title": "How to watch Bills vs. Patriots: TV channel and streaming options for December 6",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUmxWVlF5VmFoSzJLdjZpaWpYVGdKMnRVY1U0VHFTRkhaQ2JhUW9WbjkzbDA0T3ZrR09DSFRlYVZjYlVPb1gydzNIWTI4VERSaUtTQTkxWDY5Y2w1SHduOG9wYnpCb3N0VmNZUm1SU1pDdzVvckotc1prN08xSlZqOWdEYjEwcDd6aXI3UFgwNnU2bU5BbEgyQjAwekE?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261206133348"
+    },
+    {
+      "title": "35 Years Ago, The Boldest Star Trek Movie Broke Gene Roddenberry's Rules — For The Better",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWXFUc2hWRnFObV9GVkxwZ3VFZHFuZE12dDRZRkwwaXRaR3JFWjM5QllmcHV2ZkQwd3VqVkltc0Vpb2xrMUhQNDFLQ1JUZndYRk5STXkwb2lvUERFMHdYWGU3Y19aT0lEajhKMGgxMGNoZ09YVElWRWIwUm1VeE9xS3dyUTBrMmh4YVF1a2x4blkyZjRHeVZubWZBcw?oc=5",
+      "domain": "inverse.com",
+      "seendate": "20261206133024"
+    },
+    {
+      "title": "“Gabriela” | Katseye: Wild Hearts Music Video",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1EybWxEdEVldjhRMlhZTndTeVFCVDdYcExhazFUa1RkSXF0QTdXb3NJcl9rbTBKWjRDTmp5X2RWY0x6cEJFOUtLYmZ4X0tkNU82TElVckp2SjFkMGtTLTUzZXd4dFp2RFFLQ3REYXFBMWRDN1piNXRzNlRzZWJHTEtHcFBfOXAxZ1RF?oc=5",
+      "domain": "disneyplus.com",
+      "seendate": "20261206111649"
+    },
+    {
+      "title": "'Once Upon a Time in Harlem' Director 'Overcome' by Reaction to Film",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON2lrNnQ5R2EyUy1HaUotQWppeFJteHJFRmdWVWdmdTY3REFkQXBJRTRVOG5HSlVHX2R4ajFWOFloLVVzbGFQS1htTGxnWVFlMkpEUzJpM0dpZXJXZFRBSUpFMlIxVl9ySk8ySXBfYjkyNXNkeTlueDRxbUhmbE8wb3JyQ0k2U0VMbDd0ZVlyTWZydmF1aUk0?oc=5",
+      "domain": "indiewire.com",
+      "seendate": "20261206170000"
+    },
+    {
+      "title": "Popular actress says she received warning letter from Madonna at age 13",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXlST3N0Tms2dlJlbjIzanZWOHh1UjBvYWQwSWNCX0lseURJWFVwWERhU0dGYnpUMkVVSFdlT1U5ZzNaVU01bVpNcmpSVUs2VVltTXltaEhzQ2tnSkpZakxTRUs5RWs2RWlianBLWk55d21ZdFB4bS1yakRFWnpCM1EyS2E4UnI4NUdvUXBpRFdyZ1hTbjNBekFxXzNNVUcyWVpXcHJQeUt4TW1RYjBudm9RX29MZkFmNTRzcFp6Z3PSAdQBQVVfeXFMTU5LWDBCZFM2clh3b3dlemwyVkt3YjFXMmFmd3hrOExTSDVJNXNicDI5b3VMM2dFSHYwSEpyLXdhZ2RQSXFMdjlEM1B3UFZ6ck5od2l3RmJxU1pfUXdpcHk0VVlvUlVwVVZZNjM3V0ZqSnZoUFZTWmRpdmRaVUVDN0NsNS05RF90MkdZX1JuTlM1bXhtOXdIWUtxX2F4TkZTTWh0eUt4b0paWDBjaXl6X1h4U2J6S1VPOHZzbmFYYVdoYlRmcXZzeUctOFFxTmd5Y09tRnQ?oc=5",
+      "domain": "syracuse.com",
+      "seendate": "20261206120000"
+    },
+    {
+      "title": "Laurence Rosenthal Broadway And Film Composer Dies At 100",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQkl3VnZVbFo0eV85VWFETndnbmlKc05QS0tLYUVYN3Q0YTh5RGx3UUFYTVljQ0x0MFhuRlVMT1ZvRXk4T1h3eHBIZE53a0dncXFJdjN0M0NuLWthN2lMaXBCWUdfdHFzYUdSdnVaQUdPYTZ2R29vdWdOejY4dUlWS3otRVNCVXRUTk1DSHV3WnEtUWFVVDdPS1NlQ1RkdWtIX1FhMXlSNA?oc=5",
+      "domain": "broadwayworld.com",
+      "seendate": "20261206151931"
+    },
+    {
+      "title": "The 10 Best Movie Car Chases of All Time, Ranked",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wMkMyLU5aYXBpSWJVUGFnRkRNMEtEWUdpaTRmWjh6Q2NoWWNhcnRlc3liWGJ6bHlmTU12Y1hVR2E5NEJmbnVDSTlRd2Fsd0VRdVJxQWJQcTJpMjFrdzdMSDgwY3I?oc=5",
       "domain": "collider.com",
-      "seendate": "20261205T213000Z"
+      "seendate": "20261206160412"
     },
     {
-      "title": "I Didnt See It Coming When Avengers : Doomsday Joe Russo Said Fans Only Need To See Two MCU Entries Before The Film",
-      "url": "https://www.cinemablend.com/movies/avengers-doomsday-joe-russo-says-watch-endgame-loki-before-film",
-      "domain": "cinemablend.com",
-      "seendate": "20261205T213000Z"
+      "title": "Next Week In Music | December 7-13 • 12 New Books",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHFvc1JfYjNwMnBpYU1QNk1vSVBNazFNUG4xZjdCeEZGdG1NR3RaYmJyVldENU4wU2pFY082VFlHOXd3Z3dDZHJGTmM5TmpLSGVMWFhTaVR0a1cxTXRYNGdQVk1nQWxPaHFOT2d5YV8zZlJyOFJtQkxZSzZIWkRLeE1rbmtsQQ?oc=5",
+      "domain": "tinnitist.com",
+      "seendate": "20261206123004"
     },
     {
-      "title": "8 Thriller Books That Are Perfect From Cover to Cover",
-      "url": "https://collider.com/thriller-books-perfect-cover-to-cover/",
-      "domain": "collider.com",
-      "seendate": "20261205T213000Z"
+      "title": "Los Angeles Film Critics Association 2026 winners list: Updating live",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSWR0T3U0azVyaGFPMHhuVUVDM1lGbHJhdVhUVXczZnNnNTIwTUliTm80WDNQZ2VuTzFQRXloUEY5c0hGRUdDZ2dTSEVTZ0V5N1Q1ZHJOZ3RWRHhvUWxUWWl4NG5HbnZSejdxc05VWGU2Wm1xb0Q0c2JoTy0xTl9aMWs5cHJXSVFWSUYzMmEzaw?oc=5",
+      "domain": "goldderby.com",
+      "seendate": "20261206170000"
     },
     {
-      "title": "Amanda Seyfried comments on Billy Evan surprising nude scene in Elizabeth Holmes documentary",
-      "url": "https://www.hola.com/us/celebrities/20261205939266/amanda-seyfried-comments-on-billy-evans-surprising-nude-scene-in-elizabeth-holmes-documentary/",
-      "domain": "hola.com",
-      "seendate": "20261205T213000Z"
+      "title": "Zendaya’s ‘Dune 3’ Press Tour Looks Have Been a Fantastical Intergalactic Dream. See the Pics.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sTldyMTZ2S3QtNUlJZzhyaVJ0QmdOUHRIZ2ZBalFrQVJheXMxV3ByVmIyb2YzNkQ3bHZvV0huRlVGOHYzSk1SUUFyNExZbUFqbjBhTWlpeUd2MTZMYUx2dkpLLUoySERfS3g0aTdWSGVET3BBUFhqOGx3?oc=5",
+      "domain": "today.com",
+      "seendate": "20261206165212"
     },
     {
-      "title": "Slayyyter Releases Nine New Songs With Wor$t Man in America",
-      "url": "https://www.power1057.com/2026/12/05/slayyyter-releases-nine-new-songs-with-wort-man-in-america/",
-      "domain": "power1057.com",
-      "seendate": "20261205T123000Z"
+      "title": "How to watch Panthers vs. Vikings: TV channel and streaming options for December 6",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObU1wdjI0S2RIdG9lczZHdkJ1dHZ5dHVvcHdLVDlEZjhsT0VxR3QwZUxHai1PNXZOS0haVFc4VWFDcG5yd2lkWUR5clhuOENtMmQtMHhrQlp4cl9DNTdzcUFCdjlBVnpUSlA5SGJnT2VjZHhHSml2TzJ0ZkxieE1paWNORW56T19ZN1lMdTZPVHVUcWxNR0V2ZlFiOTVwSU0?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261206133954"
     },
     {
-      "title": "The 8 Most Epic Movies Since Gladiator",
-      "url": "https://collider.com/most-epic-movies-since-gladiator/",
-      "domain": "collider.com",
-      "seendate": "20261205T213000Z"
+      "title": "Granada Theater Owners Say Sale Is Binding Despite Efforts To Save Music Venue",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0YwRkdDQklzZGZvZm1TME1jbWQybFpTY0xMbXRvOU9MdTk4b1hXYnEtNUphVWU0WWNxaHltZHNOOWVMWGJaWmpZWHBTMTdnME8wS1ZValh6T3pCQjhxaFNETmQ3NmVGamZ6TERFdlhVbjYwTWxWRnNLRW1fQjFERnJJaWc2NWlyWGtLZnFfbHNCdjZ3Y2N0Z3h2ellyQUFvYzNCblI0Y2w4Y1ZoUzB0b3FFbw?oc=5",
+      "domain": "candysdirt.com",
+      "seendate": "20261206145352"
     },
     {
-      "title": "Don Toliver Wraps Up 2026 With New Album NITROUS",
-      "url": "https://www.1053hotfm.com/2026/12/05/don-toliver-wraps-up-2026-with-new-album-nitrous/",
-      "domain": "1053hotfm.com",
-      "seendate": "20261205T123000Z"
+      "title": "Country music legend ‘pretty much walked away from her career’: Here’s why",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQWlSa2VkelA0eVNhd3BTUm9oeHdlV0w4Qnpad3N2SFkxcjZkaUtuSU1EZ3ZXZVNrRzBzX2x5MXoweXBKS2JYWXpwNkk4MF9tU1ZRVUc5UDNmZndVWXhYaXRuSDlXV1dYS0hjYUNTY205eHV5WXlhOUFKaXJfankxMTY5TVhDM0lYd3E4ZjJ3YkkyY2pHV3FjbElELTZZRndIZlFMcWY2WUZEZktONmlzSkFnU2tvYzFHVlAzcV9rQdIB0wFBVV95cUxPbFBCd050ZHZTd0hFZUlxa1pncndUalFMNWxtbDk3eWVJV0M0RTNXRDNfUV83NnY0Tml1YU11THR3SXhGY3QxcTUtRmNLZHduelZUSGRPZDdzTzZZcGo2TVBJUHdlc3pKV1VHZTExX2VRN0FDZFFGd0V4RTN4eU5vRFhvNldVZ3B2T25KUHMxOUhDRTF5dTJEN2J4RTE4UUVlOFk1cHhJbUNESmc3YUg0elU2VFk2eG10T0hVd095eC00MnFaUFI0X2Z0eWNQQjZ6MnJF?oc=5",
+      "domain": "pennlive.com",
+      "seendate": "20261206100000"
     },
     {
-      "title": "Lubbock native turns screenplay into debut novel",
-      "url": "https://www.fox34.com/2026/12/06/lubbock-native-turns-screenplay-into-debut-novel/",
-      "domain": "fox34.com",
-      "seendate": "20261206T041500Z"
+      "title": "Tracy Tutor Gives a Tour of Her Chic and Party Ready House (VIDEO)",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVk4waUlKbnhzWjRpLUc5NGl0TjY2U1VGV3pYcnNZZ2xRd0pFd3F2Ui1KbWUtVG9rdzdZeE90VHZTSTdRUWdIbjlGWGw1VUI4Z2V3M3plSlYwWWVlM3FvN2NsS0xqWm9OMW1vWHJydzFKZVVvWW8tQ0stVVNja19WZWZDbG9RM25BNWc?oc=5",
+      "domain": "bravotv.com",
+      "seendate": "20261206160102"
     },
     {
-      "title": "Renaming of San Bernardino National Forest , Santiago Peak for John Wayne is praised , criticized",
-      "url": "https://www.presstelegram.com/2026/12/05/renaming-of-san-bernardino-national-forest-santiago-peak-for-john-wayne-is-praised-criticized/",
-      "domain": "presstelegram.com",
-      "seendate": "20261205T213000Z"
+      "title": "Local story becomes global film",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLXpDb1BfNzhQOTl5M2d0R1JWQ2dBOUd4UzMyTndpcmxZcEVrVzlXSllZSFVNZGlsSkVSWXF0Z01fZ0tabkRXR0NFZVdNbGRuaDNZRHVLMkZQTmNHSV9ETV9UamhiLTQwTUlvLUpHa2J3ZGhxZVhXNjBjMlNXSlRSYmdlYXFXdw?oc=5",
+      "domain": "aspendailynews.com",
+      "seendate": "20261206100322"
     },
     {
-      "title": "Ring girl Sydney Thomas should get a starring role in the new Bond film , OSU fan is mad & crazy food prices",
-      "url": "https://www.aol.com/articles/ring-girl-sydney-thomas-starring-141337000.html",
-      "domain": "aol.com",
-      "seendate": "20261205T213000Z"
+      "title": "When Will 'Godzilla Minus Zero' Come to Streaming, Blu-ray, and DVD?",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRTZmWHRWV2M0VVptQndhM3lTcmZjeE1rR09UV1gxd2pDY2hKN1Faem5vbEZjNjVQT1VUYkV5VHdlU2JMVkZtaFNMMFhEc1hGZEZrcHZzMFlqV3ZKTHVoMlNRT0ZCcVJTeFJGUHF4NGVpd0hTZEl5VDlSX2pabDVEMUtBYVd6Y3pCdldIaUZ3?oc=5",
+      "domain": "polygon.com",
+      "seendate": "20261206090018"
     },
     {
-      "title": "Today in History : December 5 , Nelson Mandela dies at 95",
-      "url": "https://www.butlereagle.com/20261205/today-in-history-december-5-nelson-mandela-dies-at-95/",
-      "domain": "butlereagle.com",
-      "seendate": "20261205T123000Z"
+      "title": "The best music films of the 2020s so far",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX09Kblg3OFJ6cDNkb2hmLU9qVG9CSHE2ckRDLWFjYm9TLVVwMy0yWVMyamFUZGNJVDhpQ2FxYVRIb3dfS29DUmQwNVJqS0l6SHdBUGdNcEhQdjRZSEVvcDIyWWRGYVAwckxGMVNuZ1o2SmNhSmRUN0NPYnFscjEtVVNIa1p6czQ1eklqV20tTnM?oc=5",
+      "domain": "pastemagazine.com",
+      "seendate": "20261206140327"
     },
     {
-      "title": "Dune 3 is going to flip the script on Dune Messiah , and not in a good way",
-      "url": "https://www.makeuseof.com/dune-3-ruin-dune-messiah/",
-      "domain": "makeuseof.com",
-      "seendate": "20261205T213000Z"
-    },
-    {
-      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-      "url": "https://www.whro.org/2026-12-05/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
-      "domain": "whro.org",
-      "seendate": "20261206T041500Z"
-    },
-    {
-      "title": "I underestimated the free Roku app until I put my remote away",
-      "url": "https://www.makeuseof.com/i-underestimated-the-free-roku-app-until-i-put-my-remote-away/",
-      "domain": "makeuseof.com",
-      "seendate": "20261205T213000Z"
-    },
-    {
-      "title": "Review : Sunrise on the Reaping brings Haymitch story to life",
-      "url": "https://themiamihurricane.com/2026/12/05/review-sunrise-on-the-reaping-brings-haymitchs-story-to-life/",
-      "domain": "themiamihurricane.com",
-      "seendate": "20261205T213000Z"
-    },
-    {
-      "title": "For The Record , I Still Hate That Luke Skywalker Rumor About Ryan Gosling Star Wars Movie",
-      "url": "https://www.cinemablend.com/movies/for-the-record-still-hate-that-luke-skywalker-rumor-about-ryan-gosling-star-wars-starfighter",
-      "domain": "cinemablend.com",
-      "seendate": "20261205T213000Z"
-    },
-    {
-      "title": "RAYE , Ella Langley and GTA VI Lead November Biggest Music Moments",
-      "url": "https://www.power1057.com/2026/12/05/raye-ella-langley-and-gta-vi-lead-novembers-biggest-music-moments/",
-      "domain": "power1057.com",
-      "seendate": "20261205T123000Z"
-    },
-    {
-      "title": "Defense Department officials told to film Fort Hood gunman execution – NBC 5 Dallas - Fort Worth",
-      "url": "https://www.nbcdfw.com/news/national-international/defense-department-officials-told-to-film-fort-hood-gunman-execution/4114751/",
-      "domain": "nbcdfw.com",
-      "seendate": "20261206T041500Z"
-    },
-    {
-      "title": "A trip back into the Black Lodge : Twin Peaks : Conversation With The Stars – KJHK 90 . 7 FM",
-      "url": "https://kjhk.org/web/2026/12/05/a-trip-back-into-the-black-lodge-twin-peaks-conversation-with-the-stars/",
-      "domain": "kjhk.org",
-      "seendate": "20261205T211500Z"
+      "title": "Amanda Seyfried Sings ‘Mamma Mia’ And Pitches A Third Film On SNL",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHNIczBfXzZFcExFUXRhc1NWak50ZHlnT3lEZXNmbHYzaXBpb0kwb1JxRXA1NDNaOVY0THBrU2VSMGY5b3luZzRTd25TZVhhUzk4WF8zMTNHMUtOa3dLTVJscjN6ZHFPVy1HU0NmX3QzdlZCZnZPeWdvRjNkaC1lNXBib0Z0WWg0RzhyODhBVTVVQi1lYUlRcU9qRXZNWG1WdGI5ellUbVRkWEZ6R0tF?oc=5",
+      "domain": "broadwayworld.com",
+      "seendate": "20261206153005"
     }
   ]
 }
