@@ -39,7 +39,8 @@
         "2026-12-17": "Why was the belt arrested? Because it held up some pants!",
         "2026-12-18": "What do you call a snowman party? A snowball.",
         "2026-12-19": "What’s a computer’s favorite snack? Microchips!",
-        "2026-12-20": "My boss told me to attach two pieces of wood together... I totally nailed it!"
+        "2026-12-20": "My boss told me to attach two pieces of wood together... I totally nailed it!",
+        "2026-12-21": "Why do pancakes always do well at school? Because they stack up well."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -185,7 +186,14 @@
         "What do you call a cow with two legs? Lean beef.",
         "I broke my arm in two places. My doctor told me to stop going to those places.",
         "Why can't you hear a pterodactyl go to the bathroom? Because the pee is silent.",
-        "What does a house wear? Address."
+        "What does a house wear? Address.",
+        "Why did the clock break up with the calendar? Because it needed some time apart.",
+        "What did one toilet say to the other? You look a bit flushed.",
+        "Why didn’t the skeleton cross the road? Because he had no guts.",
+        "What did one plate say to the other plate? Lunch is on me.",
+        "Two goldfish are in a tank. One says to the other, “Do you know how to drive this thing?”.",
+        "How do bees brush their hair? With a honeycomb.",
+        "Why did the computer keep sneezing? It had a virus!"
       ]
     },
     "would-you-rather": {
@@ -226,7 +234,8 @@
         "2026-12-17": "Would you rather be able to summon a chair anywhere or be able to summon a cup of tea anywhere?",
         "2026-12-18": "Would you rather have every cake you bake lean slightly or have every pizza you make turn out square?",
         "2026-12-19": "Would you rather open presents one at a time or open them all at once?",
-        "2026-12-20": "Would you rather be the person who chooses the restaurant or be the person who chooses the film?"
+        "2026-12-20": "Would you rather be the person who chooses the restaurant or be the person who chooses the film?",
+        "2026-12-21": "Would you rather have a friend who plans every outing or have a friend who always agrees to your plans?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -372,7 +381,12 @@
         "Would you rather take a class with your favorite writer or take a walk with your favorite musician?",
         "Would you rather get front-row tickets to a concert or get backstage passes after it?",
         "Would you rather have a garden with a pond or have a garden with a swing?",
-        "Would you rather know a magic trick that fools children or know a magic trick that fools magicians?"
+        "Would you rather know a magic trick that fools children or know a magic trick that fools magicians?",
+        "Would you rather spend a day behind the scenes at a museum or spend a day behind the scenes at a theatre?",
+        "Would you rather have a friendly dragon as a neighbor or have a very organized wizard as a landlord?",
+        "Would you rather never need to charge your phone or never need to fill your car?",
+        "Would you rather travel for a year with a camera or travel for a year with a sketchbook?",
+        "Would you rather have a balcony full of herbs or have a windowsill full of orchids?"
       ]
     },
     "excuse": {
@@ -2088,7 +2102,13 @@
         "The queue had no visible beginning.",
         "The package said easy assembly. I took that personally.",
         "I was watching the person making my sandwich with professional interest.",
-        "I had to prove the lid would fit."
+        "I had to prove the lid would fit.",
+        "I wrote the email but forgot the part where it leaves my computer.",
+        "I needed to pick up the thing I went out for originally.",
+        "I couldn't remember whether I'd already watered the basil.",
+        "The meeting invitation looked optional in that font.",
+        "I read one review too many.",
+        "I was at the wrong entrance with impressive confidence."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -2862,7 +2882,8 @@
         "2026-12-17": "A naked mole-rat colony's tunnels can extend for several kilometers.",
         "2026-12-18": "About 50 kilometers above Venus's surface, atmospheric pressure is similar to Earth's sea-level pressure.",
         "2026-12-19": "Despite being called bearcats, binturongs are neither bears nor cats.",
-        "2026-12-20": "Uranus is wider than Neptune but has less mass."
+        "2026-12-20": "Uranus is wider than Neptune but has less mass.",
+        "2026-12-21": "Large raindrops flatten as they fall; they do not have the teardrop shape used in drawings."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3003,7 +3024,12 @@
         "Iran's spider-tailed horned viper uses a spider-shaped tail tip to lure birds.",
         "Uranus's magnetic field is offset from the planet's center by about a third of its radius.",
         "Titan's sand dunes are made of organic grains rather than the silicate sand familiar on Earth.",
-        "Despite eating mostly bamboo, red pandas retain a simple digestive system typical of meat-eating mammals."
+        "Despite eating mostly bamboo, red pandas retain a simple digestive system typical of meat-eating mammals.",
+        "A solar prominence seen against the Sun's disk is called a filament.",
+        "Maned wolves eat a tomato-like fruit called lobeira, whose name means fruit of the wolf.",
+        "The average Earth-Moon gap is wide enough to fit about 30 Earths side by side.",
+        "Galileo recorded Neptune in 1612 and 1613 but mistook it for a fixed star.",
+        "Naked mole-rats keep separate underground chambers for nesting, food storage, and toilets."
       ]
     },
     "fortune": {
@@ -7691,5 +7717,5 @@
       }
     }
   },
-  "updated": "2026-12-06T14:34:08.199Z"
+  "updated": "2026-12-07T17:19:39.065Z"
 }
