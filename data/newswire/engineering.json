@@ -1,11 +1,100 @@
 {
-  "generated_at": "2026-12-08T05:19:41.253Z",
+  "generated_at": "2026-12-08T17:01:46.202Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "engineering",
   "page_url": "https://www.mediajobsreport.com/engineering_news",
-  "count": 3,
+  "count": 4,
   "releases": [
+    {
+      "company": [
+        "Lytx, Inc."
+      ],
+      "date": "20261208T160200+0000",
+      "dateline": "SAN DIEGO, Dec. 8, 2026",
+      "feed": [
+        "prncom_prnj",
+        "PRNUS",
+        "APPLE_NEWS",
+        "PRNUS_ONLY",
+        "PRNUS_NO_ELD"
+      ],
+      "geography": [
+        "CLF",
+        "UWS",
+        "USA",
+        "NAM"
+      ],
+      "industry": [
+        "AFI",
+        "STW",
+        "CPR",
+        "SCL",
+        "TRN",
+        "TRT"
+      ],
+      "language": "en-US",
+      "multimedia": [
+        {
+          "caption": "The Lytx Intelligence Suite brings trusted AI to fleet management and operations.",
+          "seq": "1",
+          "thumbnailurl": "https://mmx.prnewswire.com/media/MS2049476/2612-900-0953_Press-Release-Lytx-Intelligence-Suite_Thumbnail_edited.jpg?id=OA3119221&p=thumbnail",
+          "type": "photo",
+          "url": "https://mmx.prnewswire.com/media/MS2049476/2612-900-0953_Press-Release-Lytx-Intelligence-Suite_Thumbnail_edited.jpg?id=OA3119221&p=publish"
+        },
+        {
+          "caption": "Lytx Logo (PRNewsFoto/Lytx, Inc.)",
+          "seq": "2",
+          "thumbnailurl": "https://mmx.prnewswire.com/media/MS349589/Lytx-Logo.jpg?id=OA3119217&p=thumbnail",
+          "type": "photo",
+          "url": "https://mmx.prnewswire.com/media/MS349589/Lytx-Logo.jpg?id=OA3119217&p=publish"
+        }
+      ],
+      "release_id": "20261208LA14356",
+      "status": "PUBLISHED",
+      "subject": [
+        "PDT"
+      ],
+      "summary": "<p class=\"prntac\"><i>Fleets can build, test, and deploy their own detections on existing triggers, while new AI agents streamline administrative work and help reduce risk</i></p><p><span class=\"legendSpanClass\">SAN DIEGO</span>, <span class=\"legendSpanClass\">Dec. 8, 2026</span> /PRNewswire/ -- Lytx<sup>®</sup> Inc., the industry leader in AI-powered fleet management, today announced the new Lytx Intelligence<sup>®</sup> Suite, an advanced AI layer that powers the Lytx product portfolio. Led by Custom Detection Builder, which allows fleets to create their own video AI detections in plain language, the suite also includes the Coaching Agent, Coach Assist, Ask Lytx<sup>®</sup>, and an MCP Server. Together, this advanced AI layer turns Lytx's commercial driving data into custom insights, AI chat, and purpose-built agents, helping fleets identify new risks and operate more efficiently.</p>\n    ",
+      "ticker": [],
+      "title": "Lytx Intelligence® Suite Debuts with Custom Detection Builder, Letting Fleets Create Their Own Video AI Detections",
+      "url": "https://contentapi.cision.com/api/v1.0/releases/20261208LA14356",
+      "body": "\n<p class=\"prntac\"><i>Fleets can build, test, and deploy their own detections on existing triggers, while new AI agents streamline administrative work and help reduce risk</i></p><p><span class=\"legendSpanClass\">SAN DIEGO</span>, <span class=\"legendSpanClass\">Dec. 8, 2026</span> /PRNewswire/ -- Lytx<sup>®</sup> Inc., the industry leader in AI-powered fleet management, today announced the new Lytx Intelligence<sup>®</sup> Suite, an advanced AI layer that powers the Lytx product portfolio. Led by Custom Detection Builder, which allows fleets to create their own video AI detections in plain language, the suite also includes the Coaching Agent, Coach Assist, Ask Lytx<sup>®</sup>, and an MCP Server. Together, this advanced AI layer turns Lytx's commercial driving data into custom insights, AI chat, and purpose-built agents, helping fleets identify new risks and operate more efficiently.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS2049476/2612-900-0953_Press-Release-Lytx-Intelligence-Suite_Thumbnail_edited.jpg?id=OA3119221\" title=\"The Lytx Intelligence Suite brings trusted AI to fleet management and operations.\" alt=\"The Lytx Intelligence Suite brings trusted AI to fleet management and operations.\"></img>\n                </p>\n    </div>\n<p>Lytx pioneered AI in video telematics years before generative and agentic AI became part of the conversation. Today, the company leverages one of the largest data-enriched, AI-optimized commercial driving datasets in the industry: 341+ billion miles of driving data, 217 million driving events analyzed and labeled in 2025 alone, and 126 billion minutes of video processed. Grounded in nearly three decades of risk science, the Lytx Intelligence Suite uses <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4838829-1&amp;h=2092894593&amp;u=https%3A%2F%2Fwww.lytx.com%2Fwhitepaper%2Flytx-responsible-ai&amp;a=trusted+AI\" target=\"_blank\" rel=\"nofollow\">trusted AI</a> to help fleets focus their resources where they matter most and improve commercial fleet safety more efficiently.</p><p>\"Fleets don't need more AI headlines, they need better outcomes,\" said Chris Cabrera, CEO of Lytx. \"The Lytx Intelligence Suite puts trusted AI to work across everything we do, turning years of real-world driving data into guidance that helps fleets reduce risk, save time, and run better every day, with their people always in control.\"</p><p><b>Four Tiers of AI, Built for Full Fleet Control <br></br></b>The Lytx Intelligence Suite is organized around four tiers that demonstrate how AI shows up for customers: <b>Embedded AI</b> woven into existing workflows; <b>AI Chat</b>, a conversational interface that answers questions and executes simple actions; <b>Agentic Workflows</b>, autonomous multi-step reasoning toward one outcome at a time; and <b>Bring Your Own AI</b>, which makes customer data stored on the Lytx platform and capabilities reachable from customers' own AI tools and agents. Underneath all four, predictive and machine learning models help improve accuracy.</p><p><b>Featured Capabilities</b></p><ul type=\"disc\"><li><b>Custom Detection Builder</b> – Customers define their own video-based detections in plain language, without waiting for Lytx to build a new model, extending visual AI beyond built-in detections to industry- and workflow-specific needs. Fleets can ask a yes-or-no question about what the camera sees, run it on existing triggers such as ignition on or off and geofence, choose the camera, test it on one vehicle before saving, and receive notifications for every answer.</li><li><b>Coaching Agent </b>– Fleets describe their safety program and policies in plain words, and an AI agent reviews driving events and recommends which drivers to coach, on what, and how urgently, with reasoning coaches can review. Coaches stay in control while spending less time triaging events and more time coaching.</li><li><b>Coach Assist </b>– Helps managers start every <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4838829-1&amp;h=349101014&amp;u=https%3A%2F%2Fwww.lytx.com%2Ffeatures%2Fcoach-assist&amp;a=driver+coaching\" target=\"_blank\" rel=\"nofollow\">driver coaching</a> conversation prepared with an AI-generated briefing built from the driver's recent safety record, so they can deliver more focused, informed coaching without manually piecing together event history.</li><li><b>Ask Lytx</b><b><sup>®</sup></b> – A fleet AI assistant that allows administrators to ask questions in natural language and instantly receive answers based on live fleet, user, and device data. Ask Lytx reduces manual investigation, improves visibility into operational issues, and helps administrators make faster decisions with less effort.</li><li><b>MCP Server </b>– Connect an existing AI tool (ChatGPT, Claude, Copilot, etc.) to Lytx fleet data to get fast, complete answers directly in the AI tool that managers already use, which saves time and builds on existing investments.</li></ul><p>For more information about the Lytx Intelligence Suite or to request a demo, visit <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4838829-1&amp;h=2499852517&amp;u=http%3A%2F%2Fwww.lytx.com%2F&amp;a=www.lytx.com\" target=\"_blank\" rel=\"nofollow\">www.lytx.com</a> </p><p><b>About Lytx</b><br></br>Lytx is the industry leader in AI-powered fleet management, providing telematics, safety, and compliance solutions for enterprise and mid-market fleets, including more than half of the 10 largest carriers in North America. Built on one of the world's largest real-world commercial driving datasets, Lytx helps fleets optimize operations, improve productivity, reduce risk, and stay compliant. With advanced AI technology informed by more than 341 billion miles of driving data and a customer-first model that measures our success by yours, Lytx helps protect millions of drivers across more than 90 countries. For more information about Lytx or to connect with us, visit <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4838829-1&amp;h=2499852517&amp;u=http%3A%2F%2Fwww.lytx.com%2F&amp;a=www.lytx.com\" target=\"_blank\" rel=\"nofollow\">www.lytx.com</a>, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4838829-1&amp;h=3298087972&amp;u=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Flytxinc&amp;a=LinkedIn\" target=\"_blank\" rel=\"nofollow\">LinkedIn</a>, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4838829-1&amp;h=3222808345&amp;u=https%3A%2F%2Ftwitter.com%2Flytx&amp;a=%40lytx\" target=\"_blank\" rel=\"nofollow\">@lytx</a> on X, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4838829-1&amp;h=361996041&amp;u=https%3A%2F%2Fwww.facebook.com%2FLytxInc&amp;a=Facebook\" target=\"_blank\" rel=\"nofollow\">Facebook</a> or <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4838829-1&amp;h=426359966&amp;u=https%3A%2F%2Fwww.youtube.com%2Fuser%2FLytxInc&amp;a=YouTube\" target=\"_blank\" rel=\"nofollow\">YouTube</a>.</p><p><b>Contact: <br></br></b>Jason Andersen <br></br><a href=\"mailto:press@lytx.com\" target=\"_blank\" rel=\"nofollow\">press@lytx.com</a></p><p> </p>\n<div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder2\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS349589/Lytx-Logo.jpg?id=OA3119217\" title=\"Lytx Logo (PRNewsFoto/Lytx, Inc.)\" alt=\"Lytx Logo (PRNewsFoto/Lytx, Inc.)\"></img>\n                </p>\n</div>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=LA14356&amp;sd=2026-12-08\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/lytx-intelligence-suite-debuts-with-custom-detection-builder-letting-fleets-create-their-own-video-ai-detections-302960191.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/lytx-intelligence-suite-debuts-with-custom-detection-builder-letting-fleets-create-their-own-video-ai-detections-302960191.html</a></p><p>SOURCE Lytx, Inc.</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=LA14356&amp;Transmission_Id=202612081102PR_NEWS_USPR_____LA14356&amp;DateId=20261208\" style=\"border:0px; width:1px; height:1px;\"></img>",
+      "source_company": "Lytx, Inc.",
+      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prntac{\nTEXT-ALIGN: CENTER\n}\n\n",
+      "sub_title": [],
+      "websiteurl": [],
+      "mjr_categories": [
+        "engineering"
+      ],
+      "mjr_review": false,
+      "mjr_classification": {
+        "categories": [
+          "engineering"
+        ],
+        "review": false,
+        "scores": {
+          "college": 0,
+          "advertising": 0,
+          "digital": 0,
+          "engineering": 5,
+          "entertainment": 0,
+          "management": 0,
+          "radio": 0,
+          "television": 0,
+          "podcast": 0,
+          "tradeshow": 0
+        },
+        "reasons": {
+          "engineering": [
+            "video ai"
+          ]
+        },
+        "news_score": 1,
+        "excluded": false
+      },
+      "imported_at": "2026-12-08T17:01:51.644Z"
+    },
     {
       "company": [
         "INTEGRATED MEDIA TECHNOLOGY LIMITED"
