@@ -229,6 +229,12 @@
       "text": "“This is my commandment, that you love one another, even as I have loved you.",
       "translation": "World English Bible",
       "translation_id": "web"
+    },
+    "2026-12-22": {
+      "reference": "Romans 12:18",
+      "text": "If it is possible, as much as it is up to you, be at peace with all men.",
+      "translation": "World English Bible",
+      "translation_id": "web"
     }
   },
   "passages": {
@@ -459,7 +465,13 @@
       "text": "“This is my commandment, that you love one another, even as I have loved you.",
       "translation": "World English Bible",
       "translation_id": "web"
+    },
+    "Romans 12:18": {
+      "reference": "Romans 12:18",
+      "text": "If it is possible, as much as it is up to you, be at peace with all men.",
+      "translation": "World English Bible",
+      "translation_id": "web"
     }
   },
-  "updated": "2026-12-07T17:34:04.445Z"
+  "updated": "2026-12-08T17:11:55.201Z"
 }
