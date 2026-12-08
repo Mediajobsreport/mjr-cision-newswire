@@ -40,7 +40,8 @@
         "2026-12-18": "What do you call a snowman party? A snowball.",
         "2026-12-19": "What’s a computer’s favorite snack? Microchips!",
         "2026-12-20": "My boss told me to attach two pieces of wood together... I totally nailed it!",
-        "2026-12-21": "Why do pancakes always do well at school? Because they stack up well."
+        "2026-12-21": "Why do pancakes always do well at school? Because they stack up well.",
+        "2026-12-22": "What has one head, one foot, and four legs? A bed."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -193,7 +194,11 @@
         "What did one plate say to the other plate? Lunch is on me.",
         "Two goldfish are in a tank. One says to the other, “Do you know how to drive this thing?”.",
         "How do bees brush their hair? With a honeycomb.",
-        "Why did the computer keep sneezing? It had a virus!"
+        "Why did the computer keep sneezing? It had a virus!",
+        "My first time using an elevator was an uplifting experience. The second time let me down.",
+        "Did you hear about the scientist who was lab partners with a pot of boiling water? He had a very esteemed colleague.",
+        "Why did the watermelon refuse to marry? Because it cantaloupe.",
+        "What did the computer do at lunchtime? Had a byte!"
       ]
     },
     "would-you-rather": {
@@ -235,7 +240,8 @@
         "2026-12-18": "Would you rather have every cake you bake lean slightly or have every pizza you make turn out square?",
         "2026-12-19": "Would you rather open presents one at a time or open them all at once?",
         "2026-12-20": "Would you rather be the person who chooses the restaurant or be the person who chooses the film?",
-        "2026-12-21": "Would you rather have a friend who plans every outing or have a friend who always agrees to your plans?"
+        "2026-12-21": "Would you rather have a friend who plans every outing or have a friend who always agrees to your plans?",
+        "2026-12-22": "Would you rather have a garden full of vegetables or have a garden full of flowers?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -386,7 +392,11 @@
         "Would you rather have a friendly dragon as a neighbor or have a very organized wizard as a landlord?",
         "Would you rather never need to charge your phone or never need to fill your car?",
         "Would you rather travel for a year with a camera or travel for a year with a sketchbook?",
-        "Would you rather have a balcony full of herbs or have a windowsill full of orchids?"
+        "Would you rather have a balcony full of herbs or have a windowsill full of orchids?",
+        "Would you rather have a bakery open only for you at midnight or have a library open only for you at dawn?",
+        "Would you rather have a dog the size of a horse or have a horse the size of a dog?",
+        "Would you rather eat a brilliant meal alone or eat an ordinary meal with all your friends?",
+        "Would you rather own a perfectly restored old car or own a completely reliable boring car?"
       ]
     },
     "excuse": {
@@ -2108,7 +2118,13 @@
         "I couldn't remember whether I'd already watered the basil.",
         "The meeting invitation looked optional in that font.",
         "I read one review too many.",
-        "I was at the wrong entrance with impressive confidence."
+        "I was at the wrong entrance with impressive confidence.",
+        "I thought the calendar invite would adjust to my optimism.",
+        "I thought the deadline was in business hours.",
+        "I couldn't get the umbrella closed without becoming wetter.",
+        "I counted the preparation as part of the task.",
+        "I needed a snack before making that kind of decision.",
+        "I was trying not to wake the cat."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -2883,7 +2899,8 @@
         "2026-12-18": "About 50 kilometers above Venus's surface, atmospheric pressure is similar to Earth's sea-level pressure.",
         "2026-12-19": "Despite being called bearcats, binturongs are neither bears nor cats.",
         "2026-12-20": "Uranus is wider than Neptune but has less mass.",
-        "2026-12-21": "Large raindrops flatten as they fall; they do not have the teardrop shape used in drawings."
+        "2026-12-21": "Large raindrops flatten as they fall; they do not have the teardrop shape used in drawings.",
+        "2026-12-22": "Uranus's magnetic axis is tilted about 60 degrees from its rotation axis."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3029,7 +3046,12 @@
         "Maned wolves eat a tomato-like fruit called lobeira, whose name means fruit of the wolf.",
         "The average Earth-Moon gap is wide enough to fit about 30 Earths side by side.",
         "Galileo recorded Neptune in 1612 and 1613 but mistook it for a fixed star.",
-        "Naked mole-rats keep separate underground chambers for nesting, food storage, and toilets."
+        "Naked mole-rats keep separate underground chambers for nesting, food storage, and toilets.",
+        "Before Neptune's moon Nereid was discovered in 1949, Triton was commonly called simply the satellite of Neptune.",
+        "The name \"Snickers\" for the popular candy bar was named after a horse that the Mars family owned.",
+        "Saturn's moon Enceladus sprays water from its underground ocean into space, allowing spacecraft to sample it without landing.",
+        "A giant panda's gripping false thumb is an enlarged wrist bone.",
+        "Valles Marineris on Mars stretches roughly the distance from California to New York."
       ]
     },
     "fortune": {
@@ -7717,5 +7739,5 @@
       }
     }
   },
-  "updated": "2026-12-07T17:19:39.065Z"
+  "updated": "2026-12-08T16:56:28.491Z"
 }
