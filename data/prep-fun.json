@@ -41,7 +41,8 @@
         "2026-12-19": "What’s a computer’s favorite snack? Microchips!",
         "2026-12-20": "My boss told me to attach two pieces of wood together... I totally nailed it!",
         "2026-12-21": "Why do pancakes always do well at school? Because they stack up well.",
-        "2026-12-22": "What has one head, one foot, and four legs? A bed."
+        "2026-12-22": "What has one head, one foot, and four legs? A bed.",
+        "2026-12-23": "Why did the coffee file a police report? It got mugged."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -198,7 +199,11 @@
         "My first time using an elevator was an uplifting experience. The second time let me down.",
         "Did you hear about the scientist who was lab partners with a pot of boiling water? He had a very esteemed colleague.",
         "Why did the watermelon refuse to marry? Because it cantaloupe.",
-        "What did the computer do at lunchtime? Had a byte!"
+        "What did the computer do at lunchtime? Had a byte!",
+        "What did the mom tomato say to the baby tomato? Ketchup!",
+        "What do you call 26 letters that went for a swim? Alphawetical.",
+        "I used to work at a soft drink can crushing company... it was soda pressing.",
+        "How come the stadium got hot after the game? Because all of the fans left."
       ]
     },
     "would-you-rather": {
@@ -241,7 +246,8 @@
         "2026-12-19": "Would you rather open presents one at a time or open them all at once?",
         "2026-12-20": "Would you rather be the person who chooses the restaurant or be the person who chooses the film?",
         "2026-12-21": "Would you rather have a friend who plans every outing or have a friend who always agrees to your plans?",
-        "2026-12-22": "Would you rather have a garden full of vegetables or have a garden full of flowers?"
+        "2026-12-22": "Would you rather have a garden full of vegetables or have a garden full of flowers?",
+        "2026-12-23": "Would you rather have a wall you can draw on or have a floor you can dance on silently?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -396,7 +402,12 @@
         "Would you rather have a bakery open only for you at midnight or have a library open only for you at dawn?",
         "Would you rather have a dog the size of a horse or have a horse the size of a dog?",
         "Would you rather eat a brilliant meal alone or eat an ordinary meal with all your friends?",
-        "Would you rather own a perfectly restored old car or own a completely reliable boring car?"
+        "Would you rather own a perfectly restored old car or own a completely reliable boring car?",
+        "Would you rather never get a paper cut or never stub your toe?",
+        "Would you rather be brilliant at remembering names or be brilliant at remembering directions?",
+        "Would you rather be good at finishing projects or be good at starting worthwhile ones?",
+        "Would you rather spend a night in a castle or spend a night in a planetarium?",
+        "Would you rather be able to draw a perfect circle or be able to cut a perfectly straight line?"
       ]
     },
     "excuse": {
@@ -2124,7 +2135,12 @@
         "I couldn't get the umbrella closed without becoming wetter.",
         "I counted the preparation as part of the task.",
         "I needed a snack before making that kind of decision.",
-        "I was trying not to wake the cat."
+        "I was trying not to wake the cat.",
+        "I had to learn how to pronounce the word before using it.",
+        "I needed to find a plug socket that wasn't purely decorative.",
+        "I had to remember which pocket was the sensible pocket.",
+        "A perfectly good parking space turned out to contain a motorcycle.",
+        "I was trying to get the shopping basket unstuck from the other baskets."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -2900,7 +2916,8 @@
         "2026-12-19": "Despite being called bearcats, binturongs are neither bears nor cats.",
         "2026-12-20": "Uranus is wider than Neptune but has less mass.",
         "2026-12-21": "Large raindrops flatten as they fall; they do not have the teardrop shape used in drawings.",
-        "2026-12-22": "Uranus's magnetic axis is tilted about 60 degrees from its rotation axis."
+        "2026-12-22": "Uranus's magnetic axis is tilted about 60 degrees from its rotation axis.",
+        "2026-12-23": "Prehensile-tailed porcupines can make sounds ranging from coughs and whines to barks and shrieks."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3051,7 +3068,13 @@
         "The name \"Snickers\" for the popular candy bar was named after a horse that the Mars family owned.",
         "Saturn's moon Enceladus sprays water from its underground ocean into space, allowing spacecraft to sample it without landing.",
         "A giant panda's gripping false thumb is an enlarged wrist bone.",
-        "Valles Marineris on Mars stretches roughly the distance from California to New York."
+        "Valles Marineris on Mars stretches roughly the distance from California to New York.",
+        "A tokay gecko's detached tail keeps moving, distracting a predator while the gecko escapes.",
+        "Male hellbenders guard their eggs in underwater nests for more than two months.",
+        "Saturn's E ring is supplied with icy material from the moon Enceladus.",
+        "In 1970, Venera 7 became the first spacecraft to transmit data after a successful landing on another planet.",
+        "Dolphins can sleep with one brain hemisphere at a time while the other remains alert.",
+        "Prehensile-tailed porcupines eat the cambium layer beneath tree bark."
       ]
     },
     "fortune": {
@@ -7739,5 +7762,5 @@
       }
     }
   },
-  "updated": "2026-12-08T16:56:28.491Z"
+  "updated": "2026-12-09T19:10:25.393Z"
 }
