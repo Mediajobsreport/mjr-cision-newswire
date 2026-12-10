@@ -1,11 +1,88 @@
 {
-  "generated_at": "2026-12-09T15:32:31.658Z",
+  "generated_at": "2026-12-10T05:57:28.952Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "digital",
   "page_url": "https://www.mediajobsreport.com/digital_news",
-  "count": 26,
+  "count": 27,
   "releases": [
+    {
+      "company": [
+        "Bigged"
+      ],
+      "date": "20261209T180600+0000",
+      "dateline": "SAN FRANCISCO, Dec. 9, 2026",
+      "feed": [
+        "prncom_prnj",
+        "PRNUS",
+        "PRNUS_ONLY",
+        "APPLE_NEWS",
+        "PRNUS_NO_ELD"
+      ],
+      "geography": [
+        "CLF",
+        "UWS",
+        "USA",
+        "NAM"
+      ],
+      "industry": [
+        "SMD",
+        "ADV",
+        "ECM",
+        "CPR"
+      ],
+      "language": "en-US",
+      "multimedia": [],
+      "release_id": "20261209NY16190",
+      "status": "PUBLISHED",
+      "subject": [
+        "VEN"
+      ],
+      "summary": "<p class=\"prntac\"><i><span>Backed by super{set}, the AI ad performance lab predicts how a video ad will perform before it runs and is targeting $1 billion in connected ad spend by mid-2027</span></i></p><p><span class=\"legendSpanClass\">SAN FRANCISCO</span>, <span class=\"legendSpanClass\">Dec. 9, 2026</span> <span>/PRNewswire/ -- Bigged, the performance-driven AI lab for e-commerce brands scaling on Meta, today announced a $1 million pre-seed round led by super{set}. Bigged applies the approach quantitative traders use to price risk to social media advertising, using a proprietary creative-processing architecture trained on over $230M in annual Meta ad spend and fine-tuned on each brand's account.</span></p>\n",
+      "ticker": [],
+      "title": "Bigged Raises $1M Pre-Seed to Bring Quantitative Trading Methods to E-Commerce Social Media Advertising",
+      "url": "https://contentapi.cision.com/api/v1.0/releases/20261209NY16190",
+      "body": "\n<p class=\"prntac\"><i><span>Backed by super{set}, the AI ad performance lab predicts how a video ad will perform before it runs and is targeting $1 billion in connected ad spend by mid-2027</span></i></p><p><span class=\"legendSpanClass\">SAN FRANCISCO</span>, <span class=\"legendSpanClass\">Dec. 9, 2026</span> <span>/PRNewswire/ -- Bigged, the performance-driven AI lab for e-commerce brands scaling on Meta, today announced a $1 million pre-seed round led by super{set}. Bigged applies the approach quantitative traders use to price risk to social media advertising, using a proprietary creative-processing architecture trained on over $230M in annual Meta ad spend and fine-tuned on each brand's account.</span></p>\n<p><span>Combining $177.45 billion in reported Q1–Q3 ad revenue with the implied Q4 midpoint puts Meta on track for roughly $250.16 billion, with advertising making up almost all of it, and the average price per ad rising 9% over the year. As every impression gets more expensive, so does every losing creative, and most brands still decide which ads to launch on instinct.</span></p><p><span>Bigged works with e-commerce brands spending between $1M and $10M annually on Meta. Its model, Preflight-1, breaks each video and image down into components and maps those components against the brand's own performance history, so a brand can see which ads are likely to win before they go live. Bigged then uses a brand's real footage, past ads and UGC libraries to turn one concept into trillions of candidate ads, scores them, and deploys the top dozens - turning one concept into dozens of optimized ads. </span></p><p><span>\"Creative is now the biggest lever an e-commerce brand can pull to move business outcomes, and soon it will be the only one. Targeting, bidding and placements are handled by the delivery algorithms, and advertisers have fewer and fewer controls left. What's left is what they feed those algorithms,\" said Zara Paul, CEO of Bigged. \"But brands now launch so much creative that they're sitting on more performance data than any team can read, and they still make the calls on gut feel. Within a few years, the ads people see on social media will be shaped by what the data says works, not what someone feels will work. This round lets us build that future faster.\"</span></p><p><span>Most AI creative tools that call themselves performance-driven are simply wrappers around general-purpose large language models. Bigged has a proprietary video and image processing architecture which maps images and videos to performance, trained on over $230M of annual ecom Meta Ad spend: the input is an ad, and the output is its predicted performance. The company started as a creative analytics product, then moved into producing finished ads after seeing that brands struggled to act on the data and insights alone. Today, Bigged assembles complete ads, including scripts and voiceover, from footage a brand already owns. Brands use Bigged to:</span></p><ul type=\"disc\"><li><b><span>Cut wasted production spend</span></b><span> by scoring new concepts before production and only funding the shoots most likely to perform.</span></li><li><b><span>Refresh fatigued creative</span></b><span> by turning existing footage and past winners into new variations, without a new shoot.</span></li><li><b><span>Increase creative throughput</span></b><span> by turning one concept into dozens of optimized ads for production.</span></li></ul><p><span>\"Bigged is a world-class team solving the most critical problem in e-commerce: growth. Brands today need to produce more than 30 pieces of high-quality, channel-specific content every day to compete, and that can't be done without reimagining the entire creative production lifecycle,\" said Peter Day, General Partner at super{set} and former CTO of Quantcast. \"Bigged is that reimagining. We expect it to become a must-have for every growing e-commerce brand faster than any tool since the launch of Facebook advertising. Brands without it will be bringing a knife to a gunfight.\"</span></p><p><span>Bigged will use the funding to expand its team and to train new models, including media-buying models and models that predict how creative affects business outcomes beyond the first purchase, such as customer lifetime value and average order value. The company is targeting $1 billion in platform-connected annual Meta ad spend by mid-2027.</span></p><p><span>With Meta's ads now reaching 3.58 billion daily active people across its apps and ad impressions growing 12% in 2025, opportunities are large and growing for ranking social ads. Meta has credited part of its ad growth to performance marketers adopting AI formats like Reels and Advantage+. As AI makes it cheap to produce creative at volume, the bottleneck shifts from making ads to knowing which ones will work.</span></p><p><span>Bigged is onboarding e-commerce brands now. More information is available at</span> <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4840568-1&amp;h=1373359387&amp;u=http%3A%2F%2Fbigged.com%2F&amp;a=bigged.com\" target=\"_blank\" rel=\"nofollow\"><span>bigged.com</span></a><span>.</span></p><p><b><span>About Bigged</span></b></p><p><span>Bigged is the performance-driven AI lab for e-commerce brands scaling on Meta. Bigged has a proprietary model, trained on over $230M in annual Meta ad spend, that predicts ad performance before it runs. Bigged turns a brand's existing footage into new ads, scores each one and sends top performers to production, helping brands spending more than $1M annually on Meta scale their ad spend with confidence.</span></p><p><span>Contact: <a href=\"mailto:press@bigged.com\" target=\"_blank\" rel=\"nofollow\">press@bigged.com</a></span></p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=NY16190&amp;sd=2026-12-09\"></img> View original content:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/bigged-raises-1m-pre-seed-to-bring-quantitative-trading-methods-to-e-commerce-social-media-advertising-302962316.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/bigged-raises-1m-pre-seed-to-bring-quantitative-trading-methods-to-e-commerce-social-media-advertising-302962316.html</a></p><p>SOURCE Bigged</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=NY16190&amp;Transmission_Id=202612091306PR_NEWS_USPR_____NY16190&amp;DateId=20261209\" style=\"border:0px; width:1px; height:1px;\"></img>",
+      "source_company": "Bigged",
+      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prntac{\nTEXT-ALIGN: CENTER\n}\n\n",
+      "sub_title": [],
+      "websiteurl": [],
+      "mjr_categories": [
+        "digital"
+      ],
+      "mjr_review": false,
+      "mjr_classification": {
+        "categories": [
+          "digital"
+        ],
+        "review": false,
+        "scores": {
+          "college": 0,
+          "advertising": 4,
+          "digital": 4,
+          "engineering": 0,
+          "entertainment": 0,
+          "management": 0,
+          "radio": 0,
+          "television": 0,
+          "podcast": 0,
+          "tradeshow": 0
+        },
+        "reasons": {
+          "advertising": [
+            "advertising",
+            "industry:ADV"
+          ],
+          "digital": [
+            "social media",
+            "industry:SMD"
+          ]
+        },
+        "news_score": 0,
+        "excluded": false
+      },
+      "imported_at": "2026-12-10T05:57:32.774Z"
+    },
     {
       "company": [
         "Bully Pulpit International"
