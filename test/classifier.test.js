@@ -11,10 +11,10 @@ test("excludes corporate promotions that mention higher education only in backgr
   assert.ok(!result.categories.includes("college"));
 });
 
-test("preserves student scholarships and campus media personnel news", () => {
+test("keeps campus media personnel news and excludes general scholarships", () => {
   const scholarship = classifyRelease({title: "Applications Now Open for The Storage Center's Fall 2026 Space to Succeed Scholarship", summary: "Three awards support college students pursuing their education and careers."});
   const appointment = classifyRelease({title: "University Names New Student Newspaper Adviser", summary: "The student journalism program supports college students pursuing careers in media."});
-  assert.ok(scholarship.categories.includes("college"));
+  assert.ok(!scholarship.categories.includes("college"));
   assert.ok(appointment.categories.includes("college"));
 });
 
@@ -370,11 +370,31 @@ test("college excludes unrelated career pipelines and field-specific scholarship
   ]) assert.ok(!classifyRelease(release).categories.includes("college"), release.title);
 });
 
-test("college retains scholarships open across majors and media career opportunities", () => {
+test("college retains media scholarships and career opportunities", () => {
   for (const release of [
-    {title: "UCB opens applications for 2027 UCB Myasthenia Gravis Scholarship", summary: "Scholarships support patients, caregivers, and family members pursuing higher education."},
-    {title: "Applications Open for General College Scholarships", summary: "College students pursuing any career may apply for financial aid."},
     {title: "University Launches Journalism Scholarship", summary: "College students pursuing careers in journalism receive financial aid."},
     {title: "College Radio Launches Workforce Training Program", summary: "Students build broadcasting careers."}
   ]) assert.ok(classifyRelease(release).categories.includes("college"), release.title);
+});
+
+test("Student Buzz excludes school health care and keeps student reporting about it", () => {
+  const release = {
+    title: "Alaska Department of Health Announces Program to Expand Rural Youth Mental Health Care and Strengthen School-Based Support",
+    sub_title: "New initiative will connect students with Alaska-licensed clinicians through virtual care",
+    summary: "School districts will coordinate services and access Medicaid funding to sustain student mental health support."
+  };
+  assert.ok(!classifyRelease(release).categories.includes("college"));
+  assert.ok(classifyRelease({
+    title: "Student Journalists Investigate Access to Rural Youth Mental Health Care"
+  }).categories.includes("college"));
+});
+
+test("Student Buzz excludes faith-based education promotion without a media focus", () => {
+  assert.ok(!classifyRelease({
+    title: "Beyond the Classroom: Ribāt University Builds Pathways for Muslim Women",
+    summary: "The university expands access to higher education rooted in Islamic scholarship."
+  }).categories.includes("college"));
+  assert.ok(classifyRelease({
+    title: "Faith-Based University Launches Student Journalism Program"
+  }).categories.includes("college"));
 });
