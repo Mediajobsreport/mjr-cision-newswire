@@ -1,217 +1,367 @@
 {
-  "updated": "2026-12-10T07:16:37.274Z",
-  "source": "Google News RSS fallback",
+  "updated": "2026-12-11T00:28:12.192Z",
+  "source": "GDELT",
   "category": "all",
   "articles": [
     {
-      "title": "Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVkx0WUljMnk2TTNFdHNQWFl5cGNtNl9FV1BTMndxdmhzb2FuTlNHRG5DNW1ydklDTXRpUEhZWEVuTWNBMldILTlGV1o0OGVCejBraklNbVVZUU1WTnBCTXB2dGZrcnkxUXh6Z3RhM1psOTM5dWlGZklBLXdhell6NlRYOHNpdnNo?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261210014451"
+      "title": "Jackie Kennedy Onassis slammed Sinatra in newly uncovered 1976 interview",
+      "url": "https://www.foxnews.com/entertainment/jackie-kennedy-didnt-mince-words-frank-sinatra-unearthed-interview-not-very-savoury-character",
+      "domain": "foxnews.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Senate Democrats block ‘shell bill’ to fund government, avoid shutdown",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZXpsY1ItR2VfVGw3NmhCNmMzRTJFdGtjNDJXSHZZM0g5TkhoRHdwRU13T3EtTl93UUFqWjRGTkFmOC1TTVlESWRlNkVaYTlUaXlyZHVIS3llMG90TDZYR0lTUnBUdlZPQTVJelUycUhzV21fUlA4MGNpbkhJU0N5ZndPMjQxS09RMEYwR1p2d9IBlAFBVV95cUxNNDVSSFFiMzdFQU5pNW5nRUJ4aThoRFllZ1M3Z29VOUwtWFVrSmJwMzUxVi1qOHlocTk2cHRkMFowNkxCQ19RWFpnV1lGLUFNX2VSbUI0cUhaX1dmUDlyWjBTb2o1Yi1KX2dQOXV2MWhqampvYnV3S29uRTY2VUFCd3RmS3I0cGFYZW9kSjNKb3dBTjhF?oc=5",
-      "domain": "thehill.com",
-      "seendate": "20261209235800"
+      "title": "Hillary Clinton predicts AOC Senate race will be more contested ahead",
+      "url": "https://www.foxnews.com/media/hillary-clinton-predicts-aocs-senate-race-more-contested-despite-rush-dem-support",
+      "domain": "foxnews.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "House votes to ban lawmakers and top federal officials from buying stocks while in office",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTnhYbEM3UUowNHFPTG1wUzBKS2hha3FMRWVMMlUxZG1FTUxmb3V1clRraEU5cVBHTHRYdmpxMmhOQ1gyWWdpaHE4N3p4czdfdzN5bDUzOEhTTld3UVF4LTZRX1AtWEVhVXRaVVRfVEdKb1dLNHlZR2tPcDBvZHRYRmViU2NjMWF3MHRnenIxQmpiVzM0VDZHTWJnaFZXOVJmUzhKQTlIV1ZsUzlWYmIzT19pbTdSUQ?oc=5",
-      "domain": "washingtonpost.com",
-      "seendate": "20261210033200"
+      "title": "Beef prices and Trump administration meatpacking investigation : Weigh in here",
+      "url": "https://www.foxnews.com/food-drink/sound-off-you-feeling-pinch-grocery-store",
+      "domain": "foxnews.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "More sex abuse survivors sue groups for allegedly covering for César Chavez",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcFNtbUc4bllGN1VGVk1iY3ZtQ2lZZ1ZzSUZGU3dDcXhjclNjTVo1bHQ5cXZGamQ0dl9kRWtUZVlzNXVvaVlYYVlJQWpyT0lKTlFvd0d1Wi0xQ1p5Vmt6UDZaTHdXTlVLM290Y3V0U2J1a2I0T0VQeHR5bENBWkw3T3gydkVDaThpeVpHakRVOW91SEJjdEFhVkFmYnRrUlhqc0RBMmJPVHRqZw?oc=5",
-      "domain": "apnews.com",
-      "seendate": "20261209234200"
+      "title": "Alphabet 90s Movie Titles Trivia Quiz",
+      "url": "https://www.buzzfeed.com/sarathompson1/alphabet-90s-movies-trivia-quiz-fs2",
+      "domain": "buzzfeed.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Top Commander Pushed for More Planning in Secret Message Before War",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261209230401"
+      "title": "Unspoken Life Rules People Wish They Learned Sooner",
+      "url": "https://www.buzzfeed.com/michelelbird/unspoken-life-rules",
+      "domain": "buzzfeed.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5",
-      "domain": "reuters.com",
-      "seendate": "20261209193504"
+      "title": "Bethenny Frankel On Nicky Hilton Rothschild Nanny Lobster Salad Debate",
+      "url": "https://www.buzzfeed.com/ellendurney/bethenny-frankel-nicky-hilton-rothschild-nanny-lobster-salad",
+      "domain": "buzzfeed.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "NYC subway attack suspect had previous assault, gun and burglary arrests, records show",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmbWNET0lZZGZiQm1nQXhncGY0aHJnS3VpaWVaNEZObGZranctNTdvck5IYy00VXh1dzVMOFlJb0QtdXZVWjd6TVdYbGEyd3FfRXY4V1gxZ0x3enpzNDdSUkJJM0N3OGk3eDRxM1RZLVRJLVRRc0x0eGNR?oc=5",
-      "domain": "cbsnews.com",
-      "seendate": "20261210025100"
+      "title": "Old Restaurant Chains That Fell Off the Hardest",
+      "url": "https://www.buzzfeed.com/graceholtzclaw/old-restaurant-chains-that-fell-off",
+      "domain": "buzzfeed.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "House blocks latest Trump impeachment effort by Democratic Rep. Al Green",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vOW5uRXR2ZWFuS3N0TDNxTlRkLWthTVozRU13aHJmaHBlNjF6dWo0LVZDVmwxYlExc29YdkRlZDJuN3BxN2JxNEhmNFYwejhwT3h2ZDZWQzFrX1RMelhRSU1qeWFocmN2Wm5nRTBObw?oc=5",
-      "domain": "cbsnews.com",
-      "seendate": "20261209223900"
+      "title": "November Inflation Holds at 3 . 7 % as Cheaper Gas Pulls Prices Down",
+      "url": "https://www.aol.com/articles/november-inflation-holds-3-7-135407000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Exclusive | USDA Starts New Probe Into Two Brazilian Meatpackers",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWEIxYnNuS2FZSWpOeUFOOEluSzM1MWIzT2p3bWdvTUlFRnItZzJESnhwYjN5S1pCX21NM3JEdGRsX0RHbmpibXc2MFI5Z1BqemJ6NGttbVN1MW5kVl91bDBRcTE5VkIzQnA2NngzNjI4NmxreURUSmRkTnl1aDJXNzBxam83eEZmemgxUGdSVVUtSHB1?oc=5",
-      "domain": "wsj.com",
-      "seendate": "20261210015600"
+      "title": "US inflation remains stubbornly high as consumer prices rise",
+      "url": "https://www.aol.com/articles/us-inflation-remains-stubbornly-high-134709000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU0FxN0lVMjV3V0pTdGJqb1Q5WWtvelJkQTZsLUk3M0VYYjZwN3lJejdWekF2LWhGaFVSTlZrSEktdFNTU00ybm9PanktQnItRUExNlZIdHd5TXB6RDZNclpsSndsdlVoUWgzU3MybXV2eXl6QjJmd0RaeHBEWjhkbmZ5YmMzdThQd1RJUHFsdWplU0I4UGo0?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261210030429"
+      "title": "Florida HOA residents say $400K is missing , and homeowners are now paying nearly $1 , 000 each to refill the account",
+      "url": "https://www.aol.com/articles/florida-hoa-residents-400k-missing-140000000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "China’s ‘new-type conventional submarine’ gives glimpse of evolving designs",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlZZVi1qNnRLZHQxSWtDY3hPcWZ0VnRVQXVLSVRObFZEbk9kOFJTcnJtRmFVV2RPWUZRZ3FkUjl5M0RlTHVOM0tBU0NPVEdnd21lMGotaER3c3dSWVUwc191OWo4OUtSQ2tCSmgyUWE0bHhpUl96M0NYejRkcVhHNkYtT0NIWHY5RkVsWTNIMFdtZmoxc3V4LUdkRWpLd2d6aUI2eGtNNmFJQjlfckszbWZDNks5V3pxdlpvZjRET0hoSjAwQUN0V1lpWUZqRUhELVHSAdIBQVVfeXFMTXN3elJYVkx0WXZHWGRveVloQWhqV1lMZDZTYmljV0JFMDRVY3lLRVVkS1NRcVFabkIyVVlBZGIyd0w4dWVmeXB3c1puM1VKUVAzakhQNzdFSjVpRnR0VnlSYXNqSDQzMTNOR1FnU0FYRnpvYXBzdWpmbVI1OXhaMG5CRjZoTWlpOUh1Z0h2V1RUZmV2WHJUakY0QWIwNEVZRmc2SENpQzhYZ3NkZWw3UzE2WXQ2N05WeTRtNUJqZ1lMUU95X1NSMHlCMVlWLVFUNUJ3?oc=5",
-      "domain": "scmp.com",
-      "seendate": "20261209140012"
+      "title": "Im a Financial Advisor : Telling These 3 Money Lies to Yourself Will Keep You Broke",
+      "url": "https://www.aol.com/articles/im-financial-advisor-telling-3-132309000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnNleXp6SnNDUXhqQmVMaHVkMG00TjJwb2JtXzJ6YzRNTDJoakFNMlFnVDVCNmg2TElrU2doSDdEYjE3LTNXdW0tdU1CWUxvUWxGcGR3X19tcjRfN3B1RVQxX3FaNURPaXpxZHRMMEs5S3VZY1RKRzBYMWhzVzNpWGczenNYYTZEbHg2WDFLWHB6bmZvZ2VyeGYwQkRpWUVLZExtUGgzeHh4c0lxZ2x2amVpRnQ2SW5hLWdJ?oc=5",
-      "domain": "reuters.com",
-      "seendate": "20261210015719"
+      "title": "2 Growth Stocks to Buy Before They Soar in 2027 Thanks to This $1 . 5 Trillion Opportunity",
+      "url": "https://www.aol.com/articles/2-growth-stocks-buy-soar-143501000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Japan's military buildup reaches an island paradise where war ghosts linger",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXd5ZnNWWUM2OVVra1hCMGtZOE5CT2lZczZWa1pvSlJhU2ZfSENBZ1pvMEVOTmpwWjRsbUhMUzVQaWRQZ0hxMHNqRmJ0dkJtZXBlZVc4bWxaMVVta3Foc3FvRzd1YWZTc1BOSGRHUDVFdFVaaE1STUdGSkZxeGR4N19jVkQwcVA4bVlSeVZfeWJOOGpxUU56S3NsakxzNU5wTnhtM3lDX0gwSC1UN1lIXzMzaERXSkk?oc=5",
-      "domain": "reuters.com",
-      "seendate": "20261210052924"
+      "title": "She Bought $5 , 000 of EE Savings Bonds in June 2008 and Put Them in a Drawer . On Their 20th Birthday in June 2028 the Treasury Will Double Them to $10 , 000 Overnight . Cashed a Month Early , Theyll Be Worth About a Third Less",
+      "url": "https://www.aol.com/articles/she-bought-5-000-ee-140520000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSnNJM2F1NXczSzhLeHJiZHZsVXhsREFhZzZza3RNUzFZdjF0ZEtvMVpBblFFaEZpc2FEdE5LMGxid1gybllqLVJxQkZZNWY5THZjS2pjV2xWemp4YVBXbVJxQm1QaDVKQ0ZfQ01lSjhKMnhSRkFmVWpTbUh1Zw?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261210004430"
+      "title": "Must Be CoreWeave , Says Michael Burry of NVIDIA Year - Long Payment Terms . NVIDIA Has Tumbled 26 % in a Month . Here What It Means for a 60 - Year - Old With $100 , 000 in NVIDIA",
+      "url": "https://www.aol.com/articles/must-coreweave-says-michael-burry-141718000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMkNVVGU3UVNjX1owaTVnV2E2X2oyNFRpZkR1M0xRbEd3Qk9hSV9rRk9MLXZMbnpLRlMwTUFHZlNzTEM4QVJpUVFqbUlLT3JMM3dlaGtOSHZuR3VhVV9RQXItb0JmT0lpdDgtbnZCVmJnODU1NVFab2o2bG85TGJJRjlTajIxblQwdi0tOEZ1Z0kxNTREdy0tVjF3VnJjN0NKZUUzWk94STdoMXVHXzB3SDJn0gG3AUFVX3lxTE85U3JncWk4RDFRWGI4a2ZuM3BKdGYwM0xLTnBBUWI4TG52ZlRENnQxMkVRREtyZDFaVnpkcFRjQXJFYjFtb2NNME5xdUp4dktlRUlGbm4wbEVaeUoyVkxGQXBQdVlJNWlROGwzTlU0Vk1rb1ZXMzdfcy1xSGc0R2xJZ3BGWHcySjlRWkZzTG9ab291YkJWaHY1U3lEMUlqd1ZYX0E5X2ZodUlNOXpyZWQtZGx5THhFZw?oc=5",
-      "domain": "aljazeera.com",
-      "seendate": "20261210052615"
+      "title": "Meet the Value Stock With a 4 . 3 % Yield That Begging to Be Bought Right Now",
+      "url": "https://www.aol.com/articles/meet-value-stock-4-3-140802000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
-      "domain": "reuters.com",
-      "seendate": "20261209225218"
+      "title": "How To Save $10 , 000 a Year by Adopting These Frugal Habits",
+      "url": "https://www.aol.com/articles/become-power-saver-adopting-frugal-153005000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRHNIaUcwd2ZVNjdoZnozSHJIbWRmRHBLX0FmVXJBY1M1TXpZMHNvbGZzSjI3cGEzc0Y5WmF2blZTbTgxMlQzbklvRkF5VXdWQlZzU2xOYm9SMnlRT1BvSDY4YUJ0eHdSdVVFYXlrLVR5QURiSnlsdVR0bnpmdlV3aEFfakNLMFBMN0ZzTUFMMzI5dmNOUzA3UEhNMFhLc1p0djZyam1LYWZ5NjJRMWxPREtVcnlrY1o2Rng2eFVNMUxSc0JJb3AtcHVLUUF6WFdIdm54b3IzbU1XT2ZUV0x6Q252ajU2Qlc0S0htTnZEbFpjOWxheU1LcGYxTzhfWGhuUzRMekFmdG4?oc=5",
-      "domain": "finance.yahoo.com",
-      "seendate": "20261209220505"
+      "title": "JPMorgan plans pyramid - shaped London HQ set to be among Europe largest buildings",
+      "url": "https://www.aol.com/articles/jpmorgan-plans-pyramid-shaped-london-133917000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "iOS 27.3 Launches Next Week: Here's What's New",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwdW44UGRqZDM5QjYzeTJLZTlJX21FMVpzbFA4YVcwMzB6NUhuYUVrT0tKUTRXQWhDOVhubVY3bjZCQV8yQ012LW9lMEFqakdMcHZXbDV2Tl9KeWRlNjJERzdWeGpfNEE?oc=5",
-      "domain": "macrumors.com",
-      "seendate": "20261210002100"
+      "title": "SpaceX Could Make This AI Stock a Huge Winner Too ( Hint : It Not Tesla )",
+      "url": "https://www.aol.com/articles/spacex-could-ai-stock-huge-134002000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Bad news for iPhone Duo confirmed by supply chain insider",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZHpQQUtZUUR3S1V6MHFaMHFkZWJMcEMwTHI4ZFl0cE55RzdiemFqc3NPOHJCMkFJd2h6OGVSb3R1Z3VEWjNhLTI2dzR2Wi15Z3k5UEZObEZMNFczTU5WZjZxTUd3VFdBS1hXRDJNOV9rbXM2OUllMTBCNGR6bGVtaEFnSEd2bTFjdzU0QXoxcDRISWl5Wm9Zb0pTNmh3d0U?oc=5",
-      "domain": "phonearena.com",
-      "seendate": "20261208145331"
+      "title": "2 Brilliant Stocks to Buy Now and Hold Forever",
+      "url": "https://www.aol.com/articles/2-brilliant-stocks-buy-now-142101000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Microsoft finally addresses years of complaints about Windows Search",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNUlualZKV2MtTjM3UF8zRS16cFdxZXJteUNHLWphcGctMW1HY252Z0hpRHoxVFZsOUNpd2lZRXcwQ2o2R19PYVlfYVdWTGF5eXc1T0hUUjd5MlVsMXdIUVkxQnlucDJhck9vNV9BenR6RExJQWVEcDQ4MmNOT001SHRNTUFLUjZBX2lSRmRiSzBjQXNCSkpyblJsQkVsQ2RPdmVwdGEzS0dzUEFIcXc?oc=5",
-      "domain": "arstechnica.com",
-      "seendate": "20261209221823"
+      "title": "Alphabet May End in the Red This Year . Here Why 2027 May Be Different .",
+      "url": "https://www.aol.com/articles/alphabet-may-end-red-heres-135002000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "‘Marathon’ Sees 10x Playercount Jump With PvE, TDM Symbiosis Launch",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMjk1WEppc3VHMk5aTDVoN3FsVG90a3BxU3drSGFJd1BXeGEtQWdWVnBSWWVrX0p0UUxSaTVrQVZPMXNDMzUxMk56WDBMNDRYYm9NUExnd01tNm5wMHM0N2ljaUFkTlB2cm9rRnFHTGVoRGtzMUtyX0xKaDRsNUZJUlNNMFNVNlBET0dWdW9NaDdjQW1iXzNIbkJOQ3l4bzViQktGeVRYamZvbXJRUnpYT0FWLWJCdw?oc=5",
-      "domain": "forbes.com",
-      "seendate": "20261209140048"
+      "title": "Major central banks keep hiking rates , but next year could see some cuts",
+      "url": "https://www.aol.com/articles/major-central-banks-keep-hiking-135534000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Billionaire heiress Nicky Hilton addresses backlash after she called out nanny who ordered lobster salad at lunch",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzZXYjRzbTRHTmRjNGI0QVdoYl9EbGRVbUQxYWczUWFycy1hMGFLendBOW5rZzNQNUgwZGZmR01tTE1yTVdsU0x0bjdRb3hQM2tJdFlPMlByLUhsTXU2SlN1YlVUUFRoZDV4WEZRMlNHSklEUk9rSzNNTkFMaS1ocm9nVVFmeTFhVXg1TXFFUlBZbWJIOGQwS01KMGNZbWNYRThWNndjSDdFYUVEZDVjcg?oc=5",
-      "domain": "independent.co.uk",
-      "seendate": "20261210035900"
+      "title": "A 60 - Year - Old Who Bought 1 , 000 Broadcom Shares at $63 Just Watched Citi Name It Its Top Compute Chip Pick for 2027 . Here How Much His Gain Has Grown",
+      "url": "https://www.aol.com/articles/60-old-bought-1-000-141039000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Fyre festival will be back next year, without Billy McFarland",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzcHA5eHAyZ1NOLUxwaE1KWC1vWlBDRk5ncmswQmdoY3RhQl9OUnFxOG9ZMjNVeHBwejM2R3FWbUU5ajg3dEJoSGlqaEs4bHhjamt2YjFTTTh4Wm5wMEdLZEQ3Vng1eHRXejlFeHlYRzFfWmxBSmZLVzZ5TGE?oc=5",
-      "domain": "theguardian.com",
-      "seendate": "20261209221600"
+      "title": "Aaron Rodger Steelers exit takes bizarre turn with abandoned loaner car allegation",
+      "url": "https://www.aol.com/articles/aaron-rodgers-steelers-exit-takes-134420000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "The Patriots and Vikings don’t play each other often, but members of the coaching staffs know each other well",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1BQMk0zUnVkRUZGNC1PSzlyZS1USUxJWUJGaHlxVG13bEhZY0h4aDl1azhRZkg0clV6TTNNWTZtV0x5eF9aTTRnUlE3UlFNOUJfc1k2WVVsSDlqZ1FPRU9DOEN6UjVCS2xGT1E4cWhHeXFKSW5UYnJfV2IxaWs1NURwN0xwUQ?oc=5",
-      "domain": "bostonglobe.com",
-      "seendate": "20261209194634"
+      "title": "FTC warns about refund and recovery scams",
+      "url": "https://www.aol.com/articles/ftc-warns-refund-recovery-scams-143024000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "MLB players united against salary cap, but lockout threatens to test union solidarity",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVGwyY0NoUHVMdDM5NElnbFpKc3h5WU9aVVo3V0RDSWU0SkdOdHdhOUFKMW5jSGQwQnk3WmZNMXpSam1rQ0RyQkRicjMtTXRMTlY3ekExckhBek0tMk11bkhYYjhtd3NCTk9YRS1wM0MyWVpvLTZiVFdtbkNOb2hHenF0N0xQc3ltRGloelVQdXZ5ZFJa?oc=5",
-      "domain": "cbssports.com",
-      "seendate": "20261209153019"
+      "title": "House passes enrollment exemption for multiemployer 401 ( k ) s",
+      "url": "https://www.aol.com/articles/house-passes-enrollment-exemption-multi-193306000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Mbappe breaks Messi’s Champions League record as Real Madrid beat Arsenal",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZVlKdkhkeXBta1pkMEUxekUtQVYwQjV2enc4VDA1cEMzR2YtdmYzQU1Uc014R3M3c0JTWTdfdFN0YlBjcGVxa1JacXlReklCd1BCMDVPM182UUtWMXNmYksyYTdya1lpTnNuQy1hdF9JanpfanJucjNYVUlud2RFSXlDSTN3cWs2Z3ZDdzBudVgwckx5N3htR0ZmV0QxT0xWa05xQnZlTmpwd0w1M3Nsd1BYVFE3QdIBuwFBVV95cUxPUHFrQ3VkSHh4Q19XZENXMlZ4SjNnNDhSZGxRQ0loUXZISHo1THNORmZzdjVkbGhqdGVkVTV5eWFSRm1lSjVsd2VYQmpPeGRDX3BzS3FNWlJtNU8xTTI0V0h4cy11Ti1ZZUlkTXkwVXVvcDJOMVZvWU9CYUlNNEZ0YkxtWWFka0E0allMeWJIdDNnV2VtN29pSkxtaHl1cV9CcXpOVHlwMjBrN3NvbGgwenFRdGxabUpxa1hR?oc=5",
-      "domain": "aljazeera.com",
-      "seendate": "20261210010332"
+      "title": "At $500 / hour , they want to be Santa 12 months a year but positions are dwindling . What it takes to ho - ho - hold a job",
+      "url": "https://www.aol.com/articles/500-hour-want-santa-12-143000000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Sources: Jake Dickert meets with Wake players, acknowledges Michigan interest",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaG56RXhCYjFST3lxY0xpYlB4RWRuclhTd096Nm96NU03d0o0SllRd0lPalRlZUx5U0Z3clFhZmF4aG12M2RkVmxDTVBQWk54cTQzc1E2TklaaVRXRXd0cENlUXVkNHhzdlhrMHhTM1ZSSDhzcWJIaS01UlhVRkxWWTJ1cktUaFl5NjYzMUhIMWxKOFJYcU5VRm54Ml9aMkpFcWZKSGEzTi0tQQ?oc=5",
-      "domain": "espn.com",
-      "seendate": "20261209234900"
+      "title": "Inflation cooled a little in November due to a decline in energy prices",
+      "url": "https://www.aol.com/articles/inflation-cooled-little-november-due-133948000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago – archaeological site provides unprecedented snapshot of hominin behavior",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNLThrQklNOUdYdHZsY0h1UTViWE01MVIzQTNaeFhQb3FxaHhuaHRFWU1MSDNCSTFkR3QzaXJDZnRsMVVuRHVJSjVyM0xUaFA4S3lycmg2RUhydmJFemZVRUoxOHZ3Wm1sZjJIM2JsTFJLa1pjLWdOWUNQNmpSRndrcm9lS3Y0Qzl0UEtVMUxWc3JEM05tYXExTVBUZ3djUmwzdExKS3Y5bVpJMEkycV9HVENoY29yell1bXpzakdIclR0ejJrb21fSHcyblZEUGk1anFTZkpPQ1JLNC1uY1VacWZKRFpTeUVuWjZlWnVoY01xUDFRMm9vaXdiX3g4N0ZsUUtBanI4elp1b1U?oc=5",
-      "domain": "theconversation.com",
-      "seendate": "20261209160119"
+      "title": "2026 versus 2027 IRS tax brackets explained . New IRS tax windows",
+      "url": "https://www.aol.com/articles/2026-versus-2027-irs-tax-142351000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "NASA’s Mars Odyssey orbiter runs out of fuel after 25 years",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeGp6MHNrdmVUN1Ixbm1YMWRXYUFXRGZ0bHU1MjA2UF9vSEpHanVoZmhJRjlMTF9pMF9YdVBjTTN2SmpJdVNla1ZpMDNONDBmWWlfc3hwUWg2cTBSZ0taUWFYY21qLU9mQlB4MXlja3QwZ3g1LWRCUExNUG15VU9mQkc0MUVZOTM5VkhPZWVsdC1zMTZON1kyMw?oc=5",
-      "domain": "arstechnica.com",
-      "seendate": "20261209230403"
+      "title": "Suze Orman Explains 5 Ways To Get Your Money Back on Track",
+      "url": "https://www.aol.com/articles/suze-orman-explains-5-ways-150010000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "See How NASA’s Roman Space Telescope Stacks Up Against Hubble, Webb, and Euclid",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeWVFTnEtd3duMUxnS3VyOS1HZXo3bE1helVQNFFtbEFBRXNEazJ0Zmh6ZmtNLS13M081Y0t6V3pXcE1ncVp4NHEwdkRDeFMwQ2tCYk5JZTlodFFydlZzV3ZLMzBGRmoyWUVOdEh5WVpxVHptQ3ViWkxlcmdjbDEzbl9Ucy1zREEzem5MdjYxR2ZrYTF0cWFCd3hsZzRxTkszcXJKQkdFVHB6bC00UG4w?oc=5",
-      "domain": "petapixel.com",
-      "seendate": "20261209213741"
+      "title": "10 Major Cities Where Even $100K Earners Are Priced Out of 3 - Bedroom Rentals",
+      "url": "https://www.aol.com/articles/10-major-cities-where-even-140011000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWmxuT2hHeExvZUhMS2VlcEt1eUJJQ1dKWDk1NFJCYjlXU2U5MjVfVXdzc3habGQ3c01xbjVQb3JmNTFoR2lGX1RuM1o4azhsQy0zdl9seXdGZWlIZzBmR2FadXVzbjhXZmZVMkNDLWpUeS1xdmhGUXFIcWo3blJ2Si1wZE1ZYjNCWGhtNGVnUEV4bnFuTE9IeGE0RmlSMktJRFhIbVlJa2h2aHQ5ZENVQjgxbWJPTm1qSlZua0xramx0b1RCY3lvdm4tZkdDTnR2eHEzcGFLYzBZWjlmdnBv?oc=5",
-      "domain": "space.com",
-      "seendate": "20261209151855"
+      "title": "Soft inflation report does little to reduce inflation concerns",
+      "url": "https://www.aol.com/articles/soft-inflation-report-does-little-140739000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "With measles spreading, US pediatricians advise vaccinating more babies early",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT181U3JSOVgxYnRTWGxaQmN5bXIxOTJQOTFHSlRqSndDWDMyeWR6c2Nxc2NpWkZCbVVMR3h0bldrcDQzbWMwMFllSXRiLTBESnpRQU1jSjBfXzJra1BiTElxLVBXZ2lOZmdFbURiN2JvRkdLLXBndlBtTzk1ZmUzTnhOOUNKelh2Zzc0cVl3MjZFSDdvckhlVHJuRDk?oc=5",
-      "domain": "apnews.com",
-      "seendate": "20261209231000"
+      "title": "Kelsey Grammer advice on the economy is to move or get a second job",
+      "url": "https://www.aol.com/articles/kelsey-grammers-advice-economy-move-140154000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Short bursts of activity linked to lower risk of dementia: Study - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0IzT0pOZWhuQk4tb0lRS0M4Q3MxbnYxWXFWbGdHQjlicFRjRDBhdmNXRW1JRHJJbjA2RTNSY1R4cC1xUDlnRF9ocmFqckhIVDBpVG5tdFFQLThYSGRYRTd1bkRmZTNGN1pkdV9PbGMycVdCVkdKSTQ5RXRsYlBlLUUzc251WmFLWTVGT2RSM3lrWWE1RWNOckRvc21lOU9jUVZBQzJhckotZ9IBrwFBVV95cUxPbUpWY09jZUVBNGItVTk5OHhnTExyRGJIZjBZcGxRT1plMU9wVUY5SVFaWGZnSWRYZHhRTEFONlJtVU42RGU5bDJ1MDNQTlpUTThBbGtzTE9Cc2JFNHV2R1cwQTNkSVFFTkJVVmtGWXYyLVpFMkhIbFB2SHFoSXJkMTdUWWlrQnItN2pydWstakRWRW05dVhqdVFqa3RtdEJYbHRoOTJyTkFlbU04T2lj?oc=5",
-      "domain": "abcnews.com",
-      "seendate": "20261209163916"
+      "title": "Goldman Sachs hits green finance target four years early , eyes $1 trillion",
+      "url": "https://www.aol.com/articles/goldman-sachs-hits-green-finance-140424000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Measles exposure confirmed at Mall of America the day before Thanksgiving",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUzh4elJaZ2ZSWmdhYllVenpBVkdwLXYyamRobGlubU5DcE53X01rVGFlQ1ZKNkt1dm5sQ1IzQ0Zka3JRdHEwcTVDSE5GcFh4Y2hIcElWeGlId004ZnZobHl3a0MxUURjeDRZMFl2ZVBFeXRJU19xQU8zanJIaEVLaWx1OEx2N1VkTG1paHhJVQ?oc=5",
-      "domain": "mprnews.org",
-      "seendate": "20261209204500"
+      "title": "Save energy – and money – this winter with these simple , inexpensive tips",
+      "url": "https://www.aol.com/articles/save-energy-money-winter-simple-131445000.html",
+      "domain": "aol.com",
+      "seendate": "20261210T150000Z"
     },
     {
-      "title": "Is there a mystery virus going around?",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rMG04WFF6OV9CR1NqemJabW9LXzVibHNOUDZjaC1wcFpWQjJyWUp0N0pxOHp2SHpDbmFUYVFqWTVkTUx3LVlHc2dKTWUyOFc3WWljV0gtVXhGNWlBZUNrQmc4dWhyUkNyaEY4SnZoNWNkQdIBd0FVX3lxTE5lTUJrR2poS2xqQXQtRFFJcUI4ZUtwUVZ6a3FDb2ZBSmJhU1ZJQktTc01hMXJUZlRrZUZtZGRURlN6cWpVZGt6T2VGUFJvSVlISkQxVWlxWGpuZ0JxTzVRMURGcXF5SmZVZkJqM2tKeEJEck0wT1Rn?oc=5",
-      "domain": "newsnationnow.com",
-      "seendate": "20261210045529"
+      "title": "Ridgefield $3 . 75 Million Battlefield Purchase Would Require Referendum ; Town Administrator Search Advances",
+      "url": "https://patch.com/connecticut/ridgefield/ridgefields-3-75-million-battlefield-purchase-would-require-referendum-town",
+      "domain": "patch.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Hinsdale District 86 Hopeful Bashes Others On Social Media",
+      "url": "https://patch.com/illinois/hinsdale/hinsdale-district-86-hopeful-bashes-others-social-media",
+      "domain": "patch.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Toxic Family : 25 Signs and Tips",
+      "url": "https://www.healthline.com/health/toxic-family",
+      "domain": "healthline.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "CPI inflation report November 2026 :",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "domain": "cnbc.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Jim Cramer top 10 things to watch in the stock market Thursday",
+      "url": "https://www.cnbc.com/investingclub/2026/12/10/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+      "domain": "cnbc.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Trump says Fed Chairman Warsh doesnt want to take on the board",
+      "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+      "domain": "cnbc.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Google Intelligent Eyewear Review : Meta First Formidable Rival",
+      "url": "https://gizmodo.com/google-intelligent-eyewear-review-gentle-monster-warby-parker-samsung-2000850370",
+      "domain": "gizmodo.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Anker 20 , 000mAh Power Bank Gets a Holiday Price Cut and the Built - In USB - C Cable Sweetens the Deal",
+      "url": "https://gizmodo.com/ankers-20000mah-power-bank-gets-a-holiday-price-cut-and-the-built-in-usb-c-cable-sweetens-the-deal-2000851165",
+      "domain": "gizmodo.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "NYC mom scolds Columbia prez for strolling out of campus sex abuse hearing",
+      "url": "https://nypost.com/2026/12/10/us-news/nyc-mom-scolds-columbia-prez-for-strolling-out-of-campus-sex-abuse-hearing/",
+      "domain": "nypost.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Luigi Mangione to face two possible life sentences after losing double jeopardy bid",
+      "url": "https://nypost.com/2026/12/10/us-news/luigi-mangione-to-face-two-possible-life-sentences-after-losing-double-jeopardy-bid/",
+      "domain": "nypost.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "November CPI : Inflation cooled slightly",
+      "url": "https://www.nbcnews.com/business/economy/november-cpi-inflation-cooled-slightly-rcna613373",
+      "domain": "nbcnews.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Amazon confirms a bunch of mobile AI devices are coming next year , and it looking at glasses , too .",
+      "url": "https://www.digitaltrends.com/computing/amazon-alexa-mobile-ai-devices-2027/",
+      "domain": "digitaltrends.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Retro gaming on your phone or PC just got better with the huge PPSSPP 2 . 0 update",
+      "url": "https://www.digitaltrends.com/gaming/retro-gaming-on-your-phone-or-pc-just-got-better-with-the-huge-ppsspp-2-0-update/",
+      "domain": "digitaltrends.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Inde Navarrette and Jessica Lange on Obsession and Breakout Roles",
+      "url": "https://variety.com/2026/film/features/inde-navarrette-jessica-lange-obsession-breakout-roles-1236966512/",
+      "domain": "variety.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Avengers Doomsday Adds Iman Vellani Ms . Marvel to Young Avengers Cast",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-iman-vellans-ms-marvel-young-avengers-1236971223/",
+      "domain": "variety.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Met Gala Co - Chairs , Dress Code : Jacob Elordi , Margot Robbie",
+      "url": "https://variety.com/2026/legit/news/met-gala-2027-co-chairs-jacob-elordi-margot-robbie-1236971069/",
+      "domain": "variety.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Saudi Box Office Surpasses 1 Billion Riyals as Watchful Eye Opens",
+      "url": "https://variety.com/2026/film/global/saudi-box-office-1-billion-riyals-watchful-eyes-1236971100/",
+      "domain": "variety.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Roku Inks Deal for True Crime Youtube Series Dr . Insanity",
+      "url": "https://variety.com/2026/tv/news/roku-deal-youtube-podcast-dr-insanity-1236970287/",
+      "domain": "variety.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Rotterdam Film Festival to Open With Candy Kings",
+      "url": "https://variety.com/2026/film/global/rotterdam-film-festival-candy-kings-rita-and-wil-1236971217/",
+      "domain": "variety.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Sol Bondy and Fred Burle to Be Honored by Max Ophüls Film Festival",
+      "url": "https://variety.com/2026/film/global/sol-bondy-fred-burle-max-ophuls-1236971148/",
+      "domain": "variety.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Hollywood in Crisis : The struggle to bring film and TV production back to L . A .",
+      "url": "https://www.latimes.com/california/newsletter/2026-12-10/hollywood-in-crisis-struggle-to-bring-film-tv-production-back-to-la",
+      "domain": "latimes.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "AI Startups Are Racing to Build a Harnes for Your Creative Apps",
+      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "domain": "wired.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Warby Parker and Gentle Monster Intelligent Eyewear Review : Google Lens on Your Face",
+      "url": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
+      "domain": "wired.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "MAGA Pastor Ousted After Shock Sex Scandal Is Exposed",
+      "url": "https://www.thedailybeast.com/maga-pastor-ousted-after-shock-sex-scandal-is-exposed",
+      "domain": "thedailybeast.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Two Top Russian Scientists Working on Putin Military Technology Among Six Killed in Blast",
+      "url": "https://www.thedailybeast.com/two-top-russian-scientists-working-on-putin-military-technology-among-six-killed-in-blast",
+      "domain": "thedailybeast.com",
+      "seendate": "20261210T150000Z"
+    },
+    {
+      "title": "Trump Installs New Addition to His Rose Garden Collection",
+      "url": "https://www.thedailybeast.com/trump-installs-new-addition-to-his-rose-garden-collection",
+      "domain": "thedailybeast.com",
+      "seendate": "20261210T150000Z"
     }
   ]
 }
