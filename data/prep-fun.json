@@ -43,7 +43,8 @@
         "2026-12-21": "Why do pancakes always do well at school? Because they stack up well.",
         "2026-12-22": "What has one head, one foot, and four legs? A bed.",
         "2026-12-23": "Why did the coffee file a police report? It got mugged.",
-        "2026-12-24": "Which state has the most streets? Rhode Island."
+        "2026-12-24": "Which state has the most streets? Rhode Island.",
+        "2026-12-25": "Why don’t vampires go to barbecues? Because they don’t like stakes."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -211,7 +212,11 @@
         "Why did the tomato sit down? Because it was feeling saucy.",
         "I visited a weight loss website... they told me I have to have cookies disabled.",
         "Why did the scarecrow go to therapy? Because he felt empty inside.",
-        "I've been trying to come up with a dad joke about momentum. but I just can't seem to get it going."
+        "I've been trying to come up with a dad joke about momentum. but I just can't seem to get it going.",
+        "Why was the robot so tired after his road trip? He had a hard drive.",
+        "What do you call a can opener that doesn’t work? A can’t opener.",
+        "What’s red and smells like blue paint? Red paint.",
+        "How do lawyers say goodbye? Sue ya later!"
       ]
     },
     "would-you-rather": {
@@ -256,7 +261,8 @@
         "2026-12-21": "Would you rather have a friend who plans every outing or have a friend who always agrees to your plans?",
         "2026-12-22": "Would you rather have a garden full of vegetables or have a garden full of flowers?",
         "2026-12-23": "Would you rather have a wall you can draw on or have a floor you can dance on silently?",
-        "2026-12-24": "Would you rather always have ripe tomatoes or always have ripe peaches?"
+        "2026-12-24": "Would you rather always have ripe tomatoes or always have ripe peaches?",
+        "2026-12-25": "Would you rather build a canoe or build a treehouse?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -422,7 +428,11 @@
         "Would you rather eat only with chopsticks for a month or eat only with a spoon for a month?",
         "Would you rather only eat crunchy snacks or only eat soft snacks?",
         "Would you rather have a neighbor who leaves vegetables at your door or have a neighbor who lends excellent books?",
-        "Would you rather have a bowl of cereal that stays crunchy or have a cup of coffee that stays hot?"
+        "Would you rather have a bowl of cereal that stays crunchy or have a cup of coffee that stays hot?",
+        "Would you rather have a personal chef on weekdays or have a personal driver every day?",
+        "Would you rather own a small bookshop or own a small cinema?",
+        "Would you rather have a dishwasher that loads itself or have laundry that folds itself?",
+        "Would you rather give up dipping sauces or give up toppings?"
       ]
     },
     "excuse": {
@@ -2160,7 +2170,12 @@
         "I had to repair the repair.",
         "I had to get a sleeve out of the dishwasher door.",
         "I accidentally opened a photo album.",
-        "I had to finish a dream. There was a plot twist."
+        "I had to finish a dream. There was a plot twist.",
+        "I got confused by the parking app's idea of a location.",
+        "I was trying to put the duvet cover on without climbing inside it.",
+        "I needed to go back for my reusable bags.",
+        "I was trying to fit a square container into a round lunch bag.",
+        "I needed to get a photograph without my own shadow in it."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -2938,7 +2953,8 @@
         "2026-12-21": "Large raindrops flatten as they fall; they do not have the teardrop shape used in drawings.",
         "2026-12-22": "Uranus's magnetic axis is tilted about 60 degrees from its rotation axis.",
         "2026-12-23": "Prehensile-tailed porcupines can make sounds ranging from coughs and whines to barks and shrieks.",
-        "2026-12-24": "Fishing cats have a dense inner layer of fur that keeps water away from their skin."
+        "2026-12-24": "Fishing cats have a dense inner layer of fur that keeps water away from their skin.",
+        "2026-12-25": "Giant pandas continue to defecate while resting, leaving clues to how long they occupied a spot."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3100,7 +3116,13 @@
         "Prehensile-tailed skinks form social groups called circuli.",
         "Baby binturongs are called binlets.",
         "A Gaboon viper's fangs can reach about five centimeters long.",
-        "Female ring-tailed lemurs dominate their social groups, including having first access to food."
+        "Female ring-tailed lemurs dominate their social groups, including having first access to food.",
+        "Binturongs can delay implantation of a fertilized egg until conditions are favorable.",
+        "Dust in the Martian atmosphere can make the sky near the setting Sun look blue.",
+        "Maned wolves sometimes tap the ground with a front foot to flush prey from grass.",
+        "Electric eels are more closely related to catfish and carp than to true eels.",
+        "Poison frogs raised on a diet without their natural toxin sources are not poisonous.",
+        "Ganymede's darker terrain is generally older and more cratered than its brighter terrain."
       ]
     },
     "fortune": {
@@ -7788,5 +7810,5 @@
       }
     }
   },
-  "updated": "2026-12-10T21:04:43.148Z"
+  "updated": "2026-12-11T22:10:46.442Z"
 }
