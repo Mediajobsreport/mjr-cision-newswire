@@ -44,7 +44,8 @@
         "2026-12-22": "What has one head, one foot, and four legs? A bed.",
         "2026-12-23": "Why did the coffee file a police report? It got mugged.",
         "2026-12-24": "Which state has the most streets? Rhode Island.",
-        "2026-12-25": "Why don’t vampires go to barbecues? Because they don’t like stakes."
+        "2026-12-25": "Why don’t vampires go to barbecues? Because they don’t like stakes.",
+        "2026-12-26": "How many tickles does it take to make an octopus laugh? Ten-tickles."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -216,7 +217,11 @@
         "Why was the robot so tired after his road trip? He had a hard drive.",
         "What do you call a can opener that doesn’t work? A can’t opener.",
         "What’s red and smells like blue paint? Red paint.",
-        "How do lawyers say goodbye? Sue ya later!"
+        "How do lawyers say goodbye? Sue ya later!",
+        "I quit my job at the coffee shop the other day. It was just the same old grind over and over.",
+        "You know, people say they pick their nose,. but I feel like I was just born with mine.",
+        "What do you call a dog that does magic tricks? A labracadabrador.",
+        "Never take advice from electrons. They are always negative."
       ]
     },
     "would-you-rather": {
@@ -262,7 +267,8 @@
         "2026-12-22": "Would you rather have a garden full of vegetables or have a garden full of flowers?",
         "2026-12-23": "Would you rather have a wall you can draw on or have a floor you can dance on silently?",
         "2026-12-24": "Would you rather always have ripe tomatoes or always have ripe peaches?",
-        "2026-12-25": "Would you rather build a canoe or build a treehouse?"
+        "2026-12-25": "Would you rather build a canoe or build a treehouse?",
+        "2026-12-26": "Would you rather be good at drawing faces or be good at drawing buildings?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -432,7 +438,11 @@
         "Would you rather have a personal chef on weekdays or have a personal driver every day?",
         "Would you rather own a small bookshop or own a small cinema?",
         "Would you rather have a dishwasher that loads itself or have laundry that folds itself?",
-        "Would you rather give up dipping sauces or give up toppings?"
+        "Would you rather give up dipping sauces or give up toppings?",
+        "Would you rather spend a day as a baker or spend a day as a park ranger?",
+        "Would you rather see a favorite play with the original cast or see a new play before anyone has reviewed it?",
+        "Would you rather have a party with great food and no music or have a party with great music and ordinary food?",
+        "Would you rather host a party with no cleanup or attend a party with no travel home?"
       ]
     },
     "excuse": {
@@ -2175,7 +2185,11 @@
         "I was trying to put the duvet cover on without climbing inside it.",
         "I needed to go back for my reusable bags.",
         "I was trying to fit a square container into a round lunch bag.",
-        "I needed to get a photograph without my own shadow in it."
+        "I needed to get a photograph without my own shadow in it.",
+        "I got lured into the middle aisle.",
+        "I was trying to make the portable speaker stop introducing itself.",
+        "I was checking if the emergency biscuits were still there.",
+        "I had to peel the sticker off the new bowl."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -2954,7 +2968,8 @@
         "2026-12-22": "Uranus's magnetic axis is tilted about 60 degrees from its rotation axis.",
         "2026-12-23": "Prehensile-tailed porcupines can make sounds ranging from coughs and whines to barks and shrieks.",
         "2026-12-24": "Fishing cats have a dense inner layer of fur that keeps water away from their skin.",
-        "2026-12-25": "Giant pandas continue to defecate while resting, leaving clues to how long they occupied a spot."
+        "2026-12-25": "Giant pandas continue to defecate while resting, leaving clues to how long they occupied a spot.",
+        "2026-12-26": "Humans can learn to navigate using echoes from sounds such as tongue clicks."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3122,7 +3137,12 @@
         "Maned wolves sometimes tap the ground with a front foot to flush prey from grass.",
         "Electric eels are more closely related to catfish and carp than to true eels.",
         "Poison frogs raised on a diet without their natural toxin sources are not poisonous.",
-        "Ganymede's darker terrain is generally older and more cratered than its brighter terrain."
+        "Ganymede's darker terrain is generally older and more cratered than its brighter terrain.",
+        "Annie Moore, a fifteen-year-old from Ireland, was the first immigrant processed at Ellis Island in 1892.",
+        "Methane absorbs red light in Uranus's atmosphere, helping give the planet its blue-green appearance.",
+        "Mozart and Beethoven both composed music for Benjamin Franklin's glass armonica.",
+        "Lake Baikal is about 25 million years old, making it the world's oldest existing lake.",
+        "An electric eel can force hidden prey to twitch by firing a pair of electric pulses."
       ]
     },
     "fortune": {
@@ -7810,5 +7830,5 @@
       }
     }
   },
-  "updated": "2026-12-11T22:10:46.442Z"
+  "updated": "2026-12-12T20:54:54.245Z"
 }
