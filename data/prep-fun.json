@@ -45,7 +45,8 @@
         "2026-12-23": "Why did the coffee file a police report? It got mugged.",
         "2026-12-24": "Which state has the most streets? Rhode Island.",
         "2026-12-25": "Why don’t vampires go to barbecues? Because they don’t like stakes.",
-        "2026-12-26": "How many tickles does it take to make an octopus laugh? Ten-tickles."
+        "2026-12-26": "How many tickles does it take to make an octopus laugh? Ten-tickles.",
+        "2026-12-27": "What did one hat say to the other? You stay here, I’ll go on ahead."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -221,7 +222,8 @@
         "I quit my job at the coffee shop the other day. It was just the same old grind over and over.",
         "You know, people say they pick their nose,. but I feel like I was just born with mine.",
         "What do you call a dog that does magic tricks? A labracadabrador.",
-        "Never take advice from electrons. They are always negative."
+        "Never take advice from electrons. They are always negative.",
+        "What did the drummer call his twin daughters? Anna One, Anna Two!"
       ]
     },
     "would-you-rather": {
@@ -268,7 +270,8 @@
         "2026-12-23": "Would you rather have a wall you can draw on or have a floor you can dance on silently?",
         "2026-12-24": "Would you rather always have ripe tomatoes or always have ripe peaches?",
         "2026-12-25": "Would you rather build a canoe or build a treehouse?",
-        "2026-12-26": "Would you rather be good at drawing faces or be good at drawing buildings?"
+        "2026-12-26": "Would you rather be good at drawing faces or be good at drawing buildings?",
+        "2026-12-27": "Would you rather have every software update finish instantly or have every password reset work first time?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -442,7 +445,11 @@
         "Would you rather spend a day as a baker or spend a day as a park ranger?",
         "Would you rather see a favorite play with the original cast or see a new play before anyone has reviewed it?",
         "Would you rather have a party with great food and no music or have a party with great music and ordinary food?",
-        "Would you rather host a party with no cleanup or attend a party with no travel home?"
+        "Would you rather host a party with no cleanup or attend a party with no travel home?",
+        "Would you rather have a one-hour meeting shortened to five minutes or have a five-minute task explained properly?",
+        "Would you rather spend a day without speaking or spend a day speaking only in questions?",
+        "Would you rather be trusted to name a new planet or be trusted to design its flag?",
+        "Would you rather have a map of every place you've ever been or have a recording of every song you've ever heard?"
       ]
     },
     "excuse": {
@@ -2189,7 +2196,12 @@
         "I got lured into the middle aisle.",
         "I was trying to make the portable speaker stop introducing itself.",
         "I was checking if the emergency biscuits were still there.",
-        "I had to peel the sticker off the new bowl."
+        "I had to peel the sticker off the new bowl.",
+        "I took a wrong turn inside a supermarket.",
+        "I thought we'd agreed to disagree about the time.",
+        "I needed to save a document before the battery gave its final speech.",
+        "I thought the meeting link was the meeting.",
+        "I forgot that the video call could see the mirror."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -2969,7 +2981,8 @@
         "2026-12-23": "Prehensile-tailed porcupines can make sounds ranging from coughs and whines to barks and shrieks.",
         "2026-12-24": "Fishing cats have a dense inner layer of fur that keeps water away from their skin.",
         "2026-12-25": "Giant pandas continue to defecate while resting, leaving clues to how long they occupied a spot.",
-        "2026-12-26": "Humans can learn to navigate using echoes from sounds such as tongue clicks."
+        "2026-12-26": "Humans can learn to navigate using echoes from sounds such as tongue clicks.",
+        "2026-12-27": "Jupiter is the fastest spinning planet in the solar system (it only takes about 10 hours to complete a full rotation on its axis)."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3142,7 +3155,10 @@
         "Methane absorbs red light in Uranus's atmosphere, helping give the planet its blue-green appearance.",
         "Mozart and Beethoven both composed music for Benjamin Franklin's glass armonica.",
         "Lake Baikal is about 25 million years old, making it the world's oldest existing lake.",
-        "An electric eel can force hidden prey to twitch by firing a pair of electric pulses."
+        "An electric eel can force hidden prey to twitch by firing a pair of electric pulses.",
+        "Mars has nearly as much surface area as all of Earth's dry land.",
+        "The Sun's core is roughly eight times as dense as gold.",
+        "Male ring-tailed lemurs rub scent onto their tails and wave them at rivals in stink fights."
       ]
     },
     "fortune": {
@@ -7830,5 +7846,5 @@
       }
     }
   },
-  "updated": "2026-12-12T20:54:54.245Z"
+  "updated": "2026-12-13T20:06:52.120Z"
 }
