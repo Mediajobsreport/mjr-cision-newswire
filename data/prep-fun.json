@@ -46,7 +46,8 @@
         "2026-12-24": "Which state has the most streets? Rhode Island.",
         "2026-12-25": "Why don’t vampires go to barbecues? Because they don’t like stakes.",
         "2026-12-26": "How many tickles does it take to make an octopus laugh? Ten-tickles.",
-        "2026-12-27": "What did one hat say to the other? You stay here, I’ll go on ahead."
+        "2026-12-27": "What did one hat say to the other? You stay here, I’ll go on ahead.",
+        "2026-12-28": "Did you know the first French fries weren't actually cooked in France? They were cooked in Greece."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -223,7 +224,11 @@
         "You know, people say they pick their nose,. but I feel like I was just born with mine.",
         "What do you call a dog that does magic tricks? A labracadabrador.",
         "Never take advice from electrons. They are always negative.",
-        "What did the drummer call his twin daughters? Anna One, Anna Two!"
+        "What did the drummer call his twin daughters? Anna One, Anna Two!",
+        "Why did the light bulb feel so loved? Because it brightened everyone’s day.",
+        "I was going to tell you a fighting joke... but I forgot the punch line.",
+        "What did the shy pebble wish for? That she was a little boulder.",
+        "I had a dream that I was a muffler last night. I woke up exhausted!"
       ]
     },
     "would-you-rather": {
@@ -271,7 +276,8 @@
         "2026-12-24": "Would you rather always have ripe tomatoes or always have ripe peaches?",
         "2026-12-25": "Would you rather build a canoe or build a treehouse?",
         "2026-12-26": "Would you rather be good at drawing faces or be good at drawing buildings?",
-        "2026-12-27": "Would you rather have every software update finish instantly or have every password reset work first time?"
+        "2026-12-27": "Would you rather have every software update finish instantly or have every password reset work first time?",
+        "2026-12-28": "Would you rather spend a night listening to rain on a tent or spend a night listening to waves from a cabin?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -449,7 +455,10 @@
         "Would you rather have a one-hour meeting shortened to five minutes or have a five-minute task explained properly?",
         "Would you rather spend a day without speaking or spend a day speaking only in questions?",
         "Would you rather be trusted to name a new planet or be trusted to design its flag?",
-        "Would you rather have a map of every place you've ever been or have a recording of every song you've ever heard?"
+        "Would you rather have a map of every place you've ever been or have a recording of every song you've ever heard?",
+        "Would you rather never see a spoiler again or never hear a song you dislike again?",
+        "Would you rather have a phone that never cracks or have glasses that never smudge?",
+        "Would you rather be the person who starts the dancing or be the person who keeps it going?"
       ]
     },
     "excuse": {
@@ -2201,7 +2210,12 @@
         "I thought we'd agreed to disagree about the time.",
         "I needed to save a document before the battery gave its final speech.",
         "I thought the meeting link was the meeting.",
-        "I forgot that the video call could see the mirror."
+        "I forgot that the video call could see the mirror.",
+        "I was waiting for the free trial to let me cancel it.",
+        "I thought the deadline was more of a mood.",
+        "I had to find an envelope that wasn't for a Christmas card.",
+        "I didn't want to interrupt a perfectly good nap.",
+        "I was trying to remember why I set that alarm."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -2982,7 +2996,8 @@
         "2026-12-24": "Fishing cats have a dense inner layer of fur that keeps water away from their skin.",
         "2026-12-25": "Giant pandas continue to defecate while resting, leaving clues to how long they occupied a spot.",
         "2026-12-26": "Humans can learn to navigate using echoes from sounds such as tongue clicks.",
-        "2026-12-27": "Jupiter is the fastest spinning planet in the solar system (it only takes about 10 hours to complete a full rotation on its axis)."
+        "2026-12-27": "Jupiter is the fastest spinning planet in the solar system (it only takes about 10 hours to complete a full rotation on its axis).",
+        "2026-12-28": "Adult sloth bears lack their two upper front incisors, leaving a gap that helps them suck up insects."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3158,7 +3173,13 @@
         "An electric eel can force hidden prey to twitch by firing a pair of electric pulses.",
         "Mars has nearly as much surface area as all of Earth's dry land.",
         "The Sun's core is roughly eight times as dense as gold.",
-        "Male ring-tailed lemurs rub scent onto their tails and wave them at rivals in stink fights."
+        "Male ring-tailed lemurs rub scent onto their tails and wave them at rivals in stink fights.",
+        "Wind carries phosphorus-rich Saharan dust across the Atlantic to fertilize the Amazon rainforest.",
+        "Voyager 2 observed active geysers on Triton during its 1989 flyby.",
+        "The word \"comet\" comes from the Greek word \"kometes\" meaning long hair and referring to the tail.",
+        "The blue flames at Indonesia's Ijen volcano come from burning sulfur gases, not blue lava.",
+        "Neptune has the strongest winds in the Solar System: 2,100 km/hour (1,304 mph).",
+        "Domesticated silkworm moths have wings but cannot fly."
       ]
     },
     "fortune": {
@@ -7846,5 +7867,5 @@
       }
     }
   },
-  "updated": "2026-12-13T20:06:52.120Z"
+  "updated": "2026-12-14T23:00:09.549Z"
 }
