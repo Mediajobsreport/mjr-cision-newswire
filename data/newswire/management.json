@@ -1,11 +1,75 @@
 {
-  "generated_at": "2026-12-14T14:16:38.254Z",
+  "generated_at": "2026-12-15T11:36:44.985Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "management",
   "page_url": "https://www.mediajobsreport.com/management_news",
-  "count": 36,
+  "count": 37,
   "releases": [
+    {
+      "company": [
+        "Office of the Secretary to the Governor General"
+      ],
+      "date": "20261214T142000+0000",
+      "dateline": "OTTAWA, ON, Dec. 14, 2026",
+      "feed": [
+        "prnj_cnw",
+        "CNW",
+        "CNW_FOR_US_WEB",
+        "CNWCOMP"
+      ],
+      "geography": [
+        "ONT",
+        "CAN",
+        "NAM"
+      ],
+      "industry": [
+        "USN"
+      ],
+      "language": "en",
+      "multimedia": [],
+      "release_id": "20261214C7486",
+      "status": "PUBLISHED",
+      "subject": [
+        "MAV",
+        "PER"
+      ],
+      "summary": "<p><span class=\"legendSpanClass\">OTTAWA, ON</span>, <span class=\"legendSpanClass\">Dec. 14, 2026</span> /CNW/ -- Her Excellency the Right Honourable Louise Arbour, Governor General of Canada, will receive the credentials of four new heads of mission during a ceremony at Rideau Hall on December 16, 2026.</p>\n<p>The following heads of mission will present their credentials to the Governor General to officially begin their diplomatic missions.</p><p><b>Date:</b> Wednesday, December 16, 2026<br></br><b>Time:</b> 1:30 p.m. <br></br><b>Location:</b> Rideau Hall Ballroom</p><p class=\"prnml40\">His Excellency Markus René Seiler<br></br>Ambassador-designate of the Swiss Confederation</p>",
+      "ticker": [],
+      "title": "Media Advisory - Governor General to welcome four new heads of mission to Canada",
+      "url": "https://contentapi.cision.com/api/v1.0/releases/20261214C7486",
+      "body": "\n<p><span class=\"legendSpanClass\">OTTAWA, ON</span>, <span class=\"legendSpanClass\">Dec. 14, 2026</span> /CNW/ -- Her Excellency the Right Honourable Louise Arbour, Governor General of Canada, will receive the credentials of four new heads of mission during a ceremony at Rideau Hall on December 16, 2026.</p>\n<p>The following heads of mission will present their credentials to the Governor General to officially begin their diplomatic missions.</p><p><b>Date:</b> Wednesday, December 16, 2026<br></br><b>Time:</b> 1:30 p.m. <br></br><b>Location:</b> Rideau Hall Ballroom</p><p class=\"prnml40\">His Excellency Markus René Seiler<br></br>Ambassador-designate of the Swiss Confederation</p><p class=\"prnml40\">His Excellency Elmer José Germán Gonzalo Schialer Salcedo<br></br>Ambassador-designate of the Republic of Peru</p><p class=\"prnml40\">His Excellency Jayasundara Mudiyanselage Chandana Rohana Kumara Ambagolla<br></br>High Commissioner-designate for the Democratic Socialist Republic of Sri Lanka</p><p class=\"prnml40\">His Excellency John K. Samuel<br></br>High Commissioner-designate for Malaysia</p><p><b>Notes for media:</b></p><ul type=\"disc\"><li>To guarantee your access to the ceremony, we ask that you please confirm your attendance with the Rideau Hall Press Office at <a href=\"mailto:media@gg.ca\" target=\"_blank\" rel=\"nofollow\">media@gg.ca</a>.</li><li>Media are asked to arrive at the Princess Anne Entrance no later than 1 p.m.</li><li>Photos taken by the Governor General's official photographer can be made available upon request.</li></ul><p><b>Stay connected:</b><br></br>Follow <b>GovernorGeneralCanada</b> on <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4844109-1&amp;h=3399065306&amp;u=https%3A%2F%2Fwww.facebook.com%2FGovernorGeneralCanada&amp;a=Facebook\" target=\"_blank\" rel=\"nofollow\">Facebook</a>, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4844109-1&amp;h=2352070397&amp;u=https%3A%2F%2Fwww.instagram.com%2Fgovernorgeneralcanada%2F&amp;a=Instagram\" target=\"_blank\" rel=\"nofollow\">Instagram</a> and <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4844109-1&amp;h=3146593344&amp;u=https%3A%2F%2Fwww.youtube.com%2Fuser%2FCanadaGG&amp;a=YouTube\" target=\"_blank\" rel=\"nofollow\">YouTube</a>.</p>\n\n\n\n<p>SOURCE Office of the Secretary to the Governor General</p><img alt=\"\" src=\"https://rt.newswire.ca/rt.gif?NewsItemId=C7486&amp;Transmission_Id=202612140920CANADANWCANADAPR_C7486&amp;DateId=20261214\" style=\"border:0px; width:1px; height:1px;\"></img>",
+      "source_company": "Office of the Secretary to the Governor General",
+      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prnml40{\nMARGIN-LEFT:3.33em !IMPORTANT\n}\n\n",
+      "sub_title": [],
+      "websiteurl": [],
+      "mjr_categories": [
+        "management"
+      ],
+      "mjr_review": false,
+      "mjr_classification": {
+        "categories": [
+          "management"
+        ],
+        "review": false,
+        "scores": {
+          "college": 0,
+          "advertising": 0,
+          "digital": 0,
+          "engineering": 0,
+          "entertainment": 0,
+          "management": 0,
+          "radio": 0,
+          "television": 0,
+          "podcast": 0,
+          "tradeshow": 0
+        },
+        "reasons": {},
+        "news_score": 0,
+        "excluded": false
+      },
+      "imported_at": "2026-12-15T11:36:48.460Z"
+    },
     {
       "company": [
         "National Institute on Retirement Security"
