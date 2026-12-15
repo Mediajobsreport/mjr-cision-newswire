@@ -1,367 +1,223 @@
 {
-  "updated": "2026-12-14T18:17:37.948Z",
-  "source": "GDELT",
+  "updated": "2026-12-15T14:15:43.605Z",
+  "source": "Google News RSS fallback",
   "category": "all",
   "articles": [
     {
-      "title": "Detroit voters skeptical of Abdul El - Sayed 2028 White House bid chatter",
-      "url": "https://www.foxnews.com/media/detroit-locals-want-el-sayed-finish-senate-term-donors-strategists-reportedly-eye-white-house-bid",
+      "title": "Trump tells G20 leaders he doesn’t respect some of them ‘even the slightest’",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM3B4amtqaFdXaXdhV3MwYnRVclZJZlFWRktlWjM0eDF3Rl9yYVkyQ2VCTlBFalZXYzA3SzlSblk0eXRTUjVFXzZfQ3hDcGlTdGl2TzhVZWRfUzlpYTNRMzBZSm5xUzBKczY1NkxJbzJHbEs0dDhvemhLOTN1V0VjQ3NDVk04MFNPWVJJOEpxVGh5UFFZbjI4VmpETdIBoAFBVV95cUxOTzJZOUFuTU13R1BhU3JXLWxGd2tRcHJFRTljSXJTUVJNZlhrNVhKeHVoZk0xTzA4Ums2R09seHQ2bXZWdmtPM3duc0tsWkwzVUlwWDdoMHc4N3dLdTdmcnJobzNtck93aFk5U3B6SDZzV0cxT0lXVzdKbXN5RUJGX3ROTF9sSGlsYzRXbkIzOHlmUWZVazY3VWFza01tSkxX?oc=5",
+      "domain": "thehill.com",
+      "seendate": "20261215124000"
+    },
+    {
+      "title": "India-US agree to trade deal, targeting $500 bln trade by 2030",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
+      "domain": "reuters.com",
+      "seendate": "20261215105536"
+    },
+    {
+      "title": "Trump, Xi take centre stage at G20 as trade truce nears expiry",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+      "domain": "reuters.com",
+      "seendate": "20261215124954"
+    },
+    {
+      "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQWJaazNxNGw1ejRNcnRrTWJ3bnROdmRQN09vUUFIUzVERjFJQjN5OC10dlhORG91V01WcHp6VlVOUzFZbnhvQkdrMUNiR1doN2swWV9HTXl3aW9MVThiY1FVQUgwYldfZVJnWTl0NE52VVJpeDFPenRrOFVBTEFuM3QxTQ?oc=5",
+      "domain": "npr.org",
+      "seendate": "20261215083801"
+    },
+    {
+      "title": "Russia and Ukraine to conduct the biggest prisoner swap of the war",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIM3hmeFBlbWdxMTIxVWZWWjhUQ0dSQUpFbDRFT1NCMnB0Q1FpRU1pLTIxQlgyUVN5Ty1fQV9BbzhnbWloUS1vS015RzF3YkliSll3S096UGZEbUJlamozdnJBdTlZWVVOamIwRHY1NWJJdzN6b3pmMFlB?oc=5",
+      "domain": "cnn.com",
+      "seendate": "20261215095826"
+    },
+    {
+      "title": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtdnRXS0xPd2QxcnZ5M1RhdUFYZl9QeEVFeTItNVlxOEFNcWgtUnE1SDZoZ0ZQYzV0N1lqYkF6QnVFYThZS1NDSGlZak1oNlJaVXZtRk5oY1QyWDA?oc=5",
+      "domain": "bbc.com",
+      "seendate": "20261214222515"
+    },
+    {
+      "title": "3 people injured after 2 aircraft collide on taxiway at John F. Kennedy airport",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbnBUd0stWm1xcjB1SVZJbWFDLUxRRUdCRlEzNVpsY3hyOVpSaFpHNk5zSzJvamp5OHNyaGpXSmpNOEJKTk5kb0NqUHppbmNScEVDN2c5RnA3SXdfd0xKZmpEQnBNa3M3R3VhSGo3V3NlLUJwZGhHQ3FwVFBEMm5xUzZjaWY4VFVhdTJCYQ?oc=5",
+      "domain": "cbsnews.com",
+      "seendate": "20261215135709"
+    },
+    {
+      "title": "4-month-old baby dies after being attacked by pet raccoon at home daycare in Florida, officials say",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRVRnS21UUUFIdHFkZW5jZVhZRHNtQjFsQnFmOFByckZsRUFTMHBLUjRwWXlzT0xnMXZQUHc4U0ZYV19qNFNjTGVEZF9BaU9RNVp4dTJVcEpVaXlxYllLNklqNFRQbnJuMEY2Zl9Bak5hallDQnAwZ0t6UGJUbTB3U1NHUzNtbV8tdk90bFhRbW5TazFyMnhMSENqZTZFdGVnY0Rrdnp3ZmhPQUllbVZsU3dHbkhhY2M?oc=5",
+      "domain": "6abc.com",
+      "seendate": "20261215112603"
+    },
+    {
+      "title": "California's Supreme Court poised to reject Newsom's request to commute hundreds of death sentences",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbkJRSGxvVjNvc2pRLTl5dUxROGVId083SXZrdVdKUmtwb1YxUzk2dGVjcWdfNzRlZ3RyOHRHRVBOdmlfWm9NZ1lkSTUtSXlINGkzVGNTS2ZaUUZaQ0tBLWE5akRFRjRteU13UGVkRWZjV21GNFAwdGN0emc1STBmNHdfd3JzT0tRUEdaeUpB?oc=5",
+      "domain": "kcra.com",
+      "seendate": "20261215061800"
+    },
+    {
+      "title": "For 2028, electability matters less to voters than you might think",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYmd0VTBfOEZSZUNQVFlkQnlfbkFFaGVuaUlvRGFFUmUxcWVONk9kWUd1aHE3NUJfeE1IcllqZjh3UlZPRmR3XzExbjE2Ulo0THRvQzNCT1FBOFNTdlFpMlFzTmRpRE9fWURXYWdSUVVmY1RVUDdJS2ctRkRNVmp4VUR3UUVRUQ?oc=5",
+      "domain": "politico.com",
+      "seendate": "20261215100000"
+    },
+    {
+      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LUUd2dEY5Y2VTR3lLN0FZMW84LUl0SzVDY1VYVE1kZF9YZEFoQUdkVHdabWhEUmtIR2JCYzVPZGwzaFNDaUFiVC1ub0RCejZwZ1dKR3JCcjVmNVZBUGZqTkYyNVRjSHlHbVBjYmxEMA?oc=5",
+      "domain": "npr.org",
+      "seendate": "20261215101620"
+    },
+    {
+      "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmRwbEh4b2NDZVc3a2NDMDdhbDlNRzZ3dDFXdlh3NTBJQUJGc1BlSDNKbVVFVGtjMzZxaXJjY0tUcWxQOUxUU3ZZblhEWGVWa1lBRnBZdDBWQ09QY1ktT1BYNDZzRENaMUN6ajl5bDNFNl80bUViWVhKR2lUNW12cFl6d3B1VDhEeTh4SEczbE4?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261215100224"
+    },
+    {
+      "title": "Pope calls for ban on lethal autonomous weapons and binding global rules on AI - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0swVGFqTnFmYzYyd3JhS181U2NuR3UxdkZzLWtzZFg1bUJ5MU5pb0tyek5fZm43MVJhRGh4eHhxN2NnZWRPQkVqX3R2VjQ0M1lyMDZ0U2UyM1lUSzQ0cXFvNUpvNnFFMlFENnhRV0dEblppRVNET1JaSjhOYjJIbnJFYVpoQmZvM25SWm9MbnU4THkycVphRGxycEJQQ0hTckVkbEc5T0dPd20tMWfSAbMBQVVfeXFMUHlGeG45eFg1bE5mNXRvWnJZR3BLZFhILVdCUlhjdVZGTXEzRFZhRzJjaE9rN1U0YU5FZHp2a21mclRBQmxuVDhfeDUtQlIydnVjSkNXbzlXbWdoMmVTaGdCQ1lXNVRhR1F6bTY0NlJHdXJUZEw1V3BCckxOaXVVYU1JbkxaRFlaWHVhTl9IUVVxckViQnIxeXBqN0xyaDRzRS1DUzdIbm1MN1hHVzBQVlg3cEE?oc=5",
+      "domain": "abcnews.com",
+      "seendate": "20261215113756"
+    },
+    {
+      "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNlJlbl84V3BGallUOVloWjZvaEVYSEJCZW5qZXZWNzhORHptSUlHUkdjdVJjR185d0w1ZW9lbVFOWnZ5clNxNC1jcUZ3N21SN2YtWnR1RlVaVnJNNHA2RXZ3OGtHUjZyWGd1dHNzTE94Qll2T0JPZDBkNUEwSm5VMzRTcHlMSUV6aEtJQTdZNl9UZTJFUlZMTEVQYXhRUFJYcFE?oc=5",
+      "domain": "theguardian.com",
+      "seendate": "20261215132200"
+    },
+    {
+      "title": "Oracle Earnings: AI Spending Continues But is Generating Returns",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ERTRxRDdIRXJhUUZGaTd3UUxzc3dTbDBYWkhaNEtDSWtqeVRPd3BDVF9QaHRTd2ZRbHN1NFYyWGJTQ0pSNi1sVWJqMVBoOVRTaml5dWRSbDR4YndRRjVxV0JlemcxNTNQdXlIdko0MUtoc3NVUmdEZA?oc=5",
+      "domain": "barrons.com",
+      "seendate": "20261215112300"
+    },
+    {
+      "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYW1sdEVQdm9LUndlQzFCRHZOZ29vNjM5SmN5YzJHcEdTdDgta0tjUHJIdGFlODdrU0NXanFDRmY2YzdKNy1PMklPOXJkLXFVeHU0RmpBc0g2U25acTFnak1ISm05cWozZDhnUnBwWlJjZEZpcDE0dkdaQlJpMEN4N3pYNUU1N3hTZ0RyeFFoNUdMOFl1RkF4NUNvVEZQcDdKQjF4UkE2cjJqbENXU052dWdnYw?oc=5",
+      "domain": "npr.org",
+      "seendate": "20261215100000"
+    },
+    {
+      "title": "Principal's 401(k) outage has lasted almost two weeks. Cybersecurity pros say that's the new normal.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGFxU1Q3Ym5zaWo0QmZvVjRCRDN2UU1XVk9LUXNwb1hvd05USEZpcHpUYnY0b2pyV0lWLTNYODkzY09QY0Yyd0RvZFYwclBzUVppOGRORGQzY1V5Nk41Tm5tVVpMS0t3VndKOWFRVjgwcmJwZXdjc1NuWE45ZTcwRk5Tbk1sWnNYZk83aV9CaWtZcU1zMHZ6bGVGSTFGY0lQMDhjWDk5WGxvQQ?oc=5",
+      "domain": "businessinsider.com",
+      "seendate": "20261215000200"
+    },
+    {
+      "title": "J.P.Morgan, Jefferies lower S&P 500 targets as market rally loses steam",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaFZWSGZtNk92bkZrQ1B2Ujk2aUxCT0d5S3VLZGJwU1MtVk5SaHFmdUFNVV9wdVpLOWNqSDNGQWhBOXk4c053WGJJYm9YZXdfWWFoMjVxdEdjVnJWa2tYNUd5dDFRMkNmSVJZSkVRRlFIdDlmMWVzVWo2bERkN1Z3MG9CQUdfbVpoc2xYR05fMUYyekdkSjZvTDhoakpnUQ?oc=5",
+      "domain": "reuters.com",
+      "seendate": "20261215063009"
+    },
+    {
+      "title": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
+      "domain": "reuters.com",
+      "seendate": "20261215032639"
+    },
+    {
+      "title": "Apple Releases macOS Golden Gate 27.3 With Live Activities, Safari Vertical Tabs, AI Privacy Controls and More",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WcURtYi1ON0ZRY3k1VTgwN0VndlZjWkxtRDNBeWsyTmctaF9MMXExamY5al9wRUNZdThCaDlpWVNiQTgyME5Qa3JkcUpMR3VLWmpvLUQxcEY5WXpBd0JRem9sbENGOE9OU3ZENmd6TlQ?oc=5",
+      "domain": "macrumors.com",
+      "seendate": "20261214182046"
+    },
+    {
+      "title": "OpenAI’s New ChatGPT Tool Skydive Can Quick-Control Your Mac Completely With Voice",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcURPTDNIZTBfUXloUU1paWJ1eWNndHBiLUpLMjM1aTMyLXpwcUhpdXJCVTMzTnl4dV9NdWVNZ1E0NmVnUUxZV0N5SFdwYVZVXzd2SDVRRDh0bHdjdVJJRk5pTGFuMWZfdUdPOEl0UFdMYUFXMVIxV1U1UVd1OTZoMHhCVnRqV1lWWmFWS0JTSFJOckM5Qi1reVVB?oc=5",
+      "domain": "cnet.com",
+      "seendate": "20261214190014"
+    },
+    {
+      "title": "Even AI agents get distracted by video games, study finds",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGN6MGJmTk5WS0gxUFVzbF9nX0NSbExYQzJKMGtYbERTUWwycGEzYWpYQzRjaHAwN1gtYXJ3SkgtZ2kzcGhVdWpkZV9wV1g4eTZJSGlDdGlfamJfNFFKR0VjVDNqY2U5Z0pNd0RiT21zaFhXajVlRmE2a1VXcnRfTC1NWXJGUmdBRXowb2EyR0o4OVJEZEEwQzc0RGtwY2U3Y0I1dmxvQ0p3dFpsM1dNNjR0cFlIM3M?oc=5",
+      "domain": "theguardian.com",
+      "seendate": "20261215100000"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,’ ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns for a ‘Genuinely Terrifying’ Turn as Doctor Doom",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUE9CNS16R21qb3RXWU5LUUlPS3hPUVVvOTkwTkx6MFpiaXR5M25LZEpPWXhHNUxRcWRmT24wNHFuZ0d5bUZSeUYwekppaTU2UUdHUzRXbm1NbklVLTdFMFB5d1VxNXdyWUZKX3NaM0lYTzJ3aVMtdFh4VkpFZWFCUWYta241TGdpNXhCeHpxUWdvNUd6RGNnZUtJTVlUQQ?oc=5",
+      "domain": "variety.com",
+      "seendate": "20261215062700"
+    },
+    {
+      "title": "Who Won ‘The Voice’ 2026? Season 30 Winner Spoilers Revealed for NBC Show!",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwRS1la0ZheWZBN0loSERCWklDMFpHaGMyMDB0ZERvUGZCcHJDUzVfT3VnUmJpMHF4NmpWbE1lSjNCNzFkVDdzRnkyLXF0RjMyNWNJLTdEXzAxR3VVV25rRmlR?oc=5",
+      "domain": "imdb.com",
+      "seendate": "20261215082524"
+    },
+    {
+      "title": "NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking stats",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcU1Cdmp4ZnY0YzI5LXp4ZndhTlZ6UmFIQlFSaUVBSGJQWVJEYkdiVGQ4N2lzclhYdEx6SkNuc1NsZ1VReDhLY2FjLWh3bXJwN0NBby05U2E4Y0hFWXExNUI3Wk5iSW54eGwwNEdCRTNGTXh0Tzc5bmxpa3hObEM4bllMUmx1cG13RjVCRjNhYjhuZTkwNW1nUXZXU1hyRHc1Vmc?oc=5",
+      "domain": "espn.com",
+      "seendate": "20261215112000"
+    },
+    {
+      "title": "Jacksonville braces for heavy rain as Steelers-Jaguars heads into another rain game",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRkFjVHViQ1liVnN2SVk5bWJlY0tnWG16dFotdmhCN3U3dzVYVXd1OGRqWFM5Ymp6NGhrbU1zZ2N6ZjBnTXJoWFJaRU1zRmhkTThQTkpYdGRBeE9Pc25ienVEMkJ4Z2Fzb2VXTWtnZ0N3aTZ2dG91cFFtc1FCSHZ6NlJKNlcxSTg?oc=5",
+      "domain": "wtae.com",
+      "seendate": "20261214224635"
+    },
+    {
+      "title": "NFL Week 14 Sunday aftermath: Can anyone stop 49ers? Seahawks, Commanders make playoff push",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObkVlZUVIMkVPVk5CTDIwLUR0ZXFEOURsa25mR1I1MGthM09OdGtKSFhoZ0owbENTdVRWNFJuWm9PQlpIYUNPUlEtUElFQlZUT0Etak9ROVdISXktSUFqSklFRUFITnItTGR2ckdXbElkNXNVZ25kVS1DQWc3cUVfcEwzR0VQOHZ4b1R5QnNETnpnajRpaXNwdjlvbFZqWUpuSmtOTnRwU0tPOFcycEVqam1IMA?oc=5",
+      "domain": "nfl.com",
+      "seendate": "20261214202038"
+    },
+    {
+      "title": "Don’t Sleep on the Jaguars, the Most Overlooked AFC Contender",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HYmxOQldjUXZsSW1kZ09CaF9NRy02SjF5THhmWlN0WlUzR3pQVHljcG8wNVNFSERNZGtBSE1XVUJ5SVFXZU15M1FxMmExcl9QRzNyVzAxVDdOcV9OMHMwd2RLLUZSOERaeE9weg?oc=5",
+      "domain": "si.com",
+      "seendate": "20261215042407"
+    },
+    {
+      "title": "NASA’s Roman Space Telescope Blocks 99.9999% of a Star’s Light To Reveal Hidden Worlds",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnBwS0l6UU1zWDlDZElSNjRzU1hIUjJqN2tfOEtreGxFU29rT1lRVGxjQmhXQ1AyR1lpTkVINmh4ZWcwYlg0VzRWYm94QjVodDQzaTJjWWZmT0pnQ0dGNm03TVFod3d3eFRZT3V5eTVzOWpvMUZManpmc0g1TDJEYkJ0YUV4MFhhN2tQQm9fSVczWHRJRDBYd2lfSFJmcTh4S1JHcnA1NHBLVlN4c2c?oc=5",
+      "domain": "scitechdaily.com",
+      "seendate": "20261214015622"
+    },
+    {
+      "title": "Another Shrew Just Dropped",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KSGFLazFyV3RIUFdBbmg5YjVJcWVhMUxfYUJ4VnpmTTFEbXZhT0JnUmtNdnJHUTZHQ1dXV25PX2RWMFZZd1VXMENwWHN3LTlycDR6X3dyRjh1TDZzY1EwWHF6OXdHUUhvYUp1RmJtQ2VQMzRwZjBpanVOTjE?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261215024627"
+    },
+    {
+      "title": "Geminid meteor shower 2026 puts on a spectacular show worldwide (photos)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVG8zeXcybWl5Vjc4V05vLU5fVkhzb2RvU2M5Ui1qLUoyVkxMYkNTSkNpMkJ4cVNmMTF3QXhwRmJqRjR2MXhJZjlZcDZGcnRzNGttQWtWOWh2MGhNTHkwcEFac0stbHgyNnlHdmJrMVJhbF9DMGcyUU5aQkVneGdMMWNmeVlOd0NBSWFMVGtRR3ZGTEpRSWNxQmlHcXIzQXNBT012SXEwc2Z5VUZIZkszODBFOHBBTWJCa0E?oc=5",
+      "domain": "space.com",
+      "seendate": "20261214110332"
+    },
+    {
+      "title": "Voyager 1 Lives Once More",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkU3JFTE1zUkZvb0ItYnV5a2hFc0xsa0NJdks0aUhDWWxqQmdQVEZ1WUNLRktPdktBZkgyeDRQejJDUDZ0a3d6Y0ZZSl9wczZuYU94RkEzN3dzQXNoTHBpLVVGd2txX0ZiYkE?oc=5",
+      "domain": "hackaday.com",
+      "seendate": "20261215030000"
+    },
+    {
+      "title": "Ohio reports first measles death in decades, bringing U.S. toll this year to 18",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQanBGcENWQmRWS0R2aUpXazhUbFVYaXJxUzd3TTJOUWlCNTBvWFhSZXdaektkakFUa2pKQzlTcnJZeEZ5VEJQV0RKcFVBeTNkd1JpWmNmcXk4TVFzVmgyemYzUk5jcVVPaE5RZzNqZzRueE1UYnNBYzBMd1pZbTRTNHFhUGdQcnVsbjg5OXVPRWR5SzdCajNabU5ldTBUUnUtd1VQZnppaVlBQ0hNU1Y3amFwcjFqX2lva3Jr?oc=5",
+      "domain": "nbcnews.com",
+      "seendate": "20261214220739"
+    },
+    {
+      "title": "CDC, FDA warnings on injectable glutathione tied to Bexar County lawsuit",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbEFTQ0lDMWx3R2pQSERYcWVQeDM2emR6MExoX1d4VUtmSlY4YVpWRkIyN0RRRk95MzlMN3FXTnh6QTdUcFBCVEJYWEpJbE92eGpfejdNc1RUVURBQ0NWQjFjSFZYUjRRaXNBUEk2SG42anRVLXNPU05rMUFWTDJhVVlUamN1TWhXNjE5RlNlZ3A4UFNhRUxZNldEOEZJdHhNTlNLaVQ4TVB0d1VIdWJaSzNwTHV4TFNkSXlIS0EtOUNwZGlkZ0E?oc=5",
+      "domain": "ksat.com",
+      "seendate": "20261214160016"
+    },
+    {
+      "title": "New blood test could catch a deadly cancer before it’s too late, researchers say",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNGI1SWNIbUpqMWl6dGxVN3dvMHV0Q1BVV0ZDSjNrc3pjbjhybEpIdHhuZlpPazlXMmFBeExqOVZPS1pBSEx4Nmp0UTAyYjhUU2VUTHoyVTBURU5GVTJsd2ZXMEJ5ZXkteWdaOVpHWTNxTGVpU2tDQ3ZfSkZveTN2NXdHLW5mSlhBdjNOM0FEZWNoOGlsMV9PTE9ySWIxUdIBowFBVV95cUxQQlZVTHZUN3dLTTlWcGp3WXJEeFlHVUl0dDQtUUtTR1AzNXlYby1nX3d4U3phQnlhVTlaWGxFTmZzX1o4bnYzTjNlYkktRlQ5MUR3aW1SMkg5b0RIUFpEM0pQZGZuRXdGNElwZ2xWdXN5TGwxeE5IbGFsbzNSM2FpRFJGLWNzM2sxTndZVGF6a3BYZUx0dHdHOG12Ul9GbUFYTlpV?oc=5",
       "domain": "foxnews.com",
-      "seendate": "20261214T174500Z"
+      "seendate": "20261215120012"
     },
     {
-      "title": "Cybersecurity Stocks on Track for a Record Year on AI Hacking Fears",
-      "url": "https://www.businessinsider.com/cybersecurity-stocks-record-gains-ai-hacks-encryption-crwd-panw-2026-12",
-      "domain": "businessinsider.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Karate Became a Shared Family Hobby but We All Have Our Own Goals",
-      "url": "https://www.businessinsider.com/martial-arts-karate-shared-family-hobby-have-our-own-goals-2026-12",
-      "domain": "businessinsider.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "United Wont Let You Forget It Has Starlink As It Battles Rivals",
-      "url": "https://www.businessinsider.com/united-airlines-starlink-wifi-inflight-airline-war-elon-musk-12",
-      "domain": "businessinsider.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Google New Gemini AI Agent Taps the Company Biggest Advantage",
-      "url": "https://www.businessinsider.com/google-gemini-agent-ai-ecosystem-advantage-gmail-2026-12",
-      "domain": "businessinsider.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "26 - Year - Old Makes Annual Income Converting One Van , See $225 , 000 Build",
-      "url": "https://www.businessinsider.com/converting-van-luxury-tiny-home-earn-annual-income-photos-2026-12",
-      "domain": "businessinsider.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Amazon stock forecast 2027 : Why one Wall Street bank sees big gains as AWS AI growth accelerates",
-      "url": "https://www.aol.com/articles/amazon-stock-forecast-2027-why-170225000.html",
-      "domain": "aol.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "How Much You Should Tip At A Buffet ( And If You Even Need To )",
-      "url": "https://www.aol.com/articles/much-tip-buffet-even-163500000.html",
-      "domain": "aol.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Today mortgage rates : 30 - year fixed 6 . 75 %– 7 . 5 % as posted lender rates hold across the board",
-      "url": "https://www.aol.com/articles/today-mortgage-rates-30-fixed-171023000.html",
-      "domain": "aol.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Ohio could finally see snow this week . Where and how much to expect",
-      "url": "https://www.aol.com/articles/ohio-finally-see-snow-week-165416000.html",
-      "domain": "aol.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Americans are the most scared about retirement theyve been in a decade here the major fear crushing their confidence",
-      "url": "https://www.aol.com/articles/americans-most-scared-retirement-ve-171500000.html",
-      "domain": "aol.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "The most important Social Security changes of 2026",
-      "url": "https://www.aol.com/articles/most-important-social-security-changes-170915000.html",
-      "domain": "aol.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "How AI Is Changing Holiday Shopping and What to Know",
-      "url": "https://www.aol.com/articles/ai-changing-holiday-shopping-know-170104000.html",
-      "domain": "aol.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "3 Food Stocks for 2027 : One Raises Its Dividend , One Holds Steady and One Suspends It",
-      "url": "https://www.aol.com/articles/3-food-stocks-2027-one-164743000.html",
-      "domain": "aol.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "New York Unused COVID Hand Sanitizer Cost Taxpayers $313K to Dispose of and There May Be More",
-      "url": "https://www.aol.com/articles/york-unused-covid-hand-sanitizer-165004000.html",
-      "domain": "aol.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Boeing stock down on 777X engine setback , as first deliveries may be at risk",
-      "url": "https://www.aol.com/articles/boeing-stock-down-777x-engine-171214000.html",
-      "domain": "aol.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Boeing Is Now Archer Aviation Biggest Shareholder . Here What Boeing Got -- and What Archer Gave Up .",
-      "url": "https://www.aol.com/articles/boeing-now-archer-aviations-biggest-170502000.html",
-      "domain": "aol.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "What Are The Disadvantages Of A High - Mileage Lease Vs . Purchasing A Used Car ?",
-      "url": "https://www.aol.com/articles/disadvantages-high-mileage-lease-vs-161500000.html",
-      "domain": "aol.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Teen measles death confirmed in Ohio , state 1st fatal case in decades",
-      "url": "https://www.cbsnews.com/news/ohio-teen-dies-measles-complications-first-death-decades/",
-      "domain": "cbsnews.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Canadian pilot who dropped leaflets over Cuba and crash - landed in Everglades arrested in Florida",
-      "url": "https://www.cbsnews.com/news/canadian-pilot-leaflets-cuba-arrested-florida/",
-      "domain": "cbsnews.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "SpaceX shares are hitting kid Trump Accounts . Here what to know .",
-      "url": "https://www.cbsnews.com/news/spacex-shares-deposited-trump-accounts/",
-      "domain": "cbsnews.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Brewers First Baseman All - Time Ranking",
-      "url": "https://www.mlb.com/brewers/news/brewers-first-baseman-all-time-ranking",
-      "domain": "mlb.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "12 - Foot Python Crashes Through Glass Enclosure , Scaring Caretaker on Video",
-      "url": "https://www.tmz.com/2026/12/14/python-breaks-glass-enclosure-scaring-caretaker/",
-      "domain": "tmz.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Journey Drummer Deen Castronovo Collapsed While Walking Off Stage Before Shocking Death",
-      "url": "https://www.tmz.com/2026/12/14/journey-drummer-deen-castronovo-collapsed-while-walking-off-stage-during-final-performance/",
-      "domain": "tmz.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "JonBenét Ramsey Dad Insists Wife Patsy Didnt Write Infamous Ransom Note",
-      "url": "https://www.tmz.com/2026/12/14/john-ramsey-defends-patsy-infamous-ransom-note/",
-      "domain": "tmz.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Book of Mormon Worker Fell Unconscious as Paramedics Tried to Save Him Before Death",
-      "url": "https://www.tmz.com/2026/12/14/book-of-mormon-crew-member-fell-unconscious-during-fatal-heart-attack/",
-      "domain": "tmz.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Jacky Liang Death : 17 - Year - Old Suspect Pleads Not Guilty to Murder",
-      "url": "https://www.tmz.com/2026/12/14/jacky-liangs-death-17-year-old-suspect-pleads-not-guilty-to-murder/",
-      "domain": "tmz.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "TMZ , NYP The Low Down : New Questions in Reiner Murder Case One Year Later",
-      "url": "https://www.tmz.com/2026/12/14/rob-and-michele-reiner-murders-anniversary-brings-new-questions/",
-      "domain": "tmz.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Can You Trust AI for Your Holiday Shopping ?",
-      "url": "https://time.com/article/2026/12/14/ai-shopping-holidays-2026/",
-      "domain": "time.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Toni Basil , Debbie Allen to be inducted into 2026 Dance Hall of Fame",
-      "url": "https://www.latimes.com/entertainment-arts/story/2026-12-14/toni-basil-debbie-allen-to-be-inducted-into-2026-dance-hall-of-fame",
-      "domain": "latimes.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Dune : Part Three : Out not with an Oscars bang , but a whimper",
-      "url": "https://www.latimes.com/entertainment-arts/awards/newsletter/2026-12-14/dune-part-three-oscars-analysis",
-      "domain": "latimes.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Stock Market Midday , Dec . 14 : Markets Edge Higher as Tech Steadies , Oracle Gains Ahead of Earnings",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-midday-dec-14-markets-edge-higher-as-tech-steadies-oracle-gains-ahead-of-earnings/",
-      "domain": "fool.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Chewy vs . Booking : Here the Stock Id Choose",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/14/chewy-vs-booking-here-s-the-stock-i-d-choose/",
-      "domain": "fool.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Why Im Buying Oracle While Others Sell",
-      "url": "https://www.fool.com/investing/2026/12/14/why-i-m-buying-oracle-while-others-sell/",
-      "domain": "fool.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "The Smartest Consumer Stocks to Buy While Tech Stocks Stumble",
-      "url": "https://www.fool.com/investing/2026/12/14/the-smartest-consumer-stocks-to-buy-while-tech-stocks-stumble/",
-      "domain": "fool.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Should You Buy Anthropic Stock Before the Year Ends ?",
-      "url": "https://www.fool.com/investing/2026/12/14/should-you-buy-anthropic-stock-before-the-year-ends/",
-      "domain": "fool.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "If a Stock Market Crash Is Coming , This Dividend King Could Be the Smartest Place to Park Your Money",
-      "url": "https://www.fool.com/investing/2026/12/14/if-a-stock-market-crash-is-coming-this-dividend-king-could-be-the-smartest-place-to-park-your-money/",
-      "domain": "fool.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Rocket Lab Wont Set a Neutron Launch Date Until Testing Wraps Up in Early 2027 . Ill Make the Prediction for It .",
-      "url": "https://www.fool.com/investing/2026/12/14/rocket-lab-wont-set-a-neutron-launch-date-until-testing-wraps-up-in-early-2027-ill-make-the-prediction-for-it/",
-      "domain": "fool.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025 ?",
-      "url": "https://www.fool.com/investing/2026/12/14/is-nvidia-stock-a-buy-after-hitting-its-lowest-price-since-may-2025/",
-      "domain": "fool.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Is Walmart Soaring Share Price Signaling a Recession Is Imminent ? Jim Paulsen Thinks It Might Be .",
-      "url": "https://www.fool.com/investing/2026/12/14/is-walmarts-soaring-share-price-signaling-a-recession-is-imminent-jim-paulsen-thinks-it-might-be/",
-      "domain": "fool.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Is a Stock Market Crash Coming in 2027 ? Here What History Says .",
-      "url": "https://www.fool.com/investing/2026/12/14/is-a-stock-market-crash-coming-in-2027-heres-what-history-says/",
-      "domain": "fool.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Micron Stock Has Become a Solid Buy After This Latest Development",
-      "url": "https://www.fool.com/investing/2026/12/14/micron-stock-has-become-a-solid-buy-after-this-latest-development/",
-      "domain": "fool.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "MrBeast Launches New Venture to Develop New Creators .",
-      "url": "https://www.hollywoodreporter.com/business/digital/mrbeast-beast-new-venture-watchtime-studios-creators-1236775930/",
-      "domain": "hollywoodreporter.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "The Voice : Celebrity Cast : Taye Diggs , Rumer Willis and More",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/voice-celebrity-cast-taye-diggs-rumer-willis-1236775934/",
-      "domain": "hollywoodreporter.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Fortnite Reload Adds Doomsday Island to Promote Avengers : Doomsday",
-      "url": "https://www.hollywoodreporter.com/business/digital/doomsday-island-coming-fortnite-reload-avengers-1236774941/",
-      "domain": "hollywoodreporter.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Just In Time to End Its Broadway Run in January",
-      "url": "https://www.hollywoodreporter.com/lifestyle/arts/bobby-darin-musical-just-in-time-broadway-january-1236775886/",
-      "domain": "hollywoodreporter.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Berlin EFM Adds Book IP Market , Queer Pavilion , Doc Series Events",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/berlin-efm-book-ip-queer-cinema-documentary-african-cinema-1236775832/",
-      "domain": "hollywoodreporter.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Billionaire Dynasty Drama Series Fortunate Son In The Works",
-      "url": "https://deadline.com/2026/12/fortunate-son-shaz-bennett-curiosity-entertainment-1237248804/",
-      "domain": "deadline.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Lord of the Rings : Hunt for Gollum Trailer Shows Anya Taylor - Joy , Kate Winslet Characters",
-      "url": "https://deadline.com/2026/12/lord-of-the-rings-hunt-for-gollum-trailer-1237249576/",
-      "domain": "deadline.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "How to Style Ankle Jeans for Winter 2026",
-      "url": "https://www.elle.com/fashion/shopping/a74654853/how-to-style-ankle-length-jeans-outfits/",
-      "domain": "elle.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "5 Burberry Classics That Belong on Your Holiday Wish List",
-      "url": "https://www.elle.com/fashion/shopping/a74615509/burberry-classics-gifts-bloomingdales/",
-      "domain": "elle.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "The 7 Biggest Denim Trends for 2027",
-      "url": "https://www.elle.com/fashion/shopping/a74642831/2027-denim-trends/",
-      "domain": "elle.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "What Are Zombie Cells ? Experts Explain the Skin Aging Buzzword",
-      "url": "https://www.elle.com/beauty/a74579299/zombie-cells-explained/",
-      "domain": "elle.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Lela Rose on Building a 30 - Year Fashion Business After Serving Froyo",
-      "url": "https://www.elle.com/fashion/a74688280/lela-rose-fashion-career-interview/",
-      "domain": "elle.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Super El Nino - Powered Storm To Affect Millions",
-      "url": "https://590kqnt.iheart.com/content/2026-12-14-super-el-nino-powered-storm-to-affect-millions/",
-      "domain": "590kqnt.iheart.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Town Entire Police Force Resigns After Officer Tases , Pepper Sprays Elderly Woman",
-      "url": "https://kissfm1071.iheart.com/content/2026-12-14-towns-entire-police-force-resigns-after-officer-tases-pepper-sprays-elderly-woman/",
-      "domain": "kissfm1071.iheart.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Maryland Becomes First Women Team With First - Half Shutout",
-      "url": "https://real923la.iheart.com/content/2026-12-14-maryland-becomes-first-womens-team-with-first-half-shutout/",
-      "domain": "real923la.iheart.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "CFP National Championship Game To Miami In 2030",
-      "url": "https://95wxtk.iheart.com/content/2026-12-14-cfp-national-championship-game-to-miami-in-2030/",
-      "domain": "95wxtk.iheart.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "17 - Year - Old Pleads Not Guilty In Jacky Liang Subway Death",
-      "url": "https://95wxtk.iheart.com/content/2026-12-14-17-year-old-pleads-not-guilty-in-jacky-liang-subway-death/",
-      "domain": "95wxtk.iheart.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Canadian Pilot Behind Cuba Leaflet Drop Held Without Bond in Polk County After Struggle With Deputy",
-      "url": "https://kixcountry929.iheart.com/content/2026-12-14-canadian-pilot-behind-cuba-leaflet-drop-held-without-bond-in-polk-county-after-struggle-with-deputy/",
-      "domain": "kixcountry929.iheart.com",
-      "seendate": "20261214T174500Z"
+      "title": "As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mOU9OeFRoSkZHcXJlelU4a1ZJc0VxZDVsX2dfSjExZUI5MC1VTTE0Y1BlRDVHbW1MV1l4ZzRKZWM0b3RUdkpMWkVMcHVVMXdSRjBYSzh5Q1EwLTNoeGRPVHhYaHhEUFpWWDFyejBMM1VuS2NSa0Jwcg?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261209161837"
     }
   ]
 }
