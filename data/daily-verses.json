@@ -271,6 +271,12 @@
       "text": "A gentle answer turns away wrath, but a harsh word stirs up anger.",
       "translation": "World English Bible",
       "translation_id": "web"
+    },
+    "2026-12-29": {
+      "reference": "Matthew 5:9",
+      "text": "Blessed are the peacemakers, for they shall be called children of God.",
+      "translation": "World English Bible",
+      "translation_id": "web"
     }
   },
   "passages": {
@@ -543,7 +549,13 @@
       "text": "A gentle answer turns away wrath, but a harsh word stirs up anger.",
       "translation": "World English Bible",
       "translation_id": "web"
+    },
+    "Matthew 5:9": {
+      "reference": "Matthew 5:9",
+      "text": "Blessed are the peacemakers, for they shall be called children of God.",
+      "translation": "World English Bible",
+      "translation_id": "web"
     }
   },
-  "updated": "2026-12-14T23:28:22.405Z"
+  "updated": "2026-12-16T01:34:24.564Z"
 }
