@@ -47,7 +47,8 @@
         "2026-12-25": "Why don’t vampires go to barbecues? Because they don’t like stakes.",
         "2026-12-26": "How many tickles does it take to make an octopus laugh? Ten-tickles.",
         "2026-12-27": "What did one hat say to the other? You stay here, I’ll go on ahead.",
-        "2026-12-28": "Did you know the first French fries weren't actually cooked in France? They were cooked in Greece."
+        "2026-12-28": "Did you know the first French fries weren't actually cooked in France? They were cooked in Greece.",
+        "2026-12-29": "Why shouldn’t you write with a broken pencil? Because it’s pointless."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -228,7 +229,8 @@
         "Why did the light bulb feel so loved? Because it brightened everyone’s day.",
         "I was going to tell you a fighting joke... but I forgot the punch line.",
         "What did the shy pebble wish for? That she was a little boulder.",
-        "I had a dream that I was a muffler last night. I woke up exhausted!"
+        "I had a dream that I was a muffler last night. I woke up exhausted!",
+        "Why did the balloon go near the needle? It was looking for a pop."
       ]
     },
     "would-you-rather": {
@@ -277,7 +279,8 @@
         "2026-12-25": "Would you rather build a canoe or build a treehouse?",
         "2026-12-26": "Would you rather be good at drawing faces or be good at drawing buildings?",
         "2026-12-27": "Would you rather have every software update finish instantly or have every password reset work first time?",
-        "2026-12-28": "Would you rather spend a night listening to rain on a tent or spend a night listening to waves from a cabin?"
+        "2026-12-28": "Would you rather spend a night listening to rain on a tent or spend a night listening to waves from a cabin?",
+        "2026-12-29": "Would you rather always have warm feet or always have cool pillows?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -458,7 +461,11 @@
         "Would you rather have a map of every place you've ever been or have a recording of every song you've ever heard?",
         "Would you rather never see a spoiler again or never hear a song you dislike again?",
         "Would you rather have a phone that never cracks or have glasses that never smudge?",
-        "Would you rather be the person who starts the dancing or be the person who keeps it going?"
+        "Would you rather be the person who starts the dancing or be the person who keeps it going?",
+        "Would you rather have perfect spelling and terrible handwriting or have beautiful handwriting and terrible spelling?",
+        "Would you rather always get the last slice of pizza or always get the corner piece of a brownie?",
+        "Would you rather have fresh flowers on your table every week or have fresh pastries on your table every morning?",
+        "Would you rather have a bell ring whenever you have a good idea or have a light flicker whenever you forget something?"
       ]
     },
     "excuse": {
@@ -2215,7 +2222,12 @@
         "I thought the deadline was more of a mood.",
         "I had to find an envelope that wasn't for a Christmas card.",
         "I didn't want to interrupt a perfectly good nap.",
-        "I was trying to remember why I set that alarm."
+        "I was trying to remember why I set that alarm.",
+        "I was waiting for the kettle and accidentally started a new life.",
+        "I was making sure the bed was still comfortable.",
+        "I couldn't remember whether we said upstairs or downstairs.",
+        "I was trying to find a blank page in a notebook full of beginnings.",
+        "I put the task on a sticky note that unstuck."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -2997,7 +3009,8 @@
         "2026-12-25": "Giant pandas continue to defecate while resting, leaving clues to how long they occupied a spot.",
         "2026-12-26": "Humans can learn to navigate using echoes from sounds such as tongue clicks.",
         "2026-12-27": "Jupiter is the fastest spinning planet in the solar system (it only takes about 10 hours to complete a full rotation on its axis).",
-        "2026-12-28": "Adult sloth bears lack their two upper front incisors, leaving a gap that helps them suck up insects."
+        "2026-12-28": "Adult sloth bears lack their two upper front incisors, leaving a gap that helps them suck up insects.",
+        "2026-12-29": "Some tarantulas share burrows with tiny frogs that eat insects threatening the spiders' eggs."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3179,7 +3192,13 @@
         "The word \"comet\" comes from the Greek word \"kometes\" meaning long hair and referring to the tail.",
         "The blue flames at Indonesia's Ijen volcano come from burning sulfur gases, not blue lava.",
         "Neptune has the strongest winds in the Solar System: 2,100 km/hour (1,304 mph).",
-        "Domesticated silkworm moths have wings but cannot fly."
+        "Domesticated silkworm moths have wings but cannot fly.",
+        "Basketball was invented in Springfield, Massachusetts, and volleyball in nearby Holyoke.",
+        "Ring-tailed lemurs make a cat-like meowing call to help keep their group together.",
+        "Liquid Paper inventor Bette Nesmith Graham was the mother of Monkees musician Michael Nesmith.",
+        "Aristarchus proposed a Sun-centered model of the solar system in the third century BCE.",
+        "Red pandas collect scent particles with the undersides of their tongues.",
+        "Millions of short-lived plasma jets called spicules can exist on the Sun at once."
       ]
     },
     "fortune": {
@@ -7867,5 +7886,5 @@
       }
     }
   },
-  "updated": "2026-12-14T23:00:09.549Z"
+  "updated": "2026-12-16T01:24:52.670Z"
 }
