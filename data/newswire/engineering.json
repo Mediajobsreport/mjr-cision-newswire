@@ -1,11 +1,85 @@
 {
-  "generated_at": "2026-12-17T10:22:55.833Z",
+  "generated_at": "2026-12-17T16:49:35.378Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "engineering",
   "page_url": "https://www.mediajobsreport.com/engineering_news",
-  "count": 5,
+  "count": 6,
   "releases": [
+    {
+      "company": [
+        "INTEGRATED MEDIA TECHNOLOGY LIMITED"
+      ],
+      "date": "20261217T161200+0000",
+      "dateline": "SYDNEY and NEW YORK, Dec. 17, 2026",
+      "feed": [
+        "prncom_prnj",
+        "PRNUS",
+        "PRNUS_ONLY",
+        "APPLE_NEWS",
+        "PRNUS_NO_ELD"
+      ],
+      "geography": [
+        "AUS",
+        "AUO",
+        "NYK",
+        "UNE",
+        "USA",
+        "NAM"
+      ],
+      "industry": [
+        "FIN"
+      ],
+      "language": "en-US",
+      "multimedia": [],
+      "release_id": "20261217CN23300",
+      "status": "PUBLISHED",
+      "subject": [
+        "STS"
+      ],
+      "summary": "<p><span class=\"legendSpanClass\">SYDNEY and NEW YORK</span>, <span class=\"legendSpanClass\">Dec. 17, 2026</span> /PRNewswire/ -- Integrated Media Technology Limited (NASDAQ: IMTE) (\"IMTE\" or the \"Company\") an Australia company, today announced it is going to effectuated a 1-for-6 share consolidation (the \"Share Consolidation\") of its ordinary shares (the \"Ordinary Shares\") that will become effective on December 21, 2026, at 11:59 p.m. Eastern Time. The Company's Ordinary Shares will continue to trade on the Nasdaq Capital Market (\"Nasdaq\") under the symbol \"IMTE\" and will begin trading on a split-adjusted basis at the opening of the market on December 22, 2026. The new CUSIP number for the Ordinary Shares following the Share Consolidation will be Q49376132.</p>\n",
+      "ticker": [
+        "NASDAQ-CM:IMTE",
+        "NASDAQ:IMTE"
+      ],
+      "title": "Integrated Media Technology Limited Announcement - Share Consolidation every 6 for 1",
+      "url": "https://contentapi.cision.com/api/v1.0/releases/20261217CN23300",
+      "body": "\n<p><span class=\"legendSpanClass\">SYDNEY and NEW YORK</span>, <span class=\"legendSpanClass\">Dec. 17, 2026</span> /PRNewswire/ -- Integrated Media Technology Limited (NASDAQ: IMTE) (\"IMTE\" or the \"Company\") an Australia company, today announced it is going to effectuated a 1-for-6 share consolidation (the \"Share Consolidation\") of its ordinary shares (the \"Ordinary Shares\") that will become effective on December 21, 2026, at 11:59 p.m. Eastern Time. The Company's Ordinary Shares will continue to trade on the Nasdaq Capital Market (\"Nasdaq\") under the symbol \"IMTE\" and will begin trading on a split-adjusted basis at the opening of the market on December 22, 2026. The new CUSIP number for the Ordinary Shares following the Share Consolidation will be Q49376132.</p>\n<p>The Share Consolidation was approved by the Company's stockholders at the special meeting of the stockholders on November 25, 2026. As a result of the Share Consolidation, every 6 shares of Ordinary Shares issued and outstanding will be automatically combined into one share of Ordinary Shares. The Share Consolidation will proportionately reduce the number of outstanding shares of Ordinary Shares from approximately 3.4 million shares to approximately 574,000 shares and the ownership percentage of each stockholder will remain unchanged other than as a result of fractional shares.</p><p>No fractional shares of Ordinary Shares will be issued in connection with the Share Consolidation. Stockholders that would hold a fractional share of Ordinary Shares as a result of the Share Consolidation will have such fractional shares of Ordinary Shares rounded down to the nearest whole share of Ordinary Shares.</p><p>Among other considerations, the Share Consolidation is intended to bring the Company into compliance with the minimum bid price requirement for maintaining the listing of its Ordinary Shares on Nasdaq, and to make the bid price more attractive to a broader group of institutional and retail investors. Nasdaq requires, among other things, that a listing company's ordinary shares maintain a minimum bid price of at least $1.00 per share.</p><p><b>Safe Harbor Statement</b></p><p>This press release contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934, including those regarding IMTE's expectations, intentions, strategies, and beliefs pertaining to future events or future financial performance. Actual events or results may differ materially from those in the forward-looking statements because of various important factors, including those described in the Company's most recent filings with the SEC. IMTE assumes no obligation to update publicly any such forward-looking statements, whether because of new information, future events or otherwise. For a more complete description of the risks that could cause our actual results to differ from our current expectations, please see the sections entitled but not limited to, \"Management's Discussion and Analysis of Financial Condition and Results of Operations\" and \"Risk Factors\" in IMTE's annual reports on Form 20-F and interim reports on Form 6-K filed with the SEC, as such factors may be updated from time to time in IMTE's periodic filings with the SEC, which are accessible on the SEC's website at <a href=\"https://www.sec.gov\" target=\"_blank\" rel=\"nofollow\">www.sec.gov</a> and at <a href=\"https://www.imtechltd.com\" target=\"_blank\" rel=\"nofollow\">www.imtechltd.com</a>. </p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=CN23300&amp;sd=2026-12-17\"></img> View original content:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/integrated-media-technology-limited-announcement---share-consolidation-every-6-for-1-302970989.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/integrated-media-technology-limited-announcement---share-consolidation-every-6-for-1-302970989.html</a></p><p>SOURCE Integrated Media Technology Limited</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=CN23300&amp;Transmission_Id=202612171112PR_NEWS_USPR_____CN23300&amp;DateId=20261217\" style=\"border:0px; width:1px; height:1px;\"></img>",
+      "source_company": "Integrated Media Technology Limited",
+      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
+      "sub_title": [],
+      "websiteurl": [],
+      "mjr_categories": [
+        "engineering"
+      ],
+      "mjr_review": false,
+      "mjr_classification": {
+        "categories": [
+          "engineering"
+        ],
+        "review": false,
+        "scores": {
+          "college": 0,
+          "advertising": 0,
+          "digital": 0,
+          "engineering": 5,
+          "entertainment": 0,
+          "management": 0,
+          "radio": 0,
+          "television": 0,
+          "podcast": 0,
+          "tradeshow": 0
+        },
+        "reasons": {
+          "engineering": [
+            "media technology"
+          ]
+        },
+        "news_score": 0,
+        "excluded": false
+      },
+      "imported_at": "2026-12-17T16:49:39.433Z"
+    },
     {
       "company": [
         "TuHURA Biosciences, Inc."
