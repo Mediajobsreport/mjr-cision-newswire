@@ -49,7 +49,8 @@
         "2026-12-27": "What did one hat say to the other? You stay here, I’ll go on ahead.",
         "2026-12-28": "Did you know the first French fries weren't actually cooked in France? They were cooked in Greece.",
         "2026-12-29": "Why shouldn’t you write with a broken pencil? Because it’s pointless.",
-        "2026-12-30": "What musical instrument is found in the bathroom? A tuba toothpaste."
+        "2026-12-30": "What musical instrument is found in the bathroom? A tuba toothpaste.",
+        "2026-12-31": "What did the buffalo say to his son when he dropped him off at school? Bison."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -238,7 +239,12 @@
         "Spring is here! I got so excited I wet my plants!",
         "Why did the picture go to jail? Because it was framed.",
         "Why did the computer keep freezing? Because it left its Windows open.",
-        "I used to hate facial hair... but then it grew on me."
+        "I used to hate facial hair... but then it grew on me.",
+        "How many apples grow on a tree? All of them.",
+        "Did you hear about the circus fire? It was in tents!",
+        "Whiteboards ... are remarkable.",
+        "Why did the cow go to outer space? To see the moooon.",
+        "How do ghosts like their coffee? With scream and sugar."
       ]
     },
     "would-you-rather": {
@@ -289,7 +295,8 @@
         "2026-12-27": "Would you rather have every software update finish instantly or have every password reset work first time?",
         "2026-12-28": "Would you rather spend a night listening to rain on a tent or spend a night listening to waves from a cabin?",
         "2026-12-29": "Would you rather always have warm feet or always have cool pillows?",
-        "2026-12-30": "Would you rather have a kitchen that cleans itself after baking or have a garden that weeds itself after rain?"
+        "2026-12-30": "Would you rather have a kitchen that cleans itself after baking or have a garden that weeds itself after rain?",
+        "2026-12-31": "Would you rather be the first to know good news or be the person who gets to share it?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -478,7 +485,11 @@
         "Would you rather be invited to a secret supper club or be invited to a secret film screening?",
         "Would you rather own a piano you can play beautifully or own a telescope with a perfect sky?",
         "Would you rather live in a busy square or live at the end of a quiet lane?",
-        "Would you rather make one perfect cake or make a hundred decent cookies?"
+        "Would you rather make one perfect cake or make a hundred decent cookies?",
+        "Would you rather only send voice messages or only send handwritten notes?",
+        "Would you rather keep your first email address forever or keep your first online username forever?",
+        "Would you rather live somewhere you can walk everywhere or live somewhere with your own forest?",
+        "Would you rather have the ability to dry laundry with a look or have the ability to wash dishes with a whistle?"
       ]
     },
     "excuse": {
@@ -2241,7 +2252,12 @@
         "I couldn't remember whether we said upstairs or downstairs.",
         "I was trying to find a blank page in a notebook full of beginnings.",
         "I put the task on a sticky note that unstuck.",
-        "The sofa had a very convincing argument."
+        "The sofa had a very convincing argument.",
+        "I was comparing two nearly identical shades of white.",
+        "I couldn't leave the board game while I was finally winning.",
+        "I had to dig out a board game piece from a floorboard.",
+        "I was peeling the protective film off something very slowly.",
+        "I was deciding if those were indoor slippers or ambitious shoes."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -3025,7 +3041,8 @@
         "2026-12-27": "Jupiter is the fastest spinning planet in the solar system (it only takes about 10 hours to complete a full rotation on its axis).",
         "2026-12-28": "Adult sloth bears lack their two upper front incisors, leaving a gap that helps them suck up insects.",
         "2026-12-29": "Some tarantulas share burrows with tiny frogs that eat insects threatening the spiders' eggs.",
-        "2026-12-30": "During World War II, the United States tested a weapon that would release bats carrying small incendiary devices."
+        "2026-12-30": "During World War II, the United States tested a weapon that would release bats carrying small incendiary devices.",
+        "2026-12-31": "Sand cats hunt venomous snakes, including vipers."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3217,7 +3234,12 @@
         "Male electric eels build nests from saliva.",
         "Female ring-tailed lemurs usually stay in their birth group, while males move between groups.",
         "Under immense pressure inside Jupiter, hydrogen becomes an electrically conducting liquid metal.",
-        "Despite their bulky appearance, giant anteaters can swim."
+        "Despite their bulky appearance, giant anteaters can swim.",
+        "Panamanian golden frogs change from camouflaged green juveniles to conspicuous yellow adults.",
+        "The name Hasbro was invented by the name of the founders: HASsenfeld BROthers.",
+        "Pluto's small outer moons do not keep a single face pointed toward Pluto.",
+        "Komodo dragons compare chemical signals from the two tips of their forked tongues to locate food.",
+        "Uranus' moons are named after characters from the works of Shakespeare and Alexander Pope."
       ]
     },
     "fortune": {
@@ -7905,5 +7927,5 @@
       }
     }
   },
-  "updated": "2026-12-16T16:09:57.105Z"
+  "updated": "2026-12-17T11:48:38.018Z"
 }
