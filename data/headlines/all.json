@@ -1,229 +1,217 @@
 {
-  "updated": "2026-12-17T00:26:22.645Z",
+  "updated": "2026-12-17T13:35:46.530Z",
   "source": "Google News RSS fallback",
   "category": "all",
   "articles": [
     {
-      "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQXRPcWlVT2diakVXdm43cVZxakhlM3hfYXJCaldVX0R3bXNnYXRWanRRaU45WnhYLWdzUnlfU1I1cFdGRjVWY3l3UVFadzE0d1lRYkRJdWpBcmtVc1VabmpGcEhFRkwyRW5nN18xMWhuRDJDR09RUnJjRTNadUFVS1NNTm1aVlRN0gGOAUFVX3lxTFBFZTZMdE5EOHV3eDlEUDVWT3RuRVJobFVIaERzYl9xNmJkcnpLX3NrcmgxMXBUYmw4NFBhTm9rM0VsRHI0Q2kzbWYyMTh2SC03NlRlZUU2Zk5ERlVpcFBhdzJUZUFXbmZqNmZXTGtuY25GUzVtRmVjUnRoMUtXNHpQOEZRcjN4b0QxZWVmMnc?oc=5",
-      "domain": "cnbc.com",
-      "seendate": "20261216204253"
-    },
-    {
-      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KNlBxazZDWTBxcEFmNWg1M2l1djJEeUVYOTYzbGVuSFRJVW1ZSVVaQ1Y3MFlQNElXSk51dlNLUUhHcjFrbmRoVUMtVlViQS1zOTFVZzA1ejhuSDA?oc=5",
+      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BRmRmS1V2WS0yTjZzaFhKbFkxbXNYQnk5RFJ3aEM0aGptZEdOcnBqM1Jldlh1RXowb05oWXBkQ0I5TjJRd0JXdVdwZXY3Y05vM2hMZmp5S0hfWUE?oc=5",
       "domain": "bbc.com",
-      "seendate": "20261216192616"
+      "seendate": "20261217105920"
     },
     {
-      "title": "DHS to end temporary protected status for Sudan after 29 years",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzYxeHpMYzlCZHVBY3VSSXYxb3VOSFB2OVBEUjk3Qmt2NG1lU2FRTGhTQ24xMVpCZ2VGWTk5STZPb3ZjRkRLaXJDaUhQNlJxX1NyTjBjdnQzaXJkazdGWWJkbGNRRUN0cnltNFozUkJIUVVWUWh2RXZ2RXdaSnlRR2NZRFpjUHdva1HSAY8BQVVfeXFMUElKcG1vYXBheFkxTGRxaWJWalJZUU5wbmFLaEpVOVN2WVV3bzUySFRmaUhHdXZZMmlMRWFIWkV3TWdTX2tEb0R5eEJKN29ZNG9sMUVaMXA5S0FoNnNRSXNEdklDdC1YVkx1dng1S09LZHhMdlNtbGZUcHBGWjFwTTlxdWRkNG92aWJISXN5a00?oc=5",
-      "domain": "foxnews.com",
-      "seendate": "20261216162928"
+      "title": "Senate Republicans sharpen their knives for Lutnick",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PSnp5eEJaNjNVWVE5cHpyUlpQWnptM0tJMkFVc2lhbEpNdWFKRGt3V1FmcW9FbGdUY2pyNTYyNGU2QU5NRnBSell1WUwzSnBKd0FlR1BWeVpqM0FmMkt2QV80U0hoQU5Ha3drZkFvQUdwX3JmNVJBWC1wdw?oc=5",
+      "domain": "axios.com",
+      "seendate": "20261217104712"
     },
     {
-      "title": "Los Altos murder-suicide leaves 26-year-old daughter to bury her parents, sister",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPXzlOaDBFTlhsazBNN2psR0JyRWtPem1Yb2JpYmgyYjFfUFdNSTB5Y1A4Q1hYczJKbDFVWExEMzVidGFqUDJDTU9PcFhhZTB1U1VOY0x2OGxybVhMVy1uUjR3bGlOTHJqRGlCblpRQ2d1WUZkN2pmQllmcFdwQjkzYkRXN18zQQ?oc=5",
-      "domain": "sfchronicle.com",
-      "seendate": "20261216172942"
-    },
-    {
-      "title": "Police pursuing a fleeing tractor-trailer discover an estimated $200 million in stolen Nvidia chips",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM0xKd1JrVHA5ZFVQbFF2WGU0X054eS1MTmtoaUNSd09kTEhBSVFXSi1FazhlcDNpdVBidFpZUDZaQVljUU1qOVZLNkFNTEtoeUxXV2RSajY5bnh1enRXRThqc1A1SkVXUHVlcjZsaEFnRjRndnpWeUk3LVdDOVRmMC1wN0FScU0tb3l1UjZmMkNZbUhpYTlheGkzQzk4VXAtYm5qWnNqX054U2liRlAwWW1FUWNBMV9nZVNYNGpwTGcxbFFRSkw5eGhGZUktVjQ?oc=5",
-      "domain": "pbs.org",
-      "seendate": "20261216155641"
-    },
-    {
-      "title": "Victim of road rage shooting ‘struggled’ with ‘psychological challenges,’ family says",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUxBUzJqTFpWXzhlR00xSTd3NnNyclZwaVEzS1Nzek5zd19OWk5sNk5xU2JkdDNsWUJoNUE3eExPVi0yTkhiVVlyc3Z1Q0lycUZkbVFXX2FhR1FEX2ZPNnRlMHNHMGVPcVBSZmtodUZ5ZGQwVzFOVEo2U19mWjMwX1R3NjduV3pjS29SX2xEWlZYSnV3Unk3eHAzTURUR0RLMWZ1Q1dmUEl1SG9S?oc=5",
-      "domain": "nbcnews.com",
-      "seendate": "20261216200927"
-    },
-    {
-      "title": "Federal charges to be filed in 2 violent subway cases, including Midtown hammer attack",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVFNHVXR3dVMzSi1YTG5jV19naXFkSWhaZGZNUFZTMkc3NnZZQjVuWnNBdGtmSHhpXzU3MTV2cUZ3SUtZTHMxVWF6Y00xaUZLaXJoeDRsSXRrOVNGd0FrVUY3djNqblB0ajUwc0MyUUJGV0hSZ05FbER4d2o3VXliRWNLNlBNTnB2bkRLcmNMTlZ5YVkwbXlqSTQzbXJlZ0pUZy1V?oc=5",
-      "domain": "abc7ny.com",
-      "seendate": "20261216193620"
-    },
-    {
-      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeUsxT2dRYzFMOG9SWTZZWXZUVFl5d0trOG1Xa2F3eU9SVUhOWld5cEdCNmpOVXlobXlNOFhPSFc1RVVvMzdfSFJVbDR2MndHNkowekh3VkpMRzNnNkpfSEowYU1CcWRkV2tLZ2s0eWNCekg1eFlybE5HQl91TnNXejlRNFpWY3dPb2VmeWhreXRUektqRVdHOdIBngFBVV95cUxPMV9YYVlwaC1nYWlrdFppVFdqWWVHc3lEdEIxblNJRERxTVVXRnJ1dENISDFSeTRlWmd4MUxDYXR0b0J5M0hEM2NNcWNaVHF5TUphMGp5WUtWdFk1SEpnTHdHckU5SHlKbDVnbm1aeVVjSEdlZ1ZMWUFWZ01pYU5aVzNHLTZQdWh1NmVZNVlIak1Wb3ZxczhLcEJDbGV0QQ?oc=5",
-      "domain": "cnbc.com",
-      "seendate": "20261216182836"
-    },
-    {
-      "title": "‘Trump’s new battleship? Are you kidding me?’: Dems ready attack as defense bill falls",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0M4OG5LS0F3OUk1Q0NiY0dCZUxGX19mVTBGMTZUUEdFWWpRd1oxU3dGMC1ScnJLc2lpcW1iRVRsdDdUQWRSb0M0eFI2dV8zbmVlT1JLcVRsdkZGdXU3RDVJbTNqVGlTdXh6ZnFjdTNYTVRzdklHWlVvXzV6VmFhRWdhcWtDMTFxcXc?oc=5",
-      "domain": "politico.com",
-      "seendate": "20261216195000"
-    },
-    {
-      "title": "Man Shot by ICE Agent in Austin Pleads Guilty to Assaulting Officer",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNTg5V0VjZl9yU0NBb3dwVlNJNVpHZl80ek9RMGhJUE9MVXlyUlh0NXhSeXo5VXBmdXYwOUxPdW5qMVNZaUNfeVZRc1BRSXVqY0VQd25qdE95S2s2Ti1jUWVVRzJCUTFpdGlaZE5LMmhJVENVVGxoZVZ1SGVSWVdubzFvY0lSNWxWZEw2QWpabnFSQQ?oc=5",
+      "title": "House Rejects Defense Bill as Senate Grasps for a Deal",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdTRwdDRsOUhEaHlvVFR5X2FrWjlYM1JqQU5ITVJqb1Y1OFJtZGNJOVVEdjZIOXNTMG8wMzBEWjdQWUdjeEhzMnI0MGFCTWFiRmE2QUg5dGlKcEYxUDBnWmtDeVpmSDV0Q29DcEZSeTRBM2ZDU0ljRUZDY2NZbEdySVNhWkRKRDRIb2c?oc=5",
       "domain": "nytimes.com",
-      "seendate": "20261216222812"
+      "seendate": "20261217050534"
+    },
+    {
+      "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTlh0QWJrbkR5MDVLRWI1RGZ1a1hVN0NTV0hENkpkLUlpeEdweF9TTHo2VkVjaWphWjc1eExwMzlyVE1LZXpGT0xOdUJXczg3MVE2dElsYlhHVG5KdkxId3RxbEduOG11cnFGN2FZcWhRaDhZaDFaT1NoeDRicUROREUtaG80R3FrODhsOHVDZy1EaGtQ?oc=5",
+      "domain": "npr.org",
+      "seendate": "20261216215247"
+    },
+    {
+      "title": "Witness who filmed killing of Alex Pretti calls murder charges against federal agent ‘justice’",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeEpZTU45TWh2akVPSWZLcjFDbnh1a2h5Q2hxaWl6TmtRNmVKMXd1ckZEVVdtNkNoMm44dW9YYkVPa1RWTmZiYi1ldFFiUTdleS1nMXBfaG5tZnBzZHpqaktvcmxSeWRLS0cxOGg1SlF4R2tkWExVczIwVFAwanFvT0N4cDdRTWd3cl9VOTdrV0Z6M1IzcjFCTUhta0dqbllOWTlfZ2xIUGFPdzFCRTBvazkxR2M2RlZFMnRzSUhtRWVLVHM?oc=5",
+      "domain": "mprnews.org",
+      "seendate": "20261216100000"
+    },
+    {
+      "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
+      "domain": "apnews.com",
+      "seendate": "20261217091900"
+    },
+    {
+      "title": "'I'm going to kill you!' Video showing Olivia Kim Quinn shooting sparks debate: Was it justified?",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2VtRzRsemIzT0hmY3RiMXE3YUZJQ0xUbUw1aDFyTGFtUFY4cTMxaUFFVFJ6b25JSEEzbWNfU1dlOVZSMnoyRGt4Vjg1eHhjTFdlSEJGQV9GLVpwbXlfMDJfTENmbXVKbkIwV1o4Q2piMG05SklDMnk0Y1kwQWNlcWQzcmFyNGU3RFpRVkptaEl6cURiSzJiMkZ1SU9fLWlKem1INWtYLUkweVlmRlY2a2E2eHNPZ1lFUXNid01jVFZDU093TUlYeTQ4N24ycUMyZ2xVVjJTcGdpYzBVUC1aWmN3?oc=5",
+      "domain": "latimes.com",
+      "seendate": "20261217040700"
+    },
+    {
+      "title": "Oklahoma man who had 3 ‘last meals’ on death row is back in court and hopes to stay free",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmlSUy1ReGphQWhpVVNCYUwyZTFZMmpsODlOd2lFRWZaSGpzbmloRXUteGloWk9oVUZWVVN4RVc3MHA3dTR3ZlR1ckx5cnVfRzN0eW1fZlktMy1wVFktZ3p5ZkRrQzFOdFZ6ZmFwSTY3WjhTNVpUaURzb2Q5ckc1cTlrVVdzcDRQYzBvWmg3NXhBQWNIQXRtay1SbHVYV2x5eXRTM1V3?oc=5",
+      "domain": "apnews.com",
+      "seendate": "20261217104800"
+    },
+    {
+      "title": "Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jeVZPekI3akVkLWdwYnVxQ0VoU3ZSNFUzYjd4ZXZCMGh6LXNKX3FOdWdHNkcxVnNpaGJwODJ1bm5yRTA2UGZpRGphcEtTMXhBRDEweFlxUkxGbzdEbERkcjg3ZjZQUQ?oc=5",
+      "domain": "cnn.com",
+      "seendate": "20261217034700"
+    },
+    {
+      "title": "Stolen Nvidia Chips Worth $200 Million Recovered From California Truck—Here’s What We Know",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdFZWNm1NemRicjBwd1pmSzhJaE40RnBZOGtwNjBXcDdza1hPQWt3S0NaNVkyRk9RSjVCNGw0Wll1Y0J5VGw1MUhZbHliaUpqVEJWMkdvbG51dDZBT184LTRXdlhmYThtMXZhLTNWdzJZcHVWYUpqcHQ2dU5DLUVwZl82alp5b3hVdl9YUk10NXljZXMxMF92WG1yMWR0Q2Fxal9ySlNRYTZtbjdncFpqSU53RWRjTDh5dUhmakNqSUItbThodTZEYWJKaHh4MW8xUjNlbG1qNjU?oc=5",
+      "domain": "forbes.com",
+      "seendate": "20261216155021"
+    },
+    {
+      "title": "Burnham Vows to Scrap U.K. House of Lords and Replace It With Elected Senate",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZHlicXMzb0lRcExQU2JMNXoyV21FbHZlUWUxY0QwS1c4NVhpM09Zd0dsUDJYakhLcU5nOTJpQ2VqWk9DdXN6allBZTZDUWZmOFJta0E3Z0lxUnN5aVhMeGFJSjhTNTc4Ni0xT3diN3ROTjhVcVA3bTNIUmlRZGJwWTR5SnNVT05mZC1VTjJFWQ?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261217092207"
+    },
+    {
+      "title": "Death toll rises to 33 in India coal mine explosion",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeWhSWHNWMTJSQnNPM3haSGxZYWlYRV9wZnIwWFdKX2paNG45ZDhwNDJxVzR2LVItRnJHUTFNRkJJV2xIb2s1dHZ1YWF1N3BGbWJucEVUNWtibkJJbnYxaTJiXzVQSjdfU25nLUI3SkFwZ3F2Mmg2ZDl1VWlnLWkyajBTT0lCYlg1eXd0WGJ1UGFFTUZDVFdrQtIBngFBVV95cUxOTmtrUTAxM0l0c3A1amYyQ1VBMXh5T0RMa0J5VjNnSVVMaVF6R04xaFBVelVUNHJLODBCU2d0Z001NXR6R1lDQ1RIOVoxMnlnWEVMcFNDdC1zSGIydndyQld0VklIdWFoLXhLMkdBSzB2bkR0OUl5S01XZGxIMEd4aGpNT3NraU9zX2EyX2xXcWdtTzZmZ3h3S0oxakhfUQ?oc=5",
+      "domain": "aljazeera.com",
+      "seendate": "20261217073748"
     },
     {
       "title": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
       "domain": "reuters.com",
-      "seendate": "20261216182621"
+      "seendate": "20261217085043"
     },
     {
-      "title": "UN chief’s farewell presser puts him on defensive over official’s antisemitism controversy",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0hEQ0hZaFNNWmxvLXZPamtuUGgyVFlVS3k3aVFLa0VwVlJaTk9ubkZqS29TV2YxTXRDN195UEpFZ2R3alloS3JMc0pnMjM3czZ1ZzVrZEcwYWlNRmp5dVlvYWdNWUFEcG9ZcnJQWm1yVjYxLTg1ZDk1RFBTRS1GWmttWnA2QlhfTFFfZ0w2M2RyY29TajdITkg2NnlLeW1QcWJiaDlodk5SZjdidEhQVmVVeHgtQdIBuwFBVV95cUxORWJ4RWt5OFNQZEEyeVFDNE11WHFnVVQ4MUdGSGd4cmdvMnVnMW5nOUc4Mm9XTER2SXd0eERhMEdQMWxFanktdnhtSUxFVjNYejlKUVFXcWJ3SFROUzN1c05FcVRaRlRMSDhjaUN0UHQ2dXFQM05IOHZ4T3hHa3dzdDhJcFVBSUk4SXhnS1hwcndGRDJTclNnZDU3ZmUxU2NndzB0NkZpWkF0emExMDVVTnVFczNhX2U5MzJB?oc=5",
-      "domain": "foxnews.com",
-      "seendate": "20261216200956"
+      "title": "Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYV9YeEJaeVdEUHpuaHpXMmVoZzg0QllmMXpVU205RGxqMmZ5X1NiWDJ3dFhnTktoY3BadVk5VUNpWHpSWkxHN3d1d1B6bFN2azNKdW9Oc0J6SXVIRWxJOGlRRkZjNmpuckhlaWI1WTFreUxYWW45NmNjS0xaMXhhWmRfUUtxVGhUeFh1a18tbTVlWHZ1T1B0NEkwSWNUbzFyYTdwQURoOWluRmV4Vms5Y0pGR2E?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261217100349"
     },
     {
-      "title": "5 dead after eating anthrax-infected hippo meat, dozens hospitalized",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGUwSGVVbGtrM1VSQzBwVVQ2WlRmTmZ3SDhhWVJBUVN4NWZKLXotMVdpMUhBTTZWeDhGak40T0VfOFZhTnJZdTZWM05yUmVia192MFhEdUZDbENEc2xhWUNTWWdvWGd0WV9ZLUhrTUhPd0lMYlpiamZNX3dBeEp3NzBReER1WU55ZnZobkEwdVhidWxTREh6RGtjRDRxSDVH?oc=5",
-      "domain": "usatoday.com",
-      "seendate": "20261216211300"
-    },
-    {
-      "title": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVWZUUTdITDJuM193V0tQSE1zNGhiTkd1bTFZS0N4NmlBY2lSclJ5ZVQ4VXlfb1JYQ1oyU2JLNEVVTXJTazVVTlMxWGlpOGstQWFwLTc5ZlpwNFY2NTZvai1rNjR1Snl6WjJDejhmYXdqSDVwOGhhX3pwS01kUGJGX1FtTjZTdzdaM0RJc3FKSlZhUDJSUVFveWFxVnR4bzk1QTBSYXNYVnNDRExqYl9YT0hiNkduSXBfdDd6NUJzQ3V1YmQtVElDVA?oc=5",
-      "domain": "pbs.org",
-      "seendate": "20261216164725"
-    },
-    {
-      "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
-      "domain": "reuters.com",
-      "seendate": "20261216221143"
-    },
-    {
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
-      "domain": "bbc.com",
-      "seendate": "20261216190516"
-    },
-    {
-      "title": "Nvidia Stock Is Down 33% in 2026. Is It a Buy Before the New Year?",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjBocU1ZS1VwUThnQTlKZzQwMUw5MDJYQW9DZUctSEpIYUxBNkt6UllIQkJVRW9XSjVKM2wwekN5TEhidmlyTjR6ZFBoQjljVjFFLVcxeDYwdDg2NkpvS2tFYTNHRElGbzBjS09qdFF3VElqRVJrRkRhak5ZYWNFMmRFbDlmZUluNWxHY3lFM3JtVF9a?oc=5",
-      "domain": "finance.yahoo.com",
-      "seendate": "20261216140501"
-    },
-    {
-      "title": "Justice Department breached as part of AI-powered hacking wave",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZlF2ZEtBSHJDUnVUcWRQR0JsdnVqaWxjeFV5R3NUbk5SVmZBaUwyelBSdFpyVV93ZVNBeU8yYVh6UGVHV3RwLTJKckVoRGFfT0lEMW9fRUFRdnZXZ2VOeElxOGZ0NzhlWFRUT3FLalRhUjRRUVB4WXQxOHpxVmdfSjRNQ1A3YzJaTkM2MW5rOEtwYklLRGJ1SWdPNU5LLTRM?oc=5",
+      "title": "New York City Council votes on delivery bill Amazon has fought for months",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYzM4c0ZpX0lJSS1Bd2tOeDBwTTRNNTVoZGx1TGtIN0wzUGlfRVJ2anhlYlRwLVBrTjRNODVfVl9NMGI0RTVKaElYc2lNRDQ2UkVvaExFUE52UGh5dldBX2dVUUNMLTFhSF81TEdPNG9Va25CV0Y5cHEtZHZFVF9fS0dfMEo3blnSAYwBQVVfeXFMTlJSbWsyZHNnY0JManBzN1VWTXdiU09jZ2RsdmM3UjFvWnBpZk5PUnBJbHRydENNUVhPS0twd2w3U29hdVozaW1wUTEzZDhIdVRudDRLM0tXT1FuRHRhY3pPc012Y0YtbTBzc1ZpNGhmV09YRDhNZ1RDVmxEWlQ2b25YY2pKbTBkZzZmbXg?oc=5",
       "domain": "cnbc.com",
-      "seendate": "20261216215851"
+      "seendate": "20261217110001"
     },
     {
-      "title": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeHFuX3dvc1VIMXlSWDduQWtFNDlET2p2LXdoV2x1VmI4TVQ1NFk0MU93c3lCQnZPcHhPX25KdE5RSWhPME5mNG1PdjViN3lrcjI1NldOVHU1Vk9kVWJsaTZCWVpxLW94VVNDSFIyU0VuUkZjMFdjV2JtMkJGSDB1RFlLcExjcEhrbFBjdTFybG9MQy1oUmxENW1lV2oyYlZ2c2JZcTJWenVQNnU4NjRuV2JIb3Q4V3pvZ3dPSHA4WkIwa01TV0Zv?oc=5",
-      "domain": "bloomberg.com",
-      "seendate": "20261216175731"
+      "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObHZVNWQzZkhHaEJWUERIclBGMjEwdnF3NWZsOGhBMGdnd0R0TFZCVG9Hdy1FSWxUSS1TdTFkM2Y1ZVhDbDJXZXFNN0xKcVQyeE43SnQ1WjBEYWxydXA3em1fOWdaOFhJUXNOUkFiWXY3WHBYSm1WWlNJR0laOEhnTjhOc29KaXNGZ3htTA?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261217110821"
     },
     {
-      "title": "OpenAI’s Skydive hailed as new breakthrough in consumer AI",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGVYeGRQdElSenhKLTN6ZVFaU3Q0dDRhT09QdnZUZVZveDFhWHFaRFFGUmVkZl9wMHc5OFlwSTBVNWxGXzJnak0zU1h4dFpUU2d1SGdtdXFrZGwxTjN4SEoyb3JrMmowaWtHUlBBZTFjYkYzY1lwQXdCUHNWNVFyME56LTI?oc=5",
-      "domain": "ft.com",
-      "seendate": "20261216185729"
+      "title": "ECB to hike interest rates again as investors look ahead to 2027",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlhiMFJJand6dEROZ0YwbHpMa3NkdGlkU29wQ180N2o4Y1JCM0d6QUJfbzdvU1d2dmlDZ09jRms0ZjdpdWtOcGU1WlBmN2Q2NWJjZzdZOF9oMzRHNi1lZVJDTWFuX1d3NzE2SHFVaXEzV2libUstVTY1V18xXzZPdTlZSWpNb01pd1lzWm1PWUN4X1lsUkE?oc=5",
+      "domain": "reuters.com",
+      "seendate": "20261217074412"
     },
     {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTDFab21zaXJMY281bXZlcjBGYTBnSkx1TTZldzZoYXU0a09iS0lsMzF0ZW9YT056LV9Zb2xpWF9VeWpabFZFQi12Y0U4cGJ1UHd6b1dGbEd1SHdBVzMtaEN4R1RGWnQ5TGI5V0xweF9tNVFPODl2bUFwUnBEZDhWb0RTUjFLamtNVVUyblVfa2dON3VnX2x6X2VEU0w5d2tjRnVCMw?oc=5",
-      "domain": "techcrunch.com",
-      "seendate": "20261216140000"
+      "title": "At least two more foldables are all but confirmed to launch with the Galaxy Z Fold 9 next year",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVTFOX0lVY3ZtMEExSWpmV2pvWnpYVDNybXpBS0ZCbnE5RkkwZGhfWGpxTGg4dTktbHg0ZzRZVERkOGFoLV9rTm12b29hMTFYT3hmNDlBUHMxSFM2d0owQl9zeTBRQ1VFQ3JOS0NSQ0RyeFBVSDNMTTRPZE9ZUXhBWWQyYnV5MmNCaVdZOHZJWGFMTHBJeHFZZldkUW5fRGN3Z1V0ZVdwd3NmTGt3X2NtdXZjMERqY0N4enlIVW5TaFNYNngyeXJJWnYzSU9KYWto?oc=5",
+      "domain": "phonearena.com",
+      "seendate": "20261216000300"
     },
     {
-      "title": "Android 17 QPR3 Beta 6 rolling out for Pixel",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LMjFrNktQbGdXQ1dsYmprYXNwNzhrNi1VbFVSRnlCdWRiemNuSzI4a3dJV3J1ZzViYnl3VkFPWl90Nk02RU9jZ1JhbUc0UUxrbzg0ellob2dGdnR3TWg0Mkg2cHF4d2RmVlJ6S1ZkZ2Q?oc=5",
-      "domain": "9to5google.com",
-      "seendate": "20261216211300"
+      "title": "LG to Unveil Brightest UltraGear 5K2K OLED Gaming Monitor Yet With an AI Sidekick at CES 2027",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTlFseWJvVWllZXBpUW1PdExpdElESUZtUDk3bE5KbmpYdUR6VXhvSGFpbzRxRWVkakcwS0d4bGo0QUlybXltR0c0bjhCM2VIMTlnVjAxRElDVFV5WTlYelJUNHh5VnZCdjI1Unl3ajJUR1NmV1Mzc0w1N3R2M1NLLVR1M3NyX3h3c0trdGotSnVmQXU3WC0tbnN6MjQtWjduQ0JuWVZod0MxUmE0MTFqTnA5cllTX1llckVIQzRHYXc2Z1N0ZjVv0gHMAUFVX3lxTE9LSzBIYWdrTHRFcWs2cDdJcldCT0dYY3U4d3V2VUNjRXlnaVdzU1JOUnpUTWtJajE1TlM4REJtaVB2cTA1cVF4aTV2SS1SS3BmRnlQenB0S3JITXdBVnhMWVBCVUlialRmSkh3c2NyaGFHUmcxOEJDVXJjZ1JiTTY5N0JIVVNPZHJPcjNpQXlpV1pndU9tWmViOXl6NHJwZU1vN3dTRkpsSjZONGxNcVMtcXE2aWRub3hPbXRad2lFOXlnam1tWkw3cnV4Uw?oc=5",
+      "domain": "techpowerup.com",
+      "seendate": "20261217081904"
     },
     {
-      "title": "Jimmy Kimmel’s future at ABC decided months after Trump-linked suspension put show in doubt",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHpHVjUwQzhpc284UDNNcS03ajRLbmozR0xULUJNaDdBLVhFcUpLYURtQXlMYVpFZlNaRkpISTl1WnoxMHhGdTlhSkZOaUxTSGxGU213Rm5FcEJoUlBpSlhkZDVnNm94WlVvSk5TN0dyS0tKQU9aMkNLWmFuMzJfenNBYzRsS25VVmh1b05ObU1Mc3BVMGpwNlhzTQ?oc=5",
-      "domain": "independent.co.uk",
-      "seendate": "20261216213900"
+      "title": "She Made $120 Million on OnlyFans. Will A.I. Take Her Job?",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZE16XzEzekFYcmZMbmR6STh0NVBjdkUwVmxsdG9QWERMSGl2NWFWeHZEVFU5RF9OOTUzbjl1T2tiSGxTLXNpWDI5ck5jX0VFZjFJcXJMRXlXQ0tEVmFSeGxXNGhfWF9NN1k3TXV0ZG5Kbm9JY3Z6OU5ZdjhLQWNKYlpNUQ?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261217100123"
     },
     {
-      "title": "Brad Pitt and Angelina Jolie's Daughter Shiloh Makes First Public Statement",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTVg2bHVWQjJxVmo3UUtwWWV5MHFjRXV0RlIwUmdiVFBoMDRBY01YWkJZLUpvMjdZWHNVT21TdkV5LVpLRHhoOEZXOVhZMXJRWElKemVKa2hlaDVVMkF3S1VOSGVDRklzZkNqUlRFWWRremZpWllIcm1oelNKQ2o4VjdwTmlPbFd2OGI2VmZWVk8ybENMMDFCdVFxUDBBenU0czNDMUhn?oc=5",
-      "domain": "variety.com",
-      "seendate": "20261216212900"
+      "title": "‘Survivor’ Season 51 Finale Crowns First Open Era Winner After Historic Fire-Making Showdown",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUXdSZ3k4aFBYaVJsNHE4Tl8zdXlBamJpQ2xCMHhzNTVhdW5kNWhneVhxZG5YUEkwSkRTQllQZWdCYjBrTEpPeC1IdXhEM29iZG92SVUwSUU2UHc3X2ZyZXNsWEU2cFVtMVJoM2VMWm56a2NRZUZibGctSzRyRkdLLXlCdXVKT19ERW9zbW85VE5PQjZZajdxOA?oc=5",
+      "domain": "hollywoodreporter.com",
+      "seendate": "20261217034315"
     },
     {
-      "title": "Kaia Gerber quietly splits from Lewis Pullman, finds new love with NHL star: report",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT29abkhqV2NMQ2FVN2JXdnVvVzVlVDJPM01VUmdiUFE3b0hvQTVJT0lNQV9MYkNjY2lzOU5PVllmSUdMYWdDbjJjbmxmeGsyU2FRS2w0bjhrdEtqQUp6ZmVmcnp0WFluaWZkUWZSTjNDdmo2bUlhWVRhb3k3eFEyZWs4ODY2TS1fV2tnQVhlN2RNODZqYW5CdUZEOS1HX1FsRjloeTBkY0RCTzloS1o2VGh2ZUFwMnBlVG9TQUV1aWtyUWtZc2lz?oc=5",
+      "title": "A Closer Look at Robin Williams’s Dance Number in ‘The Birdcage,’ 30 Years On",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTGR0YnYxczlTRVFDSF81cGdlNHU3NVhhTFhiamZSNWpIbUpqam5YY2pXTDRCaFdnQUg1S0ZDNGc5dXAzNE13OXFhdTZzUjk1RGpKU0tUS2J2WjlOenF0bGpqWWJnTlhKYXdpdXRwNDBjZ3FWR0RCQnFPcmFzZzBYendkNWdkc2dIWGN0WE92cGRvR2dt?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261217100008"
+    },
+    {
+      "title": "Khloé Kardashian’s Good American ordered to pay $9M to ex-employee",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLXVkWGhMRzBHNXJlRlVUeXUyOU82RGRSazFvVWhFWGY2ZkxBUmVqXzJaV01zcTBkTGhOWHZsWndzcDRJNjJBVVFaVW9aRy1reV9LRWEydVE2WnJkLWU2b2V4OHdSZXQzelpoSC1Va0ZxaTladGtVVS10bmJaZDliakl2eXF4ZkFEdWk0Q2JKTVhXY29ycWZndF9kYnNsRDU1Q3ktbmJXU3NUbFNEWEowVWpCUGVQSlFkTDFjWGRGTW5kVGJSaVpiOXFZMF82cDQ?oc=5",
       "domain": "pagesix.com",
-      "seendate": "20261216205800"
+      "seendate": "20261217062900"
     },
     {
-      "title": "Buccaneers excuse RB Bucky Irving from practice after social media posts; Baker Mayfield says he'll 'support Bucky no matter what'",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQbnlnS3NwazdmbzJMUjB3dzZkWHJmX082TlN1NTJ5VVFieFVTVXMzRVBYbGR5SVZVM2JPZjNwNXpKNjBIbFIwLW5hd0UzUno3QzU5eGFVRjdfeGxSQm01Z1JZdmxRQkVWV3AyaG1TRlphaTktWnE2LVp1dzVNUHJWTmJtcnJRVVdTenA3OXJVcVlNV0M5dVQxMDczLUhoWDg0R001S2U1RkMySi1UTkF0bWVoVk5LTU1Jbl9GbHZvWVQ3cTVVQkczWUxBa2tqbVpTZEZkUXZiX1RVWU9taVB6NTBhRmhOSmY1TmI1Y1I1a0xFNExMdVhKbFJyM01MaHJDdlBXU0Y0MXk5YXNlaGVKQWJhWUhPU2thUWp6NQ?oc=5",
-      "domain": "sports.yahoo.com",
-      "seendate": "20261216200659"
+      "title": "CFP says Texas Tech will forfeit playoff game if Thomas Castellanos plays",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRmMtWmFWcWpOWGR0NlYwbTNtbWpFOEdvOVhPUVctM3N4NkZpNVJZdDZ4V3NERTNnamFadkR5YTY2N21mUU5yNEFoMTF3ZDhBWnRueU8yTjFLblh1VElmaFVNcklhc3JnQVFtTUpQZGlMZnNwUEJPWG54N09KckxVaUZBQVNmd0dPMW85M3V6M3VqUHFjTVBPa0JhT0txdTQ2RnVYQmM1RnluS2ZXM0FKa3Jad21TWGlscDMtMXBlMXdSa2FjaEpJNE9FRldoUVdn?oc=5",
+      "domain": "nbcsports.com",
+      "seendate": "20261217021224"
     },
     {
-      "title": "CFP to forfeit Texas Tech, send Miami to quarterfinals if ineligible QB Thomas Castellanos plays",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMUNwU3c0d0lVcnoxLXBaMUFxM2RSRUhiT01CWFJHNzQ4blJLdFV4OThRS3FCVzl1U1RSWl9BeDlETjYzbzBJR01OWnd0V1RwcGxfUjVxdVdGaHF3NzJmNkYxLUpCLW5KeFlKZlI1VTR0LTRtQksxd0RxamxMaUpteXAwLXBaa0dEMUhldDZwZU55MWlGRkhXUEpXbFdKS3JLeGd4NmtjQkZCaUU?oc=5",
-      "domain": "cbssports.com",
-      "seendate": "20261216225900"
+      "title": "NFL Week 15 ATS picks: It’s elimination weekend, and a lot of bad coaches can finally exhale",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcVU4TmxfdER6SVZhazFpNkRyMWRxZWpFQXpsdGhtdjREQnM1VlByd3c4M1dQZjl3V0lqNlh4X2VaMHEyVXBualdNZzVwX0ZNc3R4Q2FNQTU4Tjd3LWlFeTg1LW96c0xyaG9vNjAwNFIwZF9uUnZrXzlrMnV5RjdHVnhYS3F5bHhtQ2ZwbkhFMm5BRmp5?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261217103022"
     },
     {
-      "title": "Sources - NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYkM4alNGTllaRHVJeF9DS3pCS0J2MHQ2ZUw5dVFhVjB5NXVza2VQNHh2TkxucnVZejQxUjVpenh0N3gyeVQ2WTlxcXJjU19KNUlyZ0liVTZ0Q09TbVRsTnpOYkxpa25XT1hEb1JMa09jcjFCeTVrWW4xQ0pTbWRzMTgwbG8zcDRMWlhXTThsYUNxdEszZjVfRXJPNTZ3clpmRUJBOEwtREZFWFll?oc=5",
+      "title": "Luka Dončić explodes for team-record 31 points in 1st quarter vs. Wolves",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jZGZEcmVZcnFQb1pndFBzX1dQa3plSEo1MGNQSlY4cWFSZzFLMUt2YmdOYlZDZVNmam5nc2hHV3ctZFk3eDN2aGtoaEZ6bEFPZTM0c0xnaFNZb05TWm9ONG1IOGxUN19yRk9KcE9SSQ?oc=5",
+      "domain": "nba.com",
+      "seendate": "20261217054807"
+    },
+    {
+      "title": "Nuggets trading Aaron Gordon to Clippers for Hachimura, Jones, Dunn",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLV9UMmpEOHBiQTQ2eWNBVzd2RllZWEluM1NLV1JEYW9jZ1FPNXYzTFdpeGVacnBXS0tBbnpsVkl6S2h2TldKTkVCTG1Yazk2SU55c2lGMFg3cV9XZHJfWlZxVUx5VXRpbmxIWDBqQjZaMU45UTdhRDlOUHVzMzB6aVJ3bnNHcFJsZGJXMTRXQ0IxUENRdExWX2YzbVlXTkE?oc=5",
       "domain": "espn.com",
-      "seendate": "20261216210200"
+      "seendate": "20261217032600"
     },
     {
-      "title": "Predicting full 14-team NFL playoff field heading into Week 15: Bills earn AFC's top seed, Bears win NFC North",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRXdMSVgzd0Fyb3RSVFJPSE1zRS1xd2ZYMXdueUpCVm9xY3FGUVNOU2x0ejNjZXRMWGRFd0dWa2kxMTFERFRqWTJzY2MtNGwzb1ZYcEp3UGtJb2hyZHdFV1FXOFBrbkdtWlZuZGlCQ2tZdXctSHJJR0E4eVRTNjBHcHhyOEhKT2VGbDJSMDdROW4xZ3dydGc?oc=5",
-      "domain": "cbssports.com",
-      "seendate": "20261216172711"
-    },
-    {
-      "title": "Scientists discover new US mammal for first time in 80 years",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc19GdG9MLVBPN2RiY2dtMFRYNDlkM3VubkJsTnhmSHU4T1FmWjJVSTJpWFQzc2dzUE5EMmd6V2JQbU9qSUs0REdwR2dQcVhVWTNkd3RwQUdZRzM2ME90Sml6b0FqTVl5VWZRSnYwOUxraVRQRkZEYW1va3EyNnRjcXhfR0VSSzlMVkotbU1UNjV6Q3pnT0QtbnFMbTJTc3Vvb1NXczFtT3U4bl9wYURfaEdab0E4QmxVVnN5T0tEUDU?oc=5",
-      "domain": "usatoday.com",
-      "seendate": "20261216184200"
-    },
-    {
-      "title": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DQ1hiSkluNXl0dzJISEpNaXZMV2JicWd4WVpJNFBJRzFsUWx0Wm9WQWpNMDJ6Z3kyZ0huR3gxblE1VEJjZURjUVZmZXlHQ3FXM2V5MldxZXZRSEtfRm5J?oc=5",
+      "title": "Priapulids polarize the recurring genomic evolution of Ecdysozoa",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ELUhzVnQ4amNlcHpWVGhKMjl6T3N2enZRM1B3UUJ5MjRvTnk3ZUJ3TGVXaXVtcV9DbW1yTm85akFmdUVFWjBkenE5S3BReC1UM1hBemd5aklwY2c4My04?oc=5",
       "domain": "nature.com",
-      "seendate": "20261216230037"
+      "seendate": "20261216165231"
     },
     {
-      "title": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWjAwUHBKdDhCNEpKRDNBNGQ4WUEyZF9fZHZTX0tnWnc3Vm5GTHV2YW5aNGxkc1A4VVFFaTdyaGJrekhjblFpZEVOM1VDSUFkRE51NDBIazJONlp6M1dYYUdYbHBORXQ0dTF3NWVReEdlRWY1aW51NTc0OHNjRDNHRWhqN2w1cUNPVG1vYmpRWWlsZFVBdTR4RWJaY3M2cnpmbEE5ZnNLX1lXRUJCR1I4cWF3LW1tdzZZRW9fY2Nld1NvVkY0OUgyNTdCX2tHcTFXc1pxRjhLRDg?oc=5",
-      "domain": "space.com",
-      "seendate": "20261215180000"
+      "title": "APOD: 2026 December 17 - Geminids Between Winter Walnut Trees",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcE5xU1ZMWEJMYUdjTEVnaFA5MDAwcy1idi00eGFGMWJGNWxMUWplLUVGOFREc1N3dDFZR1RBekVMWE5ieU41QXNNV0haX1lOcUNlLVlKanFJaFJ1bDFtc0pkSlVGeFFnSkdLMEVQOEpyaFVEdDVzbkxvQ0FjYjhOdUtfN0lBUjlPMUN6Vk91OURRMWlEMVY0MVZjMHZoQjg?oc=5",
+      "domain": "science.nasa.gov",
+      "seendate": "20261217050500"
     },
     {
-      "title": "How I’m using AI to help biologists reinvent discovery",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95bHhESnRLdk5Oa1lpTVZLUlhvOHRJeUNrdXoteFVCNVotbTBEVTREQW54ZE15cTlHaFc3b0VnSUQ3aVJxc09qb0JkX3J4cW1MeGtid1lmdjZQUzZIeEpR?oc=5",
-      "domain": "nature.com",
-      "seendate": "20261215175143"
+      "title": "NASA Has Looked at Earth From Millions of Miles Away to See What an Alien Astronomer Might See",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeVR2ejNLWWdEa3dtRmRRbFp3OXIyTUQ4Ml84RzIwdHhITHd0OGJrdUhhd0REZGRjMlpuckhDZ2pHb2g5ekFES3FrVGxEX0FUMkN6Q0JxWFlsejE2MGZCS2hQaS1MNkJYS1hSR3lFSndxdkUxMkJyMm50SHVOQk1UN2VJdDVnclhDZ0dGQlZ4YWIxUWFCUzNTSDhYcnNTZm5jX2ZtbkR1YkpveEMweXN5ZDlJVGpMaVNaWW1VeFhUaXo?oc=5",
+      "domain": "sciencealert.com",
+      "seendate": "20261216160058"
     },
     {
-      "title": "Data shows what's driving this national health crisis",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRU90OC1BZEg1ZjNqaU9xZng3cmNxMEstYmV0bE1mVkVpbFhDaGlrYTNFMGFZeTloblVJSWhHd0Q3WFlMZGVRSnJmaXB2MzZOc3NuVWtnVmU1czVjNGNnSUF1bEdMUVV6R09nb0VPdk1vX1dzc3hVaDRTaFlRbE13akJ3aUdzVkhGdGwzMnJSeWMzWVRxOVZET3QzT3plOW9zUV8yOTZNejZ3S3l5Wlh5d3NR?oc=5",
-      "domain": "usatoday.com",
-      "seendate": "20261216205000"
+      "title": "First new US land mammal in 80 years discovered in Colorado",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbU43aUlzLTdPdXFXRllvMzZYZEx1bnNhTnZxdnd5bU80dTh3VHZkdWtsZGFJZXk0eExtSXlXZC02MEc1OTNaZVZZNGZpX08zV0pUZHdmWEtFdGQwRVVrUnB2SmlScUU1dDdQWTRnWGVYdjhHR0U2NDVqcUxocDhPdFVXanZhMzEzYkE?oc=5",
+      "domain": "yahoo.com",
+      "seendate": "20261215230700"
     },
     {
-      "title": "Wisconsin eclipses Pennsylvania with most measles cases in US",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZE8zcWkzWGNIZEZiQjdTWDJrajJKUmR4ZlFNaVczTnhJUmtiR1ZuS1hWZ0Q2a3gyMnVtTkFxRENrSUNVRkJxb0lHdW1naktsVlVlMWd2ekx0SE83VldVVVBERlE5RUt5SnktT0Y1ZTU2dzQxRHJ2SEQ4QkhidWtOTlc2dE9veURNanRqWHNvOTlPZw?oc=5",
-      "domain": "cidrap.umn.edu",
-      "seendate": "20261215203300"
+      "title": "Pennsylvania reports 2 new measles deaths, bringing national total to 20 - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFVjZHhfTzdHeFFzdzZXNTRDWHB1WjBGVGhTbWNpTGpVZnI1Wldtbm56QWxaLW5vRWFrWkVFTms5Sk1nanZ4S0JLMWw0NXZWTFk5aVJHUjNyd0x1WjlJcnB2TmpJTHZESjJBbnNDSHVGLXhOWGZXZlN2aHdpeGRYR0d5ZVBvcUg5bThjaTJYONIBlAFBVV95cUxNaml2cVFycno2OUh6NlptUEQwZk1CTDlLRE9iX2dfTC13bXF6QmxaRzc4Uk9Pc2F4NzJpSEVqT183WHdYNndkeEpMSE5sZDhzMEhyNUlhR0pUU1NGb215VXVqOEtQTjdfdzZKT0xMRGlBQUo3MVAzQmp2WmhrNHZXaW16TlRyQTEzc083ZmZIMkIxbFV4?oc=5",
+      "domain": "abcnews.com",
+      "seendate": "20261216234705"
     },
     {
       "title": "NC child dies from flu complications as respiratory illnesses rise",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNczdEdHNhdUdDUVRlNWRhbVJQUlgxMGxTRGlEdDBzem8zdTA1WGFQelkxeHY2ckVKWTZ3bldYS3d0VEo0Tm5lOFRLWFN2dGFHQW12QW0zY1E1bGZKY0ZnZ2VMUmFkRW9DZUZZTU5tVWMxa3hNemswY0E5Rk9icklOTFEyLWxwY0hHYVR0bXpmeEFFdkluQjBBQQ?oc=5",
       "domain": "wral.com",
-      "seendate": "20261216193611"
+      "seendate": "20261217103432"
     },
     {
-      "title": "OpenAI Foundation emerges as a major funder of biomedical research",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV19SbFZHT2VNSjhSVXp1X1M4V09pNl9fZ0lDTkdITlg4SERHRHI2QUxxUjJqUjVONWswYzA3QXl3bGNFMHc5eXBqRHRhUzFGeWIyZnVsVlQyMWpvdHVFVFFQYWVWLWRjSnVHT1U0bmJrZUFMTVBCaTRJX0Z2SDVyT2VyemM5X091OWgzWm9LeXNVSndhYzhOdkhEWF8xdWs?oc=5",
-      "domain": "science.org",
-      "seendate": "20261216142017"
+      "title": "CDC’s early-stage plan to re-eliminate measles",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS0RFYkdJTkNKc0FFaXV4Zk8wTDFoampfbjFHQ1NCamdIMVN2VzlvSTVRLTk1aGxEQ0d3X00zMG1mblNsQVU3bk55R29NQVY2UkpUU0paMmtnSnhVMGlHX0tGWjR6RnVPMjlnSkJ6WG96bzNLUGpFTG4zRk1qSE5fN0ZMcTJvVjJlZW1ONkdpWWJwSWpnNzVoWld3bWpJemJWQy1UVDFvanUtYXJ5NVEwT1A0Wnh4dDdB?oc=5",
+      "domain": "politico.com",
+      "seendate": "20261216150000"
+    },
+    {
+      "title": "‘Just a shame.’ As measles spreads, Mass. parents rethink travel with their youngest children.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS3I5RUxvTWYtc3Z2VXYtWFRfeWpaeU5ha1UydXY1XzNvUnVueHpBY2M4eDg2RllkMkE0TFoxQ3FWeG5uNkRZMkppbU52NkhDeW9RVDVHdGlxeGNIYk9yUkNTamZ3aVdDRWlqVkx0ZVN6Z0tjQWRuaFk2OHhTNWdfVWVmTW0?oc=5",
+      "domain": "bostonglobe.com",
+      "seendate": "20261216053000"
     }
   ]
 }
