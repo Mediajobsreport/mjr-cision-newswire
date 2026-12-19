@@ -51,7 +51,8 @@
         "2026-12-29": "Why shouldn’t you write with a broken pencil? Because it’s pointless.",
         "2026-12-30": "What musical instrument is found in the bathroom? A tuba toothpaste.",
         "2026-12-31": "What did the buffalo say to his son when he dropped him off at school? Bison.",
-        "2027-01-01": "What do you call an alligator in a vest? An investigator."
+        "2027-01-01": "What do you call an alligator in a vest? An investigator.",
+        "2027-01-02": "Why don’t you ever see elephants hiding in trees? Because they’re really good at it."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -249,7 +250,10 @@
         "It’s not a dad bod. it’s a father figure.",
         "How do you fix a broken pumpkin? With a pumpkin patch.",
         "What’s a fish’s favorite instrument? The bass guitar.",
-        "What did the mountain climber name his son? Cliff."
+        "What did the mountain climber name his son? Cliff.",
+        "What did the two pieces of bread say on their wedding day? It was loaf at first sight.",
+        "I never buy anything that has Velcro with it... it’s a total rip-off.",
+        "What’s orange and sounds like a parrot? A carrot."
       ]
     },
     "would-you-rather": {
@@ -302,7 +306,8 @@
         "2026-12-29": "Would you rather always have warm feet or always have cool pillows?",
         "2026-12-30": "Would you rather have a kitchen that cleans itself after baking or have a garden that weeds itself after rain?",
         "2026-12-31": "Would you rather be the first to know good news or be the person who gets to share it?",
-        "2027-01-01": "Would you rather have a very clever pet crow or have a very affectionate pet goat?"
+        "2027-01-01": "Would you rather have a very clever pet crow or have a very affectionate pet goat?",
+        "2027-01-02": "Would you rather be able to spot any typo instantly or be able to spot any wrong note instantly?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -495,7 +500,11 @@
         "Would you rather only send voice messages or only send handwritten notes?",
         "Would you rather keep your first email address forever or keep your first online username forever?",
         "Would you rather live somewhere you can walk everywhere or live somewhere with your own forest?",
-        "Would you rather have the ability to dry laundry with a look or have the ability to wash dishes with a whistle?"
+        "Would you rather have the ability to dry laundry with a look or have the ability to wash dishes with a whistle?",
+        "Would you rather take a cooking class in Italy or take a photography class in Japan?",
+        "Would you rather go to the first showing of a film or go to its final showing in a beautiful old cinema?",
+        "Would you rather be an excellent ice skater or be an excellent roller skater?",
+        "Would you rather get one perfect photograph of every trip or get a perfect diary entry for every trip?"
       ]
     },
     "excuse": {
@@ -2266,7 +2275,12 @@
         "I was deciding if those were indoor slippers or ambitious shoes.",
         "I got distracted by the smell of fresh bread.",
         "I was waiting for the traffic light that was actually a reflection.",
-        "I couldn't get the new batteries out of their packaging."
+        "I couldn't get the new batteries out of their packaging.",
+        "I needed to turn the music down so I could find the address.",
+        "I had to wait for my shoe to stop squeaking.",
+        "I was making sure the new shoes weren't a mistake.",
+        "I had to rescue the shopping list from the washing machine.",
+        "I had to see whether the plant was leaning."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -3052,7 +3066,8 @@
         "2026-12-29": "Some tarantulas share burrows with tiny frogs that eat insects threatening the spiders' eggs.",
         "2026-12-30": "During World War II, the United States tested a weapon that would release bats carrying small incendiary devices.",
         "2026-12-31": "Sand cats hunt venomous snakes, including vipers.",
-        "2027-01-01": "Juno's measurements suggest Jupiter's core is diffuse rather than a neatly separated solid ball."
+        "2027-01-01": "Juno's measurements suggest Jupiter's core is diffuse rather than a neatly separated solid ball.",
+        "2027-01-02": "Red pandas wrap their long tails around themselves for warmth while resting."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3253,7 +3268,13 @@
         "Male koalas mark their territory by rubbing their chests on a tree. Male koalas have a dark scent gland in the middle of their chest.",
         "A season on Neptune lasts roughly 40 Earth years.",
         "Gas bubbles can make a raisin repeatedly rise and sink in a glass of sparkling water.",
-        "Some fig seeds germinate better after passing through a binturong's digestive system."
+        "Some fig seeds germinate better after passing through a binturong's digestive system.",
+        "Uranus's rotating, tilted magnetic field twists its magnetic tail into a corkscrew shape.",
+        "Samuel O'Reilly's 1891 electric tattoo machine adapted the mechanism of Edison's electric pen.",
+        "Electric eels breathe air through specialized tissue inside their mouths.",
+        "There is a Scottish tartan designed for Mars exploration. It was officially registered in 2016 to be worn during Mars science, exploration and outreach activities.",
+        "The coco de mer palm produces the largest seeds of any plant, sometimes weighing around 20 kilograms.",
+        "The Denmark Strait cataract is an underwater waterfall formed when cold, dense water sinks beneath warmer water."
       ]
     },
     "fortune": {
@@ -7941,5 +7962,5 @@
       }
     }
   },
-  "updated": "2026-12-18T11:29:31.942Z"
+  "updated": "2026-12-19T10:54:04.182Z"
 }
