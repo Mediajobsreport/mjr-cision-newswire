@@ -52,7 +52,8 @@
         "2026-12-30": "What musical instrument is found in the bathroom? A tuba toothpaste.",
         "2026-12-31": "What did the buffalo say to his son when he dropped him off at school? Bison.",
         "2027-01-01": "What do you call an alligator in a vest? An investigator.",
-        "2027-01-02": "Why don’t you ever see elephants hiding in trees? Because they’re really good at it."
+        "2027-01-02": "Why don’t you ever see elephants hiding in trees? Because they’re really good at it.",
+        "2027-01-03": "What do you call a ghost’s true love? His ghoul-friend."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -253,7 +254,10 @@
         "What did the mountain climber name his son? Cliff.",
         "What did the two pieces of bread say on their wedding day? It was loaf at first sight.",
         "I never buy anything that has Velcro with it... it’s a total rip-off.",
-        "What’s orange and sounds like a parrot? A carrot."
+        "What’s orange and sounds like a parrot? A carrot.",
+        "What do you call corn that joins the army? Kernel.",
+        "Why did the computer get cold? Because it forgot to close windows.",
+        "A book just fell on my head. I only have my shelf to blame."
       ]
     },
     "would-you-rather": {
@@ -307,7 +311,8 @@
         "2026-12-30": "Would you rather have a kitchen that cleans itself after baking or have a garden that weeds itself after rain?",
         "2026-12-31": "Would you rather be the first to know good news or be the person who gets to share it?",
         "2027-01-01": "Would you rather have a very clever pet crow or have a very affectionate pet goat?",
-        "2027-01-02": "Would you rather be able to spot any typo instantly or be able to spot any wrong note instantly?"
+        "2027-01-02": "Would you rather be able to spot any typo instantly or be able to spot any wrong note instantly?",
+        "2027-01-03": "Would you rather have one enormous birthday party or have twelve small birthday dinners?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -504,7 +509,11 @@
         "Would you rather take a cooking class in Italy or take a photography class in Japan?",
         "Would you rather go to the first showing of a film or go to its final showing in a beautiful old cinema?",
         "Would you rather be an excellent ice skater or be an excellent roller skater?",
-        "Would you rather get one perfect photograph of every trip or get a perfect diary entry for every trip?"
+        "Would you rather get one perfect photograph of every trip or get a perfect diary entry for every trip?",
+        "Would you rather take a long bath after a hard day or take a long walk after a hard day?",
+        "Would you rather have a garden full of butterflies or have a garden full of songbirds?",
+        "Would you rather get a new book every week or get a new album every week?",
+        "Would you rather watch your favorite film again for the first time or hear your favorite album again for the first time?"
       ]
     },
     "excuse": {
@@ -2280,7 +2289,12 @@
         "I had to wait for my shoe to stop squeaking.",
         "I was making sure the new shoes weren't a mistake.",
         "I had to rescue the shopping list from the washing machine.",
-        "I had to see whether the plant was leaning."
+        "I had to see whether the plant was leaning.",
+        "I had to see where the ant was going.",
+        "One more episode turned out to be a legal commitment.",
+        "The cat sat on the instructions.",
+        "I was trying to get the lid to stop cross-threading.",
+        "I needed to get the label off without leaving the sticky bit."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -3067,7 +3081,8 @@
         "2026-12-30": "During World War II, the United States tested a weapon that would release bats carrying small incendiary devices.",
         "2026-12-31": "Sand cats hunt venomous snakes, including vipers.",
         "2027-01-01": "Juno's measurements suggest Jupiter's core is diffuse rather than a neatly separated solid ball.",
-        "2027-01-02": "Red pandas wrap their long tails around themselves for warmth while resting."
+        "2027-01-02": "Red pandas wrap their long tails around themselves for warmth while resting.",
+        "2027-01-03": "Specialized ankle joints let clouded leopards climb down trees headfirst."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3274,7 +3289,11 @@
         "Electric eels breathe air through specialized tissue inside their mouths.",
         "There is a Scottish tartan designed for Mars exploration. It was officially registered in 2016 to be worn during Mars science, exploration and outreach activities.",
         "The coco de mer palm produces the largest seeds of any plant, sometimes weighing around 20 kilograms.",
-        "The Denmark Strait cataract is an underwater waterfall formed when cold, dense water sinks beneath warmer water."
+        "The Denmark Strait cataract is an underwater waterfall formed when cold, dense water sinks beneath warmer water.",
+        "Sloth bears can close their nostrils completely while raiding insect nests.",
+        "The skin of a shark is made up of \"tiny teeth\" which are called dermal denticles.",
+        "British intelligence investigated a 1944 crossword after several D-Day code names appeared among its answers.",
+        "Pluto did not complete a single orbit between its discovery in 1930 and its reclassification in 2006."
       ]
     },
     "fortune": {
@@ -7962,5 +7981,5 @@
       }
     }
   },
-  "updated": "2026-12-19T10:54:04.182Z"
+  "updated": "2026-12-20T10:57:39.377Z"
 }
