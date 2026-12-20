@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T07:53:42.942Z",
+  "generated_at": "2026-12-20T14:11:52.336Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "management",
   "page_url": "https://www.mediajobsreport.com/management_news",
-  "count": 39,
+  "count": 38,
   "releases": [
     {
       "company": [
@@ -3273,100 +3273,6 @@
         "excluded": false
       },
       "imported_at": "2026-11-05T16:42:32.609Z"
-    },
-    {
-      "company": [
-        "N2K Networks"
-      ],
-      "date": "20261105T120000+0000",
-      "dateline": "FULTON, Md., Nov. 5, 2026",
-      "feed": [
-        "PRNUS_ONLY",
-        "prncom_prnj",
-        "PRNUS",
-        "PRNUS_NO_ELD",
-        "APPLE_NEWS"
-      ],
-      "geography": [
-        "MLD",
-        "UNE",
-        "USA",
-        "NAM"
-      ],
-      "industry": [
-        "HTS",
-        "RAD",
-        "ENT",
-        "AFI",
-        "CPR"
-      ],
-      "language": "en-US",
-      "multimedia": [
-        {
-          "caption": "N2K CyberWire",
-          "seq": "1",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS2027655/N2K-CyberWire-logo.jpg?id=OA3059053&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS2027655/N2K-CyberWire-logo.jpg?id=OA3059053&p=publish"
-        }
-      ],
-      "release_id": "20261105PH89526",
-      "status": "PUBLISHED",
-      "subject": [
-        "LIC"
-      ],
-      "summary": "<p>Exploring the human side of resilience in the age of frontier AI.</p><p><span class=\"legendSpanClass\">FULTON, Md.</span>, <span class=\"legendSpanClass\">Nov. 5, 2026</span> /PRNewswire/ -- <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4814799-1&amp;h=3886947867&amp;u=https%3A%2F%2Fwww.n2k.com%2F&amp;a=N2K+Networks\" target=\"_blank\" rel=\"nofollow\">N2K Networks</a> today announced that <i>Authorized Intelligence</i>, the new premier podcast from Rubrik, will join the N2K CyberWire podcast network. Hosted by AI risk management expert Cal Al-Dhubaib, the podcast features conversations with leading voices across the AI ecosystem on how organizations can embrace frontier AI opportunities while navigating an increasingly complex security landscape.</p>\n    ",
-      "ticker": [],
-      "title": "Rubrik's Authorized Intelligence podcast joins the N2K CyberWire network",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20261105PH89526",
-      "body": "\n<p>Exploring the human side of resilience in the age of frontier AI.</p><p><span class=\"legendSpanClass\">FULTON, Md.</span>, <span class=\"legendSpanClass\">Nov. 5, 2026</span> /PRNewswire/ -- <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4814799-1&amp;h=3886947867&amp;u=https%3A%2F%2Fwww.n2k.com%2F&amp;a=N2K+Networks\" target=\"_blank\" rel=\"nofollow\">N2K Networks</a> today announced that <i>Authorized Intelligence</i>, the new premier podcast from Rubrik, will join the N2K CyberWire podcast network. Hosted by AI risk management expert Cal Al-Dhubaib, the podcast features conversations with leading voices across the AI ecosystem on how organizations can embrace frontier AI opportunities while navigating an increasingly complex security landscape.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS2027655/N2K-CyberWire-logo.jpg?id=OA3059053\" title=\"N2K CyberWire\" alt=\"N2K CyberWire\"></img>\n                </p>\n    </div>\n<div id=\"divReleaseHighlighte5cd\" style=\"border-top: 1px solid; border-bottom: 1px solid; border-color: Gray; color: gray; width: 200px; float: left; position: relative; margin: 5px 10px 5px 10px; text-align: justify;\" contenteditable=\"false\">Rubrik launches the Authorized Intelligence podcast featuring conversations with leading voices across the AI ecosystem.</div><p>As frontier AI transforms how organizations operate, technology and security leaders must navigate emerging tools while collaborating across increasingly diverse functions. <i>Authorized Intelligence </i>brings listeners unique perspectives from threat researchers, security practitioners, AI builders, and policymakers to share firsthand experiences, challenge assumptions, and explore what works in practice. Through these conversations, the podcast examines the human decisions, collaboration, and shared understanding needed to build resilience in an AI-powered world.</p><p>\"AI is fundamentally changing how organizations operate, and navigating that change requires learning from the people confronting these challenges, while making the difficult decisions,\" said Peter Kilpe, CEO of N2K Networks. \"We're excited to continue our partnership with Rubrik through <i>Authorized Intelligence</i>, connecting our audience with the insights and perspectives shaping AI resilience.\"</p><p>\"<i>Authorized Intelligence</i> podcast is dedicated to security and technology leaders caught between unlocking the value of AI and controlling its risks.\" said John Koo, CMO of Rubrik,  \"From the AI systems leaders deploy to the attackers looking to use AI against them, Cal taps his decade of expertise in building AI for some of the most regulated industries to uncover a new reality with experts defining cyber resilience in the age of AI.\"</p><p>The first three episodes of <i>Authorized Intelligence</i> are now available:</p><ul type=\"disc\"><li><b>Episode 1: </b><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4814799-1&amp;h=2421281535&amp;u=https%3A%2F%2Fexplore.thecyberwire.com%2Fauthorized-intelligence&amp;a=Red+teaming+with+frontier+models\" target=\"_blank\" rel=\"nofollow\"><b>Red teaming with frontier models</b></a><b> with </b>Nidhi Aggarwal, Chief Product Officer, HackerOne</li><li><b>Episode 2: </b><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4814799-1&amp;h=91429866&amp;u=https%3A%2F%2Fexplore.thecyberwire.com%2Fauthorized-intelligence&amp;a=Solving+AI+board+paralysis\" target=\"_blank\" rel=\"nofollow\"><b>Solving AI board paralysis</b></a><b> with </b>Dominique Shelton Leipzig, CEO, Global Data Innovation and advisor to Fortune 500 boards</li><li><b>Episode 3: </b><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4814799-1&amp;h=2643376736&amp;u=https%3A%2F%2Fexplore.thecyberwire.com%2Fauthorized-intelligence&amp;a=Evaluating+the+safety+and+reliability+of+frontier+models\" target=\"_blank\" rel=\"nofollow\"><b>Evaluating the safety and reliability of frontier models</b></a><b> with </b>Peter Gostev, AI Capability Lead, Arena.ai</li></ul><p>New episodes of <i>Authorized Intelligence</i> air every two weeks on Tuesday. To hear the latest episode, listen and subscribe wherever you get your favorite podcasts or visit the <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4814799-1&amp;h=598209984&amp;u=https%3A%2F%2Fexplore.thecyberwire.com%2Fauthorized-intelligence&amp;a=N2K+CyberWire+website\" target=\"_blank\" rel=\"nofollow\">N2K CyberWire website</a> to explore the series.</p><p><b>About Rubrik<br></br></b>Rubrik (RBRK), the Security and AI Operations Company, leads at the intersection of data protection, cyber resilience, and enterprise AI acceleration. Rubrik Security Cloud delivers complete cyber resilience by securing, monitoring, and recovering data, identities, and workloads across clouds. Rubrik Agent Cloud accelerates trusted AI agent deployments at scale by monitoring and auditing agentic actions, enforcing real-time guardrails, fine-tuning for accuracy and undoing agentic mistakes. For more information, please visit <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4814799-1&amp;h=1082105778&amp;u=http%3A%2F%2Fwww.rubrik.com%2F&amp;a=www.rubrik.com\" target=\"_blank\" aria-invalid=\"true\" rel=\"nofollow\">www.rubrik.com</a>.</p><p><b>About N2K Networks<br></br></b>From news to knowledge, N2K delivers critical industry insights, strategic intelligence, and performance-driven learning products that empower cybersecurity professionals to adapt, grow, and lead with confidence in an ever-evolving industry. Trusted by the most influential leaders and operators, N2K collaborates with the world's top training and knowledge platforms, and partners with organizations ranging from Fortune 100 enterprises to fast-growing startups. N2K and its brands like N2K CyberWire connect the cybersecurity ecosystem and help security businesses and professionals grow.</p><p>Visit <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4814799-1&amp;h=869691583&amp;u=http%3A%2F%2Fn2k.com%2F&amp;a=N2K.com\" target=\"_blank\" rel=\"nofollow\">N2K.com</a> to discover more about our learning products and enterprise offerings. Sign up for our industry leading podcasts and newsletters at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4814799-1&amp;h=3380656633&amp;u=https%3A%2F%2Fthecyberwire.com%2F&amp;a=N2K+CyberWire\" target=\"_blank\" rel=\"nofollow\">N2K CyberWire</a>.</p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=PH89526&amp;sd=2026-11-05\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/rubriks-authorized-intelligence-podcast-joins-the-n2k-cyberwire-network-302929879.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/rubriks-authorized-intelligence-podcast-joins-the-n2k-cyberwire-network-302929879.html</a></p><p>SOURCE N2K Networks</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=PH89526&amp;Transmission_Id=202611050700PR_NEWS_USPR_____PH89526&amp;DateId=20261105\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "N2K Networks",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "podcast",
-        "management"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "podcast",
-          "management"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 0,
-          "digital": 0,
-          "engineering": 0,
-          "entertainment": 2,
-          "management": 2,
-          "radio": 2,
-          "television": 0,
-          "podcast": 6,
-          "tradeshow": 0
-        },
-        "reasons": {
-          "entertainment": [
-            "industry:ENT"
-          ],
-          "management": [
-            "joins"
-          ],
-          "radio": [
-            "industry:RAD"
-          ],
-          "podcast": [
-            "summary:podcast network",
-            "podcast",
-            "industry:RAD"
-          ]
-        },
-        "news_score": 1,
-        "excluded": false
-      },
-      "imported_at": "2026-11-05T16:42:33.880Z"
     }
   ]
 }
