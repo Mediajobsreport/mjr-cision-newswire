@@ -1,223 +1,367 @@
 {
-  "updated": "2026-12-20T22:59:18.685Z",
-  "source": "Google News RSS fallback",
+  "updated": "2026-12-21T01:54:52.272Z",
+  "source": "GDELT",
   "category": "all",
   "articles": [
     {
-      "title": "A storm sweeping the country could disrupt Christmas travel",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFp3Uzh2QVpERkt6NG80bzUzcmM0WUE2bWVfT0RxcTQxNmpnSmRqRjZsMnVWTVR0SVhSUnp6dUtOUTlBemxyaHJzT1NVUWs2NFpLbmJlenBDX3cxYlUxYTVRX0ZKdHBfbjgtOGtwVVFaVGR4WkJUZ1VyZGp3azR5WjctTGpjR0hZdUx1TmtSUURKZERORHJLRVRJTWV3ZW8ydDZhdzV6a2VfZw?oc=5",
-      "domain": "cnn.com",
-      "seendate": "20261220180100"
+      "title": "A new rule bans sexual relations between US senators and staff",
+      "url": "https://www.yahoo.com/news/politics/articles/rule-bans-sexual-relations-between-094207580.html",
+      "domain": "yahoo.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Tim Scott says he’s unsure Howard Lutnick gave ‘the whole truth’ at hearing on chip diversion to China",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRlZqRkhHWnhYWHEwWXNfSWhNN2llMWZET1NtcER4bFZ5azU5UFV5LXdRd3dCcGxJU2F0YUstUWI5dlVuVmlUS0g3aGR0Z0tsVnFfSHNJb3RqVlF2TVBBRVNSTkt4d2xqVXNJS2hGY3VsUVhrRGRId3RnOWI2RkFodU96VGFJbjBfWE9tSFhTV1Z1YjZVU2dXak5WZmpLTDk2cmppZzQzLUs4c1M0TVdVdlRDT3VqQQ?oc=5",
-      "domain": "nbcnews.com",
-      "seendate": "20261220153426"
+      "title": "West Hollywood incoming mayor Danny Hang condemns steel bar attack on tourist",
+      "url": "https://nypost.com/2026/12/20/us-news/west-hollywoods-incoming-mayor-danny-hang-condemns-steel-bar-attack-on-tourist/",
+      "domain": "nypost.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Israel’s prime minister condemns anti-government protest that turned violent",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck1kZXUxd3dhTlNPSzNPTkxYU3I1UHQ4SlVZa2l0ZUFyak42Y2dhUTl1d2ZydjVfcjBjVTZZdEd5bUwxOWI0a3M1T3VZWXEyblYyc2tJcVBPMnFrMllSMkFZRUo5MHhwTW9ZSEp5TEtDWW1WcF93S01LcTRyak53djJTTDF0dExqNjJsRHRadGF0UzMyb2NTUDltVU55NkdjaFlJWWVobEo0TEJWWU4taThzMmVMR2VodHM0?oc=5",
-      "domain": "apnews.com",
-      "seendate": "20261220173200"
+      "title": "Maryland lottery winner lands in ER with heart attack fearing someone took his $30K prize",
+      "url": "https://nypost.com/2026/12/20/us-news/maryland-lottery-winner-lands-in-er-with-heart-attack-fearing-someone-took-his-30k-prize/",
+      "domain": "nypost.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGhzV0xJS1Y1bG80UHRNUzBhakZ6Z2NOZURiQXFMQjJBTkxETFU4Zy1ZS28ycm1CUVZxS1VQV25FVHBrSjEyR1RUVThzSVNnOHJ0cGhfcm9WeUZRLV9MTTVvRUozNjViSUFTQ2Y1TEZTUk1FTTZKZnFaNlFrUXp3bnNzOWlpZHF6alIzOWpyUnNqSlY2MmlyLU5VR3M0NUhKd3BBTmdTMTFoUQ?oc=5",
-      "domain": "npr.org",
-      "seendate": "20261220134134"
+      "title": "BTS mourn chef Jacky Liang NYC subway death",
+      "url": "https://nypost.com/2026/12/20/us-news/bts-mourn-chef-jacky-liangs-nyc-subway-death/",
+      "domain": "nypost.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SLVVNMXR1blZxaUtPQmMwTkpHRThFVUo5MlllUlQ1ZVJBTDF3R2hGR2xxM1ZkNXpiV3lnT1pVQTBpNmo3UTdEVWdpb3ZLVVNGenFpRU5YWG1SRGFhY1RvWksxc1ZOSHpIekhZZE9mUdIBdEFVX3lxTE4xTVBKaFJRS3U3amRRTE1WTWFmOGdoVTB3QnpIdXI3UGdnaXp6Qk8yYndCcmRWMlNMWDR1M2NpWWJJWWNTMDJmSmtMSHRkSUpIYzBxZk85RWcxYWNpYW85al8tX0VpbV9Ka3FsRFM1RlQ5OGt3?oc=5",
-      "domain": "cnbc.com",
-      "seendate": "20261219215650"
+      "title": "California mayoral candidate who later ran for elections chief sentenced to jail for voter fraud",
+      "url": "https://nypost.com/2026/12/20/us-news/california-mayoral-candidate-who-later-ran-for-elections-chief-sentenced-to-jail-for-voter-fraud/",
+      "domain": "nypost.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "U.S. spy powers set for temporary extension, but defense bill fails to advance",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMFpFNnVKakY2TFZKSm8tN29FUXRWZDV4S0lERUFnR1NfekpnN1U0cnFCZGRoUmxGdlA2aml1TUFNUkxnQ3JQcmw2V01IcU1TN2tyMHlkcnJjQzBwUE9sUENCa3FWOXNEeV9PcFllLUFtUzVHNVdROVY2QVRTTlFlejlkaFFwdE1RZThXU1Y5SnBDVjZERE5LaDBtZ0dKR0hsUHNF?oc=5",
-      "domain": "nbcnews.com",
-      "seendate": "20261220151215"
+      "title": "Chainsaw Man Anime Returns For The Thrilling Assassins Arc Next Summer",
+      "url": "https://www.polygon.com/chainsaw-man-assassins-arc-release-window/",
+      "domain": "polygon.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
-      "domain": "reuters.com",
-      "seendate": "20261220184318"
+      "title": "One Piece Next Movie Gets An Official Japanese Release Date",
+      "url": "https://www.polygon.com/one-piece-film-god-valley/",
+      "domain": "polygon.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Trump claims US report on election fraud and foreign interference submitted",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbEZXQmdXTW43R1FrbG9VTlBHejlsZU9maldBS1F3alhRM0ItdVRQSEVWV19TbGYwbUxtY08ycjRheEZKeG5NakdTSkdrNHA3cnVyUTBudldkUFR1bkdJZ0RtMHdVcXZaQ2duTE1xM1FsVXppTlF5MHBRNkFINVJINzd4ZEI2WXlRUUstei0yd2llZw?oc=5",
-      "domain": "theguardian.com",
-      "seendate": "20261220184100"
+      "title": "5 Most Unsettling Christmas Horror Movies of All Time , Ranked",
+      "url": "https://www.polygon.com/best-christmas-horror-movies-ranked/",
+      "domain": "polygon.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2hfNHo0UmFWeFhBRkI5eEN3aGQta090VXhPa2prQWlHNDl5RWVITHgxRVRaekFhS0xNRTltX2p4S21ZMUF3WldCTVZtbzZ0Smc1TjRvRHJsWkRoeHZnUi1PandKd1ZmRXRPdjI4UXdQb0libjhESEVtREJQYzBGNzEtUzB0RXpWcWI5UjdITTBsSVNVM1lUTEZrNjlJbHRET0ZFTk1JVVBEZU5falk1WUlOTF9qb3BRamQ0?oc=5",
-      "domain": "apnews.com",
-      "seendate": "20261220175700"
+      "title": "Avengers : Doomsday Officially Has The Highest - Grossing Domestic Box Office Opening Weekend Of All Time",
+      "url": "https://www.polygon.com/avengers-doomsday-opening-weekend-box-office/",
+      "domain": "polygon.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
-      "domain": "cnbc.com",
-      "seendate": "20261220173954"
+      "title": "We Used to Be a Proper Country With Glorious Arcades Here Proof",
+      "url": "https://www.polygon.com/atlas-arcadia-database-interview-1980s-arcades/",
+      "domain": "polygon.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeVJ0UEpZSXh2QUxEd0F0N1RFVW1FemJ2UlFxbGw0OFJ4V2FHcnIwQ2NLSEx2LUkxNU5sNDlWaFpEVk5kbmhXeFc2eDQ3U0NwNENJRHhyQmN1SkVMYlFxcVlMckQ0bjhEV0E3R0xIR293amQxS0RwVkdCWmdPTld4Ym5xYUUtZ05FMGNuVW1wN3A?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261220165443"
+      "title": "Control Resonant Creators on Why Trans Fans See Themselves in Dylan",
+      "url": "https://www.polygon.com/control-resonant-dylan-trans-theories/",
+      "domain": "polygon.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Iran orders government shutdown on Tuesday to save energy as U.S. sanctions tighten",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaWQzYlViS2FELUZ4WkpGZ3lkaXI0QndDSXRJVlFYbFRYdjFmVWpCR0x4dXZ1M1hqM2tTLWFXMTBTZDZ6SkVJM0hiOE1IeVY3TmVBUHZTV1Z2M0wwUjVQRHJSeU1IdElDVVZHOWZ3dGVjTkZwMUdUa21ELXdnai1hTlhMTTFLUQ?oc=5",
-      "domain": "cbsnews.com",
-      "seendate": "20261220140900"
+      "title": "Dan Da Dan Will Officially Receive The Feature Film Treatment In 2028",
+      "url": "https://www.polygon.com/dan-da-dan-movie-season-3/",
+      "domain": "polygon.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZk54U0EwYTlzcU5rSy14X2RIQ05RdnYtQ0tKbjlHU21IQVFUUDlFaWRsODdQRVhCQjRXRUZYNU1mUmMzZUpWdnhKU0xGdmtkRXZwYUFGT3N5WTZCTFZ5Y0QyM1Z2NldVeE9hRURGcHlBbXpnWHZoY0RseHBSdlFGckRnYzdraFhRTFVROGUyS2hhMU1EeWtVYTVFV3VmdWIzejIzZnVwYl9LcDh2a0t5OE0tUXdZR2JiZXA1TFJPdDhuWENDZWZB?oc=5",
-      "domain": "npr.org",
-      "seendate": "20261220141240"
+      "title": "What free games are on Epic Games Store today ( Dec . 20 )?",
+      "url": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
+      "domain": "polygon.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Pakistan says four nationals killed in Iran",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
-      "domain": "reuters.com",
-      "seendate": "20261220154730"
+      "title": "Were Starting Heart Disease Prevention Too Late",
+      "url": "https://time.com/article/2026/12/20/we-are-starting-heart-disease-prevention-too-late/",
+      "domain": "time.com",
+      "seendate": "20261220T121500Z"
     },
     {
-      "title": "The Stock Market Is Flashing a Warning Seen Only 2 Times in 155 Years. History Says This Is What Stocks Do in 2027.",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZVRxSXpZcjd5Z0YzaUNVRm51ckpsQlo4WXZDLWEyb0FUeE1nUkk4VUVfYTlNTkI1bkVsRzlBX21LdFUyaVEtM2FENmRuS0hGN2pSVWF3a21wTy1Bbk5yS1dvN3lJN2MyY2c1VzJ0eDR5d1dVTUt3ck9KQ0wwVFAzd0lSSEJWamRSd0FKbG9ldUtKM0ZtM1RnMF9kY3ppLTdYVEdrSVVTRXJwb2o1ZjhlVWcxUjN5aUhxR2VjMkh1VUNsM1U4bVE3NFBIbHh4MEFBOE8waVVHWl9HUE13amtYdE0tdVZZdGhCZFhUMQ?oc=5",
-      "domain": "fool.com",
-      "seendate": "20261220094501"
+      "title": "Grist report warns 130 AI data center gas plants in US could rival Canada entire 2024 emissions 56 added in eight months , highlighting calls for geothermal and small modular reactors",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors",
+      "domain": "tomshardware.com",
+      "seendate": "20261220T121500Z"
     },
     {
-      "title": "The Forbes 2027 Watch Guide",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV0txUm5CRTFwTGhMWHZCZzd4M0ZzREtNem13cW1VRmg2WXdEQXZiaUlSYks1TGJSck5GMkF2OE5XdlhGeWtpMUJ3TFJQX2YtT2dWaHhjUERJMm1EdWdvVGd1U1M5dEhHS1YyaGtiVS0yb1A2OGJyMThUcnNzeDdkMTB0OV9MN1E?oc=5",
-      "domain": "forbes.com",
-      "seendate": "20261220113000"
+      "title": "SNL : Watch Charli XCX Perform Camera , Medley from Wuthering Heights",
+      "url": "https://www.rollingstone.com/music/music-news/snl-watch-charli-xcx-perform-camera-medley-wuthering-heights-1235680102/",
+      "domain": "rollingstone.com",
+      "seendate": "20261220T121500Z"
     },
     {
-      "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOEhtR0ZSNFVla1Y1RlB6Zkk5cXJVMHBzUDNMNUVfUGhDUTdPZm40YjVicXA0OC12a0xiVzlLRk1VVXZGQkNXRXM2bTNlUVkxdjhkcmlWT2hLQ0tlV3dTNzNhS0pCRFdpZkFjRGRQUW9WTVFRNER0Wi1DUDUxckY3TlRnbHI1ZWtkal9rN0J6TmZnZm0tUlVoU1lhbF94Y2ZBU1AxaXpFeUNfSV9fdS1tVjg0aC1RWC1tRVBxczU3VFlTYU9mRDNKTDdvSXhvTG1hTDlhV3NDQjV1QTNtM0NudFdnOFVnWnJycGJv?oc=5",
-      "domain": "finance.yahoo.com",
-      "seendate": "20261220182942"
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea Kerch Bridge with 200 drones and missiles",
+      "url": "https://www.wral.com/news/ap/1c181-russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles/",
+      "domain": "wral.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "SVT-AV2 Available For Testing As First Open-Source AV2 Encoder",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oRWRnZFJYMVNLQktCQlRFbEV4UE1yaTlGRkI4Ui1SR0tpblk5V0VJdVM4amNFdEdvQ0pWUHQ1S3AzOXN2c3RHVHotREU1TE45SzgxN1dGN19BRlU?oc=5",
-      "domain": "phoronix.com",
-      "seendate": "20261219143900"
+      "title": "Did you see it ? Fireballs light up mid - Atlantic skies",
+      "url": "https://www.wral.com/weather/fireballs-dec-2026/",
+      "domain": "wral.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uQXBQMVZlVXZHRlk2dXZfcjJYMVlZZHc0LU1WR29sd05rTHE1M3o0M3duNTFMMVVqcXczNDFURlB0NGR2Y1Y0U1JfakNIY050aTA5NkVlYzFHZFZqc29SN2duVFNfcEQwYVQxRVhZUDNSYk5mWnc?oc=5",
-      "domain": "macrumors.com",
-      "seendate": "20261219140000"
+      "title": "US spy powers are set for a temporary extension as Congress gives final approval",
+      "url": "https://www.wral.com/news/ap/1f4e0-us-spy-powers-set-for-temporary-extension-as-congress-gives-final-approval/",
+      "domain": "wral.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Google launches Gemini Helium AI model that can cut coding costs",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
-      "domain": "cnbc.com",
-      "seendate": "20261218160001"
+      "title": "Rebels seize town of Sange in eastern Congo in latest advance , a local official and residents say",
+      "url": "https://www.wral.com/news/ap/c5860-rebels-seize-town-of-sange-in-eastern-congo-in-latest-advance-a-local-official-and-residents-say/",
+      "domain": "wral.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Christmas Countdown 19 – Wallpapers from Astartes II",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMDFhcG5BSU1fUjd4WGZkX1VLLU5uNlJuTjB4Yi1CRzY5cy1LM05VemNPcmtRYVg5Wmp4RDBBRFRlckVZYkVWWUdQVGVPTDdxal95REtZTnJfNkMtUXMxTlpDQUZOLUF6NE1NTG16dkRidWhNeHNaM1dLbzJJc1lJa29VSlhIZWxGZWstdmdLdGh3emMtVzJuc1pQem5PSERmWHhycEZfZktMQ2YyLVdkWA?oc=5",
-      "domain": "warhammer-community.com",
-      "seendate": "20261219155731"
+      "title": "Death investigation underway in Raleigh",
+      "url": "https://www.wral.com/news/local/death-investigation-raleigh-december-2026/",
+      "domain": "wral.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "‘Real Housewives of Beverly Hills’ star suffers three-story fall during honeymoon",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdlJlSkNVM3Q2N1VYbE5wWGtESkdwOWY5Qy1abENyWUQtUmgwdE9jS1ZvRm5EUlQzNUZ1azJaaVg5eEl6bmJEYVdWR2p4R0dYczBVOFZGZTZ4ekxWVXpVWWs0OTh2VHJEWTJSdDFlbEFndlVjdDFaWTdzWGlZUEZrZGhPMGowVmladE9Dd092b0tHUlVsMkZiTHF2T2VmV1JUUTdfY3RLVjFMektlbWU1SzRxMXY2VTdUelFOdEtn?oc=5",
-      "domain": "nbcnews.com",
-      "seendate": "20261220213659"
+      "title": "NC 540 closed near Morrisville Parkway",
+      "url": "https://www.wral.com/news/local/nc-540-closed-crash-december-2026/",
+      "domain": "wral.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUcFNVSVNrNDY2SXZvZm5Tb21ubmY3YzMxODQySklvVzQzYkNGei1Zbm5Sc1RXZWkzeUZYVHY5cEdhcHdWTEFRMThMQjBocjRyaXNFN2tXZEw0SDNrUDlwZHBfaWZFRHQzMVA3X28wbTdQSDJKaGNzMlV1MDQ?oc=5",
-      "domain": "cnn.com",
-      "seendate": "20261220160009"
+      "title": "Brutal job market hits Black women hardest , with long - term unemployment soaring",
+      "url": "https://www.wral.com/news/ap/52e96-brutal-job-market-hits-black-women-hardest-with-long-term-unemployment-soaring/",
+      "domain": "wral.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "SNL brings in a ringer to lampoon Lutnick’s Senate testimony",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa0hOMnNqR1UyUjlKTWI4dXBCWGNZbUtUeHBKSHVJSHVtTzdzUzFZelEyV0ttdmpRRGUtTGQ4VWNrZWtjMWZhQkQzYmpIcXFOOUVIWXEtSEdyb05GdGxZR1FfbDBxUnFNQWxYdDZYVGVRZTNRT2VtdFJNdzlmVlRwakxmYUg0Y0F2UGlVbDhkdWhRSnM1Ti1sdGdtMXEtYWZxZXpxUUJ0Z1VsSmtiN0dxVURnVmJtTFhsR1hN?oc=5",
-      "domain": "washingtonpost.com",
-      "seendate": "20261220214610"
+      "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
+      "url": "https://www.wral.com/news/ap/0efe5-jordan-executes-3-convicted-in-church-attack-and-other-mideast-news/",
+      "domain": "wral.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Ravens-Steelers ends in a 13-13 tie",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM2xjelNfR2o1SFpLY0RZbW91ZXlxRlZvaXI2Wi1LWDVKZmFGbmZ5LUtjaGJUaVNqNldXcUFQdzIzSGs0VjJ6UmxFVi1yRHpUSVpycEZCd0hENlE1QW9kX01oMjdxLXBNbUNpbjg1aVQydkVKeDBodXNhU09MWjdnYkZYYjJsSC1kQWdhOWtqYTdNWFFhcW5ZelVHMnJrUQ?oc=5",
-      "domain": "nbcsports.com",
-      "seendate": "20261220215304"
+      "title": "2 Bold Predictions for Titan Game vs . Colts : Carnell Tate Has First Two - Touchdown Outing",
+      "url": "https://www.si.com/nfl/titans/onsi/2-bold-predictions-for-titans-game-vs-colts-carnell-tate-has-first-two-touchdown-outing-01ma8q89npsv",
+      "domain": "si.com",
+      "seendate": "20261220T121500Z"
     },
     {
-      "title": "What the Protect College Sports Act means for college football: Transfer portal, spending caps, recruiting",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUnp2elFzNzZsRVU0cDlYYU5GWXRFYjY0MmRFMjVqQS03Ty1tVlloRmtUT1RjcHN1S0xUU1lCMG1IU2FndVV6LUpIT1R3YzIxdlZ4dkFZR1dXdU5kLWdZTkp3cEw1MWJNdTh1d0xMQ01qeXZMZzdXYU5naURDYTUwUktfQU43MEI4cng3dkF4czJ3bVFsaWZvcGtOQW54a0xBZHZPcmxhS0x3VzR4SW9BM09FbTkzaWt1VkJDRXlYS3VwRGFvbVE?oc=5",
-      "domain": "247sports.com",
-      "seendate": "20261220184152"
+      "title": "Best NFL Prop Bets Today for Week 15 ( Bet on Cam Ward to Stay Hot vs . Colts )",
+      "url": "https://www.si.com/betting/best-nfl-prop-bets-today-for-week-15-bet-on-cam-ward-to-stay-hot-vs-colts-01ma5gynnxqa",
+      "domain": "si.com",
+      "seendate": "20261220T121500Z"
     },
     {
-      "title": "NFL Week 15 Winners and Losers: Panthers and Bryce Young are coming alive right before the playoffs",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV1lncXVBMURfLVZMdzAxZnEwY2RXN053ejIwb3hfUVpwZjZEMk1JbFRRWFZuT1BxMEFVd2VMSW1CRFJzNzdURHNNcldQMHlYUFpwUGxzaVNhM3ZnNlpSc283bU5GVW56WGdCSWxyVUhlMjVNdmV5MGpGNjNOcWY5SUszb3NYTnVEU01aN3VXVjhFaTNqb2Y3ak9wRW9qNXhkbG1kdjZJdUdVakNLbUhuWG92MkJ4Y1BkNThrVjJQOERjbXJBV2w0RDRxbDdkQS14ejRyQVhqRUlqY292amJSdFhGQXU?oc=5",
-      "domain": "sports.yahoo.com",
-      "seendate": "20261220212931"
+      "title": "NY Rangers Head Coach Excited by Victor Mancini Addition",
+      "url": "https://www.si.com/nhl/rangers/onsi/news/ny-rangers-head-coach-excited-by-victor-mancini-addition",
+      "domain": "si.com",
+      "seendate": "20261220T121500Z"
     },
     {
-      "title": "NFL Playoff Scenarios 2026-27, AFC, NFC Bracket Picture and Pre-Week 15 Odds",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUEo4VGJIa1k1X1M5aWZlRkM3WnRJMHh2cnEzOXVaZ0phb3Q0OGFfMFJiYU5TWjctOU81dXNkUHhHWGpoYjV1LVZLV0JqdXlLOUQ5bVRKbHM1djBidHJkaXdWa3dyd2RQdEdaWXZ4Rmh3YUpST2lZYXYwUXNwTmtYOHpjWk5BcDZPeExxbzZBNDVhVXZjRXBvS0dLU014Y2dLRjVRM1pvYlpyeGxUMHpjSmNhNU43XzFOUHpR?oc=5",
-      "domain": "bleacherreport.com",
-      "seendate": "20261220131216"
+      "title": "Lamar Jackson Next Team Market on Kalshi Down to Three Teams",
+      "url": "https://www.si.com/prediction-markets/lamar-jackson-next-team-market-on-kalshi-down-to-three-teams-01m9x9n7j0t9",
+      "domain": "si.com",
+      "seendate": "20261220T121500Z"
     },
     {
-      "title": "Scientists Used UV Light to Completely And Efficiently Break Down Forever Chemicals",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU2JQalJLMC1GenE1dFBfTVNZWHRlX2FFTWotbXlGSzJPYWp6YnFGblVHa28wWjV0bmNIMXlyV3ZVVi01NkItSVlYVFNucDItU3hGYTRMaEtkQ0E4azh1MXU5SVBZQWpyci15cW5raExVRUN0VXhTWnRsbGhMUkZNdXQ0ZGVYSks2Q1ZHU2wtdVF2VlZGcDVLYVhwNk56c0pfS2lwSnBTdUUzbW9BdUNsT193?oc=5",
-      "domain": "sciencealert.com",
-      "seendate": "20261220160013"
+      "title": "Best NFL Picks and Predictions Today for Week 15 ( Bet the UNDER in Ravens vs . Steelers )",
+      "url": "https://www.si.com/betting/best-nfl-picks-and-predictions-today-for-week-15-bet-the-under-in-ravens-vs-steelers-01ma5g7vk0by",
+      "domain": "si.com",
+      "seendate": "20261220T121500Z"
     },
     {
-      "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEIyTU5WYWx3VThZdTJKdFJTMmg0Y0FUVW15MDNoVGlhd2tmYVFjX0JIUkp5TlItbktQbTZZcVZWY1J1SXAzb0xjeWprMEUyX0VKZTc3R21JaFl0cTdudGowSk9CakxUSWtmZDR4MGVwUFhkZTNZN25mSWpjS2VCd2FKTGN5VjhIRC1vcDNiZ0xQVndwVUhlNGw1M1BucXJVWEkxOGxkTkRWcFBudFduUHhUajJpZGEybVE?oc=5",
-      "domain": "space.com",
-      "seendate": "20261219150751"
+      "title": "Jaguars - Texans Week 15 National Predictions : Can Jacksonville Win Without Trevor Lawrence ?",
+      "url": "https://www.si.com/nfl/jaguars/onsi/week-15-national-predictions-can-jacksonville-win-without-trevor-lawrence",
+      "domain": "si.com",
+      "seendate": "20261220T121500Z"
     },
     {
-      "title": "Updated Northern Lights Alert: 20 States May See Aurora Sunday Night",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON3V3RXZIamkyRUxndkFOS25KQlQyT1otLVFHcmdyM2xyNVlBOExhZUNMNDBqNHNkeDIzMlpXOTJHNERacHZ3TFpDTzhmV293clZwbElMNVQxUTB6VXFldTlzczJWOXJXZm1HdE9fR2pYWkdnYUR5YTlYb2U0WU0xNWhFaVVkVE9xOEdkNkRBdXFCUzlwUExRaEdoVzRMNWJ0NjRMUkNjQjBaT0poYm5mMHZIalJCc2VYQTVmaG0wbC03UWlwU1E?oc=5",
-      "domain": "forbes.com",
-      "seendate": "20261218181257"
+      "title": "Panthers Have Clear Path to Clinching NFC South With Four Games Left",
+      "url": "https://www.si.com/nfl/panthers/onsi/panthers-have-clear-path-to-clinching-nfc-south-with-four-games-left",
+      "domain": "si.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Winter arrives followed by closest, brightest full moon of the year",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOenllS0YxbWt6eHViTHhoaVRwN210LTNPamloMHhINE5VZmRKNkdZNlFCS3FVLWMtbWJ0ak5TYXdPamJhdGpOVjRCUk01SkF1Sm1KMTgyZDBiaDFCdWRSSktNWkJzMzVGWUdxVWdYVmtGUW5aRTdTNUN1ZWV0b0FvbnNfYVQ1TFZmV3pSNUhkZ3FuYllNOHI4SGNVSGhxWUdQeGU4TU1WYWFWU3dP?oc=5",
-      "domain": "wtop.com",
-      "seendate": "20261220111412"
+      "title": "Rams Week 15 Rooting Guide : Two Games That Could Swing the NFC Playoff Race",
+      "url": "https://www.si.com/nfl/rams/onsi/rams-week-15-rooting-guide-playoff-odds",
+      "domain": "si.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "CDC reports sharp increase in 2026 measles-related cases, deaths",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdUdjMFJaLS0zTHptM1BtMmJ5c3Y2NlVnSnFhQ0tGTlpSUU1yZWpqTEF2Q0NTZ2ZzU2lTeXVzSmVWbFRsNkN1WjdNZDJfUzdNWDdxbUkzc043V0FsUnhKZWU2UUdHQ1RVQVRMRFBFalBjbUhOZTV5UkU2Tzdrbk45WExUWldPSnNzRGfSAY8BQVVfeXFMTTVlZkNheFJrbWhOVGg5ZXlBanVGVkRTSjdMcVhYWkNsU1RJZV9CZVpJUHNHYWFqeFEtcnZObEF6bGNvTU9YRVlNa2JLRG16b3c1MUktSzRpNXpic3BqZXI0aWtxbnh0bkFzSi1Ib1o0QmN1a1JjSkdQVFQ4aDBLOHJiUWlPSHlaN2lVd2doaHM?oc=5",
-      "domain": "thehill.com",
-      "seendate": "20261219162700"
+      "title": "5 Options Who Could Replace Sean McVay as the Rams Head Coach if He Walks Away",
+      "url": "https://www.si.com/nfl/rams/onsi/sean-mcvay-retirement-rams-head-coach-candidates",
+      "domain": "si.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "King County baby tests positive for measles; 3 possible exposure sites",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQUVkMjVMbVBlVldENUN5Y0NRRWR4WXZLa0tOTzFOaTZJVFJwYklwVVU2Rlo1MGctWTB1Sk5fYVdjQ0ZMMXNuU0JPX3Ezd3B3eEdCM2VMYkZlVkgtY2NHTDdRU05tblRZZ21DSXlrT1FuZDVMQ1QzUjh4Y3kxM3RVUjlTWnVReGowX18ydXZhMVRxalZXTEtaSXVITHlJa0M4WFViUFkwd2xVVUZIUmRudXVYeUdfNFFUb1FV?oc=5",
-      "domain": "seattletimes.com",
-      "seendate": "20261219014604"
+      "title": "Saints - Buccaneers Live Game Blog : Updates , Reactions and More",
+      "url": "https://www.si.com/nfl/saints/onsi/saints-buccaneers-live-game-blog-updates-reactions-and-more-01maa6hk8tgw",
+      "domain": "si.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Wells County Health Department confirms 1 measles case at elementary school",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaHVJcWE0dHRGdW5KYXdfVFVvYUhVU1F1X3ZSeS04TlVEb1BkLUNnVTFMRlQwTW5lYm8xUnh1SVZ5NVY3bmJBWDB4cDZNUTVERHNOM2ZQOWd0VmJDNXdpQjlobjczOGt2QnI0ZDFxb2J0MEdtRlFFNnJnS1d5bGk1Z085cndpUmJ2WDhtRDZ6cmNCSXA4aUZYTXlOMV9UQUZ3WDJSS2RJWWdSZFdLWkHSAbMBQVVfeXFMUEJabVJiSzlTNndIUXlOVUJSN3BwM1JMc2FkS3VZQ3M4TW5OajR2a0NOR0I5dmVTc25FQ1ZIZW5YU0U5OWpEMS1ydmF4N3UybWNuQU83ZnVPRGNWdWx6TS1FMXo4VG0wMmd3WmhiSHE5RTRHZXMwaEZSaXZlY3ZGQTc4VHo3eGZhOXNoSm5QU1FQc0p2a3F5d0dDR2NudEx3U0U0MzNXZERBc2hTSGsxZXVSQWc?oc=5",
-      "domain": "wane.com",
-      "seendate": "20261220000418"
+      "title": "Joe Brady Explains Controversial James Cook Goal - Line Decision as Bills Coach Draws Criticism",
+      "url": "https://www.si.com/nfl/bills/onsi/week-15-joe-brady-explains-controversial-james-cook-goal-line-decision-as-bills-coach-draws-criticism",
+      "domain": "si.com",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Huddled for warmth with fever and IVs: How measles raged through a family of 9",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTFRra2tCS0dMMVRsYjBSSWFURDA0Vkp4c21TRllKbmlMZWJzU280SW9TdzE3ZGh6dE5qdWxEU05hR0ZHNFZLQmFCcGtqbWp3UzB4UWVtbjRkUVptaUtaa05fU2U2b3NUN2dFcHhGWHVJaXpNSUtMS3ZIMmFjVEhDUUk2RTdYamg4aXBiSjV0X0Zpb2RZZS1lN1NJTWk4Qlg0ZXdnTnBuZjBucGpaekE?oc=5",
-      "domain": "nbcnews.com",
-      "seendate": "20261218100040"
+      "title": "Avengers : Doomsday swings past Spider - Man with an estimated $365M US – Canada opening · Digg",
+      "url": "https://digg.com/world-business/pbdadimg",
+      "domain": "digg.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "Hanover (@ tslryn )",
+      "url": "https://digg.com/u/tslryn",
+      "domain": "digg.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "Aaron (@ aaronp613 )",
+      "url": "https://digg.com/u/aaronp613",
+      "domain": "digg.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "Movieweb (@ movieweb )",
+      "url": "https://digg.com/u/movieweb",
+      "domain": "digg.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "Giving Smarter This Season : Vending Machines That Donate , And How To Vet A Charity",
+      "url": "https://wilm.iheart.com/content/2026-12-20-giving-smarter-this-season-vending-machines-that-donate-and-how-to-vet-a-charity/",
+      "domain": "wilm.iheart.com",
+      "seendate": "20261220T121500Z"
+    },
+    {
+      "title": "Cuban Leader Vows Defense Against Potential U . S . Attack",
+      "url": "https://newsradio540.iheart.com/content/2026-12-20-cuban-leader-vows-defense-against-potential-us-attack/",
+      "domain": "newsradio540.iheart.com",
+      "seendate": "20261220T121500Z"
+    },
+    {
+      "title": "Two Minutes To Escape : Inside Kidde Cause For Alarm™ Fire Safety Initiative",
+      "url": "https://969thedogrocks.iheart.com/content/2026-12-20-two-minutes-to-escape-inside-kiddes-cause-for-alarm-fire-safety-initiative/",
+      "domain": "969thedogrocks.iheart.com",
+      "seendate": "20261220T121500Z"
+    },
+    {
+      "title": "Netanyahu Supports Protests Against New Israeli Government",
+      "url": "https://newstalk1130.iheart.com/content/2026-12-20-netanyahu-supports-protests-against-new-israeli-government/",
+      "domain": "newstalk1130.iheart.com",
+      "seendate": "20261220T121500Z"
+    },
+    {
+      "title": "Wreaths Across America Honors Veterans Nationwide | News Radio 1450 WILM",
+      "url": "https://wilm.iheart.com/content/2026-12-20-wreaths-across-america-honors-veterans-nationwide/",
+      "domain": "wilm.iheart.com",
+      "seendate": "20261220T121500Z"
+    },
+    {
+      "title": "Wreaths Across America Honors Veterans Nationwide",
+      "url": "https://newsradio540.iheart.com/content/2026-12-20-wreaths-across-america-honors-veterans-nationwide/",
+      "domain": "newsradio540.iheart.com",
+      "seendate": "20261220T121500Z"
+    },
+    {
+      "title": "Spurs vs . Pelicans Time , TV & Stream – Dec . 20",
+      "url": "https://am1300thezone.iheart.com/content/2026-12-20-spurs-vs-pelicans-time-tv-stream-dec-20/",
+      "domain": "am1300thezone.iheart.com",
+      "seendate": "20261220T121500Z"
+    },
+    {
+      "title": "Senate Extends FISA Powers Until June 2027 | NewsRadio 1450 / 1370 WKIP",
+      "url": "https://1450wkip.iheart.com/content/2026-12-20-senate-extends-fisa-powers-until-june-2027/",
+      "domain": "1450wkip.iheart.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "PETA Urges NORAD To Replace Reindeer With Electric Sleigh",
+      "url": "https://wrak.iheart.com/content/2026-12-20-peta-urges-norad-to-replace-reindeer-with-electric-sleigh/",
+      "domain": "wrak.iheart.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "PETA Urges NORAD To Replace Reindeer With Electric Sleigh | NewsRadio 1450 / 1370 WKIP",
+      "url": "https://1450wkip.iheart.com/content/2026-12-20-peta-urges-norad-to-replace-reindeer-with-electric-sleigh/",
+      "domain": "1450wkip.iheart.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "Senate Extends FISA Powers Until June 2027",
+      "url": "https://1440wgig.iheart.com/content/2026-12-20-senate-extends-fisa-powers-until-june-2027/",
+      "domain": "1440wgig.iheart.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "Senate Extends FISA Powers Until June 2027 | Newsradio WFLA Orlando",
+      "url": "https://wflaorlando.iheart.com/content/2026-12-20-senate-extends-fisa-powers-until-june-2027/",
+      "domain": "wflaorlando.iheart.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "Senate Extends FISA Powers Until June 2027 | News Radio 1400 WRAK",
+      "url": "https://wrak.iheart.com/content/2026-12-20-senate-extends-fisa-powers-until-june-2027/",
+      "domain": "wrak.iheart.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "Stargate Meets Subnautica In New Sci - Fi Survival Game",
+      "url": "https://screenrant.com/stargate-meets-subnautica-steam-sci-fi-survival-game/",
+      "domain": "screenrant.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "Avengers : Doomsday Global Box Office Debut Is Just Shy Of $1 Billion",
+      "url": "https://screenrant.com/avengers-doomsday-box-office-opening-weekend-global-result/",
+      "domain": "screenrant.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "The Solution To Dutton Ranch Big Problem Is Staring Beth & Rip In The Face",
+      "url": "https://screenrant.com/dutton-ranch-problem-oreana-solution/",
+      "domain": "screenrant.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "Acclaimed Marvel Writer Announces New Spider - Man Manga , And It A Game - Changer",
+      "url": "https://screenrant.com/marvel-announces-spider-man-manga-fugitive-peerless/",
+      "domain": "screenrant.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "10 Best Movie Sequels , Remakes & Reboots Of 2026 , Ranked",
+      "url": "https://screenrant.com/best-movie-sequels-remakes-reboots-2026-ranked/",
+      "domain": "screenrant.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "10 Bestselling Manga Of 2026",
+      "url": "https://screenrant.com/best-selling-manga-2026/",
+      "domain": "screenrant.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "Avengers : Doomsday Box Office Debut Shrinks , Could Miss Out On All - Time Record",
+      "url": "https://screenrant.com/avengers-doomsday-box-office-opening-weekend-domestic-result-update/",
+      "domain": "screenrant.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "30 Years Later , Scream Best Scene Is Still One Of The Greatest Moments In Horror History",
+      "url": "https://screenrant.com/scream-movie-best-scene-horror-movie-history/",
+      "domain": "screenrant.com",
+      "seendate": "20261220T174500Z"
     }
   ]
 }
