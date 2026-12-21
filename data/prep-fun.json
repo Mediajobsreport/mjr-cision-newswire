@@ -53,7 +53,8 @@
         "2026-12-31": "What did the buffalo say to his son when he dropped him off at school? Bison.",
         "2027-01-01": "What do you call an alligator in a vest? An investigator.",
         "2027-01-02": "Why don’t you ever see elephants hiding in trees? Because they’re really good at it.",
-        "2027-01-03": "What do you call a ghost’s true love? His ghoul-friend."
+        "2027-01-03": "What do you call a ghost’s true love? His ghoul-friend.",
+        "2027-01-04": "Why was the color green notoriously single? It was always so jaded."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -257,7 +258,9 @@
         "What’s orange and sounds like a parrot? A carrot.",
         "What do you call corn that joins the army? Kernel.",
         "Why did the computer get cold? Because it forgot to close windows.",
-        "A book just fell on my head. I only have my shelf to blame."
+        "A book just fell on my head. I only have my shelf to blame.",
+        "Why did the coach go to the bank? To get his quarterback.",
+        "I am such a good singer that people ask me to sing tenor. tenor twelve miles away."
       ]
     },
     "would-you-rather": {
@@ -312,7 +315,8 @@
         "2026-12-31": "Would you rather be the first to know good news or be the person who gets to share it?",
         "2027-01-01": "Would you rather have a very clever pet crow or have a very affectionate pet goat?",
         "2027-01-02": "Would you rather be able to spot any typo instantly or be able to spot any wrong note instantly?",
-        "2027-01-03": "Would you rather have one enormous birthday party or have twelve small birthday dinners?"
+        "2027-01-03": "Would you rather have one enormous birthday party or have twelve small birthday dinners?",
+        "2027-01-04": "Would you rather have a free train pass or have free entry to every museum?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -513,7 +517,10 @@
         "Would you rather take a long bath after a hard day or take a long walk after a hard day?",
         "Would you rather have a garden full of butterflies or have a garden full of songbirds?",
         "Would you rather get a new book every week or get a new album every week?",
-        "Would you rather watch your favorite film again for the first time or hear your favorite album again for the first time?"
+        "Would you rather watch your favorite film again for the first time or hear your favorite album again for the first time?",
+        "Would you rather cook one complicated meal every week or cook simple meals perfectly every day?",
+        "Would you rather have to eat every sandwich as a wrap or have to eat every wrap as a sandwich?",
+        "Would you rather always have a good pen or always have a good torch?"
       ]
     },
     "excuse": {
@@ -2294,7 +2301,12 @@
         "One more episode turned out to be a legal commitment.",
         "The cat sat on the instructions.",
         "I was trying to get the lid to stop cross-threading.",
-        "I needed to get the label off without leaving the sticky bit."
+        "I needed to get the label off without leaving the sticky bit.",
+        "I had to finish doing nothing properly.",
+        "I was trying to fix the autocorrect before it fixed me again.",
+        "I thought the clock was fast because I needed it to be.",
+        "The printer demanded cyan for a black-and-white document.",
+        "I had to move the laundry so I could sit down and deal with the laundry."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -3082,7 +3094,8 @@
         "2026-12-31": "Sand cats hunt venomous snakes, including vipers.",
         "2027-01-01": "Juno's measurements suggest Jupiter's core is diffuse rather than a neatly separated solid ball.",
         "2027-01-02": "Red pandas wrap their long tails around themselves for warmth while resting.",
-        "2027-01-03": "Specialized ankle joints let clouded leopards climb down trees headfirst."
+        "2027-01-03": "Specialized ankle joints let clouded leopards climb down trees headfirst.",
+        "2027-01-04": "A Japanese white pine trained as a bonsai since 1625 survived Hiroshima and now lives at the U.S. National Arboretum."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3293,7 +3306,10 @@
         "Sloth bears can close their nostrils completely while raiding insect nests.",
         "The skin of a shark is made up of \"tiny teeth\" which are called dermal denticles.",
         "British intelligence investigated a 1944 crossword after several D-Day code names appeared among its answers.",
-        "Pluto did not complete a single orbit between its discovery in 1930 and its reclassification in 2006."
+        "Pluto did not complete a single orbit between its discovery in 1930 and its reclassification in 2006.",
+        "Komodo dragon venom interferes with blood clotting.",
+        "Mars has no global magnetic field, but parts of its crust preserve magnetism from its distant past.",
+        "Naked mole-rats huddle together to regulate body temperature, which they cannot hold as steadily as most mammals."
       ]
     },
     "fortune": {
@@ -7981,5 +7997,5 @@
       }
     }
   },
-  "updated": "2026-12-20T10:57:39.377Z"
+  "updated": "2026-12-21T13:19:09.921Z"
 }
