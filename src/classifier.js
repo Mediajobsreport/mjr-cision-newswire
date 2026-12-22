@@ -181,6 +181,9 @@ export function classifyRelease(release) {
     reasons[category] = [...new Set(matches)].slice(0, 8);
   }
 
+  const aiReason = mediaAIReason(release, summary);
+  scores.ai = aiReason ? 5 : 0;
+  reasons.ai = aiReason ? [aiReason] : [];
   const engineeringSignal = primaryEngineeringSignal(release, summary);
   const explicitMedia = explicitMediaSignal(primary, engineeringSignal);
   const mediaIndustry = [...codes].some((code) => MEDIA_CODES.has(code));
@@ -188,6 +191,7 @@ export function classifyRelease(release) {
   const categories = [];
 
   if (!excluded) {
+    if (aiReason) categories.push("ai");
     if (!constructionIndustryPromotion && studentMediaSignal(release, summary)) categories.push("college");
     if (primaryAdvertisingSignal(primary)) categories.push("advertising");
     if (scores.digital >= 2 && primaryDigitalSignal(primary)) categories.push("digital");
@@ -219,6 +223,51 @@ export function classifyRelease(release) {
     news_score: newsScore,
     excluded
   };
+}
+
+// AI Buzz is deliberately an editorial cross-category filter, not a generic AI ticker.
+// Match an actual media application in the headline, subtitle or opening summary.
+function mediaAIReason(release, summary) {
+  const ai = /\b(?:ai|artificial intelligence|generative[- ]ai|genai|chatgpt|openai|anthropic|midjourney|machine learning|deepfakes?|voice cloning|synthetic (?:media|voices?)|ai[- ]generated)\b/i;
+  const media = /\b(?:broadcast(?:ing|ers?)?|radio stations?|radio networks?|radio hosts?|radio programming|(?:fm|am) radio|television|tv (?:stations?|networks?|news|production|advertising)|connected tv|newsrooms?|journalis(?:m|ts?)|news (?:publishers?|outlets?|organizations?|reporting|production)|local (?:news|media)|news media|media (?:companies|company|industry|organizations?|professionals?|workforce|jobs?|business|technology|workflows?|production|infrastructure|rights|buying|planning|sales|agencies|agency|executives?)|digital (?:media|publishers?|publishing|news)|newspapers?|magazine publishers?|podcasts?|podcasting|podcasters?|audio (?:production|editing|broadcasting|advertising)|voice[- ]over|voice actors?|dubbing|video (?:production|editing|creation|advertising)|film (?:studios?|production|label|professionals?|industry)|filmmak(?:ing|ers?)|hollywood|screenwriters?|post[- ]production|music (?:industry|production|generation|publishers?|licensing)|record labels?|recording artists?|streaming (?:platforms?|services?|advertising)|content creat(?:ors?|ion)|creator economy|advertis(?:ing|ers?)|adtech|ad tech|ad (?:sales|creative|campaigns?|measurement|targeting|attribution|buying|platforms?)|audience measurement|iab|earned media|public relations|social media (?:agents?|employees?|management|marketing|content|tools?|platforms?|strategy|automation|analytics))\b/i;
+  const coreMedia = /\b(?:broadcasters?|broadcast (?:technology|engineering|equipment|automation|radio|television)|radio stations?|radio networks?|radio hosts?|television stations?|television networks?|tv stations?|tv networks?|newsrooms?|journalists?|journalism|news publishers?|newspapers?|local media|digital publishers?|film studios?|filmmakers?|hollywood|record labels?|music industry|podcast networks?|media (?:industry|workforce|jobs?|professionals?)|advertising (?:industry|agencies|technology|platforms?)|iab)\b/i;
+  const unrelated = /\b(?:healthcare|health care|hospitals?|clinical|medical|biotech(?:nology)?|pharmaceuticals?|physicians?|urologists?|patient care|cancer therapies|banking|banks?|financial services|retirement (?:planning|savings|crisis)|mortgages?|insurance underwriting|real estate|property listings?|airports?|seaports?|aviation|logistics?|fleet(?:s| management| safety)|dashcams?|manufacturing|industrial automation|warehouse|supply chain|retail shopping|holiday shoppers?|consumer shopping|cybersecurity (?:platform|company)|litigation(?: risk|s)?|legal services)\b/i;
+  const guestOrSubjectInterview = /\b(?:joins?|appears?|appeared|guest|featured)\b.{0,140}\b(?:podcasts?|talk shows?|radio shows?)\b.{0,100}\b(?:to (?:discuss|talk|share|explain)|for (?:an? )?(?:interview|discussion|conversation)|as (?:a )?guest)\b/i;
+  const nonStory = /\b(?:media advisory|media contact|press contact|press release distribution)\b/i;
+  const incidental = /\b(?:named|appoints?|appointed|names?|promotes?|joins?|hires?|awards?|honoree|earnings|dividends?|share consolidation)\b/i;
+  const subtitle = Array.isArray(release.sub_title) ? release.sub_title.join(" ") : release.sub_title || "";
+  const title = normalize(release.title || "");
+  let headline = normalize(title + " " + subtitle);
+  // "AI" or "Media" embedded in the issuing company's name does not qualify
+  // an unrelated release; known AI products and rights deals remain meaningful.
+  const names = [...new Set([release.company, release.source_company].flat().filter(Boolean).map(normalize))].sort((a,b) => b.length - a.length);
+  for (const name of names) {
+    if (!name || !/\s/.test(name) || !(ai.test(name) || media.test(name))) continue;
+    const escaped = name.replace(/[.*+?^$()|[\]{}\\]/g, "\\$&");
+    headline = headline.replace(new RegExp("(^|[^a-z0-9])" + escaped + "(?=$|[^a-z0-9])", "i"), "$1 ");
+  }
+  const lead = summary.replace(/<[^>]*>/g, " ").replace(/&nbsp;/gi, " ").replace(/\s+/g, " ").trim().slice(0, 1100);
+  const sentences = lead.split(/(?<=[.!?])\s+/);
+  const direct = (text) => ai.test(text) && media.test(text) && !nonStory.test(text);
+  const core = coreMedia.test(headline);
+  // A medical/finance/etc. topic covered by a podcast or videos is not AI-media
+  // industry news. Genuine newsroom/broadcast/advertising AI work is retained.
+  if (unrelated.test(headline) && !core) return "";
+  if (guestOrSubjectInterview.test(headline)) return "";
+  const podcastTopic = /\b(?:podcasts?|podcast series)\b.{0,50}\b(?:explores?|discusses?|examines?|covers?|features?|episode|delves into|about)\b/i;
+  if (podcastTopic.test(headline) && !core && !/\b(?:production|workflow|editing|automation|ad insertion|voice cloning|transcription)\b/i.test(headline)) return "";
+  if (direct(headline)) return "headline: AI and media application";
+
+  // Never let a boilerplate sentence or an unrelated personnel announcement
+  // qualify solely because it mentions the publisher's AI initiatives.
+  if (incidental.test(headline) && !ai.test(headline)) return "";
+  if (!ai.test(headline) && !media.test(headline)) return "";
+  if (!core && unrelated.test(lead)) return "";
+  const application = /\b(?:ai[- ](?:powered|enabled|driven|assisted|generated)|generative ai|artificial intelligence|ai (?:tools?|technology|models?|platforms?|agents?|solutions?|adoption|systems?|workflows?|training|copyright|policy|policies|regulation|search|advertising|voice|video)|(?:use|uses|using|adopts?|adoption|deploys?|integrates?|integrating|launches?|introduces?|develops?|licenses?|licensing|partners?|partnership|impact|study|research).{0,80}\b(?:ai|artificial intelligence|chatgpt|openai)|deepfakes?|voice cloning|synthetic media)\b/i;
+  const focusedLead = /\b(?:ai[- ](?:powered|enabled|driven|assisted|generated) (?:newsroom|broadcast|radio|television|video (?:production|editing)|audio (?:production|editing)|advertising|ad (?:creative|targeting|measurement)|social media|content creation|dubbing|transcription)|(?:ai|artificial intelligence|generative ai)\b.{0,100}\b(?:automates?|transcribes?|edits?|generates?|creates?|produces?|powers?|transforms?|adoption|copyright|licensing|workforce|training)\b|(?:adopts?|uses?|using|deploys?|integrates?|licens(?:es|ing)|regulates?|study|research).{0,70}\b(?:ai|artificial intelligence|chatgpt|openai)|deepfakes?|voice cloning|synthetic media)\b/i;
+  return sentences.some((sentence) => direct(sentence) && application.test(sentence) &&
+    (ai.test(headline) || focusedLead.test(sentence)))
+    ? "lead: AI and media application" : "";
 }
 
 function normalizedPrimaryText(release) {

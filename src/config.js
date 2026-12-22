@@ -38,7 +38,7 @@ export const FEED_NAMES = [
   "podcast",
   "radio",
   "television",
-  "tradeshow",
+  "ai",
   "review"
 ];
 
@@ -52,5 +52,5 @@ export const PAGE_URLS = {
   podcast: "https://www.mediajobsreport.com/podcast_news",
   radio: "https://www.mediajobsreport.com/radio_news",
   television: "https://www.mediajobsreport.com/tv_news",
-  tradeshow: "https://www.mediajobsreport.com/tradeshow_news"
+  ai: "https://www.mediajobsreport.com/ai_news"
 };
