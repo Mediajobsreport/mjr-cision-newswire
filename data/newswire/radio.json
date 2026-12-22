@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:07:20.680Z",
+  "generated_at": "2026-12-22T15:19:21.891Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "radio",
@@ -69,7 +69,8 @@
           "radio": 7,
           "television": 4,
           "podcast": 2,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "engineering": [
@@ -165,7 +166,8 @@
           "radio": 7,
           "television": 0,
           "podcast": 2,
-          "tradeshow": 1
+          "tradeshow": 1,
+          "ai": 0
         },
         "reasons": {
           "digital": [
@@ -259,7 +261,8 @@
           "radio": 7,
           "television": 2,
           "podcast": 2,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "entertainment": [
@@ -351,7 +354,8 @@
           "radio": 7,
           "television": 0,
           "podcast": 2,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "advertising": [

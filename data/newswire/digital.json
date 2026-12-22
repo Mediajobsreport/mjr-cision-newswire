@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:07:20.680Z",
+  "generated_at": "2026-12-22T15:19:21.891Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "digital",
@@ -80,7 +80,8 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "digital": [
@@ -164,7 +165,8 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "digital": [
@@ -237,7 +239,8 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "advertising": [
@@ -320,7 +323,8 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "digital": [
@@ -400,7 +404,8 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "advertising": [
@@ -482,7 +487,8 @@
           "radio": 2,
           "television": 0,
           "podcast": 3,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "digital": [
@@ -576,7 +582,8 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "advertising": [
@@ -665,7 +672,8 @@
           "radio": 2,
           "television": 0,
           "podcast": 5,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "digital": [
@@ -761,7 +769,8 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "digital": [
@@ -835,11 +844,13 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
+        "ai",
         "digital"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
+          "ai",
           "digital"
         ],
         "review": false,
@@ -853,7 +864,8 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 5
         },
         "reasons": {
           "advertising": [
@@ -862,6 +874,9 @@
           "digital": [
             "social media",
             "industry:SMD"
+          ],
+          "ai": [
+            "headline: AI and media application"
           ]
         },
         "news_score": 0,
@@ -945,7 +960,8 @@
           "radio": 0,
           "television": 2,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "digital": [
@@ -1038,7 +1054,8 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "digital": [
@@ -1096,11 +1113,13 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
+        "ai",
         "digital"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
+          "ai",
           "digital"
         ],
         "review": false,
@@ -1114,12 +1133,16 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 5
         },
         "reasons": {
           "digital": [
             "social media",
             "industry:SMD"
+          ],
+          "ai": [
+            "headline: AI and media application"
           ]
         },
         "news_score": 2,
@@ -1191,7 +1214,8 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "digital": [
@@ -1253,11 +1277,13 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
+        "ai",
         "digital"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
+          "ai",
           "digital"
         ],
         "review": false,
@@ -1271,11 +1297,15 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 5
         },
         "reasons": {
           "digital": [
             "industry:PUB"
+          ],
+          "ai": [
+            "headline: AI and media application"
           ]
         },
         "news_score": 1,
@@ -1349,7 +1379,8 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "digital": [
@@ -1436,7 +1467,8 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "digital": [
@@ -1514,7 +1546,8 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "advertising": [
@@ -1599,7 +1632,8 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "advertising": [
@@ -1686,7 +1720,8 @@
           "radio": 0,
           "television": 0,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "advertising": [
