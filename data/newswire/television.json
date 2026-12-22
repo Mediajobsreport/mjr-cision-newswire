@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:07:20.680Z",
+  "generated_at": "2026-12-22T15:18:41.633Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "television",
@@ -73,7 +73,8 @@
           "radio": 0,
           "television": 4,
           "podcast": 0,
-          "tradeshow": 1
+          "tradeshow": 1,
+          "ai": 0
         },
         "reasons": {
           "entertainment": [
@@ -151,7 +152,8 @@
           "radio": 0,
           "television": 2,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "entertainment": [
@@ -227,7 +229,8 @@
           "radio": 0,
           "television": 3,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "entertainment": [
@@ -310,7 +313,8 @@
           "radio": 0,
           "television": 7,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "digital": [
@@ -392,7 +396,8 @@
           "radio": 7,
           "television": 4,
           "podcast": 2,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "engineering": [
@@ -486,7 +491,8 @@
           "radio": 0,
           "television": 5,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "digital": [
@@ -571,7 +577,8 @@
           "radio": 0,
           "television": 4,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "entertainment": [
@@ -649,7 +656,8 @@
           "radio": 0,
           "television": 2,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "engineering": [
@@ -733,7 +741,8 @@
           "radio": 0,
           "television": 2,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "entertainment": [
@@ -816,7 +825,8 @@
           "radio": 0,
           "television": 14,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "advertising": [
@@ -903,7 +913,8 @@
           "radio": 0,
           "television": 2,
           "podcast": 0,
-          "tradeshow": 0
+          "tradeshow": 0,
+          "ai": 0
         },
         "reasons": {
           "entertainment": [
