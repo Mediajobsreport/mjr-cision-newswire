@@ -398,3 +398,50 @@ test("Student Buzz excludes faith-based education promotion without a media focu
     title: "Faith-Based University Launches Student Journalism Program"
   }).categories.includes("college"));
 });
+
+test("Engineering Buzz excludes the two reported releases and similar unrelated topics", () => {
+  const unrelated = [
+    {title: "TuHURA Biosciences Presents Data Suggesting that Delta Opioid Receptor (DOR) May Act as a Master Control Switch of Immune Suppressing Cells Associated with Resistance to Cancer Immunotherapies and Autoimmune Disease at the 68th ASH Annual Meeting", company: ["TuHURA Biosciences, Inc."], industry: ["HEA", "CPR", "MTC", "NAN", "BIO"]},
+    {title: "INTEGRATED MEDIA TECHNOLOGY LIMITED ANNOUNCES ENTRY INTO AIRPORT, SEAPORT AND LOGISTIC ELECTRIFICATION MARKET", company: ["INTEGRATED MEDIA TECHNOLOGY LIMITED"], source_company: "Integrated Media Technology Limited", industry: ["SCL", "CPR", "TRN", "MAR", "AIR"]},
+    {title: "Integrated Media Technology Limited Announcement - Share Consolidation every 6 for 1", company: ["Integrated Media Technology Limited"], industry: ["FIN"]},
+    {title: "New Master Control Switch Discovered", summary: "Findings from a clinical trial involving cancer immunotherapy.", industry: ["BRD"]},
+    {title: "New Master Control Platform for Pharmaceutical Manufacturing", industry: ["BRD"]},
+    {title: "Medical Research Team Introduces Master Control System"},
+    {title: "Company Develops a Radio Transmitter for Patient Monitoring"},
+    {title: "Lytx Intelligence Suite Debuts with Custom Detection Builder, Letting Fleets Create Their Own Video AI Detections", summary: "An AI layer for fleet management."},
+    {title: "New Video AI Device for Airport Security", industry: ["BRD"]},
+    {title: "New Master Control Switch for Power Grid", industry: ["BRD"]},
+    {title: "Company Expands Its Real Estate Portfolio", company: ["Integrated Media Technology Limited"], industry: ["BRD"]},
+    {title: "Integrated Media Technology Announces New Joint Venture", company: ["Integrated Media Technology Limited"]},
+    {title: "Acme Media Technology Inc. Announces Partnership", company: ["Acme Media Technology Inc."]},
+    {title: "Company Announces Industrial Electrification", sub_title: ["For logistics facilities"], company: ["Media Technology Group"], industry: ["BRD"]}
+  ];
+  for (const release of unrelated) {
+    const result = classifyRelease(release);
+    assert.ok(!result.categories.includes("engineering"), release.title);
+  }
+  for (const release_id of ["20261215LA20674", "20261207CN13617"]) {
+    assert.ok(!classifyRelease({release_id, title: "New Broadcast Automation System"}).categories.includes("engineering"));
+  }
+});
+
+test("Engineering Buzz keeps real media operations and independently classified categories", () => {
+  for (const release of [
+    {title: "Broadcaster Upgrades Master Control Switch"},
+    {title: "Company Introduces New Master Control Room"},
+    {title: "Television Master Control Switch Upgrade"},
+    {title: "TV Station Upgrades Master Control for Coverage of Clinical Research"},
+    {title: "Radio Station Installs New RF Transmitter for Airport Coverage"},
+    {title: "Studio Introduces New Audio Console", summary: "Units begin shipping next month."},
+    {title: "Integrated Media Technology Limited Introduces New Broadcast Automation System", company: ["Integrated Media Technology Limited"]},
+    {title: "Integrated Media Technology Limited Unveils Media Technology for Broadcasters", company: ["Integrated Media Technology Limited"]},
+    {title: "Company Introduces Video AI for Live Production"},
+    {title: "Company Launches Video Codec for Remote Production"},
+    {title: "Company Debuts Camera System at NAB Show"},
+    {title: "Quad named among notable vendors in 2026 commerce media technology services report", company: ["Quad"]},
+    {title: "Bundesliga Early Season Success in U.S. Buoyed by On-Field Excitement, In-Market Commitment, Increased Broadcast Distribution"}
+  ]) assert.ok(classifyRelease(release).categories.includes("engineering"), release.title);
+  const other = classifyRelease({release_id: "20261207CN13617", title: "Audacy Radio Stations Launch New Broadcast Automation System"});
+  assert.ok(other.categories.includes("radio"));
+  assert.ok(!other.categories.includes("engineering"));
+});

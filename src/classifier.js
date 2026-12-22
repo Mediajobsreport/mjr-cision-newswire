@@ -181,7 +181,8 @@ export function classifyRelease(release) {
     reasons[category] = [...new Set(matches)].slice(0, 8);
   }
 
-  const explicitMedia = explicitMediaSignal(primary);
+  const engineeringSignal = primaryEngineeringSignal(release, summary);
+  const explicitMedia = explicitMediaSignal(primary, engineeringSignal);
   const mediaIndustry = [...codes].some((code) => MEDIA_CODES.has(code));
   const excluded = hardExcluded || corporateNoise;
   const categories = [];
@@ -190,7 +191,7 @@ export function classifyRelease(release) {
     if (!constructionIndustryPromotion && studentMediaSignal(release, summary)) categories.push("college");
     if (primaryAdvertisingSignal(primary)) categories.push("advertising");
     if (scores.digital >= 2 && primaryDigitalSignal(primary)) categories.push("digital");
-    if (scores.engineering >= 5 && primaryEngineeringSignal(primary)) categories.push("engineering");
+    if (scores.engineering >= 5 && engineeringSignal) categories.push("engineering");
     if (scores.entertainment >= 5 && primaryEntertainmentSignal(primary) && !nonMediaEventPromoter(primary)) categories.push("entertainment");
     if (scores.radio >= 5 && primaryRadioSignal(primary)) categories.push("radio");
     if ((scores.television >= 4 || (codes.has("TVN") && scores.television >= 2)) &&
@@ -237,9 +238,9 @@ function mediaTerm(text) {
   return /\b(media|broadcast\w*|radio|television|podcast\w*|advertis\w*|publisher|publishing|film|movie|music|newsroom|newscast)\b/i.test(text);
 }
 
-function explicitMediaSignal(text) {
+function explicitMediaSignal(text, engineeringSignal) {
   return primaryRadioSignal(text) || primaryTelevisionSignal(text) || primaryPodcastSignal(text) ||
-    primaryAdvertisingSignal(text) || primaryDigitalSignal(text) || primaryEngineeringSignal(text) ||
+    primaryAdvertisingSignal(text) || primaryDigitalSignal(text) || engineeringSignal ||
     primaryEntertainmentSignal(text);
 }
 
@@ -263,10 +264,54 @@ function primaryDigitalSignal(text) {
   return /digital media|digital content|digital publisher|online publisher|social media|creator economy|web content|digital news|local media consortium|streaming (service|provider|platform)/i.test(text);
 }
 
-function primaryEngineeringSignal(text) {
+function primaryEngineeringSignal(release, summary) {
+  // These editorial exclusions are scoped to Engineering Buzz only.
+  if (["20261215LA20674", "20261207CN13617"].includes(String(release.release_id || ""))) return false;
+
+  // A publisher's name does not establish the subject of its announcement.
+  // Remove publisher names from the headline/subtitle for Engineering only.
+  const publishers = [...new Set([release.company, release.source_company].flat()
+    .filter(Boolean).map(normalize).map((name) => name.trim()))]
+    .filter((name) => name.length > 3 && /\s/.test(name))
+    .sort((a, b) => b.length - a.length);
+  const publisherAliases = new Map();
+  for (const name of publishers) {
+    const base = name.replace(/(?:[,.]?\s+(?:limited|ltd\.?|incorporated|inc\.?|corporation|corp\.?|llc|plc|co\.?))+$/i, "").trim();
+    if (!publisherAliases.has(base)) publisherAliases.set(base, []);
+    publisherAliases.get(base).push(name);
+  }
+  function stripPublishers(value) {
+    let text = normalize(value || "");
+    for (const [base, names] of publisherAliases) {
+      for (const name of [...new Set([...names, base])].filter(Boolean)) {
+        const escaped = name.replace(/[.*+?^$()|[\]{}\\]/g, "\\$&");
+        const pattern = new RegExp("(^|[^a-z0-9])" + escaped + "(?=$|[^a-z0-9])", "i");
+        if (pattern.test(text)) {
+          text = text.replace(pattern, "$1 ");
+          break;
+        }
+      }
+    }
+    return text;
+  }
+  const subtitle = Array.isArray(release.sub_title) ? release.sub_title.join(" ") : release.sub_title || "";
+  const subject = (stripPublishers(release.title) + " " + stripPublishers(subtitle)).replace(/\s+/g, " ");
   // Financial money transmission is unrelated to broadcast RF equipment.
-  const technicalText = text.replace(/\bmoney transmitt(?:er|ers|ing)|\bmoney transmission\b/gi, "");
-  return /\b(?:broadcast (?:engineering|engineers?|technology|equipment|automation|systems?|fabric|distribution|monitoring)|media (?:technology|workflow|infrastructure)|video ai|streaming infrastructure|master control|production switcher|playout|atsc 3\.0|nextgen tv|audio consoles?|video codecs?|cloud production|remote production|studio technology)\b/i.test(technicalText) ||
+  const technicalText = subject.replace(/\bmoney transmitt(?:er|ers|ing)|\bmoney transmission\b/gi, "");
+
+  // Medical and industrial announcements can contain genuine technical terms.
+  // Require a specific media application, not a generic use of "radio"/"video".
+  const broadcastApplication = /\b(?:broadcast (?:engineering|engineers?|technology|equipment|automation|systems?|fabric|distribution|monitoring|radio|television|transmitters?|master control)|broadcasters?|radio broadcast(?:ing)?|(?:television|tv|radio) master control|radio stations?|radio studios?|fm broadcasting|am broadcasting|television stations?|television networks?|tv stations?|tv networks?|broadcast studios?|broadcast facilities|newsrooms?|newscast production|film production|video production|audio production|live production|podcast studios?|nab show|ibc show|ibc ?20\d{2}|atsc 3\.0|nextgen tv)\b/i.test(technicalText);
+  const unrelatedDomain = /\b(?:biotech(?:nology)?|biosciences?|biomedical|biopharma(?:ceuticals?)?|pharmaceuticals?|pharma|clinical trials?|clinical research|clinical studies|clinical data|medical research|medical technology|medical equipment|drug (?:development|discovery|candidates?|delivery)|immunotherap(?:y|ies)|immuno[- ]oncology|oncology|cancer (?:treatment|therap(?:y|ies)|research)|autoimmune|immune[- ]suppress\w*|opioid receptors?|cellular signaling|genetic research|gene therapies|medical devices?|medical imaging|healthcare technology|patient monitoring|airports?|seaports?|aviation|shipping (?:industry|ports?|companies|fleets?)|logistics?|electrification|fleets|fleet (?:management|safety)|dashcams?|industrial automation|industrial control|manufacturing plants?|chemical plants?|power grids?)\b/i;
+  const lead = summary.replace(/<[^>]*>/g, " ").replace(/&nbsp;/gi, " ").replace(/\s+/g, " ").slice(0, 1000);
+  if (!broadcastApplication && unrelatedDomain.test(technicalText + " " + lead)) return false;
+
+  // "Master control switch" can be biological/industrial, not a broadcast
+  // operation. Require a media application or an operational master-control term.
+  const masterControl = /\bmaster control\b/i.test(technicalText) &&
+    (broadcastApplication || /\bmaster control (?:rooms?|automation|operators?|workflows?|systems?|platforms?|facilit(?:y|ies)|operations?|cent(?:er|re)s?|suites?|upgrades?)\b/i.test(technicalText));
+  return masterControl ||
+    /\b(?:broadcast (?:engineering|engineers?|technology|equipment|automation|systems?|fabric|distribution|monitoring)|media (?:technology|workflow|infrastructure)|video ai|streaming infrastructure|production switcher|playout|atsc 3\.0|nextgen tv|audio consoles?|video codecs?|cloud production|remote production|studio technology)\b/i.test(technicalText) ||
     (/\b(?:transmitters?|rf systems?|camera systems?|production technology)\b/i.test(technicalText) &&
      /\b(?:broadcast(?:ing)?|radio|television|tv|fm|am|dab|drm|atsc|studio|film|video production|nab show|ibc)\b/i.test(technicalText));
 }
