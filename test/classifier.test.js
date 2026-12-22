@@ -488,3 +488,64 @@ test("Management Buzz retains genuine appointments and media transactions", () =
     {title: "Creative Currency Acquires Launch Media"}
   ]) assert.ok(classifyRelease(release).categories.includes("management"), release.title);
 });
+
+test("AI Buzz requires substantive AI and a media-industry application", () => {
+  const positives = [
+    {title: "Radio Station Launches AI-Powered Voice Tracking Tool"},
+    {title: "Local Media Widely Adopts AI, but Major Revenue and Audience Opportunities Remain Untapped, LMC Study Finds"},
+    {title: "AI Is Disrupting the Path to Purchase: New IAB Research Finds Signal Loss Among Advertisers"},
+    {title: "AI Inspo Unveils an All-in-One AI Social Media Agent", company: ["AI Inspo"]},
+    {title: "Pollo AI Launches AI Social Media Employee", company: ["Pollo AI"]},
+    {title: "News Publisher Signs Content Licensing Agreement with OpenAI"},
+    {title: "Broadcast Engineering Firms Introduce AI-Powered Master Control Automation"},
+    {title: "Film Studio Releases Report on Generative AI and Video Production"},
+    {title: "Podcast Network Introduces AI Transcription and Editing Tools"},
+    {title: "Radio Hosts Demand Safeguards Against Voice Cloning"},
+    {title: "Media Jobs and AI: New Study Examines Workforce Training"},
+    {title: "AI-Powered Platform Launches", summary: "The AI-powered platform automates newsrooms and video production."},
+    {title: "New Tools for Newsrooms", sub_title: "Generative AI enables faster editorial workflows"},
+    {title: "New AI Dubbing Startup Raises Funding for Film Production"},
+    {title: "Newsroom Uses AI to Cover Healthcare Research"},
+    {title: "Planet Classroom Launches New AI-Assisted Film Label"}
+  ];
+  for (const release of positives) assert.ok(classifyRelease(release).categories.includes("ai"), release.title);
+  assert.ok(classifyRelease(positives[0]).categories.includes("radio"));
+  assert.ok(classifyRelease(positives[6]).categories.includes("engineering"));
+});
+
+test("AI Buzz ignores incidental AI, nonmedia uses and publisher-name matches", () => {
+  const negatives = [
+    {title: "Houston Urologist Joins the Healthcare AI Playbook Podcast to Discuss His Practice", industry: ["MEQ", "HEA"]},
+    {title: "AI startup unveils a new platform for hospitals and medical imaging"},
+    {title: "Biotech Company Unveils AI Video Production for Clinical Trials"},
+    {title: "Lytx Intelligence Suite Lets Fleets Create Video AI Detections"},
+    {title: "Bank Launches AI Customer Service Assistant", summary: "Follow us on social media."},
+    {title: "AI-Powered Airport Logistics Software Launches"},
+    {title: "Integrated Media Technology Limited Announces AI for Port Electrification", company: ["Integrated Media Technology Limited"]},
+    {title: "Acme Media Technology Limited Announces AI Partnership", company: ["Acme Media Technology Limited"]},
+    {title: "AI Media Company Announces New Factory", company: ["AI Media Company"]},
+    {title: "AI Podcast Explores Latest Advances in Artificial Intelligence"},
+    {title: "Business CEO Joins AI Podcast to Discuss Entrepreneurship"},
+    {title: "Generic AI Startup Raises $10 Million", summary: "Media contact: press team."},
+    {title: "Generic Company Launches AI Platform", industry: ["BRD"], summary: "Available for businesses of every kind."},
+    {title: "TV Station Names New General Manager", summary: "The station operates an AI-powered newsroom."},
+    {title: "Company Launches New Platform", body: "AI-powered tools for newsrooms."},
+    {title: "Call Tracking Company Launches Advertising Integration", summary: "The AI-powered lead engagement platform today announced an integration to measure streaming ads."},
+    {title: "Ad Tech Firm Named Partner of Television Network", summary: "The leading AI-powered ad tech company was named a distribution partner."},
+    {title: "Americans Cut Holiday Budgets, But Shoppers Who Use AI and Social Media Spend More"},
+    {title: "AI and Social Media Are Reshaping the Reputational Risks of Litigation"}
+  ];
+  for (const release of negatives) assert.ok(!classifyRelease(release).categories.includes("ai"), release.title);
+});
+
+test("AI is a public feed; the tradeshow tag is retained internally", async () => {
+  const {FEED_NAMES, PAGE_URLS} = await import("../src/config.js");
+  assert.ok(FEED_NAMES.includes("ai"));
+  assert.equal(PAGE_URLS.ai, "https://www.mediajobsreport.com/ai_news");
+  assert.ok(!FEED_NAMES.includes("tradeshow"));
+  assert.equal(PAGE_URLS.tradeshow, undefined);
+  const event = classifyRelease({title: "Company Launches Broadcast Automation and AI at NAB Show"});
+  assert.ok(event.categories.includes("engineering"));
+  assert.ok(event.categories.includes("ai"));
+  assert.ok(event.categories.includes("tradeshow"));
+});

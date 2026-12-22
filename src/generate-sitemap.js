@@ -1,9 +1,9 @@
 import fs from "node:fs";
-import path from "node:path";
+import { FEED_NAMES } from "./config.js";
 
 const NEWSWIRE_DIR = new URL("../data/newswire/", import.meta.url);
 const OUTPUT = new URL("../data/buzz-sitemap.xml", import.meta.url);
-const SKIP = new Set(["master.json", "review.json"]);
+const PUBLIC_FEEDS = new Set(FEED_NAMES.filter((name) => name !== "review").map((name) => name + ".json"));
 
 function xmlEscape(value) {
   return String(value)
@@ -23,7 +23,7 @@ const urls = [];
 const seen = new Set();
 
 for (const file of fs.readdirSync(NEWSWIRE_DIR).sort()) {
-  if (!file.endsWith(".json") || SKIP.has(file)) continue;
+  if (!PUBLIC_FEEDS.has(file)) continue;
 
   const data = JSON.parse(fs.readFileSync(new URL(file, NEWSWIRE_DIR), "utf8"));
   const pageUrl = String(data.page_url || "").trim();

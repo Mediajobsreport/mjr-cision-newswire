@@ -15,7 +15,7 @@ The workflow updates these files every 15 minutes:
 - `data/newswire/podcast.json`
 - `data/newswire/radio.json`
 - `data/newswire/television.json`
-- `data/newswire/tradeshow.json`
+- `data/newswire/ai.json`
 - `data/newswire/review.json`
 
 Only confident matches enter a named feed. Borderline media releases go to `review.json`; unrelated releases are discarded.
@@ -68,3 +68,7 @@ To run a live import locally, set `CISION_LOGIN` and `CISION_PASSWORD` in the sh
 ## Website connection
 
 When GitHub Pages or a raw-file endpoint exposes the repository, MJR can read the category JSON files directly. Review `review.json` before publishing uncertain stories. The `body` property remains the HTML delivered by Cision, and the `multimedia` property contains Cision’s supplied image URLs and captions.
+
+## AI Buzz and retired Trade Show Buzz
+
+AI Buzz requires a substantive AI application in media, broadcasting, journalism, advertising, entertainment, podcasting or media production. It may overlap other categories. Trade-show relevance remains internal classification metadata so valid event releases can still appear in applicable media categories; the standalone feed is no longer refreshed or included in the public Buzz sitemap.
