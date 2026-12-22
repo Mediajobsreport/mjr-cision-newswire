@@ -200,8 +200,12 @@ export function classifyRelease(release) {
     if (scores.podcast >= 4 && primaryPodcastSignal(primary)) categories.push("podcast");
     if (namedMediaShow(`${primary} ${summary}`)) categories.push("tradeshow");
 
-    const hasManagementEvent = primaryManagementEvent(primary);
-    if (hasManagementEvent && managementMediaSignal(primary)) categories.push("management");
+    const managementSubtitle = Array.isArray(release.sub_title) ? release.sub_title.join(" ") : release.sub_title || "";
+    const managementHeadline = normalize((release.title || "") + " " + managementSubtitle)
+      .replace(/^\s*media advisory\s*[:–—-]?\s*/i, "");
+    const managementPrimary = primary.replace(/^\s*media advisory\s*[:–—-]?\s*/i, "");
+    if (primaryManagementEvent(managementHeadline) && managementMediaSignal(managementPrimary) &&
+        managementSubjectSignal(release, summary, managementHeadline)) categories.push("management");
   }
 
   const review = !excluded && !constructionIndustryPromotion && !nonMediaEventPromoter(primary) && categories.length === 0 && newsScore > 0 &&
@@ -361,7 +365,40 @@ function isCompetingEmploymentService(text) {
 }
 
 function primaryManagementEvent(text) {
-  return /\b(?:appoints?|appointed|appointments?|names?|named|promotes?|promoted|promotions?|hires?|hired|joins?|joined|welcomes?|succeeds?|succession|retires?|retirement|resigns?|resignation|steps down|departures?|parts ways|leadership changes?|executive changes?|acquir(?:e|es|ed)|acquisitions?|mergers?|restructur\w*|layoffs?|bankruptc\w*|transitions? to)\b/i.test(text);
+  // Recognition, interviews and sponsorship announcements are not personnel changes.
+  const nonAppointment = /\b(?:named (?:among|in (?:a |the )?(?:[^.!?]{0,50} )?(?:lawsuit|complaint)|(?:a |the )?(?:top choice|most influential|presenting (?:partner|sponsor)|primary international partner|recipient|favorite|favourite))|(?:name|names|named) .{0,140}\b(?:newsmakers? of the year|honorees?|best workplaces?|best places to work)\b|(?:award|event) sponsor named|joins? hands with|expected to join|joined by new faculty)\b/i.test(text) ||
+    /\b(?:name|names|named) .{0,100}\b(?:recipient of|award winner|best[- ]of list)\b/i.test(text);
+  if (nonAppointment) return false;
+
+  // An acquisition, corporate restructuring or direct appointment can qualify.
+  if (/\b(?:appoints?|appointed|appointments?|hires?|hired|succeeds?|succession|retires?|resigns?|resignation|steps down|departures?|parts ways|leadership changes?|executive changes?|acquir(?:e|es|ed)|acquisitions?|mergers?|restructur\w*|layoffs?|bankruptc\w*)\b/i.test(text)) return true;
+
+  // Ambiguous verbs such as "joins" and "named" require a real position or role.
+  const event = /\b(?:names?|named|joins?|joined|welcomes?|promotes?|promoted|promotions?|retirement|transitions? to)\b/i.test(text);
+  const position = /\b(?:chief (?:\w+ ){0,3}officer|ceo|coo|cfo|cto|cmo|cro|cpo|cio|svp|evp|vp|vice president|president|executive|director|manager|editor(?:[- ]in[- ]chief)?|publisher|general counsel|board (?:member|chair|director)|chair(?:man|woman|person)?|partner|principal|head of|(?:new|next) leader|leadership|staff|employees?|management team)\b/i.test(text);
+  return event && position;
+}
+
+function managementSubjectSignal(release, summary, headline) {
+  // Explicit editorial exclusions affect Management Buzz only.
+  if (["20261215DA20649", "20261215CL20135"].includes(String(release.release_id || ""))) return false;
+
+  const lead = summary.replace(/<[^>]*>/g, " ").replace(/&nbsp;/gi, " ").replace(/\s+/g, " ").slice(0, 700);
+  const actualJoinRole = /\b(?:joins?|joined)\b.{0,120}\b(?:as (?:an? |the |its |new )*(?:chief (?:\w+ ){0,3}officer|ceo|coo|cfo|cto|cmo|president|vice president|director|manager|executive|partner|principal|editor|board member)|(?:the |its )?board of directors)\b/i.test(headline);
+  const podcastAppearance = /\b(?:joins?|joined|appears?|appeared|featured)\b.{0,120}\bpodcasts?\b(?!\s+(?:network|company|studio|platform|business|team)\b)/i.test(headline);
+  const interview = /\b(?:joins?|joined|appears?|appeared|featured|guests?)\b.{0,140}\b(?:podcasts?|talk shows?|radio shows?|interviews?)\b.{0,80}\b(?:to (?:discuss|talk|share|explain|explore)|for (?:an? |the )?(?:interview|discussion|conversation)|as (?:a |the )?guest)\b/i.test(headline) ||
+    /\b(?:appeared as a guest|guest on (?:a |the )?[^.!?]{0,100}podcast|guest appearance|podcast interview)\b/i.test(lead) && /\b(?:joins?|joined|appears?|appeared|featured)\b/i.test(headline);
+  if (!actualJoinRole && (interview || podcastAppearance)) return false;
+
+  // Property-listing marketing/photography providers are not our media-industry
+  // acquisition beat. A real estate investor buying a true broadcaster remains eligible.
+  const propertyServices = /\b(?:real[- ]estate|property[- ]listing|residential property|commercial property)\s+(?:media (?:compan(?:y|ies)|services?|agenc(?:y|ies)|providers?|firms?|business(?:es)?|studios?)|photography|photographers?|videography|video (?:services?|production)|marketing (?:compan(?:y|ies)|services?|agenc(?:y|ies)|firms?|business(?:es)?|providers?)|(?:3d |virtual )?tours?)\b/i;
+  const coreMediaTransaction = /\b(?:radio stations?|television stations?|tv stations?|broadcast networks?|newspapers?|news publishers?|record labels?|podcast networks?)\b/i.test(headline) &&
+    /\b(?:acquir(?:e|es|ed)|acquisitions?|mergers?)\b/i.test(headline);
+  if (!coreMediaTransaction && (propertyServices.test(headline) ||
+      (/\b(?:real[- ]estate|property[- ]listing)\b/i.test(headline) && propertyServices.test(lead)))) return false;
+
+  return true;
 }
 
 function managementMediaSignal(text) {

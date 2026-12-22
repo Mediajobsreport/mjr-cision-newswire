@@ -445,3 +445,46 @@ test("Engineering Buzz keeps real media operations and independently classified 
   assert.ok(other.categories.includes("radio"));
   assert.ok(!other.categories.includes("engineering"));
 });
+
+test("Management Buzz excludes the reported healthcare interview and property marketing acquisition", () => {
+  for (const release of [
+    {title: "Houston Urologist Dr. Nathan Starke Joins the Healthcare AI Playbook Podcast to Discuss How He Runs Starke Medical", company: ["Starke Medical"], industry: ["MEQ", "HEA"]},
+    {title: "Tampa Bay Area Real Estate Media Company Febre Frameworks Acquired by RK Equity", company: ["Viking Mergers & Acquisitions"], industry: ["CRL", "RRL", "RLT"]},
+    {title: "Healthcare CEO Joins a Business Podcast to Discuss Patient Care"},
+    {title: "Healthcare CEO Joins the Business Podcast"},
+    {title: "Physician Joins Medical Podcast", summary: "The doctor appeared as a guest on the podcast."},
+    {title: "Regional Real Estate Photography Company Acquired by Investment Firm", company: ["Media Mergers LLC"]},
+    {title: "Company Acquires Real Estate Media Services Provider", industry: ["PUB"]},
+    {title: "Media Advisory - Governor General to Welcome Four New Heads of Mission to Canada"},
+    {title: "Media Executive Named in Lawsuit"},
+    {title: "Media Executive Named in Las Vegas Civil Lawsuit"},
+    {title: "Rokt Named among Notable Vendors in the Commerce Media Technologies Landscape"},
+    {title: "Radio Station Named Best Workplace for Parents"},
+    {title: "New Retirement in America Podcast Explores How BlackRock Is Bringing Pension-Like Benefits to 401(k) Plans"},
+    {title: "KIA Telluride Named Favorite Family Vehicle at Automotive Media Association Event"}
+  ]) assert.ok(!classifyRelease(release).categories.includes("management"), release.title);
+  for (const release_id of ["20261215DA20649", "20261215CL20135"]) {
+    const result = classifyRelease({release_id, title: "Audacy Radio Stations Name New CEO", industry: ["RAD"]});
+    assert.ok(!result.categories.includes("management"));
+    assert.ok(result.categories.includes("radio"));
+  }
+});
+
+test("Management Buzz retains genuine appointments and media transactions", () => {
+  for (const release of [
+    {title: "Public Media United Names Jennifer Strachan as Inaugural Executive Director"},
+    {title: "Reservoir Media to Be Acquired by Wesbild and Richmond Hill"},
+    {title: "David Ayer Joins ACME Media as Partner"},
+    {title: "Healthcare Podcast Network Names New Chief Executive Officer"},
+    {title: "Jane Smith Joins Local Podcast Network as CEO", summary: "She previously appeared as a guest on a popular podcast."},
+    {title: "Medical News Publisher Appoints New Editor-in-Chief"},
+    {title: "Media Company Acquired by Real Estate Investment Firm"},
+    {title: "Radio Stations Acquired by Real Estate Media Company"},
+    {title: "Radio Station General Manager Resigns"},
+    {title: "Media Advisory - Audacy Names New CEO"},
+    {title: "Radio Group Promotes Three Employees"},
+    {title: "Local Media Network Announces CEO Retirement"},
+    {title: "NowThis Acquires Impact Media, Expanding Its Social-First Franchise Portfolio"},
+    {title: "Creative Currency Acquires Launch Media"}
+  ]) assert.ok(classifyRelease(release).categories.includes("management"), release.title);
+});
