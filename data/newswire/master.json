@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T15:01:42.636Z",
+  "generated_at": "2026-12-22T15:07:20.680Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
-  "count": 613,
+  "count": 604,
   "releases": [
     {
       "company": [
@@ -229,14 +229,12 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
-        "television",
-        "management"
+        "television"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
-          "television",
-          "management"
+          "television"
         ],
         "review": false,
         "scores": {
@@ -848,76 +846,6 @@
         "excluded": false
       },
       "imported_at": "2026-12-21T17:05:45.013Z"
-    },
-    {
-      "company": [
-        "Eglet Law"
-      ],
-      "date": "20261218T172500+0000",
-      "dateline": "LAS VEGAS, Dec. 18, 2026",
-      "feed": [
-        "prncom_prnj",
-        "PRNUS",
-        "APPLE_NEWS",
-        "PRNUS_NO_ELD",
-        "PRNUS_ONLY"
-      ],
-      "geography": [
-        "NEV",
-        "UWS",
-        "USA",
-        "NAM"
-      ],
-      "industry": [
-        "LGL"
-      ],
-      "language": "en-US",
-      "multimedia": [],
-      "release_id": "20261218LA24083",
-      "status": "PUBLISHED",
-      "subject": [
-        "LAW"
-      ],
-      "summary": "<p><i>Robert Eglet: Metro confirms police report</i></p><p><span class=\"legendSpanClass\">LAS VEGAS</span>, <span class=\"legendSpanClass\">Dec. 18, 2026</span> /PRNewswire/ -- A civil lawsuit filed by Eglet Law in Clark County District Court accuses Salman Iqbal of sexually assaulting a California woman in his room at the Bellagio Hotel and <span>Casino</span>. As reported by 8 News Now, the CBS affiliate in Las Vegas, Iqbal is the CEO and president of ARY Digital Network, one of Pakistan's largest private media networks.</p>\n<p>The complaint (Case No. A-26-963407-C, Department 14) was filed December 7, 2026, on behalf of a woman identified as Jane Doe. It <span>alleges</span> that in the early morning hours of June 24, 2026, Iqbal lured her to his hotel room by telling her that food was waiting and that mutual friends were there. When she arrived, the room was dark and empty. The complaint alleges that when she tried to leave, Iqbal sexually assaulted her. </p>",
-      "ticker": [],
-      "title": "Pakistani Media Executive Named in Las Vegas Sexual Assault Lawsuit Filed by Eglet Law",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20261218LA24083",
-      "body": "\n<p><i>Robert Eglet: Metro confirms police report</i></p><p><span class=\"legendSpanClass\">LAS VEGAS</span>, <span class=\"legendSpanClass\">Dec. 18, 2026</span> /PRNewswire/ -- A civil lawsuit filed by Eglet Law in Clark County District Court accuses Salman Iqbal of sexually assaulting a California woman in his room at the Bellagio Hotel and <span>Casino</span>. As reported by 8 News Now, the CBS affiliate in Las Vegas, Iqbal is the CEO and president of ARY Digital Network, one of Pakistan's largest private media networks.</p>\n<p>The complaint (Case No. A-26-963407-C, Department 14) was filed December 7, 2026, on behalf of a woman identified as Jane Doe. It <span>alleges</span> that in the early morning hours of June 24, 2026, Iqbal lured her to his hotel room by telling her that food was waiting and that mutual friends were there. When she arrived, the room was dark and empty. The complaint alleges that when she tried to leave, Iqbal sexually assaulted her. </p><p>The next morning, Jane Doe called 911 and was taken to a hospital for treatment. Las Vegas Metropolitan Police have confirmed that a report was filed. According to Robert Eglet, an investigation is underway.</p><p>Watch the full 8 News Now report here: <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4848228-1&amp;h=2005852726&amp;u=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DBIxlOKmfCmk&amp;a=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DBIxlOKmfCmk\" target=\"_blank\" rel=\"nofollow\">https://www.youtube.com/watch?v=BIxlOKmfCmk</a></p><p>\"Wealth, power and an address on the other side of the world do not put anyone beyond the reach of a Nevada jury,\" said Eglet. \"My client has shown tremendous courage in coming forward, and we intend to hold the defendant accountable.\"</p><p>The lawsuit brings claims of sexual assault and battery, assault, and intentional infliction of emotional distress. It seeks compensatory and punitive damages, and the plaintiff has demanded a jury trial. Iqbal is represented by attorney Josh Tomsheck. </p><p>The allegations in the complaint have not been proven in court.</p><p>Robert Eglet is available for interviews, and copies of the complaint are available on request.</p><p><b>Media Contact:</b><br></br>Tom Letizia, Letizia Agency<br></br>702-545-8777 • <a href=\"mailto:Tom@LetiziaPR.com\" target=\"_blank\" rel=\"nofollow\">Tom@LetiziaPR.com</a></p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=LA24083&amp;sd=2026-12-18\"></img> View original content:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/pakistani-media-executive-named-in-las-vegas-sexual-assault-lawsuit-filed-by-eglet-law-302971918.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/pakistani-media-executive-named-in-las-vegas-sexual-assault-lawsuit-filed-by-eglet-law-302971918.html</a></p><p>SOURCE Eglet Law</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=LA24083&amp;Transmission_Id=202612181225PR_NEWS_USPR_____LA24083&amp;DateId=20261218\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "Eglet Law",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 0,
-          "digital": 0,
-          "engineering": 0,
-          "entertainment": 0,
-          "management": 3,
-          "radio": 0,
-          "television": 0,
-          "podcast": 0,
-          "tradeshow": 0
-        },
-        "reasons": {
-          "management": [
-            "executive",
-            "summary:president"
-          ]
-        },
-        "news_score": 3,
-        "excluded": false
-      },
-      "imported_at": "2026-12-18T17:49:09.771Z"
     },
     {
       "company": [
@@ -2021,15 +1949,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 0,
@@ -3033,15 +2957,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 0,
@@ -3272,88 +3192,6 @@
         "excluded": false
       },
       "imported_at": "2026-12-16T05:14:50.773Z"
-    },
-    {
-      "company": [
-        "Viking Mergers & Acquisitions"
-      ],
-      "date": "20261215T134500+0000",
-      "dateline": "TAMPA, Fla., Dec. 15, 2026",
-      "feed": [
-        "prncom_prnj",
-        "PRNUS",
-        "APPLE_NEWS",
-        "PRNUS_NO_ELD"
-      ],
-      "geography": [
-        "FRD",
-        "USE",
-        "USA",
-        "NAM"
-      ],
-      "industry": [
-        "CRL",
-        "RRL",
-        "RLT"
-      ],
-      "language": "en-US",
-      "multimedia": [
-        {
-          "caption": "Tampa Bay Area Real Estate Media Company Febre Frameworks Acquired by RK Equity",
-          "seq": "1",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS2053512/Febre-Frameworks-1.jpg?id=OA3130120&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS2053512/Febre-Frameworks-1.jpg?id=OA3130120&p=publish"
-        },
-        {
-          "caption": "",
-          "seq": "2",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1878067/Viking-Mergers-and-Acquisitions-Logo.jpg?id=OA3130118&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS1878067/Viking-Mergers-and-Acquisitions-Logo.jpg?id=OA3130118&p=publish"
-        }
-      ],
-      "release_id": "20261215CL20135",
-      "status": "PUBLISHED",
-      "subject": [
-        "LIC",
-        "TNM"
-      ],
-      "summary": "<p class=\"prntac\"><i><b>Viking Mergers &amp; Acquisitions Advises on the Transaction Marking the Next Chapter for Founders Manny and Sean Febre and for Febre Frameworks</b></i></p><p><span class=\"legendSpanClass\">TAMPA, Fla.</span>, <span class=\"legendSpanClass\">Dec. 15, 2026</span> /PRNewswire/ -- Febre Frameworks, LLC, a Tampa-based real estate photography, video, and 3D tour company, has been acquired by RK Equity, an investment group founded by two individual entrepreneurs. Febre Frameworks helps agents, brokers, and property professionals across Florida get listings noticed and sold faster, offering MLS-ready photography, video walkthroughs, Matterport 3D virtual tours, drone imagery, and virtual staging through a streamlined online booking process.</p>\n    ",
-      "ticker": [],
-      "title": "Tampa Bay Area Real Estate Media Company Febre Frameworks Acquired by RK Equity",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20261215CL20135",
-      "body": "<p class=\"prntac\"><em><strong>Viking Mergers &amp; Acquisitions Advises on the Transaction Marking the Next Chapter for Founders Manny and Sean Febre and for Febre Frameworks</strong></em></p><p><span class=\"legendSpanClass\">TAMPA, Fla.</span>, <span class=\"legendSpanClass\">Dec. 15, 2026</span> /PRNewswire/ -- Febre Frameworks, LLC, a Tampa-based real estate photography, video, and 3D tour company, has been acquired by RK Equity, an investment group founded by two individual entrepreneurs. Febre Frameworks helps agents, brokers, and property professionals across Florida get listings noticed and sold faster, offering MLS-ready photography, video walkthroughs, Matterport 3D virtual tours, drone imagery, and virtual staging through a streamlined online booking process.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS2053512/Febre-Frameworks-1.jpg?id=OA3130120\" title=\"Tampa Bay Area Real Estate Media Company Febre Frameworks Acquired by RK Equity\" alt=\"Tampa Bay Area Real Estate Media Company Febre Frameworks Acquired by RK Equity\">\n                </p>\n    </div>\n<p>Brothers Manny and Sean Febre started Febre Frameworks in 2016 as a small, contractor-based photography operation and steadily built it into a one-stop shop for real estate agents, brokers, and property professionals. Today the company serves the Tampa Bay area, Orlando, Sarasota, and Jacksonville, backed by thousands of clients. After a decade of growing the business, the Febres are ready to turn to their next venture,&nbsp;<a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4844472-1&amp;h=709483453&amp;u=https%3A%2F%2Ffebreconstruction.com%2F&amp;a=Febre+Construction\" target=\"_blank\" rel=\"nofollow\">Febre Construction</a>.</p><p>\"Manny and Sean spent a decade building Febre Frameworks, and our job was to make sure it landed with the right owner,\" said Larry Lawson II, President, Viking Florida Division. \"Tripp, Max, and Jake guided them every step of the way, and we're proud of the outcome\"</p><p>\"Tripp, Max, and Jake did an outstanding job guiding us through every stage of the business sale, including valuation, due diligence, financing, and closing. Their communication and attention to detail helped keep the transaction moving forward and made a complicated process much easier,\" said Manny Febre, co-founder of Febre Frameworks.</p><p>Taking over Febre Frameworks is RK Equity, led by two partners with complementary backgrounds. One is a Chicago-based serial entrepreneur who has acquired several businesses across a range of industries and was drawn to Febre Frameworks by the opportunities in Florida's real estate market. RK Equity's other partner, originally from Long Island, New York, brings experience providing financial advice to clients at a Fortune 50 company.</p><p>The transaction was facilitated by Viking Mergers &amp; Acquisitions, with Larry (Tripp) Lawson III, Partner, Max Roix, Advisor, and Jake Iacovella, Associate Advisor, representing the sellers from start to finish.</p><p>\"Manny and Sean built something buyers notice: a loyal client base, a strong team and a reputation for quality,\" said Tripp Lawson. \"RK Equity has the experience and the drive to keep it going, and we're glad to see Febre Frameworks in good hands.\"</p><p><strong>About Viking Mergers and Acquisitions Florida Division</strong></p><p>Viking Mergers &amp; Acquisitions, with offices strategically located throughout Florida, supports business owners with annual revenues ranging from $2 million to $250 million. Viking offers complimentary business valuation services, ongoing valuation updates, and comprehensive exit planning and strategy for small and middle-market business owners.</p><p>As one of the largest and most successful mergers and acquisitions firms in the United States, Viking is headquartered in Tampa, FL, and Charlotte, NC. The firm has offices strategically positioned across the U.S., providing exceptional brokerage services as well as mergers &amp; acquisitions advisory work. Over the past three decades, Viking has successfully sold over 950 businesses, achieving a closing ratio of nearly four times the industry average. Viking consistently maintains an impressive 85% closing rate, securing sellers an average of 96% of their asking price.</p><p>Visit <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4844472-1&amp;h=3963247814&amp;u=https%3A%2F%2Fwww.vikingmerger.com%2F&amp;a=https%3A%2F%2Fwww.vikingmerger.com\" target=\"_blank\" rel=\"nofollow\">https://www.vikingmerger.com</a>&nbsp;to request a confidential, complimentary business valuation or to learn more information regarding selling or buying a business.</p><p><br></p>\n<div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder2\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1878067/Viking-Mergers-and-Acquisitions-Logo.jpg?id=OA3130118\" title=\"\" alt=\"\">\n                </p>\n</div>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=CL20135&amp;sd=2026-12-15\"> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/tampa-bay-area-real-estate-media-company-febre-frameworks-acquired-by-rk-equity-302967021.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/tampa-bay-area-real-estate-media-company-febre-frameworks-acquired-by-rk-equity-302967021.html</a></p><p>SOURCE Viking Mergers &amp; Acquisitions</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=CL20135&amp;Transmission_Id=202612150845PR_NEWS_USPR_____CL20135&amp;DateId=20261215\" style=\"border: 0px; width: 1px; height: 1px;\">",
-      "source_company": "Viking Mergers & Acquisitions",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prntac{\nTEXT-ALIGN: CENTER\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 0,
-          "digital": 0,
-          "engineering": 0,
-          "entertainment": 0,
-          "management": 0,
-          "radio": 0,
-          "television": 0,
-          "podcast": 0,
-          "tradeshow": 0
-        },
-        "reasons": {},
-        "news_score": 2,
-        "excluded": false
-      },
-      "imported_at": "2026-12-16T16:06:40.060Z"
     },
     {
       "company": [
@@ -4001,70 +3839,6 @@
         "excluded": false
       },
       "imported_at": "2026-12-15T11:36:48.374Z"
-    },
-    {
-      "company": [
-        "Office of the Secretary to the Governor General"
-      ],
-      "date": "20261214T142000+0000",
-      "dateline": "OTTAWA, ON, Dec. 14, 2026",
-      "feed": [
-        "prnj_cnw",
-        "CNW",
-        "CNW_FOR_US_WEB",
-        "CNWCOMP"
-      ],
-      "geography": [
-        "ONT",
-        "CAN",
-        "NAM"
-      ],
-      "industry": [
-        "USN"
-      ],
-      "language": "en",
-      "multimedia": [],
-      "release_id": "20261214C7486",
-      "status": "PUBLISHED",
-      "subject": [
-        "MAV",
-        "PER"
-      ],
-      "summary": "<p><span class=\"legendSpanClass\">OTTAWA, ON</span>, <span class=\"legendSpanClass\">Dec. 14, 2026</span> /CNW/ -- Her Excellency the Right Honourable Louise Arbour, Governor General of Canada, will receive the credentials of four new heads of mission during a ceremony at Rideau Hall on December 16, 2026.</p>\n<p>The following heads of mission will present their credentials to the Governor General to officially begin their diplomatic missions.</p><p><b>Date:</b> Wednesday, December 16, 2026<br></br><b>Time:</b> 1:30 p.m. <br></br><b>Location:</b> Rideau Hall Ballroom</p><p class=\"prnml40\">His Excellency Markus René Seiler<br></br>Ambassador-designate of the Swiss Confederation</p>",
-      "ticker": [],
-      "title": "Media Advisory - Governor General to welcome four new heads of mission to Canada",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20261214C7486",
-      "body": "\n<p><span class=\"legendSpanClass\">OTTAWA, ON</span>, <span class=\"legendSpanClass\">Dec. 14, 2026</span> /CNW/ -- Her Excellency the Right Honourable Louise Arbour, Governor General of Canada, will receive the credentials of four new heads of mission during a ceremony at Rideau Hall on December 16, 2026.</p>\n<p>The following heads of mission will present their credentials to the Governor General to officially begin their diplomatic missions.</p><p><b>Date:</b> Wednesday, December 16, 2026<br></br><b>Time:</b> 1:30 p.m. <br></br><b>Location:</b> Rideau Hall Ballroom</p><p class=\"prnml40\">His Excellency Markus René Seiler<br></br>Ambassador-designate of the Swiss Confederation</p><p class=\"prnml40\">His Excellency Elmer José Germán Gonzalo Schialer Salcedo<br></br>Ambassador-designate of the Republic of Peru</p><p class=\"prnml40\">His Excellency Jayasundara Mudiyanselage Chandana Rohana Kumara Ambagolla<br></br>High Commissioner-designate for the Democratic Socialist Republic of Sri Lanka</p><p class=\"prnml40\">His Excellency John K. Samuel<br></br>High Commissioner-designate for Malaysia</p><p><b>Notes for media:</b></p><ul type=\"disc\"><li>To guarantee your access to the ceremony, we ask that you please confirm your attendance with the Rideau Hall Press Office at <a href=\"mailto:media@gg.ca\" target=\"_blank\" rel=\"nofollow\">media@gg.ca</a>.</li><li>Media are asked to arrive at the Princess Anne Entrance no later than 1 p.m.</li><li>Photos taken by the Governor General's official photographer can be made available upon request.</li></ul><p><b>Stay connected:</b><br></br>Follow <b>GovernorGeneralCanada</b> on <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4844109-1&amp;h=3399065306&amp;u=https%3A%2F%2Fwww.facebook.com%2FGovernorGeneralCanada&amp;a=Facebook\" target=\"_blank\" rel=\"nofollow\">Facebook</a>, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4844109-1&amp;h=2352070397&amp;u=https%3A%2F%2Fwww.instagram.com%2Fgovernorgeneralcanada%2F&amp;a=Instagram\" target=\"_blank\" rel=\"nofollow\">Instagram</a> and <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4844109-1&amp;h=3146593344&amp;u=https%3A%2F%2Fwww.youtube.com%2Fuser%2FCanadaGG&amp;a=YouTube\" target=\"_blank\" rel=\"nofollow\">YouTube</a>.</p>\n\n\n\n<p>SOURCE Office of the Secretary to the Governor General</p><img alt=\"\" src=\"https://rt.newswire.ca/rt.gif?NewsItemId=C7486&amp;Transmission_Id=202612140920CANADANWCANADAPR_C7486&amp;DateId=20261214\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "Office of the Secretary to the Governor General",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prnml40{\nMARGIN-LEFT:3.33em !IMPORTANT\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 0,
-          "digital": 0,
-          "engineering": 0,
-          "entertainment": 0,
-          "management": 0,
-          "radio": 0,
-          "television": 0,
-          "podcast": 0,
-          "tradeshow": 0
-        },
-        "reasons": {},
-        "news_score": 0,
-        "excluded": false
-      },
-      "imported_at": "2026-12-15T11:36:48.460Z"
     },
     {
       "company": [
@@ -4933,14 +4707,12 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
-        "podcast",
-        "management"
+        "podcast"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
-          "podcast",
-          "management"
+          "podcast"
         ],
         "review": false,
         "scores": {
@@ -7557,88 +7329,6 @@
     },
     {
       "company": [
-        "The Canadian Journalism Foundation"
-      ],
-      "date": "20261207T205600+0000",
-      "dateline": "TORONTO, Dec. 7, 2026",
-      "feed": [
-        "prnj_cnw",
-        "CNW",
-        "CNW_FOR_US_WEB",
-        "CNWCOMP"
-      ],
-      "geography": [
-        "ONT",
-        "CAN",
-        "NAM"
-      ],
-      "industry": [
-        "PUB",
-        "RAD"
-      ],
-      "language": "en",
-      "multimedia": [
-        {
-          "caption": "The Canadian Journalism Foundation Logo",
-          "seq": "1",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1115293/The-Canadian-Journalism-Foundation-New-Landsberg-Award-sponsor-n.jpg?id=OA3118648&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS1115293/The-Canadian-Journalism-Foundation-New-Landsberg-Award-sponsor-n.jpg?id=OA3118648&p=publish"
-        }
-      ],
-      "release_id": "20261207C6860",
-      "status": "PUBLISHED",
-      "subject": [
-        "AWD"
-      ],
-      "summary": "<p><span class=\"legendSpanClass\">TORONTO</span>, <span class=\"legendSpanClass\">Dec. 7, 2026</span> /CNW/ - The Canadian Journalism Foundation (CJF) is pleased to announce the Ted Rogers School of Management's <b>Diversity Institute</b> as the new sponsor of the <b>Landsberg Award</b> that celebrates journalism that advances awareness of women's equality and gender justice issues.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1115293/The-Canadian-Journalism-Foundation-New-Landsberg-Award-sponsor-n.jpg?id=OA3118648\" title=\"The Canadian Journalism Foundation Logo\" alt=\"The Canadian Journalism Foundation Logo\"></img>\n                </p>\n    </div>\n<p>Named in honour of award-winning journalist, social activist and feminist Michele Landsberg, the annual award carries a $5,000 prize and seeks to encourage journalism that challenges inequities and brings women's experiences and perspectives to the forefront.</p>",
-      "ticker": [],
-      "title": "New Landsberg Award sponsor named",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20261207C6860",
-      "body": "\n<p><span class=\"legendSpanClass\">TORONTO</span>, <span class=\"legendSpanClass\">Dec. 7, 2026</span> /CNW/ - The Canadian Journalism Foundation (CJF) is pleased to announce the Ted Rogers School of Management's <b>Diversity Institute</b> as the new sponsor of the <b>Landsberg Award</b> that celebrates journalism that advances awareness of women's equality and gender justice issues.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1115293/The-Canadian-Journalism-Foundation-New-Landsberg-Award-sponsor-n.jpg?id=OA3118648\" title=\"The Canadian Journalism Foundation Logo\" alt=\"The Canadian Journalism Foundation Logo\"></img>\n                </p>\n    </div>\n<p>Named in honour of award-winning journalist, social activist and feminist Michele Landsberg, the annual award carries a $5,000 prize and seeks to encourage journalism that challenges inequities and brings women's experiences and perspectives to the forefront.</p><p>Founded in 1999 by Dr. Wendy Cukier, the Diversity Institute is a leader in research and initiatives that advance diversity, equity and inclusion in Canada, with a particular focus on removing barriers and expanding opportunities for underrepresented groups.</p><p>\"The Landsberg Award celebrates journalists who keep gender equality and justice in the headlines, and it pushes for more feminist coverage and more women's voices in Canadian media,\" says CJF President and Executive Director Natalie Turvey. \"Michele Landsberg showed what relentless, fearless journalism can do for women in this country, and this award carries that legacy forward.</p><p>\"The Diversity Institute's leadership in advancing gender equality makes it a natural partner. We welcome its support and thank former sponsor Canadian Women's Foundation for its many years of generous support and its commitment to journalism that makes a difference.\"</p><p>Wendy Cukier, Founder and Academic Director, Diversity Institute and Women Entrepreneurship Knowledge Hub and Professor, Entrepreneurship and Innovation, Ted Rogers School of Management, Toronto Metropolitan University adds:</p><p>\"For more than twenty years, Diversity Institute research has shown that media representation shapes who Canadians see as experts, as leaders and as entrepreneurs shaping access to opportunity, influence and capital. Michele Landsberg is a trailblazer, paving the way for journalists to move issues affecting women from the margins to the centre of public debate. Now more than ever, in the face of resurgent backlash, we are proud to support the Landsberg award, recognizing journalists who keep women on the agenda and in the news.\"</p><p>Since 2014, the Landsberg Award has recognized some of Canada's most compelling journalism on women's equality issues, including investigations into gender-based violence and systemic discrimination in medicine, law, law enforcement and business. The 2026 award went to Emma Jarratt of the Investigative Journalism Bureau for investigations centring women's lived experiences and challenging power structures that put marginalized women at risk.</p><p>The 2027 Landsberg Award will be presented at the CJF's annual awards ceremony on June 10, 2027 in Toronto. Entry submissions are open until Jan. 22, 2027. To submit an application visit the <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4838541-1&amp;h=1132726302&amp;u=https%3A%2F%2Fcjf-fjc.ca%2Fthe-landsberg-award%2F&amp;a=CJF%27s+Landsberg+Award+webpage\" target=\"_blank\" rel=\"nofollow\">CJF's Landsberg Award webpage</a>.</p><p><b>About the Ted Rogers School of Management's Diversity Institute </b></p><p>For over 25 years, the Diversity Institute has conducted action-oriented research, worked with organizations across sectors and coordinated innovative programs to strengthen Canada's competitiveness, sustainability and self-sufficiency. By tracking technological, economic, demographic and geopolitical trends, DI anticipates changes in employment and the implications for the policies, programs and processes.</p><p><b>About the Canadian Journalism Foundation</b></p><p>Established in 1990,<a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4838541-1&amp;h=3770225049&amp;u=https%3A%2F%2Fcjf-fjc.ca%2F&amp;a=%C2%A0\" target=\"_blank\" rel=\"nofollow\"> </a><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4838541-1&amp;h=2419703630&amp;u=https%3A%2F%2Fcjf-fjc.ca%2F&amp;a=The+Canadian+Journalism+Foundation\" target=\"_blank\" rel=\"nofollow\">The Canadian Journalism Foundation</a> promotes, celebrates and facilitates excellence in journalism. The foundation runs a prestigious annual awards and fellowship program featuring an industry gala where news leaders, journalists and corporate Canada gather to celebrate outstanding journalistic achievement and the value of professional journalism. Through its J-Talks public speakers' series, the CJF facilitates dialogue about the role of journalism in Canadian society and the challenges facing news organizations. The foundation also fosters opportunities for journalism education, training and research.</p>\n\n\n\n<p>SOURCE The Canadian Journalism Foundation</p><img alt=\"\" src=\"https://rt.newswire.ca/rt.gif?NewsItemId=C6860&amp;Transmission_Id=202612071556CANADANWCANADAPR_C6860&amp;DateId=20261207\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "The Canadian Journalism Foundation",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 0,
-          "digital": 2,
-          "engineering": 0,
-          "entertainment": 0,
-          "management": 0,
-          "radio": 2,
-          "television": 0,
-          "podcast": 2,
-          "tradeshow": 0
-        },
-        "reasons": {
-          "digital": [
-            "industry:PUB"
-          ],
-          "radio": [
-            "industry:RAD"
-          ],
-          "podcast": [
-            "industry:RAD"
-          ]
-        },
-        "news_score": 1,
-        "excluded": false
-      },
-      "imported_at": "2026-12-08T05:19:43.385Z"
-    },
-    {
-      "company": [
         "Corus Entertainment Inc. (PR Group)"
       ],
       "date": "20261207T183000+0000",
@@ -7773,15 +7463,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 3,
@@ -7807,94 +7493,6 @@
         "excluded": false
       },
       "imported_at": "2026-12-07T16:22:41.305Z"
-    },
-    {
-      "company": [
-        "FirstService Residential"
-      ],
-      "date": "20261207T133300+0000",
-      "dateline": "NEW YORK, Dec. 7, 2026",
-      "feed": [
-        "PRNUS",
-        "PRNUS_WEBMAX"
-      ],
-      "geography": [
-        "NYK",
-        "UNE",
-        "USA",
-        "NAM"
-      ],
-      "industry": [
-        "RLT"
-      ],
-      "language": "en-US",
-      "multimedia": [
-        {
-          "caption": "Dee DeGrushe, Vice President, FirstService Residential",
-          "seq": "1",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS2047704/FIRSTSERVICE-RESIDENTIAL-INC-Dee-DeGrushe.jpg?id=OA3114389&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS2047704/FIRSTSERVICE-RESIDENTIAL-INC-Dee-DeGrushe.jpg?id=OA3114389&p=publish"
-        },
-        {
-          "caption": "FirstService Residential is simplifying property management. Its hospitality-minded teams serve residential communities across the United States and Canada.",
-          "seq": "2",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1050707/FSR-Residential-Logo-Horizontal-CMYK.jpg?id=OA3114385&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS1050707/FSR-Residential-Logo-Horizontal-CMYK.jpg?id=OA3114385&p=publish"
-        }
-      ],
-      "release_id": "20261207NY12348",
-      "status": "PUBLISHED",
-      "subject": [
-        "AWD",
-        "WOM"
-      ],
-      "summary": "<p><span class=\"legendSpanClass\">NEW YORK</span>, <span class=\"legendSpanClass\">Dec. 7, 2026</span> /PRNewswire/ -- <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4836824-1&amp;h=665729935&amp;u=https%3A%2F%2Fwww.fsresidential.com%2Fnew-york%2Fnews-events%2Fwebinar-library%2F2026-fire-prevention-emergency-safety%2F&amp;a=FirstService+Residential\" target=\"_blank\" rel=\"nofollow\">FirstService Residential</a>, New York's leading residential property management company, is proud to announce that Dee DeGrushe, Vice President of its Manhattan Condo/Co-op Division, has been named a 2026 Power Women of Manhattan honoree by Schneps Media.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS2047704/FIRSTSERVICE-RESIDENTIAL-INC-Dee-DeGrushe.jpg?id=OA3114389\" title=\"Dee DeGrushe, Vice President, FirstService Residential\" alt=\"Dee DeGrushe, Vice President, FirstService Residential\"></img>\n                </p>\n    </div>\n<p>Presented by Schneps Media, publisher of amNewYork Metro, Manhattan Express and more than a dozen New York community publications, the Power Women of Manhattan awards celebrate women who are advancing their fields, strengthening connections and leading change in their communities. Honorees are selected in recognition of their professional accomplishments and impact, and join a distinguished alumni network of women leaders from across business, healthcare, education, finance, nonprofits and other industries. Schneps Media's 2025 Manhattan honoree class represented 47 organizations, with 46 percent of honorees holding C-suite positions and 54 percent serving in executive leadership roles.</p>",
-      "ticker": [
-        "NASDAQ:FSV",
-        "Toronto:FSV"
-      ],
-      "title": "FirstService Residential New York's Dee DeGrushe Named a 2026 Power Women of Manhattan Honoree by Schneps Media",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20261207NY12348",
-      "body": "\n<p><span class=\"legendSpanClass\">NEW YORK</span>, <span class=\"legendSpanClass\">Dec. 7, 2026</span> /PRNewswire/ -- <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4836824-1&amp;h=665729935&amp;u=https%3A%2F%2Fwww.fsresidential.com%2Fnew-york%2Fnews-events%2Fwebinar-library%2F2026-fire-prevention-emergency-safety%2F&amp;a=FirstService+Residential\" target=\"_blank\" rel=\"nofollow\">FirstService Residential</a>, New York's leading residential property management company, is proud to announce that Dee DeGrushe, Vice President of its Manhattan Condo/Co-op Division, has been named a 2026 Power Women of Manhattan honoree by Schneps Media.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS2047704/FIRSTSERVICE-RESIDENTIAL-INC-Dee-DeGrushe.jpg?id=OA3114389\" title=\"Dee DeGrushe, Vice President, FirstService Residential\" alt=\"Dee DeGrushe, Vice President, FirstService Residential\"></img>\n                </p>\n    </div>\n<p>Presented by Schneps Media, publisher of amNewYork Metro, Manhattan Express and more than a dozen New York community publications, the Power Women of Manhattan awards celebrate women who are advancing their fields, strengthening connections and leading change in their communities. Honorees are selected in recognition of their professional accomplishments and impact, and join a distinguished alumni network of women leaders from across business, healthcare, education, finance, nonprofits and other industries. Schneps Media's 2025 Manhattan honoree class represented 47 organizations, with 46 percent of honorees holding C-suite positions and 54 percent serving in executive leadership roles.</p><p>DeGrushe is being recognized for her leadership and success as Vice President in the Manhattan Condo/Co-op Division. With more than two decades of property management experience, she has built a reputation among boards, residents and colleagues as a trusted advisor whose in-depth knowledge of building operations, compliance and governance helps the communities in her care run smoothly and plan confidently for the future.</p><p>DeGrushe joined FirstService Residential in 2021 as a senior property manager advancing in quick succession to Account Executive, then Managing Director in 2023 before being elevated to Vice President. In her current role, she oversees a portfolio of luxury and market-rate condominium and cooperative properties across Manhattan and leads a team of property managers and assistant property managers who specialize in building operations.</p><p>Throughout her career, DeGrushe has guided her team and clients through complex capital projects, evolving compliance requirements, budgets, and everything operational in between. She is known for her hands-on approach, her commitment to developing the next generation of property management professionals and her dedication to delivering an elevated, hospitality-minded experience for residents.</p><p>Marc Kotler, President of FirstService Residential New York, said: <i>\"Dee is an exceptional leader whose expertise, integrity and genuine care for her clients and colleagues set the standard for our industry. She brings tremendous energy to everything she does, and her team and the boards she serves are better for it. We are proud to see her recognized among Manhattan's most accomplished women, and this honor is very well deserved.\"</i></p><p>Beyond her portfolio, DeGrushe serves as a mentor to colleagues throughout the Manhattan Condo/Co-op Division, sharing her knowledge of building operations and board relations and championing professional growth across her team.</p><p>DeGrushe says,<i>\"I am truly honored to be recognized alongside so many remarkable women who are making a difference across Manhattan. This recognition belongs as much to my team as it does to me. Every day, they bring dedication and care to the communities we serve, and I am grateful to work alongside them and to be part of an organization that invests in its people and supports women in leadership.\"</i></p><p>DeGrushe will be honored at the Schneps Media Power Women of Manhattan Awards &amp; Networking event on Tuesday, December 8, 2026, at Club 101.</p><p>About FirstService Residential</p><p><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4836824-1&amp;h=665729935&amp;u=https%3A%2F%2Fwww.fsresidential.com%2Fnew-york%2Fnews-events%2Fwebinar-library%2F2026-fire-prevention-emergency-safety%2F&amp;a=FirstService+Residential\" target=\"_blank\" rel=\"nofollow\">FirstService Residential</a> is simplifying property management. Its hospitality-minded teams serve residential communities across the United States and Canada. The organization partners with boards, owners, and developers to enhance the value of every property and the life of every resident. Leveraging unique expertise and scale, FirstService serves its clients with proven solutions and a service-first philosophy. Residents can count on 24/7 customer care and tailored lifestyle programming, amenity activation, and technology for their community's specific needs. Market-leading programs with FirstService Financial, FirstService Energy, and special districts teams deliver additional levels of support. Boards and developers select FirstService Residential to realize their vision and drive positive change for residents in the communities in their trusted care. FirstService Residential is a subsidiary of FirstService Corporation (NASDAQ and TSX: FSV), a North American leader in providing essential property services to a wide range of residential and commercial clients.</p>\n<div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder2\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1050707/FSR-Residential-Logo-Horizontal-CMYK.jpg?id=OA3114385\" title=\"FirstService Residential is simplifying property management. Its hospitality-minded teams serve residential communities across the United States and Canada.\" alt=\"FirstService Residential is simplifying property management. Its hospitality-minded teams serve residential communities across the United States and Canada.\"></img>\n                </p>\n</div>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=NY12348&amp;sd=2026-12-07\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/firstservice-residential-new-yorks-dee-degrushe-named-a-2026-power-women-of-manhattan-honoree-by-schneps-media-302957587.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/firstservice-residential-new-yorks-dee-degrushe-named-a-2026-power-women-of-manhattan-honoree-by-schneps-media-302957587.html</a></p><p>SOURCE FirstService Residential</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=NY12348&amp;Transmission_Id=202612070833PR_NEWS_USPR_____NY12348&amp;DateId=20261207\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "FirstService Residential",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 0,
-          "digital": 0,
-          "engineering": 0,
-          "entertainment": 0,
-          "management": 6,
-          "radio": 0,
-          "television": 0,
-          "podcast": 0,
-          "tradeshow": 0
-        },
-        "reasons": {
-          "management": [
-            "summary:vice president",
-            "summary:executive leadership",
-            "summary:executive",
-            "summary:president"
-          ]
-        },
-        "news_score": 1,
-        "excluded": false
-      },
-      "imported_at": "2026-12-07T16:22:41.512Z"
     },
     {
       "company": [
@@ -8002,15 +7600,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 0,
@@ -8172,14 +7766,12 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
-        "engineering",
-        "management"
+        "engineering"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
-          "engineering",
-          "management"
+          "engineering"
         ],
         "review": false,
         "scores": {
@@ -9629,14 +9221,12 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
-        "podcast",
-        "management"
+        "podcast"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
-          "podcast",
-          "management"
+          "podcast"
         ],
         "review": false,
         "scores": {
@@ -11804,76 +11394,6 @@
     },
     {
       "company": [
-        "Office of the Secretary to the Governor General"
-      ],
-      "date": "20261123T140000+0000",
-      "dateline": "OTTAWA, ON, Nov. 23, 2026",
-      "feed": [
-        "CNWCOMP",
-        "prnj_cnw",
-        "CNW",
-        "CNW_FOR_US_WEB"
-      ],
-      "geography": [
-        "ONT",
-        "CAN",
-        "NAM"
-      ],
-      "industry": [
-        "USN",
-        "ART",
-        "ENT"
-      ],
-      "language": "en",
-      "multimedia": [],
-      "release_id": "20261123C4612",
-      "status": "PUBLISHED",
-      "subject": [
-        "FOR",
-        "MAV"
-      ],
-      "summary": "<p><span class=\"legendSpanClass\">OTTAWA, ON</span>, <span class=\"legendSpanClass\">Nov. 23, 2026</span> /CNW/ -- Her Excellency the Right Honourable Louise Arbour, Governor General of Canada, will receive the credentials of nine new heads of mission during two ceremonies at Rideau Hall on November 24, 2026.</p>\n<p>The following heads of mission will present their credentials to the Governor General to officially begin their diplomatic missions.</p><p><b>Date:</b> Tuesday November 24, 2026<br></br><b>Time:</b> 9:30 a.m. <br></br><b>Location:</b> Rideau Hall Ballroom</p><p class=\"prnml40\">His Excellency Vassilios Vikas <br></br>Ambassador-designate of the Hellenic Republic</p>",
-      "ticker": [],
-      "title": "Media advisory - Governor General to welcome nine new heads of mission to Canada",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20261123C4612",
-      "body": "\n<p><span class=\"legendSpanClass\">OTTAWA, ON</span>, <span class=\"legendSpanClass\">Nov. 23, 2026</span> /CNW/ -- Her Excellency the Right Honourable Louise Arbour, Governor General of Canada, will receive the credentials of nine new heads of mission during two ceremonies at Rideau Hall on November 24, 2026.</p>\n<p>The following heads of mission will present their credentials to the Governor General to officially begin their diplomatic missions.</p><p><b>Date:</b> Tuesday November 24, 2026<br></br><b>Time:</b> 9:30 a.m. <br></br><b>Location:</b> Rideau Hall Ballroom</p><p class=\"prnml40\">His Excellency Vassilios Vikas <br></br>Ambassador-designate of the Hellenic Republic</p><p class=\"prnml40\">Her Excellency María Luisa Benítez-Donoso Tarascón <br></br>Ambassador-designate of the Kingdom of Spain</p><p class=\"prnml40\">His Excellency Mbaye Cissé <br></br>Ambassador-designate of the Republic of Senegal</p><p class=\"prnml40\">His Excellency Antonio Rodrigue <br></br>Ambassador-designate of the Republic of Haiti</p><p><b>Date:</b> Tuesday November 24, 2026<br></br><b>Time:</b> 1:30 p.m. <br></br><b>Location:</b> Rideau Hall Ballroom</p><p class=\"prnml40\">His Excellency Al-Hassan Conteh <br></br>Ambassador-designate of the Republic of Liberia</p><p class=\"prnml40\">His Excellency Tenzin Rondel Wangchuk <br></br>Ambassador-designate of The Kingdom of Bhutan <br></br>His Excellency Talal Sulaiman Habib Al Rahbi <br></br>Ambassador-designate of the Sultanate of Oman</p><p class=\"prnml40\">His Excellency Esen Aydogdyyev <br></br>Ambassador-designate of the Republic of Turkmenistan</p><p class=\"prnml40\">His Excellency Wilbard Manique Hellao <br></br>High Commissioner-designate for the Republic of Namibia</p><p><b>Notes for media:</b></p><ul type=\"disc\"><li>To guarantee your access to the ceremony, we ask that you please confirm your attendance with the Rideau Hall Press Office at <a href=\"mailto:media@gg.ca\" target=\"_blank\" rel=\"nofollow\">media@gg.ca</a>.</li><li>Media are asked to arrive at the Princess Anne Entrance no later than 9 a.m. for the morning ceremony and no later than 1 p.m. for the afternoon ceremony.</li><li>Photos taken by the Governor General's official photographer can be made available upon request.</li></ul><p><b>Stay connected:</b><br></br>Follow <b>GovernorGeneralCanada</b> on <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4829241-1&amp;h=1536593031&amp;u=https%3A%2F%2Fwww.facebook.com%2FGovernorGeneralCanada&amp;a=Facebook\" target=\"_blank\" rel=\"nofollow\">Facebook</a>, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4829241-1&amp;h=490646688&amp;u=https%3A%2F%2Fwww.instagram.com%2Fgovernorgeneralcanada%2F&amp;a=Instagram\" target=\"_blank\" rel=\"nofollow\">Instagram</a> and <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4829241-1&amp;h=713172509&amp;u=https%3A%2F%2Fwww.youtube.com%2Fuser%2FCanadaGG&amp;a=YouTube\" target=\"_blank\" rel=\"nofollow\">YouTube</a>.</p>\n\n\n\n<p>SOURCE Office of the Secretary to the Governor General</p><img alt=\"\" src=\"https://rt.newswire.ca/rt.gif?NewsItemId=C4612&amp;Transmission_Id=202611230900CANADANWCANADAPR_C4612&amp;DateId=20261123\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "Office of the Secretary to the Governor General",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prnml40{\nMARGIN-LEFT:3.33em !IMPORTANT\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 0,
-          "digital": 0,
-          "engineering": 0,
-          "entertainment": 2,
-          "management": 0,
-          "radio": 0,
-          "television": 0,
-          "podcast": 0,
-          "tradeshow": 0
-        },
-        "reasons": {
-          "entertainment": [
-            "industry:ENT"
-          ]
-        },
-        "news_score": 0,
-        "excluded": false
-      },
-      "imported_at": "2026-11-24T00:54:58.655Z"
-    },
-    {
-      "company": [
         "Gistvox"
       ],
       "date": "20261123T134000+0000",
@@ -12309,88 +11829,6 @@
     },
     {
       "company": [
-        "Invisors"
-      ],
-      "date": "20261120T151700+0000",
-      "dateline": "ATLANTA, Nov. 20, 2026",
-      "feed": [
-        "PRNUS",
-        "PRNUS_NO_ELD",
-        "APPLE_NEWS",
-        "PRNUS_ONLY",
-        "prncom_prnj"
-      ],
-      "geography": [
-        "GGA",
-        "USE",
-        "USA",
-        "NAM"
-      ],
-      "industry": [
-        "CPR",
-        "WRK"
-      ],
-      "language": "en-US",
-      "multimedia": [
-        {
-          "caption": "Invisors team with family and friends",
-          "seq": "1",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS2040130/Invisors-team-with-family-and-friends.jpg?id=OA3092582&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS2040130/Invisors-team-with-family-and-friends.jpg?id=OA3092582&p=publish"
-        },
-        {
-          "caption": "Learn more by visiting invisors.com.",
-          "seq": "2",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1248263/Invisors-Logo.jpg?id=OA3092578&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS1248263/Invisors-Logo.jpg?id=OA3092578&p=publish"
-        }
-      ],
-      "release_id": "20261120CL03044",
-      "status": "PUBLISHED",
-      "subject": [
-        "AWD",
-        "WOM"
-      ],
-      "summary": "<p><span class=\"legendSpanClass\">ATLANTA</span>, <span class=\"legendSpanClass\">Nov. 20, 2026</span> /PRNewswire/ -- <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4827787-1&amp;h=57698006&amp;u=https%3A%2F%2Fwww.invisors.com%2F&amp;a=Invisors\" target=\"_blank\" rel=\"nofollow\"><b>Invisors</b></a>, a Workday Services Partner, has been recognized as one of the <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4827787-1&amp;h=1897828381&amp;u=https%3A%2F%2Fwww.greatplacetowork.com%2Fbest-workplaces%2Fwomen%2F2026%3Fcategory%3Dsmall-and-medium&amp;a=Best+Workplaces+for+Women\" target=\"_blank\" rel=\"nofollow\"><b>Best Workplaces for Women</b></a> and one of the <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4827787-1&amp;h=1430280989&amp;u=https%3A%2F%2Fwww.greatplacetowork.com%2Fbest-workplaces%2Fparents%2F2026%3Fcategory%3Dsmall-and-medium&amp;a=Best+Workplaces+for+Parents\" target=\"_blank\" rel=\"nofollow\"><b>Best Workplaces for Parents</b></a> in the U.S. by Great Place To Work and Fortune magazine. This marks Invisors' second consecutive year on the Women's list and its fourth appearance on the Parents list, where it rose from no. 26 in 2025 to no. 5 in 2026. These recognitions underscore Invisors' commitment to creating a supportive and equitable environment for women and working parents.</p>\n    ",
-      "ticker": [],
-      "title": "Fortune Media and Great Place To Work name Invisors to the 2026 Best Workplaces for Women list, ranking no. 48, and to the 2026 Best Workplaces for Parents list, ranking no. 5",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20261120CL03044",
-      "body": "\n<p><span class=\"legendSpanClass\">ATLANTA</span>, <span class=\"legendSpanClass\">Nov. 20, 2026</span> /PRNewswire/ -- <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4827787-1&amp;h=57698006&amp;u=https%3A%2F%2Fwww.invisors.com%2F&amp;a=Invisors\" target=\"_blank\" rel=\"nofollow\"><b>Invisors</b></a>, a Workday Services Partner, has been recognized as one of the <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4827787-1&amp;h=1897828381&amp;u=https%3A%2F%2Fwww.greatplacetowork.com%2Fbest-workplaces%2Fwomen%2F2026%3Fcategory%3Dsmall-and-medium&amp;a=Best+Workplaces+for+Women\" target=\"_blank\" rel=\"nofollow\"><b>Best Workplaces for Women</b></a> and one of the <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4827787-1&amp;h=1430280989&amp;u=https%3A%2F%2Fwww.greatplacetowork.com%2Fbest-workplaces%2Fparents%2F2026%3Fcategory%3Dsmall-and-medium&amp;a=Best+Workplaces+for+Parents\" target=\"_blank\" rel=\"nofollow\"><b>Best Workplaces for Parents</b></a> in the U.S. by Great Place To Work and Fortune magazine. This marks Invisors' second consecutive year on the Women's list and its fourth appearance on the Parents list, where it rose from no. 26 in 2025 to no. 5 in 2026. These recognitions underscore Invisors' commitment to creating a supportive and equitable environment for women and working parents.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS2040130/Invisors-team-with-family-and-friends.jpg?id=OA3092582\" title=\"Invisors team with family and friends\" alt=\"Invisors team with family and friends\"></img>\n                </p>\n    </div>\n<p>\"Being named to the Best Workplaces for Women list is a meaningful recognition of the culture our people experience every day at Invisors,\" said Adrianne Amos, Managing Partner at Invisors. \"What stands out most is the opportunity women have here to build their careers in different directions, take on new challenges and have their contributions recognized along the way. As Invisors continues to grow, maintaining that sense of opportunity and connection will remain an important part of who we are.\"</p><p>\"Congratulations to the companies recognized as Fortune Best Workplaces for Women,\" said Fortune Executive Editor Ashley Lutz. \"This recognition is especially meaningful because it reflects the voices and experiences of women themselves—and highlights the companies creating environments where they can grow, contribute and do their best work.\"</p><p>That commitment to supporting employees extends beyond career growth to recognizing the importance of their lives outside of work.</p><p>Invisors is proud to provide various benefits to parents, including 12 weeks of paid leave for primary caregivers, 6 weeks of paid leave for non-primary caregivers, flexible working hours and compressed scheduling options, childcare subsidies and insurance benefits for dependents. In addition to these various benefits, Invisors strongly believes in the importance of providing a working environment where parents are able to support their families in a meaningful way.</p><p>\"Being recognized as a Best Workplace for Parents reflects the importance of creating an environment where people feel supported both in their careers and in their lives outside of work. At Invisors, we want our people to have opportunities to grow and build meaningful careers while feeling that their contributions and personal commitments are valued,\" said Julie Adams, Managing Director at Invisors.</p><p>The Best Workplaces lists are highly competitive. Survey responses provide a comprehensive view of the workplace experience. Selection for these honors is based on a company's ability to provide positive outcomes for women and parents, regardless of their specific circumstances. These awards highlight Invisors' dedication to fostering an inclusive and supportive workplace.</p><p>\"Congratulations to the <i>Fortune</i> Best Workplaces for Parents,\" said Michael C. Bush, CEO of Great Place To Work. \"This list of companies enjoys the unmatched loyalty and commitment from their people because they go the extra mile to solve the unique challenges of their workers. \"</p><p>Invisors' recognition as a Best Workplace for Women and Best Workplace for Parents is particularly noteworthy because of the rigorous evaluation process. Great Place To Work's methodology ensures that companies with a genuine commitment to gender equity and employee well-being are recognized. These awards enhance Invisors' reputation and position the company as an employer of choice for talented women seeking a supportive and inclusive work environment. Learn more about Invisors' career opportunities and how you can join the team at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4827787-1&amp;h=1049126925&amp;u=https%3A%2F%2Fwww.invisors.com%2Fcareers&amp;a=https%3A%2F%2Fwww.invisors.com%2Fcareers\" target=\"_blank\" rel=\"nofollow\"><b>https://www.invisors.com/careers</b></a>.</p><p>Read about the various recognitions Invisors has received this year from Great Place To Work across the US and UK at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4827787-1&amp;h=2717034747&amp;u=https%3A%2F%2Fwww.invisors.com%2Fnews&amp;a=https%3A%2F%2Fwww.invisors.com%2Fnews\" target=\"_blank\" rel=\"nofollow\"><b>https://www.invisors.com/news</b></a>.</p><p><b>About Invisors<br></br></b></p><p>As a certified Workday Services Partner, Invisors helps customers utilize their organizational data to make better-informed business decisions through the deployment of Workday. Invisors measures its success by its clients' ability to achieve their big-picture goals. From initial deployments to ongoing projects, Invisors focuses on elevating perspectives + transforming results. More information is available at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4827787-1&amp;h=430549064&amp;u=https%3A%2F%2Fwww.invisors.com%2F&amp;a=invisors.com\" target=\"_blank\" rel=\"nofollow\"><b>invisors.com</b></a>.</p><p><b>About the Fortune Best Workplaces for Women</b></p><p>Great Place To Work selected the 2026 Fortune Best Workplaces for Women List by analyzing the survey responses of nearly 640,000 women employees who work for <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4827787-1&amp;h=3041649288&amp;u=https%3A%2F%2Fwww.greatplacetowork.com%2Fsolutions%2Fcertification&amp;a=Great+Place+To+Work+Certified%E2%84%A2\" target=\"_blank\" rel=\"nofollow\"><b>Great Place To Work Certified™</b></a> companies that also meet the criteria for this list. To be eligible, a company must employ at least 50 women, have at least 20% of non-executive managers who are women and have at least one female C-suite executive. Company rankings are derived from 60 employee experience questions within the <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4827787-1&amp;h=1956509307&amp;u=https%3A%2F%2Fwww.greatplacetowork.com%2Fsolutions%2Femployee-surveys&amp;a=Great+Place+To+Work+Trust+Index%E2%84%A2+Survey\" target=\"_blank\" rel=\"nofollow\"><b>Great Place To Work Trust Index™ Survey</b></a>.</p><p><b>About the Fortune Best Workplaces for Parents</b></p><p>Great Place To Work selected the 2026 <i>Fortune</i> Best Workplaces for Parents by analyzing the survey responses of over 650,000 employees with parenting responsibilities at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4827787-1&amp;h=1762297521&amp;u=https%3A%2F%2Fwww.greatplacetowork.com%2Fsolutions%2Fcertification%3Futm_campaign%3Dlist.promotion%26utm_medium%3Dreferral%26utm_source%3Dpress.release%26utm_content%3D%26utm_term%3Dbw.parents.2026%26utm_audience%3Dcustomer.and.prospect&amp;a=Great+Place+To+Work+Certified%E2%84%A2\" target=\"_blank\" rel=\"nofollow\"><b>Great Place To Work Certified™</b></a> companies that also met the criteria for this list. To be eligible, a company must submit at least 50 responses from U.S. employees with parenting responsibilities. Company rankings are derived from 60 employee experience questions within the <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4827787-1&amp;h=256622453&amp;u=https%3A%2F%2Fwww.greatplacetowork.com%2Fsolutions%2Femployee-surveys%3Futm_campaign%3Dlist.promotion%26utm_medium%3Dreferral%26utm_source%3Dpress.release%26utm_content%3D%26utm_term%3Dbw.parents.2026%26utm_audience%3Dcustomer.and.prospect&amp;a=Great+Place+To+Work+Trust+Index%E2%84%A2+Survey\" target=\"_blank\" rel=\"nofollow\"><b>Great Place To Work Trust Index™ Survey</b></a> as well as data around parental leave, adoption, flexible schedules, childcare and dependent health care benefits. Great Place To Work received over 1.3 million survey responses and data from companies representing more than 7.3 million employees this year alone.</p><p><b>About Great Place To Work</b></p><p>As the global authority on workplace culture, Great Place To Work brings 30 years of groundbreaking research and data to help every place become a great place to work for all. Its proprietary platform and Great Place To Work Model help companies evaluate the experience of every employee, with exemplary workplaces becoming Great Place To Work Certified and receiving recognition on a coveted Best Workplaces™ List.</p>\n<div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder2\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1248263/Invisors-Logo.jpg?id=OA3092578\" title=\"Learn more by visiting invisors.com.\" alt=\"Learn more by visiting invisors.com.\"></img>\n                </p>\n</div>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=CL03044&amp;sd=2026-11-20\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/fortune-media-and-great-place-to-work-name-invisors-to-the-2026-best-workplaces-for-women-list-ranking-no-48-and-to-the-2026-best-workplaces-for-parents-list-ranking-no-5-302947032.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/fortune-media-and-great-place-to-work-name-invisors-to-the-2026-best-workplaces-for-women-list-ranking-no-48-and-to-the-2026-best-workplaces-for-parents-list-ranking-no-5-302947032.html</a></p><p>SOURCE Invisors</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=CL03044&amp;Transmission_Id=202611201017PR_NEWS_USPR_____CL03044&amp;DateId=20261120\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "Invisors",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 0,
-          "digital": 0,
-          "engineering": 0,
-          "entertainment": 0,
-          "management": 0,
-          "radio": 0,
-          "television": 0,
-          "podcast": 0,
-          "tradeshow": 0
-        },
-        "reasons": {},
-        "news_score": 0,
-        "excluded": false
-      },
-      "imported_at": "2026-11-20T20:24:41.731Z"
-    },
-    {
-      "company": [
         "Pashtone Entertainment, LLC"
       ],
       "date": "20261120T133200+0000",
@@ -12746,81 +12184,6 @@
     },
     {
       "company": [
-        "DPR Construction"
-      ],
-      "date": "20261119T183000+0000",
-      "dateline": "SANTA CLARA, Calif., Nov. 19, 2026",
-      "feed": [
-        "prncom_prnj",
-        "PRNUS",
-        "PRNUS_NO_ELD",
-        "PRNUS_ONLY",
-        "APPLE_NEWS"
-      ],
-      "geography": [
-        "CLF",
-        "UWS",
-        "USA",
-        "NAM"
-      ],
-      "industry": [
-        "CST",
-        "WRK"
-      ],
-      "language": "en-US",
-      "multimedia": [
-        {
-          "caption": "DPR Construction logo",
-          "seq": "1",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1370855/DPR-Construction-Logo.jpg?id=OA3092439&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS1370855/DPR-Construction-Logo.jpg?id=OA3092439&p=publish"
-        }
-      ],
-      "release_id": "20261119SF02896",
-      "status": "PUBLISHED",
-      "subject": [
-        "AWD",
-        "SVY"
-      ],
-      "summary": "<p><i>DPR's family-focused benefits offer a model for supporting working parents in the construction industry </i></p><p><span class=\"legendSpanClass\">SANTA CLARA, Calif.</span>, <span class=\"legendSpanClass\">Nov. 19, 2026</span> /PRNewswire/ -- <a href=\"http://www.dpr.com/\" target=\"_blank\" rel=\"nofollow\">DPR Construction</a>, a forward-thinking, self-performing builder, has been named to the <a href=\"https://www.greatplacetowork.com/best-workplaces/parents/2026\" target=\"_blank\" rel=\"nofollow\">2026 Fortune Best Workplaces for Parents™</a> list, ranking No. 29 in the large-company category. This recognition highlights DPR's approach to supporting employees across different roles and stages of life, including those caring for children, parents and other family members.</p>\n    ",
-      "ticker": [],
-      "title": "DPR Construction Named to 2026 Best Workplaces for Parents List by Fortune Media and Great Place To Work",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20261119SF02896",
-      "body": "\n<p><i>DPR's family-focused benefits offer a model for supporting working parents in the construction industry </i></p><p><span class=\"legendSpanClass\">SANTA CLARA, Calif.</span>, <span class=\"legendSpanClass\">Nov. 19, 2026</span> /PRNewswire/ -- <a href=\"http://www.dpr.com/\" target=\"_blank\" rel=\"nofollow\">DPR Construction</a>, a forward-thinking, self-performing builder, has been named to the <a href=\"https://www.greatplacetowork.com/best-workplaces/parents/2026\" target=\"_blank\" rel=\"nofollow\">2026 Fortune Best Workplaces for Parents™</a> list, ranking No. 29 in the large-company category. This recognition highlights DPR's approach to supporting employees across different roles and stages of life, including those caring for children, parents and other family members.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1370855/DPR-Construction-Logo.jpg?id=OA3092439\" title=\"DPR Construction logo\" alt=\"DPR Construction logo\"></img>\n                </p>\n    </div>\n<p>The announcement comes during National Family Caregivers Month and underscores the importance of supporting working parents and caregivers across different roles and work environments. A <a href=\"https://www.pewresearch.org/social-trends/2026/06/16/for-working-parents-the-boundary-between-work-and-family-is-often-blurred\" target=\"_blank\" rel=\"nofollow\">2026 Pew Research Center survey</a> found that the difficulty of balancing work and family was nearly the same among parents who worked mostly from home and those who rarely or never did, 52% compared with 54%. For DPR, where employees work in offices, on jobsites and at facilities across the country, the findings reinforce the need to look beyond a single idea of caregiver support.</p><p>\"Taking care of people has always been fundamental to who we are at DPR,\" said George Pfeffer, DPR Construction CEO and Leadership Team member. \"People do their best work when they feel supported, included and connected. We focus on the whole person, from safety and wellbeing to belonging, career growth and life outside of work.\"</p><p>DPR offers a range of <a href=\"https://www.dpr.com/company/careers/benefits\" target=\"_blank\" rel=\"nofollow\">benefits</a> designed to support employees (depending on tenure and union status) and their families, including:</p><ul type=\"disc\"><li>Fertility, surrogacy and adoption assistance</li><li>Dependent-care spending accounts</li><li>Paid time off and leave, including pregnancy and parental leave</li><li>Parental coaching</li><li>Counseling and mental health resources for employees and their families</li></ul><p>Additionally, DPR continues to add practical resources as employees' needs evolve and will roll out Helpr nationwide in 2027. Unlike traditional backup care, Helpr lets employees choose their own care, including paying the family, friends, and sitters they already rely on, so support reaches remote areas and covers hours outside the traditional daycare day. Employees can receive backup child care and elder care, plus guidance for longer-term needs like medical recovery, chronic illness and special-needs care.</p><p>The 2026 list was determined using survey responses from more than 650,000 employees with parenting responsibilities at <a href=\"https://www.greatplacetowork.com/solutions/certification\" target=\"_blank\" rel=\"nofollow\">Great Place To Work Certified™</a> companies, along with company data on benefits including parental leave, adoption, flexible scheduling, childcare and dependent health care. Companies were recognized based on the workplace experiences of working parents across job roles, work status and demographic groups.</p><p>The recognition builds on DPR's other workplace honors in 2026. DPR ranked No. 8 on the 2026 Fortune Best Workplaces in Construction™ list and was named to the 2026 PEOPLE® Companies that Care list. Earlier this year, 97% of DPR employees surveyed said the company is a great place to work.</p><p>Learn more about DPR's benefits and career opportunities at <a href=\"https://www.dpr.com/company/careers\" target=\"_blank\" rel=\"nofollow\">dpr.com/careers</a>.</p><p><b>About DPR Construction<br></br></b>DPR Construction is a forward-thinking, self-performing general contractor and construction manager specializing in complex projects across the advanced technology, life sciences, healthcare, higher education, and commercial markets. Guided by our purpose—We Exist to Build Great Things®—DPR's global portfolio spans large-scale new construction, tenant improvements and special projects.</p><p>Founded in 1990, DPR is one of the largest privately held, employee-owned companies in the US. We are strategically focused on building long-term partnerships and delivering more predictable outcomes for customers. We're advancing the industry by integrating the project lifecycle from design to delivery using innovative construction methods, prefabrication on more than 90% of new work, and a highly skilled craft workforce deployed on nearly all of our projects.</p><p>DPR consistently ranks among the top building contractors and employs more than 13,500 professionals across our family of companies worldwide. For more information, visit <a href=\"http://www.dpr.com\" target=\"_blank\" rel=\"nofollow\">www.dpr.com</a>.</p><p><b>About the </b><b><i>Fortune</i></b><b> Best Workplaces for Parents List</b></p><p>Great Place To Work selected the 2026 <i>Fortune</i> Best Workplaces for Parents by analyzing the survey responses of over 650,000 employees with parenting responsibilities at <a href=\"https://www.greatplacetowork.com/solutions/certification?utm_campaign=list.promotion&amp;utm_medium=referral&amp;utm_source=press.release&amp;utm_content=&amp;utm_term=bw.parents.2026&amp;utm_audience=customer.and.prospect\" target=\"_blank\" rel=\"nofollow\">Great Place To Work Certified</a> companies that also met the criteria for this list. To be eligible, a company must submit at least 50 responses from U.S. employees with parenting responsibilities. Company rankings are derived from 60 employee experience questions within the <a href=\"https://www.greatplacetowork.com/solutions/employee-surveys?utm_campaign=list.promotion&amp;utm_medium=referral&amp;utm_source=press.release&amp;utm_content=&amp;utm_term=bw.parents.2026&amp;utm_audience=customer.and.prospect\" target=\"_blank\" rel=\"nofollow\">Great Place To Work Trust Index™ Survey</a> as well as data around parental leave, adoption, flexible schedules, childcare, and dependent health care benefits. Great Place To Work received over 1.3 million survey responses and data from companies representing more than 7.3 million employees this year alone. <a href=\"https://www.greatplacetowork.com/best-workplaces/parents/2026?utm_campaign=list.promotion&amp;utm_medium=referral&amp;utm_source=press.release&amp;utm_content=&amp;utm_term=bw.parents.2026&amp;utm_audience=customer.and.prospect\" target=\"_blank\" rel=\"nofollow\">See the full methodology</a>. <a href=\"https://www.greatplacetowork.com/best-workplaces/parents?utm_campaign=list.promotion&amp;utm_medium=referral&amp;utm_source=press.release&amp;utm_content=&amp;utm_term=bw.parents.2026&amp;utm_audience=customer.and.prospect\" target=\"_blank\" rel=\"nofollow\">To get on this list next year, start here</a>.</p><p><b>About Great Place To Work</b></p><p>As the global authority on workplace culture, <a href=\"https://www.greatplacetowork.com/?utm_campaign=list.promotion&amp;utm_medium=referral&amp;utm_source=press.release&amp;utm_content=&amp;utm_term=bw.parents.2026&amp;utm_audience=customer.and.prospect\" target=\"_blank\" rel=\"nofollow\">Great Place To Work</a>, a <a href=\"https://www.ukg.com/\" target=\"_blank\" rel=\"nofollow\">UKG company</a>, brings 30 years of groundbreaking research and data to help every place become a great place to work for all. Its proprietary platform and Great Place To Work Model help companies evaluate the experience of every employee, with exemplary workplaces becoming Great Place To Work Certified and receiving recognition on a coveted Best Workplaces list.</p><p>Follow Great Place To Work on <a href=\"https://www.linkedin.com/company/great-place-to-work-us/\" target=\"_blank\" rel=\"nofollow\">LinkedIn</a>, <a href=\"https://x.com/GPTW_US\" target=\"_blank\" rel=\"nofollow\">X</a>, and <a href=\"https://www.instagram.com/greatplacetoworkofficial\" target=\"_blank\" rel=\"nofollow\">Instagram</a>, and sign up for the Great Place To Work LinkedIn newsletter, <a href=\"https://www.linkedin.com/newsletters/culture-edge-7256765026672259072/\" target=\"_blank\" rel=\"nofollow\">Culture Edge</a>, to get the latest research on what drives business success.</p><p><b>About </b><b><i>Fortune </i></b><b>Media<br></br></b>Fortune is a global multi-platform media company built on a legacy of trusted, award-winning reporting and information for those who want to make business better. Independently owned, Fortune tells the stories of the world's biggest companies and their leaders as well as a new generation of innovators who are moving business forward. Digitally and in print, Fortune measures corporate performance through rigorous benchmarks and holds companies accountable in regions around the world. Its iconic rankings include <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4555707-1&amp;h=3669130952&amp;u=https%3A%2F%2Ffortune.com%2Franking%2Ffortune500%2F&amp;a=Fortune+500%2C\" target=\"_blank\" rel=\"nofollow\">Fortune 500,</a> <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4555707-1&amp;h=1173750114&amp;u=https%3A%2F%2Ffortune.com%2Franking%2Fglobal500%2F&amp;a=Fortune+Global+500\" target=\"_blank\" rel=\"nofollow\">Fortune Global 500</a>, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4555707-1&amp;h=3442974321&amp;u=https%3A%2F%2Ffortune.com%2Franking%2Fmost-powerful-women%2F&amp;a=Most+Powerful+Women\" target=\"_blank\" rel=\"nofollow\">Most Powerful Women</a>, and <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4555707-1&amp;h=2514855487&amp;u=https%3A%2F%2Ffortune.com%2Franking%2Fworlds-most-admired-companies%2F&amp;a=World%27s+Most+Admired+Companies\" target=\"_blank\" rel=\"nofollow\">World's Most Admired Companies</a>. Fortune builds world-class communities by convening industry thought leaders for exclusive summits and conferences, including the <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4555707-1&amp;h=25991460&amp;u=https%3A%2F%2Ffortune.com%2Fconferences%2Ffortune-global-forum-2025&amp;a=Fortune+Global+Forum\" target=\"_blank\" rel=\"nofollow\">Fortune Global Forum</a>, Fortune <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4555707-1&amp;h=2933435069&amp;u=https%3A%2F%2Ffortune.com%2Fconferences%2Ffortune-brainstorm-tech-2025&amp;a=Brainstorm+Tech\" target=\"_blank\" rel=\"nofollow\">Brainstorm Tech</a>, and <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4555707-1&amp;h=333063527&amp;u=https%3A%2F%2Ffortune.com%2Fconferences%2Ffortune-most-powerful-women-2025&amp;a=Fortune+Most+Powerful+Women\" target=\"_blank\" rel=\"nofollow\">Fortune Most Powerful Women</a>. For more information, visit <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4555707-1&amp;h=1657753964&amp;u=https%3A%2F%2Ffortune.com%2F&amp;a=fortune.com\" target=\"_blank\" rel=\"nofollow\">fortune.com</a>.</p><p><b>For</b> <b>more</b> <b>information,</b> <b>please contact:</b></p><p>Stephanie McCay<br></br><b>DPR Construction<br></br></b>Email: <a href=\"mailto:pr@dpr.com\" target=\"_blank\" rel=\"nofollow\">pr@dpr.com</a></p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=SF02896&amp;sd=2026-11-19\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/dpr-construction-named-to-2026-best-workplaces-for-parents-list-by-fortune-media-and-great-place-to-work-302945966.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/dpr-construction-named-to-2026-best-workplaces-for-parents-list-by-fortune-media-and-great-place-to-work-302945966.html</a></p><p>SOURCE DPR Construction</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=SF02896&amp;Transmission_Id=202611191330PR_NEWS_USPR_____SF02896&amp;DateId=20261119\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "DPR Construction",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 0,
-          "digital": 0,
-          "engineering": 0,
-          "entertainment": 0,
-          "management": 0,
-          "radio": 0,
-          "television": 0,
-          "podcast": 0,
-          "tradeshow": 0
-        },
-        "reasons": {},
-        "news_score": 1,
-        "excluded": false
-      },
-      "imported_at": "2026-11-19T22:04:03.866Z"
-    },
-    {
-      "company": [
         "Interlochen Center for the Arts"
       ],
       "date": "20261119T182000+0000",
@@ -12868,14 +12231,12 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
-        "entertainment",
-        "management"
+        "entertainment"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
-          "entertainment",
-          "management"
+          "entertainment"
         ],
         "review": false,
         "scores": {
@@ -13318,15 +12679,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 8,
@@ -15518,15 +14875,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 4,
@@ -16803,15 +16156,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 0,
@@ -17342,15 +16691,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 0,
@@ -19171,14 +18516,12 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
-        "podcast",
-        "management"
+        "podcast"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
-          "podcast",
-          "management"
+          "podcast"
         ],
         "review": false,
         "scores": {
@@ -22569,15 +21912,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 0,
@@ -22671,89 +22010,6 @@
         "excluded": false
       },
       "imported_at": "2026-11-10T00:36:23.150Z"
-    },
-    {
-      "company": [
-        "Kia America"
-      ],
-      "date": "20261109T140000+0000",
-      "dateline": "IRVINE, Calif., Nov. 9, 2026",
-      "feed": [
-        "PRNUS_ONLY",
-        "prncom_prnj",
-        "PRNUS_NO_ELD",
-        "PRNUS",
-        "APPLE_NEWS"
-      ],
-      "geography": [
-        "CLF",
-        "UWS",
-        "USA",
-        "NAM"
-      ],
-      "industry": [
-        "AUT",
-        "TRN"
-      ],
-      "language": "en-US",
-      "multimedia": [
-        {
-          "caption": "2027 KIA TELLURIDE HYBRID NAMED “FAVORITE FAMILY VEHICLE” AT MIDWEST AUTOMOTIVE MEDIA ASSOCIATION’S (MAMA) FALL FEST",
-          "seq": "1",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS2029756/24366_2027_Kia_Telluride_HEV_SXP-1.jpg?id=OA3064549&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS2029756/24366_2027_Kia_Telluride_HEV_SXP-1.jpg?id=OA3064549&p=publish"
-        },
-        {
-          "caption": "",
-          "seq": "2",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS570385/Kia-New-Logo.jpg?id=OA3064551&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS570385/Kia-New-Logo.jpg?id=OA3064551&p=publish"
-        }
-      ],
-      "release_id": "20261109LA91910",
-      "status": "PUBLISHED",
-      "subject": [
-        "HSP"
-      ],
-      "summary": "<ul type=\"disc\"><li><b>Marks second time this year that MAMA awarded Telluride top honors in this category </b></li></ul><p><span class=\"legendSpanClass\">IRVINE, Calif.</span>, <span class=\"legendSpanClass\">Nov. 9, 2026</span> /PRNewswire/ -- Kia America today announced that for the second time this year, the 2027 Telluride SUV was named \"Favorite Family Vehicle\" by the Midwest Automotive Media Association (MAMA). At MAMA's recent Fall Fest event, the 2027 Telluride HEV X-Line SX-Prestige AWD took home the honor. Earlier this year, the 2027 Telluride X-Pro was named \"Favorite Family Vehicle\" after MAMA's Spring Rally. </p>\n    ",
-      "ticker": [
-        "Korea:000270"
-      ],
-      "title": "2027 KIA TELLURIDE HYBRID NAMED \"FAVORITE FAMILY VEHICLE\" AT MIDWEST AUTOMOTIVE MEDIA ASSOCIATION'S (MAMA) FALL FEST",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20261109LA91910",
-      "body": "\n<ul type=\"disc\"><li><b>Marks second time this year that MAMA awarded Telluride top honors in this category </b></li></ul><p><span class=\"legendSpanClass\">IRVINE, Calif.</span>, <span class=\"legendSpanClass\">Nov. 9, 2026</span> /PRNewswire/ -- Kia America today announced that for the second time this year, the 2027 Telluride SUV was named \"Favorite Family Vehicle\" by the Midwest Automotive Media Association (MAMA). At MAMA's recent Fall Fest event, the 2027 Telluride HEV X-Line SX-Prestige AWD took home the honor. Earlier this year, the 2027 Telluride X-Pro was named \"Favorite Family Vehicle\" after MAMA's Spring Rally. </p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS2029756/24366_2027_Kia_Telluride_HEV_SXP-1.jpg?id=OA3064549\" title=\"2027 KIA TELLURIDE HYBRID NAMED “FAVORITE FAMILY VEHICLE” AT MIDWEST AUTOMOTIVE MEDIA ASSOCIATION’S (MAMA) FALL FEST\" alt=\"2027 KIA TELLURIDE HYBRID NAMED “FAVORITE FAMILY VEHICLE” AT MIDWEST AUTOMOTIVE MEDIA ASSOCIATION’S (MAMA) FALL FEST\"></img>\n                </p>\n    </div>\n<p>\"These awards from MAMA prove that Telluride meets – and exceeds – the needs of families that are looking for a comfortable, capable and affordable 3-row SUV,\" said Eric Watson, vice president, sales, Kia America. \"Telluride continues to raise the bar for family SUVs thanks to its sophisticated design, refined and roomy interior and advanced technology. Add a hybrid powertrain to that list and Telluride's overall value is unmatched within the industry.\"</p><p>The completely redesigned 2027 Telluride offers bold styling, available three-row seating, generous cargo capacity, and a suite of advanced driver assistance systems<sup>i</sup>. In addition, Telluride is engineered to meet the needs of modern families with premium interior materials, intuitive infotainment, available all-wheel drive<sup>ii</sup>, and available hybrid powertrain, further enhancing its appeal for daily driving and long-distance travel alike.</p><p>The annual MAMA Fall Fest brings together automotive media and manufacturers for vehicle evaluations on public roads. Awards are determined by voting from MAMA's membership of automotive journalists.</p><p><i><b>Kia America – about us</b></i>  </p><p><i>Headquartered in Irvine, California, Kia America continues to top automotive quality surveys. Kia is recognized as one of the TIME World's Most Sustainable Companies of 2026. Kia serves as the \"Official Automotive Partner\" of the NBA and WNBA and offers a range of gasoline, hybrid, plug-in hybrid, and electric vehicles sold through a network of nearly 800 dealers in the U.S., including several SUVs proudly assembled in America*.</i> </p><p><i>For media information, including photography, visit </i><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4817009-1&amp;h=1107185206&amp;u=https%3A%2F%2Furl.us.m.mimecastprotect.com%2Fs%2FhzfcCOYLWBsAP7Wp4tvhgUGGGNW%3Fdomain%3Dkiamedia.com%2F&amp;a=www.kiamedia.com\" target=\"_blank\" rel=\"nofollow\"><i>www.kiamedia.com</i></a><i>. To receive custom email notifications for press releases the moment they are published, subscribe at </i><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4817009-1&amp;h=1135925424&amp;u=https%3A%2F%2Furl.us.m.mimecastprotect.com%2Fs%2F4YqcCQWjYEU6D20krcks3UGJytk%3Fdomain%3Dkiamedia.com&amp;a=www.kiamedia.com%2Fus%2Fen%2Fnewsalert\" target=\"_blank\" rel=\"nofollow\"><i>www.kiamedia.com/us/en/newsalert</i></a> </p><p><i>* The 2026 and 2027 all-electric EV6 and EV9 all-electric three-row SUV, Sportage (excluding PHEV model), Sorento (excludes HEV and PHEV models), and Telluride are assembled in the United States from U.S. and globally sourced parts.</i></p><div><table border=\"0\" cellspacing=\"0\" cellpadding=\"1\" class=\"prnbcc\"><tr><td class=\"prngen2\" colspan=\"1\" rowspan=\"1\"><p class=\"prnml4\"><span class=\"prnews_span\">__________________________________</span></p></td></tr><tr><td class=\"prngen2\" colspan=\"1\" rowspan=\"1\"><p class=\"prnml4\"><span class=\"prnews_span\"><sup>i</sup> Advanced Driver Assistance Systems are not substitutes for safe driving, and may not detect all objects around the vehicle. Always drive safely and use caution.</span></p></td></tr><tr><td class=\"prngen2\" colspan=\"1\" rowspan=\"1\"><p class=\"prnml4\"><span class=\"prnews_span\"><sup>ii</sup> No system, no matter how advanced, can compensate for all driver error and/or driving conditions. Always drive safely.</span></p></td></tr></table></div><p> </p>\n<div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder2\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS570385/Kia-New-Logo.jpg?id=OA3064551\" title=\"\" alt=\"\"></img>\n                </p>\n</div>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=LA91910&amp;sd=2026-11-09\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/2027-kia-telluride-hybrid-named-favorite-family-vehicle-at-midwest-automotive-media-associations-mama-fall-fest-302932560.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/2027-kia-telluride-hybrid-named-favorite-family-vehicle-at-midwest-automotive-media-associations-mama-fall-fest-302932560.html</a></p><p>SOURCE Kia America</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=LA91910&amp;Transmission_Id=202611090900PR_NEWS_USPR_____LA91910&amp;DateId=20261109\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "Kia America",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prngen2{\nPADDING-RIGHT:0.17em; PADDING-LEFT:0.17em; BORDER-TOP:black 0pt; BORDER-RIGHT:black 0pt; BORDER-BOTTOM:black 0pt; BORDER-LEFT:black 0pt\n}\n.prnml4{\nMARGIN-TOP:0em; MARGIN-RIGHT:0em; MARGIN-BOTTOM:0em; MARGIN-LEFT:0.33em !IMPORTANT\n}\n.prnbcc{\nBORDER-COLLAPSE: COLLAPSE\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 0,
-          "digital": 0,
-          "engineering": 0,
-          "entertainment": 0,
-          "management": 0,
-          "radio": 0,
-          "television": 0,
-          "podcast": 0,
-          "tradeshow": 0
-        },
-        "reasons": {},
-        "news_score": 1,
-        "excluded": false
-      },
-      "imported_at": "2026-11-09T16:53:31.166Z"
     },
     {
       "company": [
@@ -24876,14 +24132,12 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
-        "podcast",
-        "management"
+        "podcast"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
-          "podcast",
-          "management"
+          "podcast"
         ],
         "review": false,
         "scores": {
@@ -25126,15 +24380,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 5,
@@ -25211,15 +24461,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prntac{\nTEXT-ALIGN: CENTER\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 2,
@@ -26451,15 +25697,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prntac{\nTEXT-ALIGN: CENTER\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 4,
@@ -29426,14 +28668,12 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
-        "digital",
-        "management"
+        "digital"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
-          "digital",
-          "management"
+          "digital"
         ],
         "review": false,
         "scores": {
@@ -29605,15 +28845,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prntal{\nTEXT-ALIGN: LEFT\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 9,
@@ -30239,14 +29475,12 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
-        "entertainment",
-        "management"
+        "entertainment"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
-          "entertainment",
-          "management"
+          "entertainment"
         ],
         "review": false,
         "scores": {
@@ -30498,15 +29732,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prntac{\nTEXT-ALIGN: CENTER\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 1,
@@ -32304,15 +31534,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 0,
@@ -34072,15 +33298,13 @@
       "websiteurl": [],
       "mjr_categories": [
         "digital",
-        "television",
-        "management"
+        "television"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
           "digital",
-          "television",
-          "management"
+          "television"
         ],
         "review": false,
         "scores": {
@@ -34248,14 +33472,12 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
-        "entertainment",
-        "management"
+        "entertainment"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
-          "entertainment",
-          "management"
+          "entertainment"
         ],
         "review": false,
         "scores": {
@@ -36890,14 +36112,12 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
-        "television",
-        "management"
+        "television"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
-          "television",
-          "management"
+          "television"
         ],
         "review": false,
         "scores": {
@@ -37366,14 +36586,12 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
-        "entertainment",
-        "management"
+        "entertainment"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
-          "entertainment",
-          "management"
+          "entertainment"
         ],
         "review": false,
         "scores": {
@@ -42479,15 +41697,13 @@
       "websiteurl": [],
       "mjr_categories": [
         "college",
-        "entertainment",
-        "management"
+        "entertainment"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
           "college",
-          "entertainment",
-          "management"
+          "entertainment"
         ],
         "review": false,
         "scores": {
@@ -43410,15 +42626,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prntac{\nTEXT-ALIGN: CENTER\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 2,
@@ -43761,14 +42973,12 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
-        "entertainment",
-        "management"
+        "entertainment"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
-          "entertainment",
-          "management"
+          "entertainment"
         ],
         "review": false,
         "scores": {
@@ -46361,14 +45571,12 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
-        "podcast",
-        "management"
+        "podcast"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
-          "podcast",
-          "management"
+          "podcast"
         ],
         "review": false,
         "scores": {
@@ -47702,14 +46910,12 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
-        "podcast",
-        "management"
+        "podcast"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
-          "podcast",
-          "management"
+          "podcast"
         ],
         "review": false,
         "scores": {
@@ -49882,15 +49088,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 6,
@@ -52235,15 +51437,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 5,
@@ -53528,15 +52726,11 @@
       "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prntac{\nTEXT-ALIGN: CENTER\n}\n\n",
       "sub_title": [],
       "websiteurl": [],
-      "mjr_categories": [
-        "management"
-      ],
-      "mjr_review": false,
+      "mjr_categories": [],
+      "mjr_review": true,
       "mjr_classification": {
-        "categories": [
-          "management"
-        ],
-        "review": false,
+        "categories": [],
+        "review": true,
         "scores": {
           "college": 0,
           "advertising": 9,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:01:42.636Z",
+  "generated_at": "2026-12-22T15:07:20.680Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "television",
@@ -133,14 +133,12 @@
       "sub_title": [],
       "websiteurl": [],
       "mjr_categories": [
-        "television",
-        "management"
+        "television"
       ],
       "mjr_review": false,
       "mjr_classification": {
         "categories": [
-          "television",
-          "management"
+          "television"
         ],
         "review": false,
         "scores": {
