@@ -55,7 +55,8 @@
         "2027-01-02": "Why don’t you ever see elephants hiding in trees? Because they’re really good at it.",
         "2027-01-03": "What do you call a ghost’s true love? His ghoul-friend.",
         "2027-01-04": "Why was the color green notoriously single? It was always so jaded.",
-        "2027-01-05": "Why do trees seem suspicious on sunny days? Dunno, they're just a bit shady."
+        "2027-01-05": "Why do trees seem suspicious on sunny days? Dunno, they're just a bit shady.",
+        "2027-01-06": "I'm not anti-social. I'm just not user friendly."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -265,7 +266,12 @@
         "Why was it called the dark ages? Because of all the knights.",
         "Why did the chicken join a band? Because it had the drumsticks.",
         "Anyone can be buried when they die. but if you want to be cremated then you have to urn it.",
-        "What do you call a horse that can’t lose a race? A stable winner."
+        "What do you call a horse that can’t lose a race? A stable winner.",
+        "Why do birds fly south for the winter? Because it's too far to walk.",
+        "Why did the belt go to therapy? It was feeling a little strapped.",
+        "Why did the football player bring string to the game? So he could tie the score.",
+        "Why do ducks never get into arguments? Because they always let things roll off their backs.",
+        "Why can't a nose be 12 inches long? Because then it would be a foot."
       ]
     },
     "would-you-rather": {
@@ -322,7 +328,8 @@
         "2027-01-02": "Would you rather be able to spot any typo instantly or be able to spot any wrong note instantly?",
         "2027-01-03": "Would you rather have one enormous birthday party or have twelve small birthday dinners?",
         "2027-01-04": "Would you rather have a free train pass or have free entry to every museum?",
-        "2027-01-05": "Would you rather always arrive ten minutes early or always leave ten minutes late?"
+        "2027-01-05": "Would you rather always arrive ten minutes early or always leave ten minutes late?",
+        "2027-01-06": "Would you rather find something wonderful by accident or make something wonderful on purpose?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -530,7 +537,11 @@
         "Would you rather have a dinner that lasts three hours or have a breakfast that lasts all morning?",
         "Would you rather have a house full of secret doors or have a house full of sunny windows?",
         "Would you rather have a dinner party where everyone brings a surprise dish or have one where everyone cooks together?",
-        "Would you rather travel somewhere familiar with new friends or travel somewhere new with old friends?"
+        "Would you rather travel somewhere familiar with new friends or travel somewhere new with old friends?",
+        "Would you rather go to a festival with your friends or rent a big house with your friends?",
+        "Would you rather be able to taste a recipe before cooking it or be able to hear a song before anyone records it?",
+        "Would you rather be able to rewind a conversation by ten seconds or be able to pause one for ten minutes?",
+        "Would you rather have a magic bookmark that summarizes what you forgot or have magic headphones that find the song in your head?"
       ]
     },
     "excuse": {
@@ -2318,7 +2329,12 @@
         "The printer demanded cyan for a black-and-white document.",
         "I had to move the laundry so I could sit down and deal with the laundry.",
         "I couldn't find the address in a conversation full of thumbs-up reactions.",
-        "I was waiting for the rain to stop pretending it had stopped."
+        "I was waiting for the rain to stop pretending it had stopped.",
+        "I had to remember the name of someone who remembered mine.",
+        "I thought we were using a different Tuesday.",
+        "I was on my way, geographically speaking.",
+        "I thought the first reminder was a practice reminder.",
+        "I couldn't make it both quick and good, so I made tea."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -3108,7 +3124,8 @@
         "2027-01-02": "Red pandas wrap their long tails around themselves for warmth while resting.",
         "2027-01-03": "Specialized ankle joints let clouded leopards climb down trees headfirst.",
         "2027-01-04": "A Japanese white pine trained as a bonsai since 1625 survived Hiroshima and now lives at the U.S. National Arboretum.",
-        "2027-01-05": "Jupiter's neighboring cloud bands often blow in opposite directions."
+        "2027-01-05": "Jupiter's neighboring cloud bands often blow in opposite directions.",
+        "2027-01-06": "Red pandas can rotate their ankles to climb down trees headfirst."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3325,7 +3342,13 @@
         "Naked mole-rats huddle together to regulate body temperature, which they cannot hold as steadily as most mammals.",
         "Burrs clinging to clothing and dog fur inspired George de Mestral's hook-and-loop fastener.",
         "Particles in Saturn's rings orbit at different speeds depending on their distance from the planet.",
-        "Fishing cats have been observed scooping prey out of water with their paws."
+        "Fishing cats have been observed scooping prey out of water with their paws.",
+        "Sloth bears routinely carry their cubs on their backs, an unusual habit among bears.",
+        "A giant anteater can flick its tongue up to about 150 times per minute.",
+        "Sloth bears have shaggy fur but no undercoat, helping them stay cool in tropical climates.",
+        "The modern fortune cookie has roots in Japanese and Japanese-American baking traditions.",
+        "Frank Epperson patented his frozen ice-on-a-stick confection in 1924.",
+        "Charon is roughly half as wide as Pluto, an unusually large moon compared with its parent world."
       ]
     },
     "fortune": {
@@ -8013,5 +8036,5 @@
       }
     }
   },
-  "updated": "2026-12-22T12:51:41.630Z"
+  "updated": "2026-12-23T12:30:53.911Z"
 }
