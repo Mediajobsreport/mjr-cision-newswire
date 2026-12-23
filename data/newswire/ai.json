@@ -1,11 +1,94 @@
 {
-  "generated_at": "2026-12-23T12:42:30.656Z",
+  "generated_at": "2026-12-23T19:20:33.316Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "ai",
   "page_url": "https://www.mediajobsreport.com/ai_news",
-  "count": 13,
+  "count": 14,
   "releases": [
+    {
+      "company": [
+        "Higgsfield Inc."
+      ],
+      "date": "20261223T140000+0000",
+      "dateline": "SAN FRANCISCO, Dec. 23, 2026",
+      "feed": [
+        "prncom_prnj",
+        "APPLE_NEWS",
+        "PRNUS",
+        "PRNUS_NO_ELD",
+        "PRNUS_ONLY"
+      ],
+      "geography": [
+        "CLF",
+        "UWS",
+        "USA",
+        "NAM"
+      ],
+      "industry": [
+        "MLM",
+        "CPR",
+        "AFI"
+      ],
+      "language": "en-US",
+      "multimedia": [
+        {
+          "caption": "Higgsfield Logo",
+          "seq": "1",
+          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1710259/Higgsfield-Logo.jpg?id=OA3142638&p=thumbnail",
+          "type": "photo",
+          "url": "https://mmx.prnewswire.com/media/MS1710259/Higgsfield-Logo.jpg?id=OA3142638&p=publish"
+        }
+      ],
+      "release_id": "20261223NY25934",
+      "status": "PUBLISHED",
+      "subject": [
+        "PDT"
+      ],
+      "summary": "<p><b>Kling 4.5 Preview turns one prompt into a multi-shot AI video of up to 45 seconds with native sound, and adds a 480p Draft Mode to test ideas before the 1080p render</b></p><p><span class=\"legendSpanClass\">SAN FRANCISCO</span>, <span class=\"legendSpanClass\">Dec. 23, 2026</span> /PRNewswire/ -- Higgsfield, the world's leading AI platform for creative and video production, today made <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=1398466943&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fkling%2F4-5&amp;a=Kling+4.5+Preview\" target=\"_blank\" rel=\"nofollow\">Kling 4.5 Preview</a>, the newest AI video model from Kling AI, the video team at Kuaishou, available to creators and teams. The model generates one continuous video of up to 45 seconds with multiple shots and native sound from a single prompt, 15 seconds more than Kling 4.0.</p>\n    ",
+      "ticker": [],
+      "title": "Higgsfield Launches Kling 4.5 Preview, Kuaishou's New AI Video Model",
+      "url": "https://contentapi.cision.com/api/v1.0/releases/20261223NY25934",
+      "body": "\n<p><b>Kling 4.5 Preview turns one prompt into a multi-shot AI video of up to 45 seconds with native sound, and adds a 480p Draft Mode to test ideas before the 1080p render</b></p><p><span class=\"legendSpanClass\">SAN FRANCISCO</span>, <span class=\"legendSpanClass\">Dec. 23, 2026</span> /PRNewswire/ -- Higgsfield, the world's leading AI platform for creative and video production, today made <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=1398466943&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fkling%2F4-5&amp;a=Kling+4.5+Preview\" target=\"_blank\" rel=\"nofollow\">Kling 4.5 Preview</a>, the newest AI video model from Kling AI, the video team at Kuaishou, available to creators and teams. The model generates one continuous video of up to 45 seconds with multiple shots and native sound from a single prompt, 15 seconds more than Kling 4.0.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1710259/Higgsfield-Logo.jpg?id=OA3142638\" title=\"Higgsfield Logo\" alt=\"Higgsfield Logo\"></img>\n                </p>\n    </div>\n<p>Most AI video models produce clips of a few seconds, so a scene with several camera angles and dialogue must be generated in parts and stitched together. Kling 4.5 Preview builds the whole scene in one generation: describe the story as an outline, including who is in the scene, what happens and how it ends, and the model turns it into shots, camera angles and cuts in a single video.</p><p><b>What Kling 4.5 Preview does</b></p><ul type=\"disc\"><li><b>Up to 45 seconds in one generation:</b> one continuous video from 3 to 45 seconds, with no stitching.</li><li><b>Multi-shot AI video from one prompt:</b> several shots, camera movements and cuts in a single video.</li><li><b>Native sound:</b> dialogue, music and sound effects generated together with the video.</li><li><b>Draft Mode:</b> check the action, framing and cuts in a 480p draft, then render the same shot in 1080p.</li><li><b>Text to video and image to video:</b> start from a text prompt, a start frame, an end frame or both, in formats from vertical 9:16 to ultra-wide 21:9.</li></ul><p><b>What Kling 4.5 is best for</b></p><p>Kling 4.5 Preview is built for cinematic action and large-scale scenes, dialogue scenes, short films and product videos. Creators testing the model highlight large dynamic motion, camera movement, acting and emotion, and animation and anime styles come out especially well. The model follows the prompt closely, and the sound stays clean unless music is requested.</p><p>\"Kling 4.5 Preview is the best animation model we've tested. It knows when to hold a pose, when to snap into motion, and how to make an impact feel like it has weight\" said <b>Axultan Alimkulov, head of product at Higgsfield.</b></p><p><b>Where to use Kling 4.5: four ways on Higgsfield</b></p><ul type=\"disc\"><li><b>Kling 4.5 text to video:</b> A written prompt, described as a story outline, becomes one multi-shot clip of three to 45 seconds with sound. <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=2870178369&amp;u=https%3A%2F%2Fhiggsfield.ai%2Ftext-to-video-ai&amp;a=Higgsfield+text+to+video\" target=\"_blank\" rel=\"nofollow\">Higgsfield text to video</a></li><li><b>Kling 4.5 image to video:</b> A start frame, an end frame or both become a moving scene. <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=2501231638&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fimage-to-video-ai&amp;a=Higgsfield+image+to+video\" target=\"_blank\" rel=\"nofollow\">Higgsfield image to video</a></li><li><b>Draft Mode:</b> test the action, framing and cuts in 480p, then render the same shot in 1080p. <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=1096567120&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fkling%2F4-5&amp;a=Kling+4.5+Preview+on+Higgsfield\" target=\"_blank\" rel=\"nofollow\">Kling 4.5 Preview on Higgsfield</a></li><li><b>Kling 4.5 in Claude:</b> generate Kling 4.5 videos from Claude through Higgsfield MCP. <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=4051237902&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fclaude-ai-video-generator&amp;a=Higgsfield+for+Claude\" target=\"_blank\" rel=\"nofollow\">Higgsfield for Claude</a></li></ul><p>Every option renders final videos in 1080p and opens in the <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=1541230901&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fai%2Fvideo%3Fmodel%3Dkling_4_5_preview&amp;a=Higgsfield+video+generator+with+Kling+4.5+Preview+selected\" target=\"_blank\" rel=\"nofollow\">Higgsfield video generator with Kling 4.5 Preview selected</a>. Kling 4.5 joins Kling 4.0 and Kling 3.0 on Higgsfield. The cost of each generation is shown on the Generate button before it starts. To get the best result, describe the scene as a story outline, including camera moves and sound, and test it in 480p Draft Mode before the 1080p render.</p><p><b>Availability</b></p><p>Kling 4.5 Preview is available today on Higgsfield's paid plans at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=191003037&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fkling%2F4-5&amp;a=Kling+4.5+on+Higgsfield\" target=\"_blank\" rel=\"nofollow\">Kling 4.5 on Higgsfield</a>. Current plans are listed at higgsfield.ai/pricing.</p><p><b>Kling 4.5: Questions and answers</b></p><ul type=\"disc\"><li><b>Where can I use Kling 4.5?</b> Kling 4.5 Preview is available on Higgsfield, in the web app and in Claude through Higgsfield MCP.</li><li><b>Can Kling 4.5 do image to video?</b> Yes. Use a start frame, an end frame or both, or start from a text prompt.</li><li><b>How long can Kling 4.5 videos be?</b> From 3 to 45 seconds in a single generation.</li><li><b>How is Kling 4.5 different from Kling 4.0?</b> It generates up to 45 seconds in one take, compared with 30 seconds for Kling 4.0, builds several shots from one prompt and adds Draft Mode.</li><li><b>How much does Kling 4.5 cost?</b> Kling 4.5 Preview is included in Higgsfield's paid plans, and the cost of each generation is shown on the Generate button before it starts.</li></ul><p><b>Additional Resources</b></p><ul type=\"disc\"><li><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=509756900&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fblog%2Fkling-4-5-on-higgsfield&amp;a=Kling+4.5+Exclusively+on+Higgsfield%3A+Features%2C+Pricing+and+How+to+Get+Started\" target=\"_blank\" rel=\"nofollow\"><b>Kling 4.5 Exclusively on Higgsfield: Features, Pricing and How to Get Started</b></a></li><li><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=3245301130&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fkling%2F4-5&amp;a=Kling+4.5+Preview%3A+Bring+Any+Style+to+Life\" target=\"_blank\" rel=\"nofollow\"><b>Kling 4.5 Preview: Bring Any Style to Life</b></a></li><li><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=3181841999&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fblog%2Fkling-4-5-multi-shot-video&amp;a=How+to+Generate+Multi-Shot+Videos+with+Kling+4.5%3A+Step-by-Step+Guide\" target=\"_blank\" rel=\"nofollow\"><b>How to Generate Multi-Shot Videos with Kling 4.5: Step-by-Step Guide</b></a></li></ul><p><b>About Higgsfield</b></p><p>Higgsfield is the world's leading AI platform for creative and video production used by more than 40 million people. Brands, agencies, creators and global enterprises, including Ramp, Monks, NVIDIA, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=2214166637&amp;u=http%3A%2F%2Fvibe.co%2F&amp;a=Vibe.co\" target=\"_blank\" rel=\"nofollow\">Vibe.co</a> and VM Groupe, trust Higgsfield to transform ideas into high-performing campaigns, films, and social content.</p><p>Built by professional filmmakers and AI engineers working side by side, Higgsfield combines its own agentic and cinematic controls with 40+ models, giving creative teams the quality and consistency to produce video and images at scale.</p><p>Launched in 2025 and headquartered in San Francisco, Higgsfield is one of the fastest-growing companies in AI and is backed by Accel, DST Global, Growth Equity at Goldman Sachs Alternatives, Intel Capital, Menlo Ventures, Nvidia and TCV. Higgsfield is the new standard for creative and video production in the age of AI.</p><p>Learn more at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=3636467395&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fenterprise&amp;a=https%3A%2F%2Fhiggsfield.ai%2Fenterprise\" target=\"_blank\" rel=\"nofollow\">https://higgsfield.ai/enterprise</a>.</p><p><b>Media Contacts</b></p><p>Amanda Coffee</p><p>Head of Public Relations, Higgsfield</p><p><b><a href=\"mailto:amanda.c@higgsfield.ai\" rel=\"nofollow\">amanda.c@higgsfield.ai</a></b></p><p><b><a href=\"mailto:press@higgsfield.ai\" rel=\"nofollow\">press@higgsfield.ai</a></b></p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=NY25934&amp;sd=2026-12-23\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/higgsfield-launches-kling-4-5-preview-kuaishous-new-ai-video-model-302974059.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/higgsfield-launches-kling-4-5-preview-kuaishous-new-ai-video-model-302974059.html</a></p><p>SOURCE Higgsfield Inc.</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=NY25934&amp;Transmission_Id=202612230900PR_NEWS_USPR_____NY25934&amp;DateId=20261223\" style=\"border:0px; width:1px; height:1px;\"></img>",
+      "source_company": "Higgsfield Inc.",
+      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
+      "sub_title": [],
+      "websiteurl": [],
+      "mjr_categories": [
+        "ai"
+      ],
+      "mjr_review": false,
+      "mjr_classification": {
+        "categories": [
+          "ai"
+        ],
+        "review": false,
+        "scores": {
+          "college": 0,
+          "advertising": 0,
+          "digital": 2,
+          "engineering": 0,
+          "entertainment": 0,
+          "management": 0,
+          "radio": 0,
+          "television": 0,
+          "podcast": 0,
+          "tradeshow": 0,
+          "ai": 5
+        },
+        "reasons": {
+          "digital": [
+            "industry:MLM"
+          ],
+          "ai": [
+            "lead: AI and media application"
+          ]
+        },
+        "news_score": 1,
+        "excluded": false
+      },
+      "imported_at": "2026-12-23T19:20:36.103Z"
+    },
     {
       "company": [
         "Einsia AI Technology (SG) PTE. LTD."

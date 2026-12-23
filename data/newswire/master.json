@@ -1,9 +1,165 @@
 {
-  "generated_at": "2026-12-23T12:42:30.656Z",
+  "generated_at": "2026-12-23T19:20:33.316Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
-  "count": 598,
+  "count": 593,
   "releases": [
+    {
+      "company": [
+        "Digital Silk"
+      ],
+      "date": "20261223T150500+0000",
+      "dateline": "MIAMI, Dec. 23, 2026",
+      "feed": [
+        "PRNUS",
+        "PRNUS_WEBMAX"
+      ],
+      "geography": [
+        "FRD",
+        "USE",
+        "USA",
+        "NAM"
+      ],
+      "industry": [
+        "FLM",
+        "ENT",
+        "CPR"
+      ],
+      "language": "en-US",
+      "multimedia": [],
+      "release_id": "20261223FL25908",
+      "status": "PUBLISHED",
+      "subject": [
+        "PDT"
+      ],
+      "summary": "<p><i>InTension Industries, an independent film studio founded by Disney and Sony veterans, has opened its short film competition on a fan-voting platform that Digital Silk built in about six weeks</i></p><p><b>Key Takeaways</b></p><ul type=\"disc\"><li>InTension Industries' Million-Dollar Shortcut awards a job directing a $1,000,000 feature film.</li><li>Fans decide the competition's first two rounds, while InTension's producers judge the last two.</li><li>Digital Silk took the competition's website from kickoff to live entries in about six weeks.</li></ul><p><span class=\"legendSpanClass\">MIAMI</span>, <span class=\"legendSpanClass\">Dec. 23, 2026</span> /PRNewswire/ -- For most emerging filmmakers, the road from a short film to a feature is a long one. InTension Industries is offering a shortcut. Its new competition, <b>The Million-Dollar Shortcut</b>, will give one filmmaker the chance to direct a feature that the studio will produce and release for a budget of $1,000,000, and suspense, horror and thriller fans vote on which films get there.</p>\n",
+      "ticker": [],
+      "title": "Indie Film Studio InTension Industries Lets Horror Fans Pick Its Next Director on Platform Built by Digital Silk",
+      "url": "https://contentapi.cision.com/api/v1.0/releases/20261223FL25908",
+      "body": "\n<p><i>InTension Industries, an independent film studio founded by Disney and Sony veterans, has opened its short film competition on a fan-voting platform that Digital Silk built in about six weeks</i></p><p><b>Key Takeaways</b></p><ul type=\"disc\"><li>InTension Industries' Million-Dollar Shortcut awards a job directing a $1,000,000 feature film.</li><li>Fans decide the competition's first two rounds, while InTension's producers judge the last two.</li><li>Digital Silk took the competition's website from kickoff to live entries in about six weeks.</li></ul><p><span class=\"legendSpanClass\">MIAMI</span>, <span class=\"legendSpanClass\">Dec. 23, 2026</span> /PRNewswire/ -- For most emerging filmmakers, the road from a short film to a feature is a long one. InTension Industries is offering a shortcut. Its new competition, <b>The Million-Dollar Shortcut</b>, will give one filmmaker the chance to direct a feature that the studio will produce and release for a budget of $1,000,000, and suspense, horror and thriller fans vote on which films get there.</p>\n<p>Founded in 2025, InTension Industries is an independent studio based in Provo, Utah. Its founders are producer Brigham Taylor, whose credits include the \"Pirates of the Caribbean\" franchise and \"The Jungle Book,\" former Sony Pictures executive Ian Puente, producer Dave Hunter and filmmaker Tom Goodall.</p><p>To run The Million-Dollar Shortcut, first reported by Variety, the studio needed a website that works as a submissions desk, a voting booth and a haunted house all at once. Digital Silk took it from kickoff to live entries in about six weeks.</p><p>The new site is live at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850013-1&amp;h=1446095351&amp;u=https%3A%2F%2Fintensionfilms.com%2F&amp;a=intensionfilms.com\" target=\"_blank\" rel=\"nofollow\">intensionfilms.com</a>. Full launch release is available at: <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850013-1&amp;h=2814585490&amp;u=https%3A%2F%2Fwww.digitalsilk.com%2Fpress%2Findie-film-studio-intension-industries-lets-horror-fans-pick-its-next-director-on-platform-built-by-digital-silk%2F&amp;a=https%3A%2F%2Fwww.digitalsilk.com%2Fpress%2Findie-film-studio-intension-industries-lets-horror-fans-pick-its-next-director-on-platform-built-by-digital-silk%2F\" target=\"_blank\" rel=\"nofollow\">https://www.digitalsilk.com/press/indie-film-studio-intension-industries-lets-horror-fans-pick-its-next-director-on-platform-built-by-digital-silk/</a></p><p><b>From Hundreds of Shorts to One Director</b></p><p>The competition is open to thriller, horror and suspense shorts under 40 minutes. Entries close early next year, with entry fees currently $195 per film, rising to $250 for the final window. Voting opens Feb. 8 in The Cutting Room, the competition's online gallery. Registered voters, called Film Freaks, get 10 votes each in Round 1 to send 100 films forward.</p><p>Those filmmakers then submit a Vision Video showing how their short would become a feature, and a second public vote narrows the field to 25. InTension's producers judge the last two rounds: the Top 25 receive script feedback, the Top 10 get a development session with the studio and the winner is due to be named in summer 2027.</p><p><i>\"This competition is about building a community around great storytelling,\"</i> <b>Dave Hunter, producer at InTension Industries</b>, said in the studio's launch announcement.</p><p>Any brand that hands a prize to a public vote is asking people to trust the count. InTension builds that trust at sign-up. Voting is free, but every account is verified by phone number to block duplicate accounts and <span>fraudulent</span> votes, and each voter gets one vote per film.</p><p><b>A Competition Website Designed Like a Thriller Film</b></p><p>Digital Silk handled strategy, site planning, messaging, UX/UI design and custom WordPress development.</p><p>The homepage sends visitors through one of two doors, one for filmmakers and one for Film Freaks. Filmmakers submit a YouTube-hosted short and manage their listing through the Filmmaker Portal.</p><p>Behind both doors, the site plays like a genre film, with dark film-grain scenes, animated doors, drifting fog and projector effects. A round-by-round timeline and a prominent FAQ answer the questions entrants and voters ask first.</p><p><i>\"A horror competition needs to have a website that doesn't feel like paperwork,\"</i> said <b>Dmitry Huber, Digital Strategist at Digital Silk</b>. <i>\"We built the atmosphere to pull filmmakers and fans in, and the verification to make sure every vote holds up.\"</i></p><p>The competition is open to legal U.S. residents 18 and older, with some state exclusions listed in the Official Rules at intensionfilms.com.</p><p>Planning a site for a premiere, festival or fan competition? Explore Digital Silk's <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850013-1&amp;h=3744462216&amp;u=https%3A%2F%2Fwww.digitalsilk.com%2Fweb-design%2Fentertainment%2F&amp;a=entertainment+web+design\" target=\"_blank\" rel=\"nofollow\">entertainment web design</a> services.</p><p><b>About Digital Silk</b><br></br>Digital Silk is an award-winning <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850013-1&amp;h=2969026800&amp;u=https%3A%2F%2Fwww.digitalsilk.com%2F&amp;a=Web+Design+%26+Digital+Marketing+Agency\" target=\"_blank\" rel=\"nofollow\">Web Design &amp; Digital Marketing Agency</a> focused on growing brands online. With a team of seasoned experts, Digital Silk delivers digital experiences through strategic branding, custom web design and digital marketing services to help improve visibility and support engagement.</p><p><b>Media Contact</b><br></br>Jericka Orellano<br></br>PR Manager<br></br><a href=\"mailto:jericka@digitalsilk.com\" target=\"_blank\" rel=\"nofollow\">jericka@digitalsilk.com</a><br></br>Tel: (800) 206-9413</p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=FL25908&amp;sd=2026-12-23\"></img> View original content:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/indie-film-studio-intension-industries-lets-horror-fans-pick-its-next-director-on-platform-built-by-digital-silk-302974070.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/indie-film-studio-intension-industries-lets-horror-fans-pick-its-next-director-on-platform-built-by-digital-silk-302974070.html</a></p><p>SOURCE Digital Silk</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=FL25908&amp;Transmission_Id=202612231005PR_NEWS_USPR_____FL25908&amp;DateId=20261223\" style=\"border:0px; width:1px; height:1px;\"></img>",
+      "source_company": "Digital Silk",
+      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
+      "sub_title": [],
+      "websiteurl": [],
+      "mjr_categories": [
+        "entertainment"
+      ],
+      "mjr_review": false,
+      "mjr_classification": {
+        "categories": [
+          "entertainment"
+        ],
+        "review": false,
+        "scores": {
+          "college": 0,
+          "advertising": 0,
+          "digital": 0,
+          "engineering": 0,
+          "entertainment": 12,
+          "management": 0,
+          "radio": 0,
+          "television": 0,
+          "podcast": 0,
+          "tradeshow": 0,
+          "ai": 0
+        },
+        "reasons": {
+          "entertainment": [
+            "film studio",
+            "film",
+            "summary:producer",
+            "industry:ENT",
+            "industry:FLM"
+          ]
+        },
+        "news_score": 0,
+        "excluded": false
+      },
+      "imported_at": "2026-12-23T19:20:35.911Z"
+    },
+    {
+      "company": [
+        "Higgsfield Inc."
+      ],
+      "date": "20261223T140000+0000",
+      "dateline": "SAN FRANCISCO, Dec. 23, 2026",
+      "feed": [
+        "prncom_prnj",
+        "APPLE_NEWS",
+        "PRNUS",
+        "PRNUS_NO_ELD",
+        "PRNUS_ONLY"
+      ],
+      "geography": [
+        "CLF",
+        "UWS",
+        "USA",
+        "NAM"
+      ],
+      "industry": [
+        "MLM",
+        "CPR",
+        "AFI"
+      ],
+      "language": "en-US",
+      "multimedia": [
+        {
+          "caption": "Higgsfield Logo",
+          "seq": "1",
+          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1710259/Higgsfield-Logo.jpg?id=OA3142638&p=thumbnail",
+          "type": "photo",
+          "url": "https://mmx.prnewswire.com/media/MS1710259/Higgsfield-Logo.jpg?id=OA3142638&p=publish"
+        }
+      ],
+      "release_id": "20261223NY25934",
+      "status": "PUBLISHED",
+      "subject": [
+        "PDT"
+      ],
+      "summary": "<p><b>Kling 4.5 Preview turns one prompt into a multi-shot AI video of up to 45 seconds with native sound, and adds a 480p Draft Mode to test ideas before the 1080p render</b></p><p><span class=\"legendSpanClass\">SAN FRANCISCO</span>, <span class=\"legendSpanClass\">Dec. 23, 2026</span> /PRNewswire/ -- Higgsfield, the world's leading AI platform for creative and video production, today made <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=1398466943&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fkling%2F4-5&amp;a=Kling+4.5+Preview\" target=\"_blank\" rel=\"nofollow\">Kling 4.5 Preview</a>, the newest AI video model from Kling AI, the video team at Kuaishou, available to creators and teams. The model generates one continuous video of up to 45 seconds with multiple shots and native sound from a single prompt, 15 seconds more than Kling 4.0.</p>\n    ",
+      "ticker": [],
+      "title": "Higgsfield Launches Kling 4.5 Preview, Kuaishou's New AI Video Model",
+      "url": "https://contentapi.cision.com/api/v1.0/releases/20261223NY25934",
+      "body": "\n<p><b>Kling 4.5 Preview turns one prompt into a multi-shot AI video of up to 45 seconds with native sound, and adds a 480p Draft Mode to test ideas before the 1080p render</b></p><p><span class=\"legendSpanClass\">SAN FRANCISCO</span>, <span class=\"legendSpanClass\">Dec. 23, 2026</span> /PRNewswire/ -- Higgsfield, the world's leading AI platform for creative and video production, today made <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=1398466943&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fkling%2F4-5&amp;a=Kling+4.5+Preview\" target=\"_blank\" rel=\"nofollow\">Kling 4.5 Preview</a>, the newest AI video model from Kling AI, the video team at Kuaishou, available to creators and teams. The model generates one continuous video of up to 45 seconds with multiple shots and native sound from a single prompt, 15 seconds more than Kling 4.0.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1710259/Higgsfield-Logo.jpg?id=OA3142638\" title=\"Higgsfield Logo\" alt=\"Higgsfield Logo\"></img>\n                </p>\n    </div>\n<p>Most AI video models produce clips of a few seconds, so a scene with several camera angles and dialogue must be generated in parts and stitched together. Kling 4.5 Preview builds the whole scene in one generation: describe the story as an outline, including who is in the scene, what happens and how it ends, and the model turns it into shots, camera angles and cuts in a single video.</p><p><b>What Kling 4.5 Preview does</b></p><ul type=\"disc\"><li><b>Up to 45 seconds in one generation:</b> one continuous video from 3 to 45 seconds, with no stitching.</li><li><b>Multi-shot AI video from one prompt:</b> several shots, camera movements and cuts in a single video.</li><li><b>Native sound:</b> dialogue, music and sound effects generated together with the video.</li><li><b>Draft Mode:</b> check the action, framing and cuts in a 480p draft, then render the same shot in 1080p.</li><li><b>Text to video and image to video:</b> start from a text prompt, a start frame, an end frame or both, in formats from vertical 9:16 to ultra-wide 21:9.</li></ul><p><b>What Kling 4.5 is best for</b></p><p>Kling 4.5 Preview is built for cinematic action and large-scale scenes, dialogue scenes, short films and product videos. Creators testing the model highlight large dynamic motion, camera movement, acting and emotion, and animation and anime styles come out especially well. The model follows the prompt closely, and the sound stays clean unless music is requested.</p><p>\"Kling 4.5 Preview is the best animation model we've tested. It knows when to hold a pose, when to snap into motion, and how to make an impact feel like it has weight\" said <b>Axultan Alimkulov, head of product at Higgsfield.</b></p><p><b>Where to use Kling 4.5: four ways on Higgsfield</b></p><ul type=\"disc\"><li><b>Kling 4.5 text to video:</b> A written prompt, described as a story outline, becomes one multi-shot clip of three to 45 seconds with sound. <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=2870178369&amp;u=https%3A%2F%2Fhiggsfield.ai%2Ftext-to-video-ai&amp;a=Higgsfield+text+to+video\" target=\"_blank\" rel=\"nofollow\">Higgsfield text to video</a></li><li><b>Kling 4.5 image to video:</b> A start frame, an end frame or both become a moving scene. <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=2501231638&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fimage-to-video-ai&amp;a=Higgsfield+image+to+video\" target=\"_blank\" rel=\"nofollow\">Higgsfield image to video</a></li><li><b>Draft Mode:</b> test the action, framing and cuts in 480p, then render the same shot in 1080p. <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=1096567120&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fkling%2F4-5&amp;a=Kling+4.5+Preview+on+Higgsfield\" target=\"_blank\" rel=\"nofollow\">Kling 4.5 Preview on Higgsfield</a></li><li><b>Kling 4.5 in Claude:</b> generate Kling 4.5 videos from Claude through Higgsfield MCP. <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=4051237902&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fclaude-ai-video-generator&amp;a=Higgsfield+for+Claude\" target=\"_blank\" rel=\"nofollow\">Higgsfield for Claude</a></li></ul><p>Every option renders final videos in 1080p and opens in the <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=1541230901&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fai%2Fvideo%3Fmodel%3Dkling_4_5_preview&amp;a=Higgsfield+video+generator+with+Kling+4.5+Preview+selected\" target=\"_blank\" rel=\"nofollow\">Higgsfield video generator with Kling 4.5 Preview selected</a>. Kling 4.5 joins Kling 4.0 and Kling 3.0 on Higgsfield. The cost of each generation is shown on the Generate button before it starts. To get the best result, describe the scene as a story outline, including camera moves and sound, and test it in 480p Draft Mode before the 1080p render.</p><p><b>Availability</b></p><p>Kling 4.5 Preview is available today on Higgsfield's paid plans at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=191003037&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fkling%2F4-5&amp;a=Kling+4.5+on+Higgsfield\" target=\"_blank\" rel=\"nofollow\">Kling 4.5 on Higgsfield</a>. Current plans are listed at higgsfield.ai/pricing.</p><p><b>Kling 4.5: Questions and answers</b></p><ul type=\"disc\"><li><b>Where can I use Kling 4.5?</b> Kling 4.5 Preview is available on Higgsfield, in the web app and in Claude through Higgsfield MCP.</li><li><b>Can Kling 4.5 do image to video?</b> Yes. Use a start frame, an end frame or both, or start from a text prompt.</li><li><b>How long can Kling 4.5 videos be?</b> From 3 to 45 seconds in a single generation.</li><li><b>How is Kling 4.5 different from Kling 4.0?</b> It generates up to 45 seconds in one take, compared with 30 seconds for Kling 4.0, builds several shots from one prompt and adds Draft Mode.</li><li><b>How much does Kling 4.5 cost?</b> Kling 4.5 Preview is included in Higgsfield's paid plans, and the cost of each generation is shown on the Generate button before it starts.</li></ul><p><b>Additional Resources</b></p><ul type=\"disc\"><li><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=509756900&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fblog%2Fkling-4-5-on-higgsfield&amp;a=Kling+4.5+Exclusively+on+Higgsfield%3A+Features%2C+Pricing+and+How+to+Get+Started\" target=\"_blank\" rel=\"nofollow\"><b>Kling 4.5 Exclusively on Higgsfield: Features, Pricing and How to Get Started</b></a></li><li><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=3245301130&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fkling%2F4-5&amp;a=Kling+4.5+Preview%3A+Bring+Any+Style+to+Life\" target=\"_blank\" rel=\"nofollow\"><b>Kling 4.5 Preview: Bring Any Style to Life</b></a></li><li><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=3181841999&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fblog%2Fkling-4-5-multi-shot-video&amp;a=How+to+Generate+Multi-Shot+Videos+with+Kling+4.5%3A+Step-by-Step+Guide\" target=\"_blank\" rel=\"nofollow\"><b>How to Generate Multi-Shot Videos with Kling 4.5: Step-by-Step Guide</b></a></li></ul><p><b>About Higgsfield</b></p><p>Higgsfield is the world's leading AI platform for creative and video production used by more than 40 million people. Brands, agencies, creators and global enterprises, including Ramp, Monks, NVIDIA, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=2214166637&amp;u=http%3A%2F%2Fvibe.co%2F&amp;a=Vibe.co\" target=\"_blank\" rel=\"nofollow\">Vibe.co</a> and VM Groupe, trust Higgsfield to transform ideas into high-performing campaigns, films, and social content.</p><p>Built by professional filmmakers and AI engineers working side by side, Higgsfield combines its own agentic and cinematic controls with 40+ models, giving creative teams the quality and consistency to produce video and images at scale.</p><p>Launched in 2025 and headquartered in San Francisco, Higgsfield is one of the fastest-growing companies in AI and is backed by Accel, DST Global, Growth Equity at Goldman Sachs Alternatives, Intel Capital, Menlo Ventures, Nvidia and TCV. Higgsfield is the new standard for creative and video production in the age of AI.</p><p>Learn more at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4850035-1&amp;h=3636467395&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fenterprise&amp;a=https%3A%2F%2Fhiggsfield.ai%2Fenterprise\" target=\"_blank\" rel=\"nofollow\">https://higgsfield.ai/enterprise</a>.</p><p><b>Media Contacts</b></p><p>Amanda Coffee</p><p>Head of Public Relations, Higgsfield</p><p><b><a href=\"mailto:amanda.c@higgsfield.ai\" rel=\"nofollow\">amanda.c@higgsfield.ai</a></b></p><p><b><a href=\"mailto:press@higgsfield.ai\" rel=\"nofollow\">press@higgsfield.ai</a></b></p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=NY25934&amp;sd=2026-12-23\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/higgsfield-launches-kling-4-5-preview-kuaishous-new-ai-video-model-302974059.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/higgsfield-launches-kling-4-5-preview-kuaishous-new-ai-video-model-302974059.html</a></p><p>SOURCE Higgsfield Inc.</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=NY25934&amp;Transmission_Id=202612230900PR_NEWS_USPR_____NY25934&amp;DateId=20261223\" style=\"border:0px; width:1px; height:1px;\"></img>",
+      "source_company": "Higgsfield Inc.",
+      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
+      "sub_title": [],
+      "websiteurl": [],
+      "mjr_categories": [
+        "ai"
+      ],
+      "mjr_review": false,
+      "mjr_classification": {
+        "categories": [
+          "ai"
+        ],
+        "review": false,
+        "scores": {
+          "college": 0,
+          "advertising": 0,
+          "digital": 2,
+          "engineering": 0,
+          "entertainment": 0,
+          "management": 0,
+          "radio": 0,
+          "television": 0,
+          "podcast": 0,
+          "tradeshow": 0,
+          "ai": 5
+        },
+        "reasons": {
+          "digital": [
+            "industry:MLM"
+          ],
+          "ai": [
+            "lead: AI and media application"
+          ]
+        },
+        "news_score": 1,
+        "excluded": false
+      },
+      "imported_at": "2026-12-23T19:20:36.103Z"
+    },
     {
       "company": [
         "Great American Media"
@@ -52981,657 +53137,6 @@
         "excluded": false
       },
       "imported_at": "2026-09-24T19:41:14.186Z"
-    },
-    {
-      "company": [
-        "Digital Place Based Advertising Association (DPAA)"
-      ],
-      "date": "20260924T182000+0000",
-      "dateline": "NEW YORK, Sept. 24, 2026",
-      "feed": [
-        "PRNUS",
-        "PRNUS_WEBMAX"
-      ],
-      "geography": [
-        "NYK",
-        "UNE",
-        "USA",
-        "NAM"
-      ],
-      "industry": [
-        "CPR",
-        "ADV",
-        "TVN",
-        "SMD",
-        "FLM",
-        "ENT"
-      ],
-      "language": "en-US",
-      "multimedia": [],
-      "release_id": "20260924NY56376",
-      "status": "PUBLISHED",
-      "subject": [
-        "FVT",
-        "TDS"
-      ],
-      "summary": "<p class=\"prntac\"><i>Founder of One of the Largest Independent Studios in the World to Talk about the Future of Media and Advertising on October 13th in NYC</i></p><p class=\"prntac\"><i>DPAA to Bring Together Allen, Anthony Scaramucci, Leading CMOs and Agency Executives Around the Theme \"Real Connections\" and to Discuss the Value of Digital OOH to Brands</i></p><p><span class=\"legendSpanClass\">NEW YORK</span>, <span class=\"legendSpanClass\">Sept. 24, 2026</span> /PRNewswire/ -- <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4782515-1&amp;h=1773748405&amp;u=https%3A%2F%2Fallenmediabroadcasting.com%2Fabout.html&amp;a=Byron+Allen\" target=\"_blank\" rel=\"nofollow\">Byron Allen</a> - founder, chairman and CEO of Allen Media Group, will be taking the stage in the opening keynote conversation at the 14th annual <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4782515-1&amp;h=1371014603&amp;u=https%3A%2F%2Fwww.dpaasummit.com%2Fglobal&amp;a=DPAA+Global+Video+Everywhere+Summit\" target=\"_blank\" rel=\"nofollow\">DPAA Global Video Everywhere Summit</a>. Allen will talk about the power of video as the primary storytelling tool for brands looking to meaningfully connect with consumers.</p>\n",
-      "ticker": [],
-      "title": "Byron Allen Comes to DPAA Global Video Everywhere Summit with Opening Keynote Conversation: Your Brand's Best Storyteller is Video",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20260924NY56376",
-      "body": "\n<p class=\"prntac\"><i>Founder of One of the Largest Independent Studios in the World to Talk about the Future of Media and Advertising on October 13th in NYC</i></p><p class=\"prntac\"><i>DPAA to Bring Together Allen, Anthony Scaramucci, Leading CMOs and Agency Executives Around the Theme \"Real Connections\" and to Discuss the Value of Digital OOH to Brands</i></p><p><span class=\"legendSpanClass\">NEW YORK</span>, <span class=\"legendSpanClass\">Sept. 24, 2026</span> /PRNewswire/ -- <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4782515-1&amp;h=1773748405&amp;u=https%3A%2F%2Fallenmediabroadcasting.com%2Fabout.html&amp;a=Byron+Allen\" target=\"_blank\" rel=\"nofollow\">Byron Allen</a> - founder, chairman and CEO of Allen Media Group, will be taking the stage in the opening keynote conversation at the 14th annual <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4782515-1&amp;h=1371014603&amp;u=https%3A%2F%2Fwww.dpaasummit.com%2Fglobal&amp;a=DPAA+Global+Video+Everywhere+Summit\" target=\"_blank\" rel=\"nofollow\">DPAA Global Video Everywhere Summit</a>. Allen will talk about the power of video as the primary storytelling tool for brands looking to meaningfully connect with consumers.</p>\n<p>Digital screens and video are now prolific and growing aggressively outside the home, from Times Square and Piccadilly to movie theaters, office buildings, airports, highways plus retail and transit centers. These screen advertising and storytelling opportunities will be showcased and discussed, attracting media and marketing decision makers to the Summit — October 13th in Chelsea Piers, NY.</p><p>Curated around the theme of <b>Real Connections</b>, this year's Summit intentionally brings together influential voices who would not ordinarily share the same stage. From Byron Allen and former White House Communications Director Anthony Scaramucci to agency leaders from Mediahub and Stagwell and CMOs representing American Eagle Outfitters, Major League Soccer, Expedia and more, the lineup spans media, culture, brands, business and public conversation — different worlds connected by a shared understanding of how to earn attention, build trust and ultimately move people to action.</p><p>Scaramucci, founder and managing partner of SkyBridge Capital, will join the Summit following the release of his new book, <i>All the Wrong Moves</i>, for a keynote fireside conversation just weeks before the U.S. midterm elections. His appearance alongside Allen and some of the world's leading marketing and agency executives reflects the Summit's broader ambition: bringing different perspectives into one room to explore how influence, attention and real connections are created today.</p><p>\"We are intentionally putting the people shaping media, culture and public conversation in the same room as the key decisionmakers across brands, commerce and investment,\" <b>said DPAA President &amp; CEO Barry Frey</b>. \"True to this year's theme of Real Connections is bringing together people who have a deep understanding of how to turn attention, influence, and trust into action.\"</p><p>While the Summit is designed to provide attendees with perspectives, relationships, and ideas they can apply to their advertising, marketing, media and technology businesses, DPAA also believes that in order to engage and educate you also need to entertain. As previously announced, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4782515-1&amp;h=3037937102&amp;u=https%3A%2F%2Fdpaaglobal.com%2Fbroadway-collides-with-madison-avenue-bringing-the-book-of-mormon-to-the-dpaa-global-video-everywhere-summit%2F&amp;a=the+Broadway+cast+of+\" target=\"_blank\" rel=\"nofollow\">the Broadway cast of </a><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4782515-1&amp;h=3953590798&amp;u=https%3A%2F%2Fdpaaglobal.com%2Fbroadway-collides-with-madison-avenue-bringing-the-book-of-mormon-to-the-dpaa-global-video-everywhere-summit%2F&amp;a=The+Book+of+Mormon\" target=\"_blank\" rel=\"nofollow\"><i>The Book of Mormon</i></a> will be performing live at the event. (Click <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4782515-1&amp;h=1238058137&amp;u=https%3A%2F%2Fdpaasummit.com%2Fglobal&amp;a=HERE\" target=\"_blank\" rel=\"nofollow\">HERE</a> for the full lineup for the October 13 event at Pier 60 in New York City.)</p><p><b><u>The Built-in Connection of Entertainment and Brand Engagement</u></b></p><p>Byron Allen is one of the most influential media moguls in today's entertainment and technology space. Among his portfolio are The Weather Channel and its Local Now streaming service, 13 network-affiliated broadcast television stations, cable television networks, a theatrical and digital movie production and distribution arm, and a majority stake in Buzzfeed, at which he is chairman and CEO. Allen Media Group is the largest supplier of first-run syndicated programming and network television in the industry.</p><p>Having begun his career as a performer - including being the youngest stand-up comic on <i>The Tonight Show starring Johnny Carson</i> - Allen is celebrating the 20th anniversary of his original show, <i>Comics Unleashed with Byron Allen</i>, which in May replaced <i>The Late Show with Stephen Colbert </i>in the 11:30 p.m. hour, and airs weeknights on CBS, followed by his comedy game show, <i>Funny You Should Ask</i>. This unique life experience has given him an intimate understanding of what it takes to stay engaging as a brand, and is one factor that makes him a much sought-after speaker at leading industry conferences.</p><p>\"The media industry is going through an enormous transformation,\" said Byron Allen, Founder/Chairman/CEO of Allen Media Group and Chairman/CEO of Buzzfeed, Inc. \"The disruption is creating both a massive demise and extraordinary opportunities. Without hesitation, this is the moment you must decide – are you a victim or a pioneer? I've chosen pioneer.\"</p><p><b>Added Frey</b>, who will be moderating the keynote conversation, \"We are really looking forward to talking with Byron Allen about how his growing media empire thinks about the state and future of advertising, and why video is key to forming real connections between brands and consumers – although I'd be lying if I didn't admit to being a little worried that he will ask me to be on <i>Comics Unleashed</i> as I'm not sure my comic repertoire is ready just yet. That said, by adding a pioneer in media to the lineup, we will bring a new dimension of insights to those attending the Summit, which will feature one of our most influential and impactful groups of brand, agency and industry leaders to date.\"</p><p><b>About Byron Allen</b></p><p>Byron Allen founded <b>Allen Media Group</b> in 1993. Headquartered in Los Angeles, it has offices in New York and Atlanta. <b>Allen Media Group</b> owns/operates 13 <b>ABC</b>-<b>CBS</b>-<b>NBC</b> network affiliate broadcast television stations in 11 U.S. markets and ten 24-hour HD television networks serving nearly 315 million subscribers: THE WEATHER CHANNEL, PETS.TV, COMEDY.TV, RECIPE.TV, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4782515-1&amp;h=3260038007&amp;u=http%3A%2F%2Fcars.tv%2F&amp;a=CARS.TV\" target=\"_blank\" rel=\"nofollow\">CARS.TV</a>, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4782515-1&amp;h=1074343838&amp;u=http%3A%2F%2Fes.tv%2F&amp;a=ES.TV\" target=\"_blank\" rel=\"nofollow\">ES.TV</a>, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4782515-1&amp;h=4142870574&amp;u=http%3A%2F%2Fmydestination.tv%2F&amp;a=MYDESTINATION.TV\" target=\"_blank\" rel=\"nofollow\">MYDESTINATION.TV</a>, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4782515-1&amp;h=1708256984&amp;u=http%3A%2F%2Fjusticecentral.tv%2F&amp;a=JUSTICECENTRAL.TV\" target=\"_blank\" rel=\"nofollow\">JUSTICECENTRAL.TV</a>, THEGRIO TELEVISION NETWORK, and HBCU GO. <b>Allen Media Group</b> also owns the digital streaming platforms HBCU GO, SPORTS.TV, THEGRIO, THE WEATHER CHANNEL STREAMING APP, and LOCAL NOW--the free-streaming AVOD service powered by THE WEATHER CHANNEL and content partners, which delivers real-time, hyper-local news, weather, traffic, sports, and lifestyle information. In 2026, Allen's family office acquired a majority of the outstanding shares of the digital media platform <b>BuzzFeed, Inc.</b>, with Byron Allen assuming the role of Chairman and Chief Executive Officer with a vision to build on the iconic foundations of BuzzFeed, HuffPost, and Tasty by expanding into free-streaming video, audio and user-generated content. <b>Allen Media Group</b> also produces, distributes, and sells advertising for 80 television programs, making it one of the largest independent producers/distributors of first-run syndicated television programming for broadcast television stations. With a library of over 10,000 hours of owned content across multiple genres, <b>Allen Media Group</b> provides video content to broadcast television stations, cable television networks, mobile devices, and digital platforms. Our mission is to provide excellent content to our viewers, global platforms, and Fortune 500 advertising partners. For more information, visit: <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4782515-1&amp;h=1762766742&amp;u=http%3A%2F%2Fwww.allenmedia.tv%2F&amp;a=www.allenmedia.tv\" target=\"_blank\" rel=\"nofollow\">www.allenmedia.tv</a></p><p><b>About the DPAA Global Video Everywhere Summit</b></p><p>Each year in the heart of New York City, DPAA's flagship Summit brings approximately 1,000 industry leaders direct access to the people who influence the future of omnichannel marketing. There, people from brands, agencies, media platforms, and technology companies around the world network with others in this vibrant community; discuss marketing trends, challenges, and opportunities; and hear from CMOs, newsmakers, and agency executives. <b>One Day. Real Connections. Year-Round Impact. </b>The people shaping what's next in DOOH, including real-life experiences, retail media networks, sports marketing, and more, come together at the Summit for conversations that shape the future of advertising for brands and agencies.</p><p>Over the years, speakers have included leaders representing companies ranging from Colgate-Palmolive, General Motors, Mastercard, McDonald's, PepsiCo, Kroger, Danone, Warner Bros., Paramount+, and H&amp;R Block, to WPP, Dentsu, Omnicom, and more.</p><p>For more information, or to register to attend the Global Summit – part of Out of Home Week New York – please visit <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4782515-1&amp;h=4137780325&amp;u=https%3A%2F%2Fwww.dpaasummit.com%2Fglobal%2F&amp;a=www.dpaasummit.com%2Fglobal\" target=\"_blank\" rel=\"nofollow\">www.dpaasummit.com/global</a>.</p><p><b>About</b> <b>DPAA </b></p><p>DPAA (<a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4782515-1&amp;h=506503831&amp;u=https%3A%2F%2Fwww.dpaaglobal.com%2F&amp;a=www.dpaaglobal.com\" target=\"_blank\" rel=\"nofollow\">www.dpaaglobal.com</a>) is the global trade marketing association, driving the growth and digitization of out-of-home (OOH) advertising and its growing role in the Omnichannel mix. Membership in the DPAA community includes many business acceleration benefits and access to a wide array of products. It offers members an extensive database of research, best practices and case studies; tools for planning, training and forecasting; social media amplification of news; insights on software and hardware solutions; and further integration into the advertising ecosystem by connecting DOOH networks, brands, agencies, ad tech, and others – including through its podcast, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4782515-1&amp;h=1801395554&amp;u=https%3A%2F%2Flaunchpadofinnovation.com%2F&amp;a=Launchpad+of+Innovation\" target=\"_blank\" rel=\"nofollow\">Launchpad of Innovation</a>. DPAA's <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4782515-1&amp;h=969921823&amp;u=https%3A%2F%2Fdpaasummit.com%2Fglobal%2F&amp;a=Video+Everywhere+Summit\" target=\"_blank\" rel=\"nofollow\">Video Everywhere Summit</a>, the largest one-day media/marketing event of its kind, is October 13, 2026, at Pier 60 in New York City. </p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=NY56376&amp;sd=2026-09-24\"></img> View original content:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/byron-allen-comes-to-dpaa-global-video-everywhere-summit-with-opening-keynote-conversation-your-brands-best-storyteller-is-video-302889511.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/byron-allen-comes-to-dpaa-global-video-everywhere-summit-with-opening-keynote-conversation-your-brands-best-storyteller-is-video-302889511.html</a></p><p>SOURCE Digital Place Based Advertising Association (DPAA)</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=NY56376&amp;Transmission_Id=202609241420PR_NEWS_USPR_____NY56376&amp;DateId=20260924\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "Digital Place Based Advertising Association (DPAA)",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prntac{\nTEXT-ALIGN: CENTER\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "advertising",
-        "tradeshow"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "advertising",
-          "tradeshow"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 4,
-          "digital": 2,
-          "engineering": 0,
-          "entertainment": 4,
-          "management": 1,
-          "radio": 1,
-          "television": 2,
-          "podcast": 0,
-          "tradeshow": 2,
-          "ai": 0
-        },
-        "reasons": {
-          "advertising": [
-            "advertising",
-            "industry:ADV"
-          ],
-          "digital": [
-            "industry:SMD"
-          ],
-          "entertainment": [
-            "industry:ENT",
-            "industry:FLM"
-          ],
-          "management": [
-            "summary:executive"
-          ],
-          "radio": [
-            "summary:broadcasting"
-          ],
-          "television": [
-            "industry:TVN"
-          ],
-          "tradeshow": [
-            "summit"
-          ]
-        },
-        "news_score": 0,
-        "excluded": false
-      },
-      "imported_at": "2026-09-24T18:44:54.389Z"
-    },
-    {
-      "company": [
-        "Annapolis Jazz & Roots"
-      ],
-      "date": "20260924T180700+0000",
-      "dateline": "ANNAPOLIS, Md., Sept. 24, 2026",
-      "feed": [
-        "prncom_prnj",
-        "APPLE_NEWS",
-        "PRNUS",
-        "prnj",
-        "prncom_us"
-      ],
-      "geography": [
-        "MLD",
-        "UNE",
-        "USA",
-        "NAM"
-      ],
-      "industry": [
-        "TRA",
-        "MUS",
-        "ART",
-        "ENT",
-        "RAD"
-      ],
-      "language": "en-US",
-      "multimedia": [
-        {
-          "caption": "Opening Night takes place Friday, November 6 at 7:00 p.m. at St. Luke’s Episcopal Church in Eastport. Jazz lovers will appreciate how the intimacy and beautiful acoustics of the venue elevate the listening experience when the Muneer Nasser Band performs. They'll share music from their latest album and pay homage to three legendary musicians born in 1926: John Coltrane, Miles Davis and Randy Weston. The brave explorations of these artists led to seismic shifts in our sonic landscape.",
-          "seq": "1",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1995171/Image1.jpg?id=OA2967542&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS1995171/Image1.jpg?id=OA2967542&p=publish"
-        },
-        {
-          "caption": "Jazz fans may want to chug their Saturday morning coffee to reach Eastport-Annapolis Neck Library by 11:00 a.m. Award-winning NY jazz vocalist Vanessa Racci will review Italian contributions to American jazz over 100 years! Look forward to a lively Q & A and discussion at this and other events at the Annapolis Jazz & Roots Festival.",
-          "seq": "2",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1995244/Image2.jpg?id=OA2967879&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS1995244/Image2.jpg?id=OA2967879&p=publish"
-        }
-      ],
-      "release_id": "20260924PH55567",
-      "status": "PUBLISHED",
-      "subject": [
-        "FVT",
-        "BLK"
-      ],
-      "summary": "<p>In the news release, Annapolis Jazz &amp; Roots Festival Offers Music, History and Culture November 6-15, issued Sept. 4, 2026 by Annapolis Jazz &amp; Roots over PR Newswire, we are advised by a representative of the company that the hyperlink for Makaya McCraven under WEEKEND ONE has been updated. The complete, corrected release follows:</p><h3>Annapolis Jazz &amp; Roots Festival Offers Music, History and Culture November 6-15</h3>\r\n<p><span class=\"legendSpanClass\">ANNAPOLIS, Md.</span>, <span class=\"legendSpanClass\">Sept. 24, 2026</span> /PRNewswire/ -- Annapolis Jazz &amp; Roots is launching its fifth festival on the scenic shores of the Chesapeake Bay. Enjoy music, art, poetry and history on two weekends, November 6-15. Based in the maritime community of Eastport, the festival includes eight venues in five neighborhoods. Each has its own distinct character and charm. Festival goers can visit centuries old buildings, take in restorative bay views and stroll the tree-lined streets of the historic Maryland city.</p>\r\n",
-      "ticker": [],
-      "title": "Annapolis Jazz & Roots Festival Offers Music, History and Culture November 6-15",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20260924PH55567",
-      "body": "<p><span class=\"legendSpanClass\">ANNAPOLIS, Md.</span>, <span class=\"legendSpanClass\">Sept. 24, 2026</span> /PRNewswire/ -- Annapolis Jazz &amp; Roots is launching its fifth festival on the scenic shores of the Chesapeake Bay. Enjoy music, art, poetry and history on two weekends, November 6-15. Based in the maritime community of Eastport, the festival includes eight venues in five neighborhoods. Each has its own distinct character and charm. Festival goers can visit centuries old buildings, take in restorative bay views and stroll the tree-lined streets of the historic Maryland city.</p>\r\n<p><b>THEME AND HIGHLIGHTS</b></p>\r\n<p>The 2026 theme &quot;New World Music: Centuries of Sound&quot; will be brought home by international and regional performers. An adventurous lineup includes programs rooted in history and culture from colonial days to modern times. Trace the evolution of music and culture since the days Indigenous tribes walked the forests and rode the waters. Gain new insights into the startling history and lasting legacy of slavery and indenture in Maryland; delve into the soulful roots of jazz, and celebrate the changing color of sound in America.</p>\r\n<p>Events are free or require modest admission, and all but two venues offer free onsite parking. Reservations are strongly advised for all events. Visit instantseats.com (&nbsp;<a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4781709-1&amp;h=955928536&amp;u=https%3A%2F%2Finstnt.us%2FAJRF&amp;a=https%3A%2F%2Finstnt.us%2FAJRF\" target=\"_blank\" rel=\"nofollow\">https://instnt.us/AJRF</a>&nbsp;).</p>\r\n<p><b>WEEKEND ONE</b></p>\r\n<p>Opening Night takes place Friday, November 6 at 7:00 p.m. at St. Luke's Episcopal Church in Eastport. Jazz lovers will appreciate how the intimacy and beautiful acoustics of the venue elevate the listening experience when the Muneer Nasser Band performs.</p>\r\n<p>Trumpeter Muneer Nasser was exposed to great music by his father, jazz bassist Jamil Nasser. His concert pays homage to three legendary musicians born in 1926: John Coltrane, Miles Davis and Randy Weston. Their brave explorations led to seismic shifts in the sonic landscape and continue to resonate around the globe.</p>\r\n<p>On Saturday at 11:00 a.m. visit Eastport-Annapolis Neck Library to learn about slavery and indenture in colonial times. Lecturer William Kelly, Ph.D. is a research archivist and historian at the Maryland State Archives. His event concludes a Q &amp; A.</p>\r\n<p>The second November 7 offering will be held at Peerless Rens Club, an historic Black social club. Listeners will be blown away by Perkutao, an&nbsp;Afro Peruvian band formed in Lima, Peru! Catch shows at 4:00 p.m. or 6:00 p.m. Food and bar beverages will be on sale.</p>\r\n<p>Two amazing shows await music lovers on Sunday. At 2:00 p.m. David and Ginger Hildebrand will play colonial music on period instruments at Unitarian Universalist Church of Annapolis. The richly entertaining concert pays tribute to General Lafayette, the French nobleman who won American hearts during the American Revolutionary War.</p>\r\n<p>At 7:00 p.m. the focus shifts to modern-day America when musician Makaya McCraven appears at Maryland Hall. The drummer and composer transforms jazz through a bold blend of improvisation, hip-hop production, and global musical traditions. For this show only, purchase tickets from the venue: <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4781709-1&amp;h=3975334226&amp;u=https%3A%2F%2Fmy.marylandhall.org%2Fmakayamccraven&amp;a=https%3A%2F%2Fmy.marylandhall.org%2Fmakayamccraven\" target=\"_blank\" rel=\"nofollow\">https://my.marylandhall.org/makayamccraven</a>.</p>\r\n<p><b>WEEKEND TWO</b></p>\r\n<p>On Friday, November 13 at 7:00 p.m., Eastport UM Church hosts the U.S.N.A. Band's Superintendent's Combo in a tribute to Miles Davis. The event is dedicated to the late Annapolis musician and lifelong arts volunteer &quot;TEA&quot; Arthur and concludes with a public reception.</p>\r\n<p>Jazz fans may want to chug their Saturday morning coffee to reach Eastport-Annapolis Neck Library by 11:00 a.m. NY jazz vocalist Vanessa Racci will review the many Italian contributions to American jazz. The award-winning artist has delivered her colorful presentation at Rutgers University, The Generoso Pope Italian American Cultural Center and The Italian American Museum of NYC.</p>\r\n<p>A jazz artist of extraordinary talent and crowd-moving passion, Akua Allrich appears Saturday at 2:00 p.m. at Banneker-Douglass-Tubman Museum. Rooted in blues, soul, and R &amp; B, the D.C. vocalist has electrified international audiences through concerts and recordings. On November 14, she celebrates the release of her 2026 album <i>Bonya</i>&nbsp;and pays tribute to two legendary artists and civil rights activists: South Africa's Miriam Makeba (1932-2008) and America's Nina Simone (1933-2003).&nbsp; Visitors can see a related art exhibition before the show. <i>She Speaks: Black Women Artists and the Power of Historical Memory</i>&nbsp;examines 250 years of American history through a Black Feminist lens.</p>\r\n<p>The closing event on Sunday at 2:00 p.m. features Uhwachi-Reh at Pip Moyer Recreation Center. Led by Louis Campbell (Lumbee), the Indigenous troupe performs traditional dance in ceremonial regalia with live drumming and singing. Also appearing are Denmi Whiteman (Lakota), Angela Miracle Gladue (Cree), and Keith Colston (Lumbee -Tuscarora). They've appeared at community events, the Baltimore Museum of Art, the Maryland Folklife Festival and The Kennedy Center.</p>\r\n<p>Annapolis Jazz &amp; Roots is an affiliate under the umbrella of the Annapolis Community Foundation. AJRF is grateful for support from the Maryland State Arts Council, Arts Council of Anne Arundel County, the City of Annapolis, Anne Arundel County Library &amp; Foundation and Jazz Beyond Borders. Visit&nbsp;<a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4781709-1&amp;h=437960688&amp;u=http%3A%2F%2Fannapolisjazzandrootsfestival.com%2F&amp;a=annapolisjazzandrootsfestival.com\" target=\"_blank\" rel=\"nofollow\">annapolisjazzandrootsfestival.com</a>&nbsp;for more information.</p>\r\n<p>Media Contact:<br>\r\nPaulina Phillips<br>\r\n<a href=\"mailto:423346@email4pr.com\" target=\"_blank\" rel=\"nofollow\">423346@email4pr.com</a><br>\r\n410-972-7325</p>\r\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=PH55567A&amp;sd=2026-09-24\">View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/annapolis-jazz--roots-festival-offers-music-history-and-culture-november-6-15-302888570.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/annapolis-jazz--roots-festival-offers-music-history-and-culture-november-6-15-302888570.html</a></p>\r\n<p>SOURCE Annapolis Jazz &amp; Roots</p>\r\n<p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=PH55567&amp;Transmission_Id=202609241407PR_NEWS_USPR_____PH55567A&amp;DateId=20260924\" style=\"border: 0.0px;\" width=\"1\" height=\"1\"></p>\r\n",
-      "source_company": "Annapolis Jazz & Roots",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "entertainment"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "entertainment"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 0,
-          "digital": 0,
-          "engineering": 0,
-          "entertainment": 6,
-          "management": 0,
-          "radio": 2,
-          "television": 0,
-          "podcast": 2,
-          "tradeshow": 0,
-          "ai": 0
-        },
-        "reasons": {
-          "entertainment": [
-            "music",
-            "industry:ENT",
-            "industry:MUS"
-          ],
-          "radio": [
-            "industry:RAD"
-          ],
-          "podcast": [
-            "industry:RAD"
-          ]
-        },
-        "news_score": 0,
-        "excluded": false
-      },
-      "imported_at": "2026-09-24T18:44:54.629Z"
-    },
-    {
-      "company": [
-        "Horizon Media"
-      ],
-      "date": "20260924T153900+0000",
-      "dateline": "NEW YORK, Sept. 24, 2026",
-      "feed": [
-        "prncom_prnj",
-        "PRNUS_ONLY",
-        "PRNUS",
-        "APPLE_NEWS",
-        "PRNUS_NO_ELD"
-      ],
-      "geography": [
-        "NYK",
-        "UNE",
-        "USA",
-        "NAM"
-      ],
-      "industry": [
-        "AFI",
-        "MLM",
-        "CPR",
-        "ADV",
-        "ECM",
-        "DTA",
-        "REA"
-      ],
-      "language": "en-US",
-      "multimedia": [
-        {
-          "caption": "Horizon Commerce/Pacvue",
-          "seq": "1",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1995943/Horizon-Commerce-x-Pacvue.jpg?id=OA2969634&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS1995943/Horizon-Commerce-x-Pacvue.jpg?id=OA2969634&p=publish"
-        }
-      ],
-      "release_id": "20260924NY56219",
-      "status": "PUBLISHED",
-      "subject": [
-        "LIC"
-      ],
-      "summary": "<p class=\"prntac\"><b>Expanded partnership brings together Horizon Commerce's strategy and activation expertise with Pacvue's Commerce Media Operating System to help marketers move from insight to outcomes faster</b></p><p><span class=\"legendSpanClass\">NEW YORK</span>, <span class=\"legendSpanClass\">Sept. 24, 2026</span> /PRNewswire/ -- Horizon Commerce, Horizon Media Holdings' specialist agency for commerce and digital experience, and Pacvue, the leading AI-Powered Commerce Media Operating System, today announced an expanded strategic partnership designed to help advertisers more effectively connect retail media planning, activation and measurement. The expanded relationship brings Horizon Commerce's Strategy and Activation teams, including its Blu Commerce intelligence capabilities, closer to Pacvue's Commerce Media Operating System, enabling a more integrated workflow across planning, activation and measurement on major retail media platforms.</p>\n    ",
-      "ticker": [],
-      "title": "Horizon Commerce and Pacvue Expand Strategic Partnership to Connect Retail Media Planning, Activation and Measurement",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20260924NY56219",
-      "body": "\n<p class=\"prntac\"><b>Expanded partnership brings together Horizon Commerce's strategy and activation expertise with Pacvue's Commerce Media Operating System to help marketers move from insight to outcomes faster</b></p><p><span class=\"legendSpanClass\">NEW YORK</span>, <span class=\"legendSpanClass\">Sept. 24, 2026</span> /PRNewswire/ -- Horizon Commerce, Horizon Media Holdings' specialist agency for commerce and digital experience, and Pacvue, the leading AI-Powered Commerce Media Operating System, today announced an expanded strategic partnership designed to help advertisers more effectively connect retail media planning, activation and measurement. The expanded relationship brings Horizon Commerce's Strategy and Activation teams, including its Blu Commerce intelligence capabilities, closer to Pacvue's Commerce Media Operating System, enabling a more integrated workflow across planning, activation and measurement on major retail media platforms.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1995943/Horizon-Commerce-x-Pacvue.jpg?id=OA2969634\" title=\"Horizon Commerce/Pacvue\" alt=\"Horizon Commerce/Pacvue\"></img>\n                </p>\n    </div>\n<p>The partnership addresses a persistent challenge for marketers: the systems used to measure media performance and determine investment strategy are often disconnected from the platforms used by teams to execute campaigns. As a result, marketers can identify an opportunity through measurement but are forced to rely on manual processes, separate taxonomies and retailer-specific metrics to translate that insight into action.</p><p>Blu Commerce provides a standardized view of retail media performance across retailers, products and media tactics, including measurement of incremental contribution and iROI. Pacvue unifies that intelligence with other proprietary omnicommerce signals to power media activation, giving Horizon Commerce's Strategy and Activation teams one platform to translate those insights into investment decisions and activation strategies across major retail media networks.</p><p>Blu Commerce and Pacvue's technology works in lockstep, feeding performance back into the next cycle of planning and optimization. Pacvue's real-time commerce signals – including availability, pricing, and content health – keep activation aligned with what's happening on the digital shelf. The result is a common decision framework connecting senior marketing leadership and campaign practitioners, helping brands allocate investment more effectively, reduce inefficient spend and drive greater incremental sales.</p><p>\"Retail media has no shortage of data. The harder problem is turning that data into a consistent investment decision,\" said <b>Katie Comerford, President of Horizon Commerce</b>. \"A brand may be operating across Amazon, Walmart, Target and other retailers, each with different attribution methodologies, reporting structures and optimization environments. Blu Commerce was built to create a common economic view across those investments. By bringing that intelligence into a workflow that connects our Commerce Strategy and Activation teams with Pacvue, we can shorten the distance between understanding what is driving incremental growth and doing something about it.\"</p><p>This connected approach is already delivering results. When Revlon's Mitchum brands needed to close the gap between retail media and commerce operations on Amazon, Horizon Commerce unified its internal platforms with Pacvue's advertising and commerce signals. The results included a 13% average weekly revenue lift, a 19-point improvement in Best Seller Rank (BSR), a 5% lift in paid search revenue, and a 3% lift in paid search conversion rate. By aligning media investment with commerce signals, Revlon and Horizon Commerce shifted from reactive adjustments to proactive growth, powered by automation, actionable insights, and the integrated capabilities of Pacvue's Commerce Operating System.</p><p>\"Horizon Commerce has been a valued partner since 2022, and this expansion reflects how that relationship has grown,\" said <b>Melissa Burdick, Co-founder and President of Pacvue</b>. \"With more touchpoints across the customer journey than ever, measurement and activation must keep pace with how complex investment decisions have become. Pacvue empowers agency teams with the insight and activation to execute faster, while preserving the flexibility to evaluate performance against the business outcomes that matter to each brand.\"</p><p>The partnership reflects Horizon's broader approach to commerce technology: building an open intelligence layer that connects data, decisioning and activation rather than requiring marketers to operate within a closed technology ecosystem. Together, Horizon Commerce and Pacvue are creating a more connected commerce investment workflow, combining Blu Commerce's cross-retailer measurement, iROI, scenario planning and investment intelligence with scaled activation through Pacvue. The result is a clearer path to shifting dollars toward the highest-value opportunities, reducing inefficient spend and driving greater incremental sales.</p><p><b>ABOUT HORIZON COMMERCE</b></p><p><b>Horizon Commerce</b> is Horizon Media Holdings' commerce and digital experience agency, helping brands connect media, commerce, data, and technology to drive measurable growth. As a fiercely independent growth partner, the agency combines human expertise, open technology ecosystems, and transparent intelligence to help brands make better investment decisions and create more connected customer experiences across DTC, retail, marketplaces, social, and omnichannel environments. </p><p>At the center of its offering is <b>Blu Commerce</b>, Horizon Commerce's proprietary commerce intelligence platform, which creates a standardized view of performance across retailers, products, and media tactics. Blu Commerce connects measurement, scenario planning, forecasting, and optimization to help marketers understand what is driving incremental growth, identify future investment opportunities, and move from insight to action faster.</p><p><b>ABOUT PACVUE</b></p><p>Pacvue is the leading Commerce Media OS, powering over $12B in advertising spend across 100+ global retail media networks including Amazon, Walmart, Target, Kroger, Instacart, Criteo, and CitrusAd. Powered by industry-leading AI and real-time data, Pacvue enables over 70,000 brands and agencies to maximize advertising performance, drive incrementality, and expand reach across the commerce universe from a single mission control. As of 2025, Pacvue powers 12% of total retail media ad spend worldwide excluding China. Combined with Helium 10's SMB solutions, Pacvue delivers the industry's most comprehensive platform for businesses of all sizes. Founded in 2018, Pacvue spans Seattle, Los Angeles, Chicago, New York, Washington D.C., London, Shanghai, and Tokyo. Discover more at pacvue.com.</p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=NY56219&amp;sd=2026-09-24\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/horizon-commerce-and-pacvue-expand-strategic-partnership-to-connect-retail-media-planning-activation-and-measurement-302889491.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/horizon-commerce-and-pacvue-expand-strategic-partnership-to-connect-retail-media-planning-activation-and-measurement-302889491.html</a></p><p>SOURCE Horizon Media</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=NY56219&amp;Transmission_Id=202609241000PR_NEWS_USPR_____NY56219&amp;DateId=20260924\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "Horizon Media",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prntac{\nTEXT-ALIGN: CENTER\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "advertising"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "advertising"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 3,
-          "digital": 2,
-          "engineering": 0,
-          "entertainment": 0,
-          "management": 0,
-          "radio": 0,
-          "television": 0,
-          "podcast": 0,
-          "tradeshow": 0,
-          "ai": 0
-        },
-        "reasons": {
-          "advertising": [
-            "summary:advertiser",
-            "industry:ADV"
-          ],
-          "digital": [
-            "industry:MLM"
-          ]
-        },
-        "news_score": 2,
-        "excluded": false
-      },
-      "imported_at": "2026-09-24T17:37:32.532Z"
-    },
-    {
-      "company": [
-        "BBB National Programs"
-      ],
-      "date": "20260924T130000+0000",
-      "dateline": "MCLEAN, Va., Sept. 24, 2026",
-      "feed": [
-        "APPLE_NEWS",
-        "prncom_prnj",
-        "PRNUS",
-        "PRNUS_NO_ELD",
-        "PRNUS_ONLY"
-      ],
-      "geography": [
-        "VIR",
-        "USE",
-        "USA",
-        "NAM"
-      ],
-      "industry": [
-        "SMD",
-        "ADV",
-        "MLM"
-      ],
-      "language": "en-US",
-      "multimedia": [
-        {
-          "caption": "BBB NP Logo",
-          "seq": "1",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1837429/BBB-National-Programs-Inc-V1-Logo.jpg?id=OA2968332&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS1837429/BBB-National-Programs-Inc-V1-Logo.jpg?id=OA2968332&p=publish"
-        }
-      ],
-      "release_id": "20260924DC55768",
-      "status": "PUBLISHED",
-      "subject": [],
-      "summary": "<p><span class=\"legendSpanClass\">MCLEAN, Va.</span>, <span class=\"legendSpanClass\">Sept. 24, 2026</span> /PRNewswire/ -- BBB National Programs, the non-profit home of U.S. independent industry self-regulation, today announced a collaboration between its National Advertising Division and TikTok that will strengthen accountability for advertising on the platform by creating a direct channel for the National Advertising Division to refer potential violations of TikTok's advertising policies for review.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1837429/BBB-National-Programs-Inc-V1-Logo.jpg?id=OA2968332\" title=\"BBB NP Logo\" alt=\"BBB NP Logo\"></img>\n                </p>\n    </div>\n<p>The collaboration represents a proactive step by TikTok, one of the world's leading platforms for digital discovery, creator content, and brand advertising, to connect its advertising standards with independent industry self-regulation. When the National Advertising Division hears a case involving advertising on TikTok, it will be able to share relevant case outcomes directly with TikTok's Ad Experience team for review against the platform's advertising policies.</p>",
-      "ticker": [],
-      "title": "TikTok Partners with BBB National Programs to Strengthen Trust in Digital Advertising",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20260924DC55768",
-      "body": "\n<p><span class=\"legendSpanClass\">MCLEAN, Va.</span>, <span class=\"legendSpanClass\">Sept. 24, 2026</span> /PRNewswire/ -- BBB National Programs, the non-profit home of U.S. independent industry self-regulation, today announced a collaboration between its National Advertising Division and TikTok that will strengthen accountability for advertising on the platform by creating a direct channel for the National Advertising Division to refer potential violations of TikTok's advertising policies for review.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1837429/BBB-National-Programs-Inc-V1-Logo.jpg?id=OA2968332\" title=\"BBB NP Logo\" alt=\"BBB NP Logo\"></img>\n                </p>\n    </div>\n<p>The collaboration represents a proactive step by TikTok, one of the world's leading platforms for digital discovery, creator content, and brand advertising, to connect its advertising standards with independent industry self-regulation. When the National Advertising Division hears a case involving advertising on TikTok, it will be able to share relevant case outcomes directly with TikTok's Ad Experience team for review against the platform's advertising policies.</p><p>\"Advertising is evolving and accountability needs to keep pace,\" said Eric D. Reicin, President and CEO, BBB National Programs. \"By working with TikTok, one of the world's leading platforms for brand engagement, we are connecting independent advertising review more directly with the platforms where consumers encounter advertising every day. That is good for consumers, good for businesses, and good for trust in digital advertising.\"</p><p>\"When people see advertising on our platform, they expect the brands behind it to be accountable,\" said Francis Stones, Head of Global Brand Safety &amp; Industry Relations, Global Business Solutions, TikTok. \"That means making sure the standards we set for advertising are reflected in the content people encounter. Our collaboration with the National Advertising Division is an important step toward bringing independent review and platform accountability closer together and helping create a digital environment people can trust.\"</p><p>BBB National Programs' National Advertising Division has monitored and reviewed national advertising for truthfulness and accuracy since 1971, providing an independent forum for resolving advertising disputes, monitoring the marketplace, supporting fair competition, and strengthening consumer trust. With multiple case choice options, the National Advertising Division can handle certain case types from receipt to resolution in 20 business days or less.</p><p>This collaboration demonstrates how platforms can work with established self-regulatory systems to address emerging advertising challenges as quickly as the marketplace evolves.</p><p>Learn more about the National Advertising Division <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4781910-1&amp;h=2528697989&amp;u=https%3A%2F%2Fbbbprograms.org%2Fprograms%2Fadvertising%2Fnad&amp;a=here\" target=\"_blank\" rel=\"nofollow\">here</a>. </p><p><b>About BBB National Programs: </b>BBB National Programs, a non-profit organization, is the home of U.S. independent industry self-regulation, currently operating more than 20 globally recognized programs that have been helping enhance consumer trust in business for more than 50 years. These programs provide third-party accountability and dispute resolution services that address existing and emerging industry issues, create fair competition for businesses, and a better experience for consumers. BBB National Programs continues to evolve its work and grow its impact by providing business guidance and fostering best practices in advertising, child-and-teen-directed marketing, data privacy, dispute resolution, automobile warranty, technology, and emerging areas. To learn more, visit bbbprograms.org.</p><p><b>About the National Advertising Division: </b>The National Advertising Division (NAD) of BBB National Programs provides independent self-regulation and dispute resolution services, guiding the truthfulness of advertising across the U.S. NAD reviews national advertising in all media and its decisions set consistent standards for advertising truth and accuracy, delivering meaningful protection to consumers and creating fair competition for business.</p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=DC55768&amp;sd=2026-09-24\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/tiktok-partners-with-bbb-national-programs-to-strengthen-trust-in-digital-advertising-302888644.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/tiktok-partners-with-bbb-national-programs-to-strengthen-trust-in-digital-advertising-302888644.html</a></p><p>SOURCE BBB National Programs</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=DC55768&amp;Transmission_Id=202609240900PR_NEWS_USPR_____DC55768&amp;DateId=20260924\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "BBB National Programs",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "advertising"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "advertising"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 9,
-          "digital": 4,
-          "engineering": 0,
-          "entertainment": 0,
-          "management": 0,
-          "radio": 0,
-          "television": 0,
-          "podcast": 0,
-          "tradeshow": 0,
-          "ai": 0
-        },
-        "reasons": {
-          "advertising": [
-            "digital advertising",
-            "advertising",
-            "industry:ADV"
-          ],
-          "digital": [
-            "industry:MLM",
-            "industry:SMD"
-          ]
-        },
-        "news_score": 1,
-        "excluded": false
-      },
-      "imported_at": "2026-09-24T17:37:32.716Z"
-    },
-    {
-      "company": [
-        "Pipit, Inc."
-      ],
-      "date": "20260924T125600+0000",
-      "dateline": "VALPARAISO, Ind., Sept. 24, 2026",
-      "feed": [
-        "prncom_prnj",
-        "PRNUS",
-        "APPLE_NEWS"
-      ],
-      "geography": [
-        "IDA",
-        "UMW",
-        "USA",
-        "NAM"
-      ],
-      "industry": [
-        "MUS",
-        "ENT",
-        "SMD",
-        "MLM",
-        "RAD"
-      ],
-      "language": "en-US",
-      "multimedia": [
-        {
-          "caption": "Pipit's Discover Wave lets fans shape music discovery across nine musical categories, giving listeners a more active role in finding independent artists.\n",
-          "seq": "1",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1995348/Discove-Wave.jpg?id=OA2968171&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS1995348/Discove-Wave.jpg?id=OA2968171&p=publish"
-        },
-        {
-          "caption": "Pipit is an independent-only music platform built for artist support, fan-driven discovery and real human music.",
-          "seq": "2",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1995347/Pipit_full_logo.jpg?id=OA2968170&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS1995347/Pipit_full_logo.jpg?id=OA2968170&p=publish"
-        }
-      ],
-      "release_id": "20260924PH55680",
-      "status": "PUBLISHED",
-      "subject": [
-        "SBS",
-        "PDT"
-      ],
-      "summary": "<p><b>Built only for independent artists, Pipit combines direct fan support and fan-driven discovery, with no major-label artists and no generative-AI music.</b></p><p><span class=\"legendSpanClass\">VALPARAISO, Ind.</span>, <span class=\"legendSpanClass\">Sept. 24, 2026</span> /PRNewswire/ -- <b>Pipit</b>, a new music platform built exclusively for independent artists and the fans who want to discover and support them, today announced that its platform is officially open for artist sign-ups.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1995348/Discove-Wave.jpg?id=OA2968171\" title=\"Pipit's Discover Wave lets fans shape music discovery across nine musical categories, giving listeners a more active role in finding independent artists.\r\n\" alt=\"Pipit's Discover Wave lets fans shape music discovery across nine musical categories, giving listeners a more active role in finding independent artists.\r\n\"></img>\n                </p>\n    </div>\n<p>Independent artists can now create a free Pipit profile, upload their music, build their presence, and begin connecting their existing fan base to Pipit ahead of the platform's broader fan launch.</p>",
-      "ticker": [],
-      "title": "Pipit Takes a New Approach to Independent Music Discovery and Artist Support",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20260924PH55680",
-      "body": "\n<p><b>Built only for independent artists, Pipit combines direct fan support and fan-driven discovery, with no major-label artists and no generative-AI music.</b></p><p><span class=\"legendSpanClass\">VALPARAISO, Ind.</span>, <span class=\"legendSpanClass\">Sept. 24, 2026</span> /PRNewswire/ -- <b>Pipit</b>, a new music platform built exclusively for independent artists and the fans who want to discover and support them, today announced that its platform is officially open for artist sign-ups.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1995348/Discove-Wave.jpg?id=OA2968171\" title=\"Pipit's Discover Wave lets fans shape music discovery across nine musical categories, giving listeners a more active role in finding independent artists.\r\n\" alt=\"Pipit's Discover Wave lets fans shape music discovery across nine musical categories, giving listeners a more active role in finding independent artists.\r\n\"></img>\n                </p>\n    </div>\n<p>Independent artists can now create a free Pipit profile, upload their music, build their presence, and begin connecting their existing fan base to Pipit ahead of the platform's broader fan launch.</p><p>Pipit was created around a simple idea: independent artists need more than another place to upload music. They need a place where music discovery, artist support, and the artist-to-fan relationship can live together.</p><p><b>Direct Support for Artists</b></p><p>One of Pipit's central features is <b>Support</b>. Artists receive a personalized Pipit Support invite they can share with followers through social media, websites, email, text messages, and other channels.</p><p>Fans can join Pipit for just $3.99 per month and choose an independent artist to support, with $2 of that monthly membership going directly to the artist. Supporters can also stream that artist's full catalog on Pipit during the month they support them. A relatively small community of committed supporters can create meaningful recurring revenue.</p><p><b>Social Built Into the Music Experience</b></p><p>Pipit also brings the social relationship directly into the platform. Through Pipit's integrated <b>Social Feed</b>, artists can share updates, photos, videos, performances, and behind-the-scenes moments with the people discovering and supporting their music.</p><p>Instead of releasing music on one platform, promoting it on another, posting videos elsewhere, and hoping an algorithm lets followers see it, Pipit brings those interactions closer together.</p><p><b>Discovery Chosen by the Listener</b></p><p>Pipit's <b>Discover Wave</b> gives listeners a more active role in music discovery. Nine musical categories define songs on Pipit: <b>Genre, Flow/Journey, Mood, Sound, Vocals, Lyrics, Tempo, Studio/Production, and Region.</b></p><p>Listeners use those same categories to build their own Discover Waves and explore music based on what they want to hear, rather than relying entirely on a platform-generated playlist.</p><p>\"Music discovery shouldn't be something that happens to you,\" Shingler said. \"It should be something you drive.\"</p><p>Discover Waves are also designed to remain alive, allowing newly added songs that match a listener's preferences to enter existing Waves over time.</p><p><b>No Major Labels. No Generative-AI Music.</b></p><p>Pipit is intentionally being built as an independent-music ecosystem. The platform does not accept major-label artists and has established a <b>no-generative-AI music policy</b> for artist uploads.</p><p>Artists certify that they did not use generative AI to create or replace lyrics, melody, composition, vocals, instrumentals, backing tracks, or musical arrangement.</p><p>Artists can join Pipit for free. In addition to direct fan Support, Pipit plans to compensate qualifying discovery streams at <b>$0.005 per stream</b> as its discovery offering expands.</p><p><b>Thinking Outside the Box &amp; Inside the Crate</b></p><p>When the team began designing Pipit, they did not start by asking how to build another version of an existing streaming service.</p><p>They looked further back.</p><p>Before recommendation algorithms and automatically generated playlists, music discovery required participation. People flipped through records, dug through crates, asked friends what they were listening to, and took chances on artists they had never heard before.</p><p>\"We wanted to think outside the box of today's music platforms and, in a way, inside the crate of old-school music discovery,\" Shingler said. \"Technology should make discovering independent music easier without taking the listener out of the discovery process.\"</p><p>Independent artists can create an account and begin uploading music now at <b>indiepipit.com</b>.</p><p><b>About Pipit, Inc.</b></p><p><b>Pipit, Inc.</b> is a five-person technology company building a music platform exclusively for independent artists and the fans who want to discover and support them.</p><p>The founding team brings together experience in business, product development, software engineering, front-end development, and user experience design. Pipit combines modern technology with the curiosity and participation that once came from digging through a crate of records looking for something new.</p><p>For more information, visit <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4781820-1&amp;h=2771531374&amp;u=http%3A%2F%2Fwww.indiepipit.com%2F&amp;a=www.indiepipit.com\" target=\"_blank\" rel=\"nofollow\"><b>www.indiepipit.com</b></a>.</p><p><b>Media Contact: Ray Shingler</b></p><p><b>Ray Shingler</b><br></br>Co-Founder, Pipit<br></br>indiepipit.com <br></br>219 309-7048</p>\n<div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder2\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1995347/Pipit_full_logo.jpg?id=OA2968170\" title=\"Pipit is an independent-only music platform built for artist support, fan-driven discovery and real human music.\" alt=\"Pipit is an independent-only music platform built for artist support, fan-driven discovery and real human music.\"></img>\n                </p>\n</div>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=PH55680&amp;sd=2026-09-24\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/pipit-takes-a-new-approach-to-independent-music-discovery-and-artist-support-302888603.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/pipit-takes-a-new-approach-to-independent-music-discovery-and-artist-support-302888603.html</a></p><p>SOURCE Pipit, Inc.</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=PH55680&amp;Transmission_Id=202609240856PR_NEWS_USPR_____PH55680&amp;DateId=20260924\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "Pipit, Inc.",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "entertainment"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "entertainment"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 0,
-          "digital": 4,
-          "engineering": 0,
-          "entertainment": 6,
-          "management": 0,
-          "radio": 2,
-          "television": 0,
-          "podcast": 2,
-          "tradeshow": 0,
-          "ai": 0
-        },
-        "reasons": {
-          "digital": [
-            "industry:MLM",
-            "industry:SMD"
-          ],
-          "entertainment": [
-            "music",
-            "industry:ENT",
-            "industry:MUS"
-          ],
-          "radio": [
-            "industry:RAD"
-          ],
-          "podcast": [
-            "industry:RAD"
-          ]
-        },
-        "news_score": 0,
-        "excluded": false
-      },
-      "imported_at": "2026-09-24T17:37:33.526Z"
-    },
-    {
-      "company": [
-        "Daria MonDesire"
-      ],
-      "date": "20260924T125600+0000",
-      "dateline": "BOSTON, Sept. 24, 2026",
-      "feed": [
-        "prncom_prnj",
-        "PRNUS",
-        "APPLE_NEWS"
-      ],
-      "geography": [
-        "MAS",
-        "UNE",
-        "USA",
-        "NAM"
-      ],
-      "industry": [
-        "MUS",
-        "RAD",
-        "ENT",
-        "ART",
-        "BKS"
-      ],
-      "language": "en-US",
-      "multimedia": [
-        {
-          "caption": "We've Got Heart in Boston Album Cover",
-          "seq": "1",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1995329/Artwork_with_new_Font_with_IEC.jpg?id=OA2968129&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS1995329/Artwork_with_new_Font_with_IEC.jpg?id=OA2968129&p=publish"
-        }
-      ],
-      "release_id": "20260924PH55684",
-      "status": "PUBLISHED",
-      "subject": [
-        "BLK",
-        "PDT"
-      ],
-      "summary": "<p><b>Daria MonDesire Delivers a Spirited Song About Boston's Quirks, Character, and Its Knack for Making the Letter 'R' Disappear</b></p><p><span class=\"legendSpanClass\">BOSTON</span>, <span class=\"legendSpanClass\">Sept. 24, 2026</span> /PRNewswire/ -- Finish this sentence: If you see a chair in the street after a snowstorm, it's there to _________________.</p>\n<p>If you know the answer, you just might be from Boston.</p><p>Roxbury-born Songwriter Daria MonDesire salutes her hometown with the release of her new single, \"We've Got Heart in Boston.\" Available September 25th across all major streaming platforms.</p>",
-      "ticker": [],
-      "title": "\"We've Got Heart in Boston\": From Three-Deckers to Ducklings, Here's a Song That Puts Boston's \"Yeah, That's Us\" Moments to Music",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20260924PH55684",
-      "body": "\n<p><b>Daria MonDesire Delivers a Spirited Song About Boston's Quirks, Character, and Its Knack for Making the Letter 'R' Disappear</b></p><p><span class=\"legendSpanClass\">BOSTON</span>, <span class=\"legendSpanClass\">Sept. 24, 2026</span> /PRNewswire/ -- Finish this sentence: If you see a chair in the street after a snowstorm, it's there to _________________.</p>\n<p>If you know the answer, you just might be from Boston.</p><p>Roxbury-born Songwriter Daria MonDesire salutes her hometown with the release of her new single, \"We've Got Heart in Boston.\" Available September 25th across all major streaming platforms.</p><p>The lyrics pay homage to the city's no-nonsense, 'Boston Charming' ethos, and celebrate even the scofflaws who call dibs on shoveled out parking spaces.</p><p>The release, produced by Peter Young of Nashville, features MonDesire on vocals; or, as she quips, \"unfeatures.\" \"I sang because the song is meant for every Boston-lover and every voice,\" says MonDesire. \"No Rihannas required. All you need is pride in the city.\"</p><p>The song's arrangement showcases a mélange of West African and Celtic drumming, Irish tin whistle, and a touch of Bahian rhythm. As for the Boston accent in the vocals, \"That's how I sound,\" says MonDesire. \"I wanted to honor the fact that Boston is a diverse city. There's a misperception that the Boston accent is a White accent. But I can't tell you the number of times people have tried to get me to say \"park the car in the Harvard yard.\" Bostonians of any ethnicity can have a Boston accent, and often do.\"</p><p>\"We've Got Heart in Boston\" is available September 25th on all major streaming platforms.</p><p><b>To hear it now, visit </b><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4781823-1&amp;h=669395791&amp;u=https%3A%2F%2Fheartinboston.com%2F&amp;a=heartinboston.com\" target=\"_blank\" rel=\"nofollow\"><b>heartinboston.com</b></a><b> (password: BostonCharming).</b></p><p><i>About the Artist --- Daria MonDesire is a Bennington College alumna and an award-winning writer. Her short story, \"Reflections,\" is etched in stone outside Boston's Green Street T station. MonDesire is a MacDowell Fellow who calls Boston and Vermont's Northeast Kingdom home.</i></p><p><b><i>Media Contact:</i></b><i> D4 Nguyen</i></p><p><b><i>email: </i></b><a href=\"mailto:422789@email4pr.com\" target=\"_blank\" rel=\"nofollow\"><i>422789@email4pr.com</i></a> </p><p><b><i>phone: </i></b><i>916 745 3975</i></p><p><b><i>website: </i></b><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4781823-1&amp;h=3962814428&amp;u=http%3A%2F%2Fheartinboston.com%2F&amp;a=heartinboston.com\" target=\"_blank\" rel=\"nofollow\"><i>heartinboston.com</i></a></p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=PH55684&amp;sd=2026-09-24\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/weve-got-heart-in-boston-from-three-deckers-to-ducklings-heres-a-song-that-puts-bostons-yeah-thats-us-moments-to-music-302888609.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/weve-got-heart-in-boston-from-three-deckers-to-ducklings-heres-a-song-that-puts-bostons-yeah-thats-us-moments-to-music-302888609.html</a></p><p>SOURCE Daria MonDesire</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=PH55684&amp;Transmission_Id=202609240856PR_NEWS_USPR_____PH55684&amp;DateId=20260924\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "Daria MonDesire",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "entertainment"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "entertainment"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 0,
-          "digital": 0,
-          "engineering": 0,
-          "entertainment": 6,
-          "management": 0,
-          "radio": 2,
-          "television": 0,
-          "podcast": 2,
-          "tradeshow": 0,
-          "ai": 0
-        },
-        "reasons": {
-          "entertainment": [
-            "music",
-            "industry:ENT",
-            "industry:MUS"
-          ],
-          "radio": [
-            "industry:RAD"
-          ],
-          "podcast": [
-            "industry:RAD"
-          ]
-        },
-        "news_score": 0,
-        "excluded": false
-      },
-      "imported_at": "2026-09-24T17:37:33.655Z"
-    },
-    {
-      "company": [
-        "Black Girl Vitamins"
-      ],
-      "date": "20260924T124400+0000",
-      "dateline": "CHICAGO, Sept. 24, 2026",
-      "feed": [
-        "APPLE_NEWS",
-        "PRNUS",
-        "prncom_prnj"
-      ],
-      "geography": [
-        "ILL",
-        "UMW",
-        "USA",
-        "NAM"
-      ],
-      "industry": [
-        "RAD",
-        "FIT",
-        "SPM",
-        "HEA",
-        "MNH",
-        "MTC",
-        "ENT"
-      ],
-      "language": "en-US",
-      "multimedia": [
-        {
-          "caption": "Kitchen Confessions",
-          "seq": "1",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1995361/Black-Girl-Vitamins-Kitchen-Confessions-image.jpg?id=OA2968214&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS1995361/Black-Girl-Vitamins-Kitchen-Confessions-image.jpg?id=OA2968214&p=publish"
-        },
-        {
-          "caption": "Black Girl Vitamins and Kitchen Confessions logo lockup",
-          "seq": "2",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1995362/Black-Girl-Vitamins-Kitchen-Confessions-logo.jpg?id=OA2968215&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS1995362/Black-Girl-Vitamins-Kitchen-Confessions-logo.jpg?id=OA2968215&p=publish"
-        }
-      ],
-      "release_id": "20260924PH55707",
-      "status": "PUBLISHED",
-      "subject": [
-        "BLK",
-        "WOM"
-      ],
-      "summary": "<p><i>Hosted by Dr. Contessa Metcalfe, the series gets candid about motherhood, mental health, hormones, aging and more.</i></p><p><span class=\"legendSpanClass\">CHICAGO</span>, <span class=\"legendSpanClass\">Sept. 24, 2026</span> <span>/PRNewswire/ -- Black Girl Vitamins (</span>BGV<span>) today announced the launch of </span><i>Kitchen Confessions</i><span>, a new video podcast that brings Black women together for candid conversations about the health, wellness and life experiences shaping their lives. Hosted by Dr. </span>Contessa Metcalfe<span>, a </span>BGV<span> brand partner and cast member of </span><i>Married to Medicine</i><span>.</span></p>\n<p>Bringing together physicians, entrepreneurs, mothers, and community leaders, the conversations explore motherhood, mental health, aging, perimenopause, self-care, identity and more. Through candid personal stories and expert insight, guests discuss what changes during these stages, what women are not always prepared for and what they wish they had understood sooner.</p>",
-      "ticker": [],
-      "title": "Black Girl Vitamins Launches Kitchen Confessions, a New Podcast Centering Black Women's Health and Wellness",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20260924PH55707",
-      "body": "\n<p><i>Hosted by Dr. Contessa Metcalfe, the series gets candid about motherhood, mental health, hormones, aging and more.</i></p><p><span class=\"legendSpanClass\">CHICAGO</span>, <span class=\"legendSpanClass\">Sept. 24, 2026</span> <span>/PRNewswire/ -- Black Girl Vitamins (</span>BGV<span>) today announced the launch of </span><i>Kitchen Confessions</i><span>, a new video podcast that brings Black women together for candid conversations about the health, wellness and life experiences shaping their lives. Hosted by Dr. </span>Contessa Metcalfe<span>, a </span>BGV<span> brand partner and cast member of </span><i>Married to Medicine</i><span>.</span></p>\n<p>Bringing together physicians, entrepreneurs, mothers, and community leaders, the conversations explore motherhood, mental health, aging, perimenopause, self-care, identity and more. Through candid personal stories and expert insight, guests discuss what changes during these stages, what women are not always prepared for and what they wish they had understood sooner.</p><p>Season 1 featured guests include psychiatrist and fellow Married to Medicine cast member Dr. Mimi Sanders; entrepreneur Kesha \"Pea\" Ward and wife of Grammy Award-winning rapper 2 Chainz; and Christina \"Ms. Basketball\" Granville. Together, they bring a mix of lived experience and professional perspective to the table.</p><p>The inaugural season premiered September 23rd with a conversation exploring pregnancy and motherhood (watch <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4781847-1&amp;h=918990597&amp;u=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DG0XFvzNT7ZA&amp;a=HERE\" target=\"_blank\" rel=\"nofollow\">HERE</a>), followed by a discussion coming soon on aging and perimenopause. Future episodes will take on PCOS, weight management and exercise, fibroids, and beauty, bringing new voices and perspectives to the table with each conversation.</p><p>Building on BGV's short film <i>The Visit</i>, Kitchen Confessions continues the brand's investment in original storytelling that reflects Black women's health experiences and gives those conversations a larger platform.</p><p>\"Black women deserve to see the full range of their health and wellness experiences reflected in the conversations around them,\" said Jennifer Juma, Chief Strategy Officer at Black Girl Vitamins. \"<i>Kitchen Confessions</i> brings lived experience and expert perspective together in a way that feels honest, relevant and connected to women's lives.\"</p><p>New episodes will premiere on <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4781847-1&amp;h=722540642&amp;u=https%3A%2F%2Fwww.youtube.com%2F%40BlackGirlVitaminsOfficial&amp;a=Black+Girl+Vitamins%27+YouTube+Channel.\" target=\"_blank\" rel=\"nofollow\">Black Girl Vitamins' YouTube Channel.</a></p><p><b>About Black Girl Vitamins</b></p><p>Black Girl Vitamins (BGV) is a Black-owned health and wellness brand dedicated to meeting the unique nutritional needs of Black women. Since its launch in 2021, BGV has partnered with leading experts to formulate science-backed supplements specifically designed to support the health and wellness of Black women. Available on Amazon and through the brand's website, BGV is committed to closing the health equity gap by ensuring Black women have access to vital nutrients. Beyond providing supplements, BGV actively uplifts the community through strategic collaborations with medical professionals, a $100,000 scholarship fund supporting women pursuing healthcare careers, and partnerships with organizations dedicated to advancing health and well-being in Black communities. Learn more at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4781847-1&amp;h=3684596663&amp;u=https%3A%2F%2Fnam10.safelinks.protection.outlook.com%2F%3Furl%3Dhttp%253A%252F%252Fwww.blackgirlvitamins.co%252F%26data%3D05%257C02%257Cblott%2540explorefcg.com%257Cca7ce5e8b0f9424102b608dee7f94b6c%257C2e3a4722838b488ab32f077826fec7f7%257C1%257C0%257C639203255089678730%257CUnknown%257CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%253D%253D%257C0%257C%257C%257C%26sdata%3DBQ3uJUBiFE9sXcEv2Ksd%252F0GsRUdkKb43cG4N0qMwa10%253D%26reserved%3D0&amp;a=www.blackgirlvitamins.co\" target=\"_blank\" rel=\"nofollow\">www.blackgirlvitamins.co</a>.</p><p><b>Media Contact</b><br></br>Nicole Flowers<br></br>Flowers Communication Group<br></br>312-228-8821<br></br><a href=\"mailto:423368@email4pr.com\" target=\"_blank\" rel=\"nofollow\">423368@email4pr.com</a></p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=PH55707&amp;sd=2026-09-24\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/black-girl-vitamins-launches-kitchen-confessions-a-new-podcast-centering-black-womens-health-and-wellness-302888596.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/black-girl-vitamins-launches-kitchen-confessions-a-new-podcast-centering-black-womens-health-and-wellness-302888596.html</a></p><p>SOURCE Black Girl Vitamins</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=PH55707&amp;Transmission_Id=202609240844PR_NEWS_USPR_____PH55707&amp;DateId=20260924\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "Black Girl Vitamins",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "podcast"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "podcast"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 0,
-          "digital": 0,
-          "engineering": 0,
-          "entertainment": 2,
-          "management": 0,
-          "radio": 2,
-          "television": 0,
-          "podcast": 4,
-          "tradeshow": 0,
-          "ai": 0
-        },
-        "reasons": {
-          "entertainment": [
-            "industry:ENT"
-          ],
-          "radio": [
-            "industry:RAD"
-          ],
-          "podcast": [
-            "podcast",
-            "industry:RAD"
-          ]
-        },
-        "news_score": 1,
-        "excluded": false
-      },
-      "imported_at": "2026-09-24T17:37:34.167Z"
     }
   ]
 }
