@@ -1,19 +1,133 @@
 {
-  "updated": "2026-12-24T06:56:34.393Z",
+  "updated": "2026-12-24T14:37:02.695Z",
   "source": "Google News RSS fallback",
   "category": "entertainment",
   "articles": [
     {
-      "title": "American Currents: State of the Music",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU29wODF4WU04NDYybkRiQ0RidWY3ejVjVTNhckNxWmtuVE9LRmxrT0l1SmptQ2pjQUc5QnpwMXdKRGpZZkNkT2NIUm16Q1dUbVU2Q3FNbXZ0SzNVdjNFdjF5Sjhtck9sUldCLXNYVVpRZExfQjU4cGRlU2hQalFJUUdqbXp1TXJrV0Q5dmVOVHR0Nk9WTjZreERxaU0yMzdzczhWMWRrX1hxdTcwdWRF?oc=5",
-      "domain": "countrymusichalloffame.org",
-      "seendate": "20261224023146"
+      "title": "‘I’ve never simultaneously hated so many characters but enjoyed a movie so much’: your best films of 2026",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORFMtZnE2OHlLS1JNbGJSbEFxSVdQTWxWRF81bUlTeVZMQjFwSUlLMXEzVjJHQUQtMUY0LUJmZ3Z5bXRtYVNqRnhMTTRheHp6cnhZdXBwR1JIanc5d3B5QTRVallsdkJIdlVwRTR3dnJZOW5vdk15YTVkU3NISFhuNUpobGxCQ25WZ0hPSUNxQzlTUjNoQUlvZ21Mc2I1ZWFHNFE0TUdDbGtkampLX0t4RDNuczBZMFpPWWlQRDNrT3lxQzBpNkJuSTE2MmlLbDFGbTh5X2FIaDgzcmFzSV9B?oc=5",
+      "domain": "theguardian.com",
+      "seendate": "20261224095000"
+    },
+    {
+      "title": "'Music belongs to the moment': Patti Smith's guitarist Lenny Kaye is 'Goin' Local'",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNlVkQzNTZnYzaFNldTE3a2YwT2NhcFlzUTR0NE5OdEVocEZlcjlVaUZ2TEtGNUZzWmtSaldncWxaUWlYa2hWZ2ZmSEtzMHQ1YWRwTFlpR1htMmFTT3I2Q3FESEtWaE9OdlMyQjctbUJTbGtXRXNCY0Y1N3F3UHYyZmJ3TkNrYWR0Nk40eUtkd3d3N252Mkxwek9GVmRFdU90UFJiSkpyOFBEZFhDX0dYeW5tRnRDdlhjTVlZMg?oc=5",
+      "domain": "npr.org",
+      "seendate": "20261224100000"
     },
     {
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH Is Now Streaming",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWE0xbjVrRm00WElQZXc3N2l5a0xvRXhReG1LcFh0TWh0OF81RHNmYWs3QlZlR3RPbTBIc1d4ZUtxYUhFQ2pkemZlUVBLTWtqWlpNcHphZGVjZjA5V3gtUk1SbGNHLThBaUNvd3ZVeTJPamNtTENub0dDcEl2RTNBcXpaa1ZXZzJpWFF5NE85X29lbkpCUFVJ?oc=5",
       "domain": "netflix.com",
-      "seendate": "20261224051553"
+      "seendate": "20261224090542"
+    },
+    {
+      "title": "Album Review: Danimal Cannon – Elder Evil",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rdy0yYm1zVExrWFp2SGdSdzJKSU9qN1A2YXBlMzZCZHFieHVudTVuNWRKZnNDMUc2Ykc0b0tiU2pJWUdnaU1WOXZwbE5tcFFobDNBSTF5V0VCdXhjQjBEZkNPVWFmalp2RGl4VVN5Wk5Udw?oc=5",
+      "domain": "therazorsedge.rocks",
+      "seendate": "20261224120412"
+    },
+    {
+      "title": "There’s One Christmas Movie That Reigns Supreme and I Said What I Said",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Zd3RkRTFBRS1tR3pQRkpfcWM3MHFBWW9vWnAxZW9Mc1R2bm9xWXo3UGpXcGMtb21CZXRIdy1IVkxHcW10SjVheVhnNEVYT2tTS3JlZXROdm9NN0R1SVNjdXliczhCb2tiYWRjbThYZ2g2dU56OGJZdQ?oc=5",
+      "domain": "purewow.com",
+      "seendate": "20261224140000"
+    },
+    {
+      "title": "INTER CLAUS 8: The Rauschebart Is Fake, But It’s Real Music For Real People",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeDJZcUN6RVRKTkJBWlJYWjlMWTlhNlNEYVAtV19wX1lkTUJiRkJqay1IdWd3Sm5SUHpFV1pyLXpoYlU1WGUxRWsxbVJxNkNfOEZTMXBkNkRBaTBfbGJnX0FKUi0yemxqeU5WTnN5eHBVMW8xSGxHY3hBZURpV2o5VTV2c2h5Y0xBV2dfQml4dGh5M1g2amg1cmFJVTZvS2R6MUxJUTNJdEFwTFJ4SU5VcS1B?oc=5",
+      "domain": "everythingisnoise.net",
+      "seendate": "20261224140548"
+    },
+    {
+      "title": "Country music couple is getting divorced: ‘It’s complicated’",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHRLOWxsUW54eVhMbVY1dmctVEVRdTk3MzNSVlRJbUhjNS1odmk3UkVjQ0lLVFc1bXViLUlWUTI3MlR6U0RfaEtzakdFTmNXanB4anAzX3hacjRZNGxLcy16OThVVTAzZnlTMW9WNG55S2swdzhNWnp3aTN0c1VRa2NuQ2ZySlptaTNSR3R1N0ZGT2hiVTBWOFZKWF93RllkQzZINDJSdVJjNW9H0gHAAUFVX3lxTE9FM0tUVGR6S01JSUluTThmbzRua3VWN2RFWGtnYUpROWc3eV92Ulk0aGU0eTc1YkM1VUlZekt5UjZRWEhJaDJGVHFlczdhaEpXRERPb2hwQk42STZPQXJiRHRqRmxUUU5WNndqc0ZOU3pzdTBza0V2YVYwWFktRnBtOWtFbEI4RkQ2YjdpS1dKenVuUG90VTdvSmdhNFVnQ1gtM1l4NHcwU0RwZkxhU2ZQR0l0MEhOek91ckw3ZTlfcg?oc=5",
+      "domain": "pennlive.com",
+      "seendate": "20261224113000"
+    },
+    {
+      "title": "Banff Mountain Film Festival",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvS2NsSzdXWVNKRmNJOFZGUXY0X25GT1lNZEpubE52aE90UXJ4NTdUbFJ2MWppU083ZFRhNzU3N3p1Q0xNQkxmWU1EMEtLRlpYVHZQRnZWUk93cDNZMWlwZWxjMF8?oc=5",
+      "domain": "chesterfield.gov",
+      "seendate": "20261224070352"
+    },
+    {
+      "title": "Music Matters: Investing in the Next Generation of Musicians",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOWVJRWJZaE0waEZHNGJtYzJWbVd1OVpDcjZJMnBaeTBYcWg1RTU0dFpuZWJ0Sk13ZDYzMHQtUXVYbEJjTVM0c3dpRlpMa21ZZXNfM29ZeHUtcWVSZFpad2xSSkNoeDBBVFFzdXZvUTdhUkJMMkZpbW42a1JwTVg4Z2xZeXBzV0pvNUtTbHNKWDFwak0?oc=5",
+      "domain": "yubanet.com",
+      "seendate": "20261224140000"
+    },
+    {
+      "title": "Houston Underground Singer and Songwriter Bliss Blood Has Died",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEtkNUk0UmJabkpSMWgxbGNISzREM1Zyd0JJV21OVWtkU3hnQkJqS29PbDBzdnBLLUs4ZDFrVzdyZEwwOS1QdUVwS3R4TnA4QUN4UmlidFhWeTFERTZLS0NzSEgyZHF4NGp6N3k2YzF0ZWgzN2ZhMnI1anBCTXpVWVpvWXh6U2ZSSTU3S1JXekhwdkhBYW1kZTR1ZnJBaXc?oc=5",
+      "domain": "houstonpress.com",
+      "seendate": "20261224122449"
+    },
+    {
+      "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbmVmdEJZUF9GNGFSRVFsZlJhRVI1eERtd2N3SnRrMFBZSzlQOFdjT1dodm9TODFObnBzd2x0WUdGOGh0YkJyUEoxQ0czYk42VHJCQXZnYy15cjVYWUdpQUdneVdSa0xBZ2NKSmNIdGU5X2JvdjMzaGpYeEQyXy1UTU5uYUUtcHR0MzVOZmJtR2F4aVp2NFVFOHh2M1A4WGlLb3hJbU9UWG5vNjdvczduWnAyYTU5UQ?oc=5",
+      "domain": "wausaupilotandreview.com",
+      "seendate": "20261224121700"
+    },
+    {
+      "title": "Earth, Wind and Fire add new dates to 2027 tour, shop tickets",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeGdDVGF2M1REaVJPV2QtMkJqYUxhd2VUbmhhNlhXNnlYS3YtdHdEYk1rUzlXdWE5R2YxY2piOEJkS01MUWV6aFJIeDJrVjIwVEpMN0JidENnWDNwVU51TzJGaGEyN2QtYmtvSjFLNHpMZUFJMm5ZV3BXMTNxWWtqeFRuNEJYdkNXUVVkNHhtWFlDTlhyR3h5cFpIZHR0c1Y4Um9tYzNBaWhTRzZYZ3hqbWxndW11ckpBM0Fna1MzVUJlME9HWWxqZU9YS01BaEYzZE5Uc2w0aGtfRXdOU292YkVoNDVtSFNjMkFF?oc=5",
+      "domain": "statesmanjournal.com",
+      "seendate": "20261224125400"
+    },
+    {
+      "title": "The Ben Hecht 600: Stephen Silver’s 2026 Movie Guide: Part III",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96aXFZVFNCN2FaWnNLd0lxR3ZEZUZieTloSGpsbHhCLWpIM1ltVGFPVFptTzZxZjBXd2loYl9GNjI3NWo5TDJxV0dCMlBpS3I2VkVIam4xUS1lM2VXSVNGZFNlUE80dXI1bHFPSjFkN3g4TGxVMURMaW1TRU5Kazg?oc=5",
+      "domain": "stephensilver.substack.com",
+      "seendate": "20261224143102"
+    },
+    {
+      "title": "What's new to streaming this week? (Dec. 25, 2026)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vdHJ6UlhSejJlUzhoWXVPdnVnZ04wR194Tk5BdEpMb3lFOEJBOXVjNmlHZ3NtNHpsazF0T3UwZlh6TnFxaE5EOGZLcnRuaVBFVXdpOEFNbGJCZ2hjeGNjaEJNcGxaOWt5VlE?oc=5",
+      "domain": "mashable.com",
+      "seendate": "20261224100000"
+    },
+    {
+      "title": "Actor who appeared in Saw, The Princess Bride, to attend 2027 Mississippi Comic Con",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVHJRUGpzMmNVTWZLRTZXd2ZNYVBZYmZmYzlISkM2bnN3MHh3WnVKRUNZVTlaaTFheWVSUEgwSUNnTTRYV0txMVo0VG1kdERDNWN6akJWZ0kzSmZQQ3BIREN0QzJ6b01YbUZCOVJjYUI1cHNOOGN4UEpCSDRrTG9nY1cxQUg5OU5hZld0N3pwVHZuN3BLSjFoRGhEZFoyVXZRMnkxN2ttb9IBuwFBVV95cUxPUmxTNUxxSi1rRWJyb2RSSzVvQVZ0TTJSODIwMm9XUTI1OEk4UE80UWs5SHk1eDdycUhKZWI5UFNzSThpekhRYXBuZHNPYWFxOUx0Z3BQY3VObERPQkpydllISFBfeHB2OTFFQ3UwLVZXNzhzU2ZlakdtNlIzeDhVUDZYSmxxckxvWGNiWGE3MWhKbFo1eHZXajREQ2ZMWVMyRlVDczhleWVMeUd1d3NPRGl3TFdNR3gwZG04?oc=5",
+      "domain": "wlbt.com",
+      "seendate": "20261224135100"
+    },
+    {
+      "title": "Music Feature: The Best Jazz Albums and Concerts of 2026",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbFQ2dWlzSnl6VEpFS0RiaWlrSGZqekJuSFNUTF9CdmtMVDZpVXZ3Z0c5ZGItZDE2M281aU1lOU5LQ1V3RXRRRndpWGhYeXN0SEVYYWd5SGN5Z0xWZF8taUQ3eFZ6Z2V6VWJyZHdKSWJEdFpDSUdvR0UzTF9IZU9fRHhmU2EtNEY1aTYtdA?oc=5",
+      "domain": "artsfuse.org",
+      "seendate": "20261224124727"
+    },
+    {
+      "title": "Country music world rocked: 2 young singers killed in crashes in 2026",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTHFSY25qNVR5cVA3NEd1dGtBQVRwblpsNWtucGlFeEFMSjNaVTRPUldIZllOWXB0WFAtTkkxX2t1ZU9sUnJSdHExNDdWWUR0ME9JM2p1Y1BkMEdQVF9qSXJrME5iU1VBMjlBY1BsNndvbzlrT0NfNDBvNjhxVGJyOFp6YkJFRG5kc253MUM1R2V3SE9mdmRRVjhFc3N5VDJXQ2luTlFybHJOQ19QTW1XODdfS2NUVDlLcXFld9IB0AFBVV95cUxOWlRTNEtsdGxnY0gwd2lkNjNPMWVXYU1yejNHU29pUlF3WnFiSnV2Q0U4b2RVM0lDWjRreVp3VGE3Zkd4ZEotV0FKU3VKM19Sci1uUFBqX0xham9BV0tlRl9JMnZSbkNEdE9ZdnY5eFpOajM4X04xVkNDaEdiYXViWS1RWURyaGxmTkdQZW1KYl9nd0dEbTZKSjZBMERhb01ZbHZNV0I3M2ZNWVhOM0VHaXRqUHNhMkhWNlg4bWhGRkVTZHVtT0RudDF1RzdrME9k?oc=5",
+      "domain": "pennlive.com",
+      "seendate": "20261224100000"
+    },
+    {
+      "title": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX2YxTGRRZE1xRy1CNnk1VXR1ZExCdFlKREJza05WVjFSV0ZyUGkzeXptVkN3cm1Xam1naWFpamR3aHBFQ2l1NGF6T2pqZVl1alJiQnpoWXB1N1pTYjBJN1J0MENvTjFROW1oM0NYM3JvUXI1TkNhT2RkbXNUc01Dcmc4MkpDa3VWejJ0ak56QWRyMDdUR3F3QkIzYS1wYmVKRVNjeUlBZjJrb0tBdjZVYUNKeXpBc3NGdWFUTmxXVjgxLXV3SFRQTi12MnBhVjNFT3ZUQg?oc=5",
+      "domain": "theguardian.com",
+      "seendate": "20261224070000"
+    },
+    {
+      "title": "Rock music icon, founder of legendary band known for massive hit dies at 85",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNEEyZFA2V2tLNEZZbzRRTEdvTmFGbGRHeWxuci0yYWtOZzZkYTVJQ3RZRWpsbURkb21CR1F2M1JHd0tLMllMOFlVTFBHTjBsMkpwb2lObE5uemJmemN2Vkh1dEFWV2VuRnNqX0xlRFRKRlhFVUpZaV9SYWlzRGJheUZKd0h2ejR1ZlFCRVQzV1p5ZkRhbmZOcVEyZDFqR21qZy1EYUFEd00wYmxwNDIwQzN0d2tPRmoxUzgzLUxLVE4zOUdm0gHYAUFVX3lxTE92MWd5N2VFU2c4Sjk0LU9XR2IyaFJuZmJxTFotMkZ4elpJeGV6M01EdDZacG5xSVFkeVNDVVZfZDBWS09odWRWeFVaSThNcWxKRUUyOUNXS0JsNTllZjl6WHlHRFN2NTRoLVB4RmJLN1pDcUNHSU0zLWtMNDVSaWEycFFkNUZTbkNzS3d4M0dsb3hWSGlNa2R0RjEyeDljQlg3a1BQZzJQTzJDRGdWdUlPT0JXNjMyQUJSUVQ1SGFuY251RkVpOXQ4a0R3SFlSaTY0SXN1TlFrTA?oc=5",
+      "domain": "pennlive.com",
+      "seendate": "20261224111500"
+    },
+    {
+      "title": "Beloved singer, songwriter dies at 50: ‘Fought cancer with extraordinary courage’",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUDd6REExRDFZc2V6dVRzdGwzTEtFRmI1MEFwemNqRjVPbWx6Qm9pbkQzeWdtbUJHamZsTWp4R2VKMnQ3cUIyaDNwb0FmZE9OMjBFUnZDSk50MWYzOFB0MzlfZVRQOGRsMzd0NU0yZDA3Sko0YXJ2WmFDT2ZNbkl6RVYxcVlsTFp2T1gyMXFlX29KQ1NFWl8xOXhiVXU5bkZZTXFoWHhiVXNKRExCenYxMUdpQjRRTGJSN0ZCT2VwZk1QNnZVWll6ZdIB3AFBVV95cUxOZ3QwTkdiS3VLU013OW5hTU1zZ1YwMWNhYWVkbmNEWjM2TUVoZWFaRzlURmxmbjFyX2dhRVotcHk3ZF9EamFlYk9GSUJjQmxENG5WNF9ZM2ZOaXp4ZnFNYWo3M1hRZjVJUF93WnB4bjk0d2ZqdUtsS2J5RC1yUWRadTBqclI2aFdzdXBOVDRMMnhhS0k5dGpBRm50U3VtSVBWcF9FWG5lWnh5VC00NDE4ZXc5cnl3QlFGVzlHOTlqVm5ENHAxQ2pkaHRuT0tINDU5QkN3U215cmlDSVhV?oc=5",
+      "domain": "pennlive.com",
+      "seendate": "20261224100000"
+    },
+    {
+      "title": "Every Movie Studio Executive Dining Room, Ranked",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOUpsSDhZZjZ4S29QZzRwLU0yZDN5VHVPcXZ4RktsNDZiMDAyaVhVV2llVDM1Zm1wdlA0VXhxZ3E2Ynd0SHBBaDc0eGhETVVEVEVqU1ZzTEZZVkw4czBNUjBVdk1Nek9WWXVpVnpmTTBRLWExYUgwd3RCOFUweGdvbTdVd0h3eDJNSGRROHRMdG9SUTJFN3FNRDM1RQ?oc=5",
+      "domain": "thewrap.com",
+      "seendate": "20261224141500"
     },
     {
       "title": "Another man injured in violent West Hollywood attack by man with metal object",
@@ -22,304 +136,196 @@
       "seendate": "20261224024756"
     },
     {
-      "title": "The Empty Pockets On Indie Rock Economics, New Album Dear Billionaires",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOGZtMEQwOENCek5VNHVhZ1AzRWZaVG9MSm9icTVQdG5rR19oZk9wRktZTFVjQTFfUUN4MUpuV19vOHMxQ0JRZHZYaFhmWEluQ3VKc1JSa2REd1VhVmx2R2hMc2tJOUh2MkF6TDVUQ1dSTmxGZjZ2b3FXU1pLc1prU2xDQ0I3b0ZWZG5FcURINmgwclNhekhXdFY0TWk2Uk10T29lYlNkWWQxYUhqOUVSdFg3UXM5ZGlCOVhv?oc=5",
-      "domain": "forbes.com",
-      "seendate": "20261224035249"
+      "title": "Music brings holiday cheer to the Christmas Bureau - The Spokesman-Review",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRUhHQ2szc2RvWjBKWi1qdHRFM1U1YXptTERzU0NMMUhMbDJfSWV4LUFod3N2VWZvMElYVV9xVkx5amtSbkpIRUpvZl8wVjVLU3JXSHNXbTR5ejViVE45SWx5Q21HSjlsb19OZ2lPdkM0OVM1Wk12MTVJV0g1ZFZHUTk1OGFPU0pVczNBeUJPbzdLZUlWSktjV2xYZWg1UQ?oc=5",
+      "domain": "spokesman.com",
+      "seendate": "20261224113000"
     },
     {
-      "title": "Clint Eastwood Directed His Final Film in His 90s. Critics Loved It.",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONkp2NUFsbUNMSkR5dlNLV1FMR2FzSFRmYktKVlhESHNYSGt5Yms1UldKelFyaUJuMnJGbVl6V2hOUU5HZVl3RElQZTlVX1pIV0NkTW1ZOW9iencwQXduZldrb0pZN2Z6TXNCaVNSRGZjY3Z0NkVyRGpKOFNyUE5sQ2tR?oc=5",
+      "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5",
+      "domain": "reuters.com",
+      "seendate": "20261224045231"
+    },
+    {
+      "title": "Amazon dropped its OpenAI film after Jassy watched it, WSJ reports",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WQjF3dnpPNTM1S2tUR0kzc3VHUTZFaldSRDdqdDBJd2I4U3QzeWNYT3V5QUE4S3NFTVdqVDh5NXktVktxUTJBWkVPNTQzVFBXdVRVek9mbE80a00wbmkxQUl0SU1UNmhqZGRoaklsVlhQS3ZaTk5oRmlJaw?oc=5",
+      "domain": "thenextweb.com",
+      "seendate": "20261224124919"
+    },
+    {
+      "title": "All Confirmed Legend of Zelda 40th Anniversary Concert Tour Dates In UK, Europe, North America, Japan & Australia",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVEhYN3ZtVkhQSG9rUXJoYzBSU250alhOSmN2aVpBc0xwUzZVdFNrMWY1eVVWMDdMcUFRVXBSOHowRFI0UEl2d3dURkNpbVpsU0o5ZTZ3S0dsdW5rMWpoU19uMnJkdmQzX2M3X3NwWXR5YnhOOElOWDJSak9MaWVkZ1hZa0pxcy1SSF8zYVV6SENRWHlxNDBV?oc=5",
+      "domain": "nintendolife.com",
+      "seendate": "20261224101132"
+    },
+    {
+      "title": "David Gleeson wrote and directed the film. Read more below.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMUF1d19XblRjZldRYlVQaTJCaXZMMDlxMUdfd05sanVEcWU5QVJucEk4VjhyVUJQX2FxaHNsSkkyU3VDUUtRMnhrRmduUnJXMGxvMndmLXVNVll1UTQwMDdvb2VYZERqbmh2dUJQbHJUNjkxaEpjUmRfZkZmazc2LWNRTXRoc0pDRktlN2NYc3plem9qTGZQWlIyZXB4WWp6SnJON2VrYWxZZXRRY1h3MjJqUUJCQQ?oc=5",
+      "domain": "facebook.com",
+      "seendate": "20261224130013"
+    },
+    {
+      "title": "Cool, Calm, Deadly: Clint Eastwood’s Unforgettable Movie Lines",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcHJpdUY4MlpXbWRZS0J0N0F5bWd5MnJQbDB3YkkwN0pTU3lDSGMzN2N2bzBnY1JBQXh5am1mUTFOcGhTNHUtMklXYjl4M0RsX3JSY3BiM0haajJKWVNzZFdPZy1MbFYxZ2FYZE84eUU0VVhxQUMwanowSDZTaHExWHBDZ1ZZQQ?oc=5",
       "domain": "nytimes.com",
-      "seendate": "20261223183618"
+      "seendate": "20261224100331"
     },
     {
-      "title": "Hollywood mourns Clint Eastwood after death at 96 - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbHQ0YnFPTWI3Y01qeWhTWjhGcTlGMENCSjdXN2hrQ05JUkEyZUVrbE1NZ1dNQUVXUTY1Vkt0dHNQemdkbHE2MnNXWGszY3pKa2ZqTkFpSC1fWTFoU05tSzctR2xFR05EQm9vaXVsSnc1MXVGVy11REt2LXFlekZLQXM4ckhFS0tsXy01SGd0WUNxeGtDdEpoYlRrRm9od9IBowFBVV95cUxQSldnUkwxaWNwTUFxRnFaRjZZdFN3MV96OHl6WFJHSXlGdGNPNUtYdkZEek42c2lycGhQN3JOTmZQV0JCSE90aXBGQUtyVzZtRTFBUDUxMXNyVUlYcGtkZTcwbklXVWpRRWxUQ3JaNHpOU1ZrenZMVDZ4VGFYcjJ6b2E3aFNITVk5VU1qVUpSRjl6TS11Vm5McTgxMjU5QkJkN0pV?oc=5",
-      "domain": "abcnews.com",
-      "seendate": "20261223212241"
+      "title": "Sex! Demons! Awkwardness! Writers on the most unforgettable movie moments of 2026",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6TXA3WWF4MXRRZ0ZGbi1seVplLUdBb1dkcXlpamoxWGFRcUxXT1cySnRyV1c5MU4yNzJVZEpoRm5VcFYwYUhPVHVsUG9pODBuRzlubVdYdUwxaTc0RmxJQTlMRmViTjZzbGhHeWZiZTFlMmJKQ1Rn?oc=5",
+      "domain": "theguardian.com",
+      "seendate": "20261224132600"
     },
     {
-      "title": "Feeling Lucky: Clint Eastwood’s Life in 15 Movie Quotes",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON3ZOdXMzLXZNem5GY1NheXNud0VDa2pZWjA0UENrV3EzSms1M3FEci04eXczXzJ6YzlqSlpLVWx0NHVpLWF6bm1uVWNXblN0NzJsZWV3RmZxa3d1UmF3YWtGYjEyZkdKN2RCZ0d4MFpVYWMxOHRSYWduRzBCNExndDctZVlwOGpoX0FXV2dqaDZFZ2o3dWlpaQ?oc=5",
-      "domain": "rollingstone.com",
-      "seendate": "20261223213337"
-    },
-    {
-      "title": "M. Night Shyamalan Film Sets Release; Reynolds' Animal Friends Removed",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON2VlcVpWd0NJVUxSMDVWdGZhRUlFaTNhTUpGZGZ3TFJzVGlvN1hjTHhYSmR5QXFxVVljQmtpYnRIdDZUOUVUTjdQUXZsNktKdXZZajFNRmVsZVN0ZXRsdmlQSmZUQXpWQ3pkMzgxYlk5LUM2eFRCRjl1c0FtR0NXLUwyc3o2aDRzc1V3ZXRkY1VybmR4NE9fdnRDZGx0RXJaakRuN3RjbXBpVGNtWTZXOFp0Nk1yNUR1MlVKSlh3MA?oc=5",
-      "domain": "hollywoodreporter.com",
-      "seendate": "20261223212626"
-    },
-    {
-      "title": "Clint Eastwood, the TV cowboy and iconic movie star, has died",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamhZMFRVV2Y4Mjh6SHdwelZ5SHV6cGNTT3F6X2J3eFpzek1HYlEyazlvanViVlVvM0EydVJieHRmM0pwT2VNcVNabXA3c0I5YU9BLVZlbEx0bDcwYmpLUVFXa2ZneGZ3TlVzMWhwTy1VSUw1V3dHR3RaaTFrSlB2blAxQkk0cEZXQThFd3d5Yw?oc=5",
-      "domain": "latimes.com",
-      "seendate": "20261223230600"
-    },
-    {
-      "title": "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQzM1dmZ3ZDNtNW9JUC1qRXRpV3U5V1BEWnQ4WjRoV0VaUk56ekRkbEtvcEl6ZV9lTW54clhBNGN3MHRLMHBPejdmWERUdHlVWE9hN1ZjUzY1WGZ0OXdPLTNRS3g0djN2dFdaQ2F5dFlYVGo5dFE5MW92eHpoTmRlMFAya0NvMURfUWpkMDV2cUpOcXlMU0VtOUhxRGY2OEJMbl91OXlJaUQ?oc=5",
-      "domain": "variety.com",
-      "seendate": "20261224005500"
-    },
-    {
-      "title": "Saint Augustine Film Festival set for Jan. 7-10",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeGI0VVpneDNXRy00a09NRldwT0p0RFRiQVN0eWgzcnlHMUJtTDJtekZlMk40b0lWVTVEMmkwMkZhUDlWVjRETDFDclpPYWpUeVpkVGpVRzRSalVxNWxrYkpTbXEza2RjMmZmZmNONkJPMG5aSkUyLW9JOGdTc1haaVc4UXhiSEFraVFXQndZdmwtVnNsOXh3?oc=5",
-      "domain": "pontevedrarecorder.com",
-      "seendate": "20261224060100"
-    },
-    {
-      "title": "Holiday House Tour awe",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Xc08za0pzRm92d3o0MEtWaVhyczAtVVYtTTc3V2FrazcxRFpXZnRmRExGcXNvTUY5dk9QckNseDNaR1poX1BnemNWU2F5XzlBWjBEWjU3NHFVX1oyMkNobjNuMDJwMzNBN3JlYXJIcF9XQ19odHhJZFh3?oc=5",
-      "domain": "chestnuthilllocal.com",
-      "seendate": "20261224050000"
-    },
-    {
-      "title": "Hollywood stars discuss breaks, traditions and stresses ahead of Christmas",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQzZfWHRpWGhLRTdKM2xQd0FqSUNhMUh6d2M3dUVzdlo0VUZTVm5VeVh4X3R3NE9CdTQzSElRbzIxclZ5M1I3U1lhd2tkTmp1ZHE5STNHaElpRWxmNVY1TGVZQnJBcEd3WUktR0J5Rl9Fb1JjZFl5ZUcyNWxfU1lzM2dMaGgxNEc5SkRNMkRXM0loVHFXd1cxWkNjOEFDY1NIMDN5WlpQTHlZbWJDOW1SQ0hZSmFLWFU?oc=5",
-      "domain": "wsvn.com",
-      "seendate": "20261224040034"
-    },
-    {
-      "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKdDFoTUdjTUZKc3JsZVUxaXFlbFZYcEJsa3FjOTVYd2FKU2hnU01UeDFacmVVZWg5dldDVm5jRy1mU0dSS1NhYUJXeVgzVVEtaGItNU9YaUdqN2RMVnY1dTlQMUFobFhRVHV6SmVCRURiVDBy?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261223141100"
-    },
-    {
-      "title": "Clint Eastwood Was Hollywood’s Most Economical Director",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOEY1V0p3XzZEYTJXZDk3R2Vwc1BJOEt5U1lLUG0tTFJXQk9Id0tvZ3k1QWhTWV8tNXlhbFQ0dGRCMnlOMncyWEZnTnRtR24tTFpqZDk0THpVbmNkY3RDNWNUM0d5M1pHQ3EzTEE5X0JsaEExTzAxaFM5SjYzdjktZTFudFN0dmFLZnB5YWo4bXEwRXFoM3pzc19LektYanRqekg1RmJBSzJ1Ti04cFZET2FpRW5LY0kyM1Z0eGZB?oc=5",
-      "domain": "hollywoodreporter.com",
-      "seendate": "20261224010113"
+      "title": "Beloved rock singer dies in his sleep at 50: ‘A true one-of-a-kind legendary human’",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdGpLRUFxWWZyWjZvMDBKUnJaTGNNZmsyUWdCcmF1TTBaSml4YlBJdzhHM2hQT3R1QUNOb0lUZFNxUGZZekY1OUxpTG9lYWNaUDYtSTNWT1hlRDZ5eHp3V0hELWNmb1JqVWpsSEF2TmpNRUd4T2RpYmVpLURHV28xWnlPNF9qSS1qNWJjMkFGeFpBcUFHYTJObHVaUjVBeXBrVVNWWlE0QWRpbUdkM3VRUDFqZ1IzX1p0QkJtdWsxd1d1TzA2TkNTdy1FOW7SAeABQVVfeXFMTkFPU185TkpORWw0T0oxcWEzSFpUT2lqZ3NyVmFCc1RLTkt2S3FyRlZuNnpxYjNndXRtR2J1dFlYdUdBMzdRWUM5NGVWY0FHSVo2RFZBbVZZNlp6c3lqNmdadlB0VGpGVWRXY1ZncjJ0Ml8tbmJfYm8zMFJLb0g3alZ0bkpyQTQzVWpnNFNqZ0JSZnNvb3hOX1Q5dGdlM0R4R19MOGlVQzFzUHBfdG1fMXpiOTdqSUQ4amVVVWFnajFTdXA3NTVsQTc4V2tneGp3UkdvTGNwVmNDNEk5N0Y1YkQ?oc=5",
+      "domain": "pennlive.com",
+      "seendate": "20261224100000"
     },
     {
       "title": "Clint Eastwood Found Paradise in a Town Far From Hollywood",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZVBkVEZybm4tV0IxTk9mRE14RWNiMnJMdTRRX1J3Z0ZJcWc0VUJYb3hxVEFIVEFYMU9mSmU3YjQzVHFQb2tjMU4za0xRbUJGS2FLRUhmcndRR210b0l4ajZoYlIybUdhWTBENm9tT3ZlbTNXaFFJMHV5LUlCZ1UzVA?oc=5",
       "domain": "nytimes.com",
-      "seendate": "20261224023430"
+      "seendate": "20261224023431"
     },
     {
-      "title": "‘Avengers: Doomsday’ Directors Push Back: “People Forget These Are Kids’ Movies”",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWN4bWotX1c4SWVDZ3RMS2Vla1R4RUdOZVBhNEwwbmJLRUhRSXlvRHppcTVHQXRJYWFES1J1WTVsRTIwdlVKdmxVb3BhYUdyOUhKbnJ0bWdQQXhlTzRTazMzdHZYWm5Ec3NNOG1Md3p6dnkxR0M4aHpNaEhKVzVFQ0NJRUpxRlRSSHlzUkR6TEhkSGI0V0xrbDNieVl3NDd6TkdPcTJOYzdWb1hKS2NxY3dSUjcwS3dCdmc?oc=5",
-      "domain": "hollywoodreporter.com",
-      "seendate": "20261223222726"
+      "title": "Nearly 88% of people told us they prefer the idea of human-made music — but AI won in 60 seconds",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdUVmTDQyUV9uU1FZN05rZDVla04zNVA5c0VVX05lckE4cUlXMDU5TWNWSS1pTUU3X1ZrMzJIX3doOG1xMjZFeDJzaGhEMXA5ejNKUHlsTVpIMG9IRjctams5ZUlRQ0xULW5VSVZKTGhpbWFCVnlLblFkLWJLYkVpRGFOaEZySGtIVEJR?oc=5",
+      "domain": "fortune.com",
+      "seendate": "20261224100000"
     },
     {
-      "title": "I Took a Luxury Tour Through Peru and Discovered a Food Scene Worth Traveling For",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV0wxMFMtZnJzQnpaRjJFZFJ0Y3BsVXBXVWRnOTBRZnhOZWVjQ205dTNqWVRkTkZ0MWdVWmg1X2JDMHJkVE9XVC10aXFSaC1SYnkwdDBnTzhOVm9wb3BSN0dxT2VwbUdpV0lJRmRCV3phblNXbHNDNWNNRXlDZ2tQdlFlWkUzbDZDTXdNRk9uRXFVNE4xRDdNa1Vmci02blFSQnQ1d2NqQ2FhWGkwMFRad0lsck5jNWxvUV9BYlk4TFU?oc=5",
-      "domain": "travelandleisure.com",
-      "seendate": "20261224031500"
+      "title": "A review of 'Werwulf', the latest horror film from Robert Eggers, with Aaron Taylor-Johnson as the cursed title character who morphs in the full moon. Read more below.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc05fcW1Dc2kwRDhxVzA1a2lHNTFzejFQNG5KdFplNFM4QXExbXhoWmJVY2dBQ3ctVXlqcDd0cXVRd3dEQXpnUzVpd1FQNUN1ZEowYVJ1RXBzcFJDaml0b3VadXluRkdmTWtQeHJicWxhRFVaVk12bTI1Z2dtSUxURlp1RDhjbFFvaS11bENpOE9WaElYUEtWc1hyRGMzaFdSTnZIQ215bjE0elpqWGc2Nk5ibkxabjhVWmJsNWpXOUI4MzVKQUc3NXhITERDc1l3RWxwWDNB?oc=5",
+      "domain": "facebook.com",
+      "seendate": "20261224140022"
     },
     {
-      "title": "The Best Film of the Year, Cliff Booth, Drops on Netflix Today",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU21JZXc0bEg4WFp3cUR4czF6OG9SNEd6emxzaEpOYUM5Y3RxNjd0NWN0SFpMaUtka0Ezak0tRGNXV3ZlZDByTnR3X1lGRWg4dURSbU9ERDc2by1NcEl0WHMyTVQ4NS1yOGgwdVZ5M1JYalNYOVc0M3pEYzhhN3p6Z2ZVNi00RWNkcUJ3LTRvM2d2U1lFdEdmb0hwRGxTemc2R0E?oc=5",
-      "domain": "awardsdaily.com",
-      "seendate": "20261223202406"
+      "title": "All I Want for Christmas Is Parental Control Over Streaming Ads",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0xDdHBtTTUza2l5ZHdaVk12VkkxcDlIMDcxaG1mZW9jTlUxTVIwUFBkeFIyNWVmWjZKTmdGUkFQSEN5dUxRT05QYVNGbTNjejNCUkFGSGoxTmR6Ql9ScmhhMDdfekwzNy0zR3hlWE5ydTR5Q3V1elJMcDFNdzNkX1BTTTFhTkxleHZSWWhsSXU1TnZSWFo3RWRyaktRaXQ4WldhMnNmcmctdU1E?oc=5",
+      "domain": "adexchanger.com",
+      "seendate": "20261224053511"
     },
     {
-      "title": "Werwulf Review: Robert Eggers' Hellish Horror Movie Is A Relentless Nightmare",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oS3hyVHhpZzRhMmRqeV92a01OYW54NHBQSzVpVngydWZuUjlCNGt1OXhkRUp4dENWblZHMGV1UWl4c3gxZE5DNzdIRVF6cHpXRDliUEQxQ1A0cXZJd1NMckF3UE5mUndZUThrNzMza1UySFgyY2Qweg?oc=5",
-      "domain": "slashfilm.com",
-      "seendate": "20261223150000"
+      "title": "‘The Holiday’ Fans Still Flock to UK Town Where Movie Was Set",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTU5YY2xXa1RMbUtvd05KbUJkTG16SVFaa09LMWNBUXdQM1hjMXBoUERSMTFWV2V6Vzg3MkRKd2lWbzJ4UlhKTERsbVlIUGdhMURld1A0TjV0REMzeFpZYllTdUNxNEZZODhuUDlVNDFvOWtTX2U4c1lnUmo5S21oWE9DZ2M0UGI1X0p6NzB5SlBlWEJ0d0IzSzBEREZ5djNDbG44?oc=5",
+      "domain": "today.com",
+      "seendate": "20261224132157"
     },
     {
-      "title": "KWTXTRA After Hours: Holiday movie breakdown",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcTRwUUItbkZKODJMbU1wSWpGbHNkaUh5NEZUa0taMGFFc2t3dGgwZkJGSWpBb2tScVBMWjdENGlDaFFRTFVjaGZKWG03V2d0czhZcHlONzVVbHp6VDkwYXI1TEg2MzNfa1NPTU4xZ2xhWmxzeXRzR05kcURlVW9qYWF30gGWAUFVX3lxTE1yRlRmWnlqeEM2LUtQcmZ0VW9jbi1YX1NWUUhpeHZGUmZzSkx5blMzdnlVeW5pOU5zWkNZU2V2WS1FYWdnSU9Sd0FUMFN1eWhiY0FNU09nMUpDZnFKTW05d2FnRzdtRmlWWU9USVF0TnNQRUF0MUgzYW1WV2tOSy1TWnB5N2k1UU5BaGp0WTNreHlYemd3QQ?oc=5",
-      "domain": "kwtx.com",
-      "seendate": "20261224054200"
+      "title": "Letters to the Editor: Readers praise Clint Eastwood’s legendary Hollywood career",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOazRMYlNZN201MTNMbmNYdnZTMzhSNnY0OGpVZnhvRkh3QTMwOW1lX1o4QnB6RDJaSkJuQVVUcEkxdmgza2N2ZTY4V1dQMURkWGRiNzhMVG9kQ0xERTJVNzRTbjJCeVlTQzdPOXpPcTU1QUxkdWtJY3lEYW9TTHNuenNWcVNmekFTU1JoalZocS1ncXdjRmt6Qg?oc=5",
+      "domain": "latimes.com",
+      "seendate": "20261224130000"
     },
     {
-      "title": "Voice Actor Nobuhiko Okamoto Shares New Music Video \"Akakute, Aoi\"",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVTJtWGdFT21LeXpZZGQ2NEsxMWlTNmFaZlhhamtQS2hCaUc5eWVxWGk0MlJZMzRBR09RMTVuTVlHYVR6VlpCUGlhTDduMVlmNFhUTEtzd3UtaHVablIwMWc3VkhrT1gyNEdUMEVfclZGb0hTYjVRdmEtOUdiMVN0WHhUbmVHLTk5cW1GR0hNS0tkbzVvekJHSUUzWTMySnZKVFU2SFA0blVRNU0?oc=5",
-      "domain": "crunchyroll.com",
-      "seendate": "20261224021700"
+      "title": "Christopher Nolan Settles the Debate: Is ‘Die Hard’ a Christmas Movie? (Exclusive)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdW43VEwyZ0xmNm5nUUhucWt0VUxIUXY0ZWptTm9QZTRHR2dhZkFuajFCN1VnRXRGYzF6NVE3dFdSWUUtc29MSkhXZU4tWnQxckx4akVfMk4zNjhSS1BkbEI0a1RoYkw2dXZ3LXl4dUdDa2VuaWpETmEtbzlKWTVYMTNoWlZZNkNwZ3NwaUc1emxJNXZrMk1yYWs0Rlk2WV9JLVE?oc=5",
+      "domain": "people.com",
+      "seendate": "20261224131500"
     },
     {
-      "title": "Don McLean’s Music Died December 10. He Was 81.",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSFM4UG1hcXA5bzdMcjdUT0M1aE50WG54SEMtZUNmb0J0WGFVdzJQdWdsalJRWWFmSHRSNjN3dkV5cXlyS2tuQklGZWRsU2ZIakYtRUVWcW1Ra2trUGxyamFLeHN3VjJ6alRxdmNvQkJOOHBQemE5VXNIYUtscVA3UzI5eW5jOFlQQnlJa05FNzZKcTdwUjNFREh3?oc=5",
-      "domain": "forbes.com",
-      "seendate": "20261224022849"
+      "title": "At Fordham, Jesuit artist finds saints in Hollywood stars and ordinary lives",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNEZwNWJIeWNlcjdTMi1oaV96LXpQYk92TUZuUkJuWV9NV3dLUEpSVWhVMExyV0tyRFNMNTlGV2tnX3ZpalEwQ2JRWEZJUnFCQ2VNWG45VlRyc2phSnpaUjRveG5fZzZUekNfQVRZNTc5OVBybDJqUkVEQTNhWnRPa3hLQzFpeTlUVEMxMjNxMlI5RXRPS3B5X2RYZDcyTF9QX3lqek1n?oc=5",
+      "domain": "ncronline.org",
+      "seendate": "20261224084902"
     },
     {
-      "title": "Reactions to the death of Hollywood great Clint Eastwood",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNGNta1ZiVVpOUTJLUVIxc3FTRXR2MF83NC1qTGxQNWxsT2w2cmd2Q3ZrYkMyQ3dLTzUzVnppRFR4VkJvc1lLQjNteGRTWWk5amkxaC1UeWxCbHBTRndOWlFRX3JFeDRHYll3Yk1DM04wejgtVFpqTmdSLTB0bTI0NTNoRE93MjM0bGFMdzRCcmx4SUlFY210dTJmQmJVdVZiZ3NxSWNLYkg?oc=5",
-      "domain": "reuters.com",
-      "seendate": "20261223160107"
+      "title": "Bruce Willis Can No Longer Say His Famous Christmas Movie Line",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWd5RzJIVWlQUkZMTnBaUkFOa0NLVnhNWURjam9VeDZoSFNMVzkyaHR2d1hkam9nZFNkTmNnZ09uNVNMUW82VlBnUjY5S3pRLXBaVXhjTndUdUswNWFxdWJFaDdfdXJPUjIzdnRVRlNTamxWdlFKa242NkZCMkZyWVFYZFM3aWp5d2lyajl5RXdOdlFkMjltOTBmSGlvdmZOUmpN?oc=5",
+      "domain": "thedailybeast.com",
+      "seendate": "20261224124757"
     },
     {
-      "title": "Ibi Keita's Album of the Year 2026: Harry Styles - Kiss All the Time. Disco, Occasionally.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS0xfZVdQQVctemtiOU0yREIyMzZzWlBhbWdhRVAwYnFlLVZYdm5QbjhGTlV4UUpUZ3lkZjBPbXdGd3h3ODdyQ3BNdkpOWXZNVnZpdGlVY0ZORlVvY2RPaFFOUkl6SWNKazNESm8tbkQ3N1JNd1VYRDhQNXUyT0NFWW9LeEExaGRzcG5iTFNaZXJMZ3ItUzY3cko5Y3lUemp1LVAyUmZDdTZsUQ?oc=5",
-      "domain": "theartsdesk.com",
-      "seendate": "20261224010730"
+      "title": "Daily Poll for December 24, 2026: Which Holiday Movie Is Non-Negotiable?",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR2dKYWJJemVNR1ZsX1hIOVV6bW5jT3BYclN5VUFxWHpQZzlzS3pBUWEyVDVJbnp2Snprc2tLQy1HNktJOTY3N3labldwaUNTVmE1OVB3MWlucU9oMjRISmNtbEtrdkdQYzdKTnNVa25yWkZmWlVmWVFGN1JsRThNckJzX2ZCclEtOHo4eEhRWUVpNEdPNGxSaHUzUGg5MnhiWm8zLWpKYmg5WTZBdUpPQ2JfQmY?oc=5",
+      "domain": "wausaupilotandreview.com",
+      "seendate": "20261224125500"
     },
     {
-      "title": "‘GTA 6’ Actor Gets Death Threats Over How His Character Treated Lucia",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb1A5b1FVX2d2bVZfX3FiQmt6eEtYbkUyS01fVkM0V1pzbExRN3pvRDJRaFh2ZFdWcDJuNHdJSnlQN0pQWnlLeV9EbXFUanAxdTFzbmotSGVRNmExVWZBbkxOTzNmZjRHN2QxSEJCMGZOeUhrV09YYXdnUzkwamU4aVNyVDhWVEE0VFhHT05BYU5yRXNsUUJqa3dxOTdVdzREME9zMjRHcVF1dTd0VVFEeWdVUHNfdXlfNkE?oc=5",
-      "domain": "forbes.com",
-      "seendate": "20261223154239"
+      "title": "Classic rock band’s singer refuses to do a reunion: 1 word is the reason why",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPakdfMnJBZXdSVU5KS2JiRlEwWGtQempGbFNUTHlmWUdFSHRWT3VySzdabC1IT1Z4R2E3YXpkVEpvc2s3dVpzVVpDeEpfWDJ0Q3RyMEtYMVJlTjFMaU5FSmk4NXFmeE5iNlE0YURYQWEtaGZzZGZVZkFDT2VNWWN0YXF6Ty1wb0FwVVJnNWtuVmptM0RIdWhuSWRWcTRSenhES1JJQXRKZWlRZjcxU0VTbVdVTS03TlRkMXRkRGh0Q2w1aXhj0gHYAUFVX3lxTE9VQkNhQ0VfME1rWEg2eXlSUGhKZmlFWnNHMWh5dnZ3NWttaXhnRVlrYzJZV0xodEJHU1RpTzV1OXVsZFdxMnZMTmg2bVRmek93UDRUeFA5akJlM1lvNlRJZTJQNGtzSkJNcnA1c1FOQ3JJaFNlTEhjNkJza3VSTlRoZzZwUUoydmxJTGV4VVhrZXZleGRyVlpjVnRuQnh0WDB1YzdzcmktaE8yRW1BajRSS3JQbG1uZmtPNmxaVVdpMTNVTnRZZTJtaURITXdqdEYzRmFhWWFYMQ?oc=5",
+      "domain": "syracuse.com",
+      "seendate": "20261224111300"
     },
     {
-      "title": "YouTube Music rolling out fullscreen cover art, Library pinning",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVzVMVmZqWVZPeFNtZFdGMGg2dDZsVUJ1NGVUVTZoTkx3SmxTSU1yOHhhcGxlWlRieEN2UzNmMGRLSGVENFROSlJGOU1LeXNXWWFCcHlZeHBqdllkMFMxc05MX2dxREVycllqSFhpRVRGTGxTa3A5UWpIVnBVbmtSaE9n?oc=5",
-      "domain": "9to5google.com",
-      "seendate": "20261223180800"
+      "title": "Why Clint Eastwood never got a Hollywood Walk of Fame star",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbDMyVUdoZWd3Z2V2RTdOMkdfTWw0THdIUDBiczUtYzdZdGhNRFJucF9mTlNoVU5TbEdBLURxN0JYTUtpenZOWXJXMDRPLXhXcDJwcVpfenltclpELXVTbkFwZG9LYndqcTRfSC1MbGxvSENweGJJOXNmZWNWRVk0cWd0TGxCem1YTjBIZHdiWU1kcGZoR0dGZWZ3YUhLUFNPTFVxVUwzR3lrcmhp0gGyAUFVX3lxTE9taUNCYTNHMXVJOHRBOE1wRVlSQzE4MUw4bXJHcjcySmFNc2xIUVdoNHdHM3cyc181ZmthcXlhSlhSQjY3Y2w4aU90OVEta1o4dmZidjdMZGpZS1RQV2JtQXRTdklJb0xKQjdaYXQzS2REWkIxM0VuOHIxeFk4WVRPMXJIQXpnQ2pVdFBOWnVicFNQM2JiNlF3OGJsLWloNlctbXQ5R3dJZEdzSnF1Q2htbUE?oc=5",
+      "domain": "newsnationnow.com",
+      "seendate": "20261224022129"
     },
     {
-      "title": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbGlrSGxKVi03WEFqTktKUFpRcklIMWFWZWMzRlFhNmo5dnN3aFZFcnFSVUZ2Vi1MSE02UE9NS0gtbnRkU3RGQTYzWXZsYXRqVWVnRFZiaERHa3ZkM1I2bGZNWFJSRUlaelhKVHpJTmY1dEJ5a09oZFRMbWlwbDZQN3Rva1NfQTdFSHFXSUxvdmRfMGd5M0Y1MGxyMzk2bzhwblhLc1RjSQ?oc=5",
+      "title": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa0ZHLTYwZTM2M0NUSkJtZ1lUZWhseWh3T1Rnc3JwbV9Ha0JjN1lQNUxhX2ktRllEYXVrRmV4V1Z2OTF3Z1RNTHZqZ1p4UEt3VUdwVW1PYzB2MnZHQ0UweDBRekRTaDlYYTRsTkpyZUV0bllrQUVhbGxsOUFCb2k2WjJPb3J4R2luaGJ4cWZadU80WDZfb3dEM1VKeHVxdENwMWNWVTZPdG5Mdw?oc=5",
       "domain": "variety.com",
-      "seendate": "20261223214900"
+      "seendate": "20261224095600"
     },
     {
-      "title": "Clint Eastwood: Embraced by Hollywood Even as He Rewrote Its Rules",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDFoa3UxQUVaMDZiN3lkOGNGUlZ6REVTNzRWNjdWUTZvbm1adlRrWUU0bVBfNVpCVmpoTHpFdldOcGh0SzZmd19oREMxdHpEVHgwRUoyV0czNjlSc0tpMDZJUDJpV3lLQlB1NDV6T0hBZVotazZDeWdPNHZwa3VJc1pFd2ZZcDc0T0F1TlRwM3RNbmJEcUxnRW5KcHlMRFNqb2MtYlhKdHFTcWQtWEtQYjB1Y0k?oc=5",
-      "domain": "hollywoodreporter.com",
-      "seendate": "20261223234325"
+      "title": "Manhasset opera singer John Viscardi rings in holiday spirit with new EP",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd1RkcEhPY3huUDJUR3hjM3VPQXd2Ti1nbllpaG1nUzdYZGM2MHo4WXhNR0RsRF9pSFNsX3k2RjBzWWJBV18zeThkU1NMZUJsSllJc2FFNXlzeEpIVFFLaVdoS2otbDhJOGF2NVFRanYwT2VnaWFUbmUwSC1teTAwM1dQZTRwajZBdHRwVUtCY3hjSWcwWURmbEI0VGdaOFFpbmJaYXBiUkc5Mm1WRFVJWHNYVXVHVUE?oc=5",
+      "domain": "longislandpress.com",
+      "seendate": "20261224134900"
     },
     {
-      "title": "Leo DiCaprio, Martin Scorsese mourn movie legend Clint Eastwood, dead at 96",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUGxuMl9jeGZzaTJ0dExoRzVYX0pFbHlRTTBNM3VURnBPQy1qNXpudVd0ci1CN2JkblpFSFhIUDhQZWhCLUtHYy1pS1ZCaUpJNi1YVE52dFFsUDJ2NGN0T3FsYWotQTB4dkJ6VURLTjlEb1hpYm5rV3ozSWdwVkZlWHRUNXlmcG5kcW9FUENZMzRjSlhORjIxczA4emVlMWVodE11TUFZN0dEM0pEeTY5RXF5VGo5Yk1FZHAtMzFBbw?oc=5",
-      "domain": "usatoday.com",
-      "seendate": "20261223224200"
+      "title": "Director Mike Leigh's 'Tender Loving Care' is his most generous and heartfelt film",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTU50M2preEVKUHdaYjNOaGlxM3NPUC1CSWVjb0NwdGtPaDlKUGJsM0dwcjFRUVlyelZfclNlOW9MVEp2VnpsR3dhQkRWWGNPRkVLLVJsVnM0em9NVGlDVFlPZ1dLSE5KTVA1SF93Uk9YNUVTUzh4d3ZWc3pjc0RyZE1mWm8?oc=5",
+      "domain": "wbur.org",
+      "seendate": "20261224100000"
     },
     {
-      "title": "Legendary actor and director, Clint Eastwood, leaves behind a legacy in Savannah",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHc4SUJ4YXcyVE93UnJiSXAwMDM4VXEzZWgxM0xUYVZnMG8zam1velFRN3pVWmFTTkJLTkRPUk4xWk5oRGJncmJ6UERneDgxQVBYbkRSM0ZGWlRIVHZhMjVOa2pRck1SdkV1TFI0X0s0cmptMS13VUJsRkIzdWhRbmxPbUtROHlhYS15eFUxMEp4QTZqNks4aDFBaTl5OVJVckdvdA?oc=5",
-      "domain": "wtoc.com",
-      "seendate": "20261224002000"
+      "title": "The New Grand Tour Is Already Getting Another Season",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1teUk1X2N1VmdISXhSWWZkMmd6Z2pycHk3dm4zeHRtNjM1RWFWLWtYbTFSLUloWjZ2Szh2akJXZndUenZGWEJac0lSdVFwdFEyb05NMktwbzBHbVZZWWJwa3NXa3JXTnFCVjNEMU1vZVd6TW1LSVp5STdR?oc=5",
+      "domain": "motor1.com",
+      "seendate": "20261224072602"
     },
     {
-      "title": "Clint Eastwood Was the Rare Hollywood Bipartisan — Until He Wasn’t",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTMtMmc5SGQwalNXRHlNVTNzb0V5UGUwckdhRWlKWlRhQnJ0SGVUclIxZlFPWHpHTFk5eWNEX2ZFeHI1NHJid3QxTjJmUHdBVldPOWU0RnM0cTFWS1lQZmI1ZEtUWE1ieFZNbVlFNFJtV0p1blVabC1GMEplNVI4UnJtYkpWZWxQMUk0STYyMEFwbkZjUGRobjBzZU9pZHpUMk1HbnhWVTYyYVlDOW00RHlOV0dSQlhGc0Y2Rkpn?oc=5",
-      "domain": "hollywoodreporter.com",
-      "seendate": "20261223233129"
+      "title": "Arrest made after woman shot multiple times inside Hollywood home, cops say",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTNOZktfN19xNnBYQ0RBUGlwWUdSMDlUbzY3VG9KS2dTQWx0bGxCNGttQWhmaEE5VGtDQXkyN0lNWXo0NG9lWDJIUG1BNEZIdU90TGwtVzlJM2l1Y1FhM0lVRHVkVWZwdGlOM1pOTkdJa0NiX282b3V4NmRneXRmaWRXM1o2WFNnZW9zUE4yQ0p5MncyUXphMWl5bW1DS3RHdUhOU2F1ZkQ5OVljdmlyVE9TSVRaSnpuYjJ1ZnFB?oc=5",
+      "domain": "local10.com",
+      "seendate": "20261224143016"
     },
     {
-      "title": "The SpaceX moonshot | FT Film",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsOUcxT3RpSWEzcmZrMWZ2RHY2VVdOVVFkWlBDWmZMR3l5SzNJY2JZODBocDBMY0p0dVhWVzE0X205Q2Z4M2ZlcTU4WjRJSHhfaTVfYVhNZ1dvWUt4NXVfdlFIeDU2ay1XaGlsS0E0WkY?oc=5",
-      "domain": "ft.com",
-      "seendate": "20261224050027"
+      "title": "Anne Spielberg Says She and Brother Steven Would Go Door-to-Door in 116 Degree Heat Selling Tickets to Film Screenings in Their Home as Kids",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTTRsVEJHTWllRVUxdi10UmJSLWExVXBOVmFFVHFhUXNzajFqX2NsdjJBZDJpLTNnX0R5My1kVzdPZTd2aEp3Yl9DOHJsNENXUVQxb1hVNUhlM3hESGRyaXIxUy12VnlzdWlHaUdIY0Z4VEJmVEpaWnJITkNvdjB0Vm1qWGFKVWx5Zm96V0dUbmUxOFQtdWZMY1ROMkRrVHpMV1RfODBuUHJIeDlWZGcw?oc=5",
+      "domain": "people.com",
+      "seendate": "20261224134500"
     },
     {
-      "title": "Holidays at The Music Man Square",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTnhDMUVUWXE5R1ZWM2RVdV9iNTN2UjlZRmFhQmxoMTZFbTVwYVY2d1p0Ul9MdUU2eU1fc1p0Skw5OUFCampERFZ4MEd3ZjlnbUhrQThPWG03d1hQS1JJVEN3b1ppZjd2OFhvMnRudi1KMm1zTVJQQUdxOXY4Sm5jaUNsd05NcVZwbW9zaXZ4Q2pYTzF0WUFySFkyVFo?oc=5",
-      "domain": "clreporter.com",
-      "seendate": "20261224062426"
+      "title": "Fifth annual Gingerbread House Tour features 22 stops",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcjJncW1ZYlFwQjZHVkNaUGFPVUJncU9qMkNuT0NUX0V4R2hKR0xYUVkwOWtJX2hXWGhwZ3dEQnY3N3FRNzJpVWZlVmpXNlRYelFlMzhnOS1BRmVzRjhpRGRMS3BqbnlveHFMdGlaNnVQNUY4bnJtLVFhU1NSTi0yQ2Q5UUhPRjNWcHlFYUxWazNPUW0tRlpPZDREeURRVEhTZTFJYWJJVVhnZTVhZHdaRnRxb1VERjhtOWhJZzZYMGt5WE1iQU9nSUhRM2VrakFwbjI3Tk03SVpoU0RQNmc?oc=5",
+      "domain": "ncnewsonline.com",
+      "seendate": "20261224120000"
     },
     {
-      "title": "The Wallis awards classical music fellowship to cellist",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc2psaGtubGgyenY4NC1OSDdnc1dGYXY1QjJsVURDb1Uzb094R0hOU3dRMUJ1OWNLZnV6anVPdHRTeVVpd1ZaTGw4ZGs3aFluWHAyVHVZa3ZodllXd3lPT2dGZmhnQURxQkN1bkE2Q0pKcEMzVzBDdGtseEdDQmQ4bmttaUpDLVBNLTZvTTJLQmRiQnc?oc=5",
-      "domain": "beverlypress.com",
-      "seendate": "20261224003210"
+      "title": "Pop culture pushes Die Hard as a ‘Christmas movie,’ but a Buffalo film critic says not so fast...",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc1BJS2tQejA1a3lrWTNCdkJ2NWZIQmdlSThiYVg1S2Z6cjZaeWhWRmRmUUZLU0RoMVVjMUNCdVpsV2hpUl9vMGQzVEVhTDVuMkZ5ZU9vblN1VW5GQ3FHWGZUampUV2plUTRUa0tYMVR5bVFRMHVCOGRGVVY1cDRkZ2VQMUFUcjFhRFQyVzhVVFFCNUNYWHZfZlJhSXQ2XzYxejIwWnhvOWJfLWZEWVFIXzVpNW82ejlqZ3N4TFZ4N0g?oc=5",
+      "domain": "wrvo.org",
+      "seendate": "20261224105900"
     },
     {
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40N2ZMczdOMkVPUWdrV2RlTjBZcVF4cU1ZNW5kQ0VBZ1JINENZOHpxSW5xSWZzeWJHVVM5SGkzdi00Zkh0TVA0Zy1qSUcyTHZaa3QxT0tzeXhCMEU?oc=5",
-      "domain": "bbc.com",
-      "seendate": "20261223160219"
+      "title": "Take Five: Great Album Tracks from The Church",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzFjdzk3Z3oxMy02b2J1TlNnVHJZdXRrUnFvMXVtS1JsVW42X3R5YkxIZW1FejRUMnlqM0FTT0dOX3lZOGNiQ08xYUZyU0dLZDlhVTFvZ29aMnBmREptX0N6Wi1VSVVtdmYzVXJUT1hRbE5kdUcxV2VGeGdydTh1RlExdGF5U3lCSmJpZFpPYlFmUVgtWE1HOXNR?oc=5",
+      "domain": "blog.musoscribe.com",
+      "seendate": "20261224103041"
     },
     {
-      "title": "Celebrity tributes for Clint Eastwood pour in",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSDRxMm5fQTZxcTZ3MkQ4YWM4MHFldnRvMkZXRE1ydjBvdWU2cm9fUG8zR0htTldrdGo1dnAyNU1wWnFfbkFiUHpRdHUxdFBXQVhYdnNiSjdzN1Fya1B2dXI1WTZ4NmU2SUZIR2pTOXZZTF9OVURYOE5qWC1MZlZLV2U2amNOalE5N3NlNkhTb3R3VnNqblpLbXFlZGRfVnNBRVNrQjdwZVlmQ2Z2d3VYdHg1aVBPNVpVNDNwRGQwV3NqelZPNTBZQXpR?oc=5",
-      "domain": "detroitnews.com",
-      "seendate": "20261223163800"
+      "title": "HIP Video Promo Presents: KDee x Topson premiere new music video \"Tic Tok Pan Di Dock\" on Music-News.com",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQajdMbDl6eHdCTkozc0hwZDJvamg3dEFVUEd1U3BQOE15dHlDeUdPbm9OZFQzWElnS1g0aWhpcUtsVHZYaklRTjBsM0YyeENfUDlOM0RqQ0tlV3Y4STdwdDdNTEZlc2hYdzRsUnFVZFp3VF9NTmNUWlJUU3pzZG0yX1JjMWE4WFlMdkk3QzR6TmxDS1dOSFRteUcxTS0wclRGUEpzd0Q4VU9SVFB6TWdqWFZkSG16ZWsxUFpBejJuTm9FNVN2bTZWbDJZWkM0VWRCRS0xU0g2Mjh3UE14d0Z0NUxxamEzTXlnNHlKSTNYSl9oQnd5dVE?oc=5",
+      "domain": "desmoinesregister.com",
+      "seendate": "20261224143105"
     },
     {
-      "title": "Best Animated Films Of 2026 -- Deadline Hollywood",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ldS1abXZTYkxrTVBrX19BV1d2WU51SHQ1dTZLdDc4RFB5QTZBSXdkRElkdTI4RGtfZ3FVUUppWWdKSjZNZVNneGg0NXNhWk9Fc1FkOHprVjAzbERMZk5namd5dEE?oc=5",
-      "domain": "deadline.com",
-      "seendate": "20261223181500"
+      "title": "‘I live to play’ : Meet Chicago’s buskers who keep street music alive",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY3pzVTctRS1OaEZYVXVWb21WVzZ2WVhoWjhkTExYd2hJVFNnMHl4Sm5Od0lRVHQ0QV9TSEdnQzVvTkNCZXd5NUhQZ0t5VFhRcW14QXR0cTZqM3I0aDhIZGdtamdZTHBTTDFFcjNTWTR6NUtWY1NPSUQ5dVMyU1daS2hHTUlXdw?oc=5",
+      "domain": "chicagotribune.com",
+      "seendate": "20261224110050"
     },
     {
-      "title": "Rockers Pay Tribute to Legendary Actor-Director Clint Eastwood",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhbTIyMzQ2SjZ5WHFFVlZLbEFPQlNIT05OaDloUXhMTEZnZjlHOHB3b1lRVFdUcGI2ai0zM0lJQzU2ZkZOeEYzSHBwT2NKNlJtYTgzcTl2SVBnQ3ZWQkxHNHRn?oc=5",
-      "domain": "loudwire.com",
-      "seendate": "20261223175747"
-    },
-    {
-      "title": "Frankie Valli remembered on Hollywood Walk of Fame",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVR5NHVFNlN3eTBuVzVqYnJVb3I2S0x4VWVhOEVaQ3EtMHMzeFpCS0JjMVBMTmFaYVJINm1vdFdERUpGdUYwaWtmX2s3WEpSTkw4S1ZiX01xaUFGODQ2N1VUMHU2dFAwVFlpVTUwdGNnMjZVYkNZdHlDNjF4Wng1TFlrZGRwQkxZYXBXTg?oc=5",
-      "domain": "beverlypress.com",
-      "seendate": "20261224003024"
-    },
-    {
-      "title": "Steve McQueen’s 172-Minute World War II Movie Is Still a Start to Finish Masterpiece",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdDFhWTJxUEZWWGVWdTFodEdiMWFFY2xtcko4Y0pVcEdLSDh1Yk9LT2NBN215bTI5aWFMMFpBR0Q1eG8wNGhmblFGOVlaTXZ3NTlaeENsLUdjMlhKbEdWZm9ZMjMzaUFpVzU2TFNwN3FPUnE2dVZOcC1LLV85enRhM2duVmIydDkxNjBKZnFFbw?oc=5",
-      "domain": "collider.com",
-      "seendate": "20261224045400"
-    },
-    {
-      "title": "Giro, Tour, or Vuelta? Confirmed 2027 Schedules for Cycling's Top Riders",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTy1KQjZOSkpzYk9DaF9aLVFJODNwRGRJNjlNMVBQdHVDczZOYWl6YmtYclo1Q2V3bGV3SGFLdm9ySFFKU21QbDA5TUFzQ2xOTEVOX3V6dFlVUnRfMTNlOFJtYWhEUlJnd25aY3NHeVRkU21fNUtfeWxTckJSYlpwVkdRNW85LUlrcjhNQ3FxTFNXV0plRzBGWjhMYw?oc=5",
-      "domain": "velo.outsideonline.com",
-      "seendate": "20261224052204"
-    },
-    {
-      "title": "From 'Cliff Booth' to 'Verity,' 25 movies you need to stream right now",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdjlRSGFJR2UwcXk1dncxelZaQW8xTVZMS0FrVUlzRXFjQ0VSekk4VVQ0WWtJTGxlOWhNaWN0OTJWWmNLcXNwZkIzTWhlQ0g5dnotVTVscXA3ZFdwNTlwZXZJMEdHX29wcjRudTRMLUlsQ0xmeXRNVWZmSmV4MmFIRDlMWDB1ajFUdklnSVZRVmI0Q0ZkaUdTRlhVZnlwTVJqYUpXWHVDQ2RhUlFXelhHNWljY0hVQTBUSHJSRXgwN3M1Y3FoVTVLVjRaRFVtQQ?oc=5",
-      "domain": "usatoday.com",
-      "seendate": "20261223200100"
-    },
-    {
-      "title": "Movie review: 'Artificial' a stark warning about the rise, r...",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSE15cVo4TkNybUVla1BEd1dUcTBDU2NSdktHNjYzeXBtblhnNTVmdm5VSURLLXU2OEltSXNTVXlNbUxiVy14aHhvREVNc3BfU0wxN2NnQTdVQTZGTTM3dGcxaDk1M3JPamhEanRhcUtmR051ZVZ6eG5pZTNYcWpBWXhsMG9LOG1fTk1INElfVzZKMkJidkdKYmhMclN6VUNjR29KVmoxZEgzYnh1?oc=5",
-      "domain": "unionleader.com",
-      "seendate": "20261224050000"
-    },
-    {
-      "title": "Clint Eastwood’s 10 best movie performances ranked",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYUpfaFRZb3hVbmwzWGMyWGE2Rk0zeFM0T3Nfc2t6eEhfTHhWeFdXYUpUVmFJbmZ4SFdEVE85eGd0bDRta196VUtCNWRzQmlxTXVWVzR0NTQxQk5OWmxaeng0cFlRWlBxUXN2ZzdVTmNGTDdQTnRWMEhwT0lPVTJqV0xQWFltczZfUHRGcmJYa9IBowFBVV95cUxObVg2anRLU2g5Q3hHUTlDODVQMUg3Z1dGTHowZHlpYmFhOGVRaTFDSGQtNjBGVWNKbnhDc3RYQWVEOW1ZMGJtdjdRVFp1QUxIaTNQMEtRYmpuT3N6MEZkOXh5NDVPZERJZ0VRSWdvN1VJTlNxRXNiY2paNW9xMVlTZmJhN0RjbmItUEczaXV1WmM4RVRhdEl6UldwYUk3bEk3ZlIw?oc=5",
-      "domain": "al.com",
-      "seendate": "20261223190400"
-    },
-    {
-      "title": "‘He was Hollywood’: Tributes pour in for Clint Eastwood",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPamhWTm1jODZwV0FjZkRWYlFlSFVUdzRsTDB4SkJIeGJXUUlsVm9WbmZJX3dMcWs3ZExNcG5vRmVyZmdzbmRMMGI2UVNxdFRWUkFmR2llbjdtM0hONnFYd1pPd3YxT1hKdk55MEdTcVU3d2NrUjMwRld5clljVlhCNGw4b05RSUZMY1lmaU0xbDR6RHRoRVdVS25wcUJuS0U0T1V0Wi0tbzBZS3BrR1BpMjFDQTZIRnJnSGk2R1R6N2U?oc=5",
-      "domain": "nbcnews.com",
-      "seendate": "20261223134812"
-    },
-    {
-      "title": "‘This is a Christmas movie’: Anchorage opens new trail skate at Centennial Park",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQm4zaHY1YlJEbDBfdGVtVm1WSDFyS183V3VYSWFNNVRyRXlLZG4tSHUyVWRFR3VZRDdqZXRIcWdtazBEWDRaX1p6aE9xeF9SdGZRa18xY3lleFF0MktOa29wMkNQQ0pWbFRKVVJtNEpaUUhnU1hjdDZjbkc1eXNXV3NHS0VzVHprQjNTTW0teEtJbHpUMVNNTjI1VmFjVDJ2ZHpsUjVqUWUxYVY5aW9oaUFSWjdtWDhL0gHMAUFVX3lxTE5DYTI4d2ZrMGUxVVJVN2VnUTBfc3o0eUZ4Qm9wNXBBWnZDeUduZnNvejNwNHo4d1JuUHU4Y3NDSUxwNS1YbGZoQms1d29JeTBTZGcxUmRWTHJVV0dYTW1QVW80QW9TS0NKQkxpbXlqWXNZc19yWllocEtITjRBZWxrVWhzSGJGTkFZdFlNc082WVk2RnlBSDE1MmR3d3ZzTWdtekNjOFo0TG54TGhieFY0ZmtWdUR3LTRMTy1nT2JJemc5X3lsZ0NKOHU2Xw?oc=5",
-      "domain": "alaskasnewssource.com",
-      "seendate": "20261224054800"
-    },
-    {
-      "title": "The Saving Country Music 2026 Song of the Year -",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcmQ5Y0pYZEExeDhYMmh4Q3dTVUc1d1Y1R25HZ0d6aHJaSXBVS1puY0lMR1VyMzV2NldfRWpuVGFmOEpYLWg3dFdVbE4teU5qM3l1S3pER01ob294QnFwWVItN2tiMFFaOWwxenBMbUhKOWhQQ2NiY2VURG81VHB6RmkyMGY?oc=5",
-      "domain": "savingcountrymusic.com",
-      "seendate": "20261223193731"
-    },
-    {
-      "title": "Why Clint Eastwood does not have a star on the Hollywood Walk of Fame",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRXI5Z1F4VXJpYjBzQUJnLV8yNVlDd1kyRXA1aEk5LUpqMW5xSXZRYXE1elpuNmlzTTdTSjRvZHJaalptVXRMN2VTN2cyVFlRZGYtVEdSbjN4WmJyMjdBUE44RUFyVlIzOXZ4N1dsYm16RmtGUlExSXBCaENZRkdWWXRpNEVHSTc5SW1GbWhVTE5pbzFaQW5URnlscWhQUkdTMjlZ?oc=5",
-      "domain": "newsweek.com",
-      "seendate": "20261223154500"
-    },
-    {
-      "title": "Clint Eastwood's 128-Minute Action Thriller Officially Returns to Streaming",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQczNscmNiQjVZZHk2dDgxWHdoUy1hRW1VZWc3SFRLZFlHNWtyX2hJTHB1cjBtdG1vUC1Fakp0bEZqLWlBdk5td1NVbVRHVXRiUkExVW0tckdEWHZXUU85QzVWSHcyQUg5TkVzY3hHWUtya3lucUt6bXJ2YmNMWldmNGhkVDctWHdUYXp2MjV6bVgwVGc?oc=5",
-      "domain": "collider.com",
-      "seendate": "20261224040300"
-    },
-    {
-      "title": "Every Marvel Movie and Show of 2026, Ranked",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaEp4TGxreU1fa3VLSVJBQjFwUE5PNVJRVWhtM1pfLURGVVppRUtQa3VQX3NlVGdiVlB3bkliWFI4Z1lOWlZielA2aTFsZW1ILW94WGVKR3JXMWtUVXF0TDVZNXNWNDFJUGExSVFSSldFSm9EaHVoZFZmUmthci1ydTdSZnhKcW5VaXo1bEpIT1FjUVkwMkhuU2h5bnlNOTQ?oc=5",
-      "domain": "thewrap.com",
-      "seendate": "20261224012346"
-    },
-    {
-      "title": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1URWU3RFBxdEpfQkdJdTlMU3VNZHNMRFBlbW1KdENpOVlocTlBMFJVVDJnZGltdk5WaEh1dlJLM0diUEFVLWNVa3NDbVN4Y0YzVnU4aEtFbDVuc28?oc=5",
-      "domain": "bbc.com",
-      "seendate": "20261223210804"
-    },
-    {
-      "title": "Schumer completes 28th annual tour of New York ahead of becoming Senate majority leader",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVlhYMVhLdWdZZkd0bEVmb3o1RDdKeC1FRjBpUlVBSV9ET3BJbXB1VndkRXdYVDJmVnlkbUM3c2J1UUlZenROZGI1VlBmbVFfTjJPMjBuc2NiUHh1YzJRTUJlakZEYk9aWXNSanNQYlJWbVcwVjVMNHU2czVZT28xY05Bc2RHNnkzN1pnZlRIT1RPUm0wVkJGQXR3RDlaOVAteGJ4UFdnSUtBWmxfek9vZWVfMjlEWXN4a1U0cVVIaw?oc=5",
-      "domain": "politico.com",
-      "seendate": "20261223204900"
+      "title": "Masked Singer judge recognised Christmas special contestant ‘straight away’",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTDRib2JWdjZlYS1GaDlmZkJTakxvVnZqUndQWGwtZlB6NWVEeU5jdmVjM1UxMUJDVm4zY2VRWklxcGUtcHlhUVQ2TjZNcDdOUDQxeDlENHh4T3AwcUFVZ3JZaFkzZGJTdENtWHlhSUE2SGwyMTl5T1lmSmR1VFNRWlJoVjdTcVZLRVd0Y1Q4MjFmUi1NVWVvSDZHYkQyMFI1UzUwTWFoR3lFcFFLY2JOeDN6cHBFZFE?oc=5",
+      "domain": "independent.co.uk",
+      "seendate": "20261224065000"
     }
   ]
 }
