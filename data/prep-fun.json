@@ -56,7 +56,8 @@
         "2027-01-03": "What do you call a ghost’s true love? His ghoul-friend.",
         "2027-01-04": "Why was the color green notoriously single? It was always so jaded.",
         "2027-01-05": "Why do trees seem suspicious on sunny days? Dunno, they're just a bit shady.",
-        "2027-01-06": "I'm not anti-social. I'm just not user friendly."
+        "2027-01-06": "I'm not anti-social. I'm just not user friendly.",
+        "2027-01-07": "What do you call a group of musical whales? An orca-stra."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -271,7 +272,11 @@
         "Why did the belt go to therapy? It was feeling a little strapped.",
         "Why did the football player bring string to the game? So he could tie the score.",
         "Why do ducks never get into arguments? Because they always let things roll off their backs.",
-        "Why can't a nose be 12 inches long? Because then it would be a foot."
+        "Why can't a nose be 12 inches long? Because then it would be a foot.",
+        "Why did the phone go to therapy? It lost all its contacts.",
+        "How do you find Will Smith in the snow? Look for fresh prints.",
+        "How do celebrities stay cool? They have many fans.",
+        "What part of the car is the laziest? The wheels, because they are always tired!"
       ]
     },
     "would-you-rather": {
@@ -329,7 +334,8 @@
         "2027-01-03": "Would you rather have one enormous birthday party or have twelve small birthday dinners?",
         "2027-01-04": "Would you rather have a free train pass or have free entry to every museum?",
         "2027-01-05": "Would you rather always arrive ten minutes early or always leave ten minutes late?",
-        "2027-01-06": "Would you rather find something wonderful by accident or make something wonderful on purpose?"
+        "2027-01-06": "Would you rather find something wonderful by accident or make something wonderful on purpose?",
+        "2027-01-07": "Would you rather have a coat with endless pockets or have a bag that never feels heavy?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -541,7 +547,10 @@
         "Would you rather go to a festival with your friends or rent a big house with your friends?",
         "Would you rather be able to taste a recipe before cooking it or be able to hear a song before anyone records it?",
         "Would you rather be able to rewind a conversation by ten seconds or be able to pause one for ten minutes?",
-        "Would you rather have a magic bookmark that summarizes what you forgot or have magic headphones that find the song in your head?"
+        "Would you rather have a magic bookmark that summarizes what you forgot or have magic headphones that find the song in your head?",
+        "Would you rather have a perfect memory for recipes or have a perfect memory for jokes?",
+        "Would you rather spend an afternoon in a used bookshop or spend an afternoon in a flea market?",
+        "Would you rather always find a parking space or always catch the train just before it leaves?"
       ]
     },
     "excuse": {
@@ -2334,7 +2343,10 @@
         "I thought we were using a different Tuesday.",
         "I was on my way, geographically speaking.",
         "I thought the first reminder was a practice reminder.",
-        "I couldn't make it both quick and good, so I made tea."
+        "I couldn't make it both quick and good, so I made tea.",
+        "I got stuck in a car park designed as a riddle.",
+        "I was trying to decide whether the email needed a greeting.",
+        "I had to separate two nesting bowls that had made a pact."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -3125,7 +3137,8 @@
         "2027-01-03": "Specialized ankle joints let clouded leopards climb down trees headfirst.",
         "2027-01-04": "A Japanese white pine trained as a bonsai since 1625 survived Hiroshima and now lives at the U.S. National Arboretum.",
         "2027-01-05": "Jupiter's neighboring cloud bands often blow in opposite directions.",
-        "2027-01-06": "Red pandas can rotate their ankles to climb down trees headfirst."
+        "2027-01-06": "Red pandas can rotate their ankles to climb down trees headfirst.",
+        "2027-01-07": "NASA's Stardust mission brought particles from Comet Wild 2 back to Earth in 2006."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3348,7 +3361,12 @@
         "Sloth bears have shaggy fur but no undercoat, helping them stay cool in tropical climates.",
         "The modern fortune cookie has roots in Japanese and Japanese-American baking traditions.",
         "Frank Epperson patented his frozen ice-on-a-stick confection in 1924.",
-        "Charon is roughly half as wide as Pluto, an unusually large moon compared with its parent world."
+        "Charon is roughly half as wide as Pluto, an unusually large moon compared with its parent world.",
+        "Prehensile-tailed skinks are mostly vegetarian tree-dwellers native to the Solomon Islands.",
+        "Thousands of plastic bath toys lost from a ship in 1992 helped researchers study ocean currents.",
+        "Mars's moon Phobos is slowly spiraling inward and may eventually break up into a ring.",
+        "From 1979 to 1999, Pluto was closer to the Sun than Neptune.",
+        "Pluto's surface ice can turn directly into gas and replenish its thin atmosphere."
       ]
     },
     "fortune": {
@@ -8036,5 +8054,5 @@
       }
     }
   },
-  "updated": "2026-12-23T12:30:53.911Z"
+  "updated": "2026-12-24T12:40:06.008Z"
 }
