@@ -1,217 +1,367 @@
 {
-  "updated": "2026-12-24T20:24:54.015Z",
-  "source": "Google News RSS fallback",
+  "updated": "2026-12-25T00:29:21.778Z",
+  "source": "GDELT",
   "category": "all",
   "articles": [
     {
-      "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5",
-      "domain": "apnews.com",
-      "seendate": "20261224173600"
+      "title": "Most people thought Clint Eastwood was a Republican . The truth was complicated",
+      "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/most-people-thought-clint-eastwood-191700690.html",
+      "domain": "yahoo.com",
+      "seendate": "20261224T160000Z"
     },
     {
-      "title": "Panetta on idea of Cuba strikes: It ‘doesn’t make a hell of a lot of sense’",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNHZWUzctR0hjNFNHS1NBMklVQmNIOWNyME5ielZlbzE4NU0zVUZvLWtYamFmSHkwR0xrTDQ4RVJvT0Nub1pselViT0Q4LW1peXFRY0I5R0wzT1kxeVQ0YzlrMEJPODdBZ252Z1FCSkZGRlB3dU9VblNaV0hUR0t6X3RJdFLSAYoBQVVfeXFMTWNUR2tXeDAxVEVWLU1OeUd4Ym9laUZObmRURkcwRnMwMnJYdk9EQXRreUx1T2FlTFJaOUM4MzM4U0tHbl9sTWNCbFh5V0U2LXN1T2hsSW1tYkVqTFFtcS1lejNrX29aUTRMMndWbFdISjhWSl9sTll4d253ZmpRY2tBWEYyREM5c2Vn?oc=5",
-      "domain": "thehill.com",
-      "seendate": "20261224133500"
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "url": "https://www.yahoo.com/news/articles/us-monitor-christmas-ceasefire-ukraine-075154359.html",
+      "domain": "yahoo.com",
+      "seendate": "20261224T160000Z"
     },
     {
-      "title": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazItQ0ZmSlBHQ2JKLW5NLTQwMVpnYXMyUTkxMVJmN1lFQWJoUnZmMWhmaTVIYTZTZlNqa3JhZ01OV2htOTNTTnFGdm85Unl4LWY2VlZGcFZXbXRBaVpyVzFnMVZ5aTFQUjdNemhRZzI3TWs5WWxnM2VWbWIwZUlzdEJWdHXSAYoBQVVfeXFMTWF3QlpEUEtBTk80X05EaVRlalQzUVVmd19EdDVtS3M4MXdHenJRbnVZUXNwSDJjQzVrNGhSRlNqSEs4V1pBaUYyaFFncE54TExLZ1V6M0NwdUhJTElHbDhWTFZTRUN0MVZRdTRPRzhmdllfd3Fyakd3TE42eTlVXy10dWFNdWREVUJn?oc=5",
-      "domain": "thehill.com",
-      "seendate": "20261224110000"
+      "title": "Singapore says Megaspeed to be charged after Nvidia chips diversion allegations",
+      "url": "https://www.yahoo.com/news/world/articles/singapore-says-megaspeed-charged-nvidia-080607946.html",
+      "domain": "yahoo.com",
+      "seendate": "20261224T160000Z"
     },
     {
-      "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRk5zRmcwWUMxNG9aWC10aGY3ZzVGcFFPYWhmOThhdWJPSG1uaTRNZzByMXRLQWFXNXNNcnpJUWRueW9qVFpvSHVSaU5PbUc2eEt3TkdPcjR3M1dXX1RkRHJJcFhPTnN2WG9reVZTUEhxMFBmQlJueXZ4QlRNQ1hwSmV2YTBhNGpy?oc=5",
-      "domain": "cbsnews.com",
-      "seendate": "20261224175425"
+      "title": "NORAD Santa Tracker 2026 : How to follow Santa Claus sleigh around the world on his Christmas Eve flight",
+      "url": "https://www.yahoo.com/news/us/article/santa-claus-is-coming-to-town--and-hell-be-on-norads-radar-heres-how-to-track-his-2026-christmas-eve-flight-202136071.html",
+      "domain": "yahoo.com",
+      "seendate": "20261224T160000Z"
     },
     {
-      "title": "How much snow? Storm reports from Minnesota and neighboring states",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVndJcnluVUJQOXQzN3RZd1VieFZTdGRROHRNRTdRM1NTNnhvbjV2ZlhkMV94WC1XVDJFLW55YmMxcS12UXdTb3NIdEx5V2lzc29leDBIVVpIdUdlbjNUTkFUU0dJSjBNQmtNeWhKaHc1bDNGZmVhWGNGZk5oWmlWdy1fZHZRQXBWdHRlRzB5ZG1pRGhCMUZVNlg1YVNQZw?oc=5",
-      "domain": "mprnews.org",
-      "seendate": "20261224130554"
-    },
-    {
-      "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
-      "domain": "reuters.com",
-      "seendate": "20261224052509"
-    },
-    {
-      "title": "Judge dismisses challenge to planned Trump library in Miami",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVIzcXN2YjZRSjNRSkdWNDcwdTU3dVItcXNFaHZyOEY0NjBuNUZHUWFDVGtNVkRzT3o5cUJrdXgxQWtaVlh0aXo1aDNiOXU1elo2VUUxMHpUX1A4dV9TWUVxRFdMLUdNRlJOVGE2am8zN0VuUmw5ZlpOZlhKeVk2aFdiLW8xajF3eEZkTktIX1NweHpVZkHSAZsBQVVfeXFMT1BrVm42S1d4bEYxaWlJZlNxamJ5WE5FMnRQOEtneWFZMDg4S1pYS1dTazYyN21TVkRuRXNzeUNnLUJjYm1qOVcycGZIM2hMNlVyaXRNSVhDajlkNjJRYWZScVNmSFNtTFlZNWtRMkNSUTBxbmJKU3dDNWg3NTRwX3Q4cklnYUZnYlpoRXZuVVRub0thTUdHMzlBTjg?oc=5",
-      "domain": "thehill.com",
-      "seendate": "20261224142500"
-    },
-    {
-      "title": "Man dies after NYC subway station attack: NYPD",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVlBsVmh0QmFDbldOazNxNUQ3WW5CdkEwdE1YMFRUcTBwdkl4RGRsNXR5MEdyMW5mLUZRRW5KYWVGZFZsU0dQWHRUQ0w1b183SlJIYWo5MEJrSVdJQXlVUDJZdUxfZUtTZmZmdTI1aGEtTFktLUJXcXB6d3B5ZW1xTjlTUmdTN2fSAYwBQVVfeXFMTzZEalN4M1k4SldJaTVPYjJhZzRGaU5oeUVWSDFDXzFIMTNpU1dWTFVSN2lheldabFpQVG5CNWJJN0p0WHl2bS1JbGFpb1pmZnozUGRBS1o1YkkyX2dTNURpN0lmZzk4Sm43VDU0ekt0RVhOOWMzeV8yYV9rUWpjdzh4dWcxN2M5cjIzRlg?oc=5",
-      "domain": "pix11.com",
-      "seendate": "20261224130506"
-    },
-    {
-      "title": "How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaG5ZTThpdmx4czc3VjdRbVhMTTNpOEh6SVBVSENSeXRwX2ZOMlJzSnZrVUNrY3c2dHl5dmdTLUU0enB1cS1aQ2J0SUJCdTluc0tZQWZVeEtPQ2JrS081UGpKQnlrQmVtYU53dk1ESWt4RVBhWUxWT0Znbm1nVWhwR09SbVNobE5ZZ194NGJRSFZhRW5LcXIzV3ZR?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261224100059"
-    },
-    {
-      "title": "For Pilot Who Fled to Russia, a Life of Puzzling Turns",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYVdMU3d6azJ3QlRyMUpTWXJaOENYYUU1STFDa21kUlEwRTAzdTBUeFl3Rk9MZkNlQV9FWTloNVM4SXVFS0QybVZjaFBQbkkwYkpBd3I3TGY5Qm9ZUG1BOW4wYnZaU1NVdmp2RVdBSndlWVlsZndmVEwyd3MtUVdFQ3kxcEtGUQ?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261224134122"
-    },
-    {
-      "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcW9BS2dxR0JVUldkYlNwQnlDcXRZRGZtWXJTNDljQ1VPME5QM2ZrMzBwWThkTTMtN3lNRnk3V0ZGYU5yWmxuamFOMnY3NzFfb045UzZGZmRLR2x4MzhVWF85ci15dFRYd29CVmFLenpvVlh2elJZWThQYWk3WnM1aFlSMVp0Sk1MRDllOVNCeEpjNzhiSV9MWGNRcXAxc3J1TkM0R1RaMExiTVN1SmxReXI3MHJGWXfSAbwBQVVfeXFMTzhxOXRyVG1wRVlpdzJweXBYRlFKQnhRenk1ckdiTEc5cFNDTWp4VE9aMWU1WXB1REU1NGhWZHdCSVpnX0pfeUpmNzVZeWd2OFJOcms2ZGlGTXV0MzR1UF9Ld3pzWmtZa3NyT2p5MEZ4ZzZsZVVUeGUzdDJnN0hBZDlKTXBnekVnQ1NMY0MtMkJyTHBJTWhnOVBCSDZmVUpadFRjNVRWakk4eXNtVU8ybS1yQktrUFcxdm5OOXA?oc=5",
-      "domain": "aljazeera.com",
-      "seendate": "20261224135721"
-    },
-    {
-      "title": "Trump gives Eisenkot the reins on Hamas, checks him on Syria and leaves Iran in a holding pattern",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUQtWndXcG5kRjJRdnVpSy1SLS1Mcm9wVWFQcEYxb3ZDWGVhRkVZTmtGOVdIekROVWFqTnNLS3FfemFRSmV4NVNzU2NPQjc1Y0FNY2tjMWVEV3pEZm1FS3dHN3FMeFJ2M0tORWNLNlphLXhuLWkteURRdjFXWDBodDBJLXNSYjZ5NnFjN3FvMjlsUHNVYjNHRjFsRHZWNlZSdUMxcFQwTXloX2x5SDk4RThyV3JyaUFLckd6S1h0M0VsZ3E3SUHSAcsBQVVfeXFMUGJXd1VMVmxXR1BxQmVzWHY4azd6LWlTTGNNUVd1WlpnQnl2bW83a3Q2dGlIWHQzU2stUFhZeldoVVFhOWdWd2pFbGJ0elBvUzIzT09Dc1Rrc1hQZnVkdURpc1ZMNVFYbjdaNjZqQks4X0R3aVNBU044dkxWdFpmRlNFNFdTd2tkLUZxM25MeXZtQ3NQZkV5TFBNOXQ5dlFZOWxRTm9KRHVYdXVwd3Q2LWtlcFpqSGpIcjgxeUlwcnF4emd2MThIb3B6SEE?oc=5",
-      "domain": "timesofisrael.com",
-      "seendate": "20261224093621"
-    },
-    {
-      "title": "Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW9YVzdGNGVrYkowVmdKZGZXSEpLNExGUzIxLXQtRGJodjdJV2JZTE41T1c1b1dpU1FvT3l6RENnazkzXzVTREtSUWRCSkZWY25yaGpvV0Y1VGlkWjFidUJRTzNPb2R3UkRTRDVidVdxVTBNYlpaajQyNHA2S1VmdnA5bDVPOEd4ZE9jMlhnb0FtVi1VM25rWURUSEIxc0laYjRQS0lzVk5xTmR1WXMzdXlTdw?oc=5",
-      "domain": "apnews.com",
-      "seendate": "20261224113000"
-    },
-    {
-      "title": "A lightning strike kills 6 and injures 11 at a soccer tournament in South Africa",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU3dGLXlfa3Fscl9tcExDcU94YkpxTVJjbHN0dkE3MXBHc3pIWnFELUdXaW1YWnRwMFNmUlJPb2V1QzlRUTBoTDdwRzU5ekZjZElyVk1reUoxbkRSSERJMGxBOFRCVWlkd0pSRTlmVmxrakY1YlQtQ2NZaEwyRkg2OWFMR3FkQ0lFaGVMSlc0SU9SSjJhSEpXSzYtV3J5aGlrdWs0OWVoNXU2ZEk?oc=5",
-      "domain": "apnews.com",
-      "seendate": "20261224144200"
-    },
-    {
-      "title": "Trump will sign sweeping export controls bill despite reservations",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5",
-      "domain": "nbcnews.com",
-      "seendate": "20261224181908"
-    },
-    {
-      "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5",
-      "domain": "apnews.com",
-      "seendate": "20261224171800"
-    },
-    {
-      "title": "Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHVWTVdWOGQzUGpVeVNRUS1TdERKa0VBcEFWM2NLY05hUXB3NUhtQWs0WTZnbktzZk92YlB4bldzZUMwZzM3Ny10V2N0alZWV0dCYlVrQmtmWThVSFlrQ19BUm1WS2VpOXlrRFVRZFBmY2hyaHBtaHNXT0ZDcXRNTGg4SlJVbFRoa0psU01WY1Ftb0hqRVhCdEJqNnNHZGVGR0FRbnBZZ1RTOU9DdFRnbmp1NEZWLTA1SmZocWVrMEZxa1JVT1ZQbA?oc=5",
+      "title": "Nvidia Jensen Huang lost the crown as Apple boring business keeps printing money",
+      "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html",
       "domain": "finance.yahoo.com",
-      "seendate": "20261224200030"
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "NYC Flights Disrupted as Holiday Storm Snarls Northeast Travel",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGJhemV3N1cwRW4xUEk4Q1hIUVQxSGxUMk9Fa2VMOGFsdzFNSUE3cENsVV9ZeTY5b0JUZnJ4X3p2TzdOUTV0VXRHN3JTSEdwbGhMM3NYNWI0ZGxSYlBXUEo0ei1tMmZjd0d2NEpKVnRERi1UYy1rOEtVNDRGeWlLejVMeFd4MW1LM1ExU2ZRa0dVbXgxTjNtVmFmcFJqQzhFOGZ4VXd0QlB3VEVrdUc2QW9CZlo?oc=5",
-      "domain": "bloomberg.com",
-      "seendate": "20261224193840"
+      "title": "GitHub - guilt / buse : Cross - platform userspace block device framework ( Linux ublk / macOS DiskImages / Windows Virtual Disk API / BSD vnode disks + NBD + iSCSI )",
+      "url": "https://github.com/guilt/buse",
+      "domain": "github.com",
+      "seendate": "20261224T160000Z"
     },
     {
-      "title": "The best tech of 2026 wasn’t the stuff companies wanted me to buy",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjBLZzNVRmJuMHd2OHFZd042WE1Ed2s2S0lSaFdIWU52cVNRMGwzSlVSRW4tVVlqVkE4dG1HTmpqRV9vOU1iSUpkVGFZUllmWVJPbzVyYWs3bzgzWmFTblBPZmlaOVB4TTJfSTZkNHNlLW5RTERLdDI3ZGdXNW1jNUY0X3hCblRqbTBaajJmUHQ?oc=5",
-      "domain": "arstechnica.com",
-      "seendate": "20261224130041"
+      "title": "Does Anybody Actually Go to the ER on Christmas ? Here What the Numbers Say .",
+      "url": "https://www.vice.com/en/article/does-anybody-actually-go-to-the-er-on-christmas-heres-what-the-numbers-say/",
+      "domain": "vice.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "Friend’s $999 Monthly AI Pendant Plan Now Costs Almost as Much as Your Rent",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1RHcjVucHJTWDBoSkZRbm1oRUxnR0piRlhId1ByTWNQV29oaEZudnRPNDNJbDJRRk9PUjZCS1ozbVo0S3RyVnA4OXNYbEhtMlI1Q2VNaHNuYi01T2FpZ01DVUhiQXdEU2MtY1NUSnB0bDBYdlIxWVB3Y0FsakxWMVNmLVZRanZiZ1R5OVdodTZyZE9VRXk4dXVhUTE?oc=5",
-      "domain": "cnet.com",
-      "seendate": "20261224003531"
+      "title": "Metal Drummer Mourns His Mother Death After Stepping Away From Touring To Spend Her Final Months With Her",
+      "url": "https://www.vice.com/en/article/metal-drummer-mourns-his-mothers-death-after-stepping-away-from-touring-to-spend-her-final-months-with-her/",
+      "domain": "vice.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "LG Is Updating The webOS Home Screen For 2027",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMVNoUmZMU2RfOE5QY05PZTRnSkJzTUJzM3N0alVheTgtU3Jidjl0WDBPS3Ytak5WMnVRTzlYV3c4UDJDNUtjeThIVkd3Q3dfM2IxZWNDbUY0SHhCZDYtVEJyTnZDYVVCRkpSQ0J2aktyQnFJOFRXQlJzakRNVHdMLW5MYk5XQQ?oc=5",
-      "domain": "engadget.com",
-      "seendate": "20261223194041"
+      "title": "A Deaf Cat Named Donut Just Set the Guinness Record for Loudest Meow",
+      "url": "https://www.vice.com/en/article/a-deaf-cat-named-donut-just-set-the-guinness-record-for-loudest-meow/",
+      "domain": "vice.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "40 video games you may have missed in 2026",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHRRcVZMSk8xWHZHMUNjUlZwOGI0R3FkLWxsYWhUbnoyVmZyOFhZajRkcTk4dHVxRUNrMzBzb2M4TGJMTEdWM3FOOEFhWmxiTVUwZHVFWFdnLWJHUDBxSllEOUQ5aWF2TS1tYWsyazVXR25WZmpHRE9PNUpaTHBjQTF0TUNUaUxGdXBvUU0xVXRUdw?oc=5",
-      "domain": "theguardian.com",
-      "seendate": "20261224103100"
+      "title": "Inside The Loop , Figure AI 400 - Robot Dishwashing Lab",
+      "url": "https://www.vice.com/en/article/inside-the-loop-figure-ais-400-robot-dishwashing-lab/",
+      "domain": "vice.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "JK Rowling thrashed over gender views by liberal media ahead of Harry Potter series release",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObDVRb3JsdXVlNjd1Y3JoNlFzVzZQTjkwSldpVTduWEJPTnUtVmYxTUU1NWZTWF80eEJqX25JR21TdWk1R1ZLbVdpcU1FWlJMTzFTNDRmSTRpcG96OHBnUlhXWHJ2ZGZnNXdZcU9lYmtxNUVfcGRyTlFwVTlSNzFaeUFMSGFwNkNaamtEMEVpY2l4U3NlN2ExVkI2WGJHV2g5bHJUanh1aFdhWXphX3dRRTRSa3AxZ9IBuwFBVV95cUxNLVI2N3RXZ2tlQ2xWUDhSYmVKYWI4LWk5LU5PYldwcjF3aEFyVThkdUpLZmhxVU52Q2ZWSXhEWnp4bk9pNFhJb2xwcFdPRGY3czVTMlBqZldHRGVRbFNpMGNYdzYtV3VpSElvUk1tWWlEcnlkdEh3TWQ1eEYzR0RxbnZ3YTdOLTZ3WElXT213bU9tUzlUN1FXQjBldnJOSUdoOVNybUZRZlVCU0Z3SmVqV1Y0QmVIRmlxdVlZ?oc=5",
+      "title": "All Guardia Brothers GTA 6 Safe Codes and Locations",
+      "url": "https://www.vice.com/en/article/gta-6-guardia-brothers-safe-codes/",
+      "domain": "vice.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "Phil Robertson wanted once - secret daughter to help him escape memory care jail",
+      "url": "https://www.foxnews.com/entertainment/duck-dynasty-star-phil-robertson-wanted-once-secret-daughter-break-him-out-memory-care",
       "domain": "foxnews.com",
-      "seendate": "20261224153013"
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "2026 NBA Christmas Day games, ranked: LeBron vs. Lakers, Spurs-Knicks Finals rematch and renewed rivalries",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcjNEWG51WTlVaXZGT3U0bnBDOWlJVHJHeHRoNmtuNV8yLW12d3dOdFU5LWNOMnljbThhQjRkOVI5LVBoTF9nSDJBRW9kMXEwdThEZ181anBUV0VEWG1ycDVhV3Q2YU1CR0h1VjRvQ21ZekpKWGE1YmpxUTA1NUxrZTFuelEySnpUQWtjdDhxbWFLN2NPa0twNTZabG1reHBLX1p6aGZYNDNuUkJZNGNTU3RyWjZKSV81ZnFKaElrRzN2Q29mTlFEaXlhVEp4dVZ0MmQ5Ukt1OTh2YWJRSTVXMWJUaFBmNUJnY0E?oc=5",
-      "domain": "sports.yahoo.com",
-      "seendate": "20261224145107"
+      "title": "Brooklyn man subway death ruled homicide , 11th transit killing this year",
+      "url": "https://www.foxnews.com/us/brooklyn-mans-death-single-subway-punch-marks-11th-transit-homicide-2026-killer-large",
+      "domain": "foxnews.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "Patriots’ Tommy DeVito Has Remarkable Monday Night Football Coincidence",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMS14eUhvSjFsUnVTZVkwOHhxUG9fRVlTZE5hOFVOZnNkZWQtQzFmb0RrYTNoNS1aQWlHODlKUllZTnFieVNjakRzcTJRdUVZUHlXMVU3QkpaNUJNUmZNNkpMdmNPd1BQMGRlYXBMNWM5LUZJeGktdkdpQ25rSXNBZldQRlJmcnZ5TGVIVFhuZTVxQ05DaUZmdUtndlVjZ2RpTFlwREg4TzNVVzZ3WFB3UHZ1Y3k3SXRjRlBmWV9yMzFlOGZxV0xXZ2dXVE5SMGZvdmlpNA?oc=5",
-      "domain": "nesn.com",
-      "seendate": "20261224022627"
+      "title": "Best fast - food soft - serve ice cream is ranked by Tasting Table , McDonald on list",
+      "url": "https://www.foxnews.com/food-drink/americas-best-soft-serve-ice-cream-named-from-200-calorie-cones-cherry-topped-sundaes",
+      "domain": "foxnews.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "Bucky Irving deletes retirement post, says things are improving",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFFPNEVJY1htemNCd2R6X0RMUVQwTnhzRjZNOF9pRWxWSGF6ZDVxTmt5ZkVOZ3RnZWthczVxbE9Kc2wxOUttX0tPY3V3QWtQYlkwbGQ1eldCejIxTm9ULXhjd2NWcl9FX21xNFFVRmRzeXY5N3NaUVFoUTVVS0J4RXFhS2FaNTgwS2FhM3pJWDVmYXhGYUNEemo4VjlzRFBUeW4zakdKNDlndHFGZWx0bUt6akRBb2hGNDllUy0td3FLUQ?oc=5",
-      "domain": "nbcsports.com",
-      "seendate": "20261224155035"
+      "title": "Historically red states develop federal partnership to combat Sharia law",
+      "url": "https://www.foxnews.com/politics/gop-push-keep-sharia-law-out-government-programs-moves-statehouses",
+      "domain": "foxnews.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "Bleacher Report's Expert Week 16 2026 NFL Picks",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNS1xX1ZCT0xSa0FadDdCTHJDUzdudk83VE0ybnQxZ05UcFU5NUtjWXlvd0RaaE5WUzdIRUFTekZjckg3dmpWdU1sUnhvS2dBYW9QTjlQMHA5LW9xSVY0NG9YcVoyVXRQVGd6dlpxLXJzWmc0X0MwNzNSU1duVEgxZ2RPRWZWT3pBaG5vczlCSkY5aDNJLXc?oc=5",
-      "domain": "bleacherreport.com",
-      "seendate": "20261224125324"
+      "title": "Morgan Wallen new music tease Dont Let Me goes viral as fans await official release",
+      "url": "https://www.foxnews.com/outkick-culture/morgan-wallen-new-music-tease-dont-let-me-goes-viral-fans-await-official-release",
+      "domain": "foxnews.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "Christmas Eve spacewalk disrupted by jammed connector in space station coolant system",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uOUtKdDdPUG5ySDVIdWZVcGpIMXdnWG54aF9BeVVzYndyZ3d3UDdIYXRjOXRtb0RTT0E1UDlQSTZhc1ZBNlpOV2k5dFpsbHFBRl9iVEZpakppbkJfaVFqVWNDT0xkZkRDQ1dtNThFQ1NPcUlnd0c5dEkwZ2FuUm8?oc=5",
-      "domain": "cbsnews.com",
-      "seendate": "20261224131900"
+      "title": "Liberal media piles on Rowling gender views ahead of Harry Potter show release",
+      "url": "https://www.foxnews.com/media/jk-rowling-thrashed-over-gender-views-liberal-media-ahead-harry-potter-series-release",
+      "domain": "foxnews.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVgyRW5PbHNMeVlGWjZOVFB6NzBib1dVNC1fQVhreWZoeklGalBCX1lSem1QQS1JVTlEdEVsQkNOZ004d1NLelFGdGhnNUNyV3NVTUdjaDNmSmRlQnVGYW11c0o1Ul9LUklPXzVsRE9HZ0RkUkg3ZlJTZHl0RHBGRnRrNkZJMjB0QUhMcTYzWElnVElxQVVZbEIyRFNVaUgzSFRScWw4eDIwSDRoVW9QWjNmX3VRMkU?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261224100338"
+      "title": "John Cleese dares police to arrest him after repeating ex - cop criminal post",
+      "url": "https://www.foxnews.com/media/john-cleese-dares-uk-police-arrest-ex-officer-convicted-anti-islam-post",
+      "domain": "foxnews.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZTZEc3lmUDZENGdJMzl0UGpuYjVsdUxLdEp2OUJmZmxvV082Z0VUQnMzZlBsUGRZeloyWUdxUVIweUU0ZDctd0VlMUVzTVdGeW14YlBqemctZnFXN196RnZNNTBqb2FqaDUxOGFDS0NyRDE5cHVmbTlKMWNPUmlXdE05bHZlZ18ycDNldjZ5VnZaejZyME1NR1I3U0x1b1pWRENtd2Vxb1RHM3lKODZJZnpyYnBGcHpVRlVJalBDcGk3bnBTYmJBSk9CMk5lZw?oc=5",
-      "domain": "space.com",
-      "seendate": "20261224113037"
+      "title": "Cloudflare Says Cyberattack Help Requests Jumped 3 , 000 %",
+      "url": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12",
+      "domain": "businessinsider.com",
+      "seendate": "20261224T011500Z"
     },
     {
-      "title": "Scientists May Have Debunked a Decades-Old Theory About Why Cats Have Slit-Shaped Pupils",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRVdTalhIZHlRV09PcFVaVGd1ZV9YYnotb2M0eU5Gc05oRU1SMHhyN2ZHVFNRUFkzSWlDVjMyaXNMQk5rWnZzUFdUcUtHbVlPUUUwZFZBZ0k3dGQzTG9GVDlPZnhPYURobE9rdHA0Y21MYnR2cll5cllidENYZzZ0Q2RaSFNNamtHNU04c2wxeEF4SEs5MnNZVVFuUXRuV1podnZoVXRtN0JUZjJ4NFZ1M194WnBDTkFa?oc=5",
-      "domain": "sciencealert.com",
-      "seendate": "20261223130333"
+      "title": "15 Celebrities Who Faced Major Backlash In 2026",
+      "url": "https://www.buzzfeed.com/leylamohammed/celebrities-who-faced-major-backlash-in-2026",
+      "domain": "buzzfeed.com",
+      "seendate": "20261224T160000Z"
     },
     {
-      "title": "Public health officials warn RFK Jr. could undermine CDC’s measles plan",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORDBHazF3bmJqSTNhZERvSzk3emlCanV4TXQ4bGRIb2dUcS1La0lIaW8ya2RMYno5Y2RILWNlWjZCRkRiM3ZGSGpoNGZUN2tHbjMyVmpxT3oyRW9tYU52Z3NOakEyeDk4SjBZQ1o3Q0R6VG53a3YxZVo0WVBlc1gxOTVISFA1MXZqbkUwTXQyQkp6dw?oc=5",
-      "domain": "thehill.com",
-      "seendate": "20261224110000"
+      "title": "FTAI Aviation Stock Jumps 5 % as Jefferies Spots SpaceX in a Texas Permit",
+      "url": "https://www.aol.com/articles/ftai-aviation-stock-jumps-5-161246000.html",
+      "domain": "aol.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzYzB6UEpybkw2SW5GdzRVSHY3RE11VEU1WnZDZjA0Qkw3RTkwazdsNm5MSUEtS0x4VVE0VkR1RXJ2UFg1OXJEelluejZtN3pMNWc4aUUta0t0VkE0VHNTN0lRTDdTcXVselBUMUJpMA?oc=5",
-      "domain": "sciencedaily.com",
-      "seendate": "20261224053446"
+      "title": "King Tides temporarily close access to San Francisco Fort Point",
+      "url": "https://www.aol.com/articles/king-tides-temporarily-close-access-160630000.html",
+      "domain": "aol.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "Doctors say no cause for major concern after CDC issues mpox health advisory - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNXzRyZ1dHNXNaVkN1VEJBRi1HbWZZU2pERy1mX3lJcWJsZGNablQ1REhFMGtsR3BkU05XN2pGRFBEWW44eHM4WDdPU2NNbkhlS28tSW1fRW1fN2xNNHotdWNkcDhxWTJrR1l0M1JzYU5hWUdzQkYyR2NiT1dvNFVLN3p5RG9oYlVOSHJpWWlNUzZZTVhZWUZ2UGVpc9IBoAFBVV95cUxNeEl3UGRNN0xKSjRkaWNhQjVOcTNpWkZ4Ukg3TEFwcWRTYnJ5S0JnZnM1amlaYU5leWJjZUJJbUl0TzhSM2lzMlhiQnJSS3N5U3Y4VDJZQUdtZXBfQk53OEJYTG9ValJyeDlGRHVGeU9IeEVCOU9rUGhZNEszWkRhbzVzazVCeHpzeEtoUDB6WlRtWU1kUGFoMXhnczlZT0JB?oc=5",
-      "domain": "abcnews.com",
-      "seendate": "20261223212241"
+      "title": "Will Stocks Start 2027 Strong ? Here What 25 Years of S & P 500 History Suggests",
+      "url": "https://www.aol.com/articles/stocks-start-2027-strong-heres-160902000.html",
+      "domain": "aol.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "VDH investigating possible measles exposure at VCU Medical Center in Richmond",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWVhNcHFJdVdOV2E5OHdiZmNlRUhvRDVvQ1NyOFJvQmFwdzAzR2JQWmVHaDZMT2prT0RfQ2ttSnY5MXVOQ0xNWDNOMGs2TnpLcFMtWFE1WldVVnpEVjBYMzZiLXdkMWd1dUNpLXptd0ktRWVZYWpHNGJBWDhJdG1fZTU4YkJPNFNaeVd3Ym5FQ2ctcFJSMjJSQ0RyLTdUWTN4RUpCTGtqOWR6dGl3VXpKYUhVaUxPbnk3Q1IwMy1LdzY?oc=5",
-      "domain": "wtvr.com",
-      "seendate": "20261223195845"
+      "title": "Dow jumps 400 points , Wall Street on track for winning week as investors bet on Santa rally",
+      "url": "https://www.aol.com/articles/dow-jumps-400-points-wall-160424000.html",
+      "domain": "aol.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027",
+      "url": "https://www.aol.com/articles/magnificent-seven-stock-could-surprise-160449000.html",
+      "domain": "aol.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "The Complicated Ethics Of Ending A Friendship [ The Question ]",
+      "url": "https://patch.com/us/across-america/complicated-ethics-ending-friendship-question",
+      "domain": "patch.com",
+      "seendate": "20261224T011500Z"
+    },
+    {
+      "title": "Listeria Concerns Cap A Troubling Year For Salad Greens : Recall Roundup",
+      "url": "https://patch.com/us/across-america/listeria-concerns-cap-troubling-year-salad-greens-recall-roundup",
+      "domain": "patch.com",
+      "seendate": "20261224T011500Z"
+    },
+    {
+      "title": "Semi - Trailer Hits Joliet Viaduct , Judge Harvey Issues SAFE - T - Act Ruling After Driver Fears Life In Prison",
+      "url": "https://patch.com/illinois/joliet/semitrailer-hits-joliet-viaduct-driver-meets-dangerous-standard-safe-t-act-judge",
+      "domain": "patch.com",
+      "seendate": "20261224T011500Z"
+    },
+    {
+      "title": "Long Beach Sued Over New Restrictions On Public Comment At Council Meetings",
+      "url": "https://patch.com/california/longbeach-ca/long-beach-sued-over-new-restrictions-public-comment-council-meetings",
+      "domain": "patch.com",
+      "seendate": "20261224T011500Z"
+    },
+    {
+      "title": "Clip STAT Scientists show a surgery could help prosthetics feel like a natural extension of the body ( Dec . 23 ) | MIT News",
+      "url": "https://news.mit.edu/news-clip/stat-120",
+      "domain": "news.mit.edu",
+      "seendate": "20261224T160000Z"
+    },
+    {
+      "title": "This Video About Adobe Exposes the Awful Economics of Modern Software",
+      "url": "https://gizmodo.com/how-creative-cloud-became-the-canary-in-our-tech-dystopian-coal-mine-2000856312",
+      "domain": "gizmodo.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "LAPD changes traffic rules , axing stops for six common violations",
+      "url": "https://nypost.com/2026/12/23/us-news/lapd-changes-traffic-rules-axing-stops-for-six-common-violations/",
+      "domain": "nypost.com",
+      "seendate": "20261224T011500Z"
+    },
+    {
+      "title": "3 dead and 3 injured as Texas warehouse under construction collapses",
+      "url": "https://nypost.com/2026/12/23/us-news/3-dead-and-3-injured-as-texas-warehouse-under-construction-collapses/",
+      "domain": "nypost.com",
+      "seendate": "20261224T011500Z"
+    },
+    {
+      "title": "Ground stops at JFK , LaGuardia , Newark airports ground stops spark NYC travel chaos",
+      "url": "https://nypost.com/2026/12/24/us-news/ground-stops-at-jfk-laguardia-newark-airports-ground-stops-spark-nyc-travel-chaos/",
+      "domain": "nypost.com",
+      "seendate": "20261224T160000Z"
+    },
+    {
+      "title": "Luigi Mangione fled on very bizarre cab ride after murder",
+      "url": "https://nypost.com/2026/12/24/us-news/luigi-mangione-fled-on-very-bizarre-cab-ride-after-murder/",
+      "domain": "nypost.com",
+      "seendate": "20261224T160000Z"
+    },
+    {
+      "title": "Tahoe residents push back against new Crystal Bay Casino venue",
+      "url": "https://nypost.com/2026/12/24/us-news/tahoe-residents-push-back-against-new-crystal-bay-casino-venue/",
+      "domain": "nypost.com",
+      "seendate": "20261224T160000Z"
+    },
+    {
+      "title": "California man deported from Japan , arrested at LAX on federal charges",
+      "url": "https://nypost.com/2026/12/24/us-news/california-man-deported-from-japan-arrested-at-lax-on-federal-charges/",
+      "domain": "nypost.com",
+      "seendate": "20261224T160000Z"
+    },
+    {
+      "title": "Thrill - seeker dies after suffering medical emergency on Incredible Hulk roller coaster at Universal Studios",
+      "url": "https://nypost.com/2026/12/24/us-news/thrill-seeker-dies-after-suffering-medical-emergency-on-incredible-hulk-roller-coaster-at-universal-studios/",
+      "domain": "nypost.com",
+      "seendate": "20261224T160000Z"
+    },
+    {
+      "title": "DUI Santa arrested after crashing his sleigh on snowy road , slurs : Ive got a lot of s -- t going on",
+      "url": "https://nypost.com/2026/12/24/us-news/dui-santa-arrested-after-crashing-his-sleigh-on-snowy-road-slurs-ive-got-a-lot-of-s-t-going-on/",
+      "domain": "nypost.com",
+      "seendate": "20261224T160000Z"
+    },
+    {
+      "title": "Pregnant real estate agent , reality star describes excruciating pain after serial psycho bleach attack",
+      "url": "https://nypost.com/2026/12/24/us-news/pregnant-real-estate-agent-reality-star-describes-excruciating-pain-after-serial-psychos-bleach-attack/",
+      "domain": "nypost.com",
+      "seendate": "20261224T160000Z"
+    },
+    {
+      "title": "US home prices fall for first time in 16 months",
+      "url": "https://nypost.com/2026/12/24/real-estate/us-home-prices-fall-for-first-time-in-16-months/",
+      "domain": "nypost.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "Refresh your big and tall wardrobe for 2027 with DXL",
+      "url": "https://nypost.com/2026/12/24/shopping/refresh-your-big-and-tall-wardrobe-for-2027-with-dxl/",
+      "domain": "nypost.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "Three dead , three injured in Texas warehouse collapse",
+      "url": "https://www.nbcnews.com/news/rcna616203",
+      "domain": "nbcnews.com",
+      "seendate": "20261224T011500Z"
+    },
+    {
+      "title": "Gaza deaths rise under new Israeli government as U . N . warns of dire winter conditions",
+      "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
+      "domain": "nbcnews.com",
+      "seendate": "20261224T160000Z"
+    },
+    {
+      "title": "This Hisense Smart TV is 50 % Off : Deal of the Day",
+      "url": "https://www.nbcnews.com/select/shopping/hisense-4k-smart-tv-deal-of-the-day-2026-rcna616291",
+      "domain": "nbcnews.com",
+      "seendate": "20261224T160000Z"
+    },
+    {
+      "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US ex - White House official warns Northern Virginia could become a Chinese AI hub",
+      "url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
+      "domain": "tomshardware.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "Pentagon bans US military from buying Bambu Lab , Creality , and Elegoo 3D printers bars military purchases of popular Chinese brands with no expiration date , no general waiver",
+      "url": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
+      "domain": "tomshardware.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "Tiny tsundere AI chatbot runs natively on Casio graphic calculator chats at 1 token per second and has no manners , 155K - parameter model refuses to do math",
+      "url": "https://www.tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math",
+      "domain": "tomshardware.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "Samsung and SK hynix show two routes beyond today DRAM limitations at IEDM 2026 16 stacked cells from one , a capacitor - less cell from the other",
+      "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+      "domain": "tomshardware.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "China chipmaking equipment imports hit a record $31 . 5 billion US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
+      "domain": "tomshardware.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "AMD decade+ old Piledriver and Excavator CPUs get up to 6 . 5X performance boosts after AI uncovers code compiler optimizations pending AI - assisted GCC patches fix four missed optimizations",
+      "url": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
+      "domain": "tomshardware.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "Frontier AI capabilities reach 48GB laptops in 11 . 2 months on average MacBook Pro could run AI as capable as Claude Fable 5 by mid - 2027",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
+      "domain": "tomshardware.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "ASRock Z890M Riptide motherboard review : Budget Micro ATX board offers a lot for the money",
+      "url": "https://www.tomshardware.com/pc-components/motherboards/asrock-z890m-riptide-motherboard-review",
+      "domain": "tomshardware.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "Grab Apple MacBook Air with M5 at $300 off Best Buy discounts every 13 - inch and 15 - inch configuration for Christmas",
+      "url": "https://www.tomshardware.com/laptops/macbooks/grab-apples-macbook-air-with-m5-at-usd300-off-best-buy-discounts-every-13-inch-and-15-inch-configuration-for-christmas",
+      "domain": "tomshardware.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "I monitored my Windows 11 PC network traffic for 24 hours while idle , and here who it talked to",
+      "url": "https://www.howtogeek.com/monitored-windows-11-pcs-network-traffic-24-hours-while-idle-who-talked/",
+      "domain": "howtogeek.com",
+      "seendate": "20261224T160000Z"
+    },
+    {
+      "title": "Ive used Samsung foldables for 6 years , but Ill quit if Motorola Razr Flex gets these 4 things right",
+      "url": "https://www.howtogeek.com/ive-used-samsung-foldables-for-6-years-but-ill-quit-if-motorolas-razr-flex-gets-these-4-things-right/",
+      "domain": "howtogeek.com",
+      "seendate": "20261224T160000Z"
+    },
+    {
+      "title": "Save 42 % on Samsung 34 - inch ViewFinity S50GC monitor and fit more windows side by side",
+      "url": "https://www.howtogeek.com/save-42-on-samsungs-34-inch-viewfinity-s50gc-monitor-and-fit-more-windows-side-by-side/",
+      "domain": "howtogeek.com",
+      "seendate": "20261224T160000Z"
+    },
+    {
+      "title": "Linux couldnt save my 7 - year - old Windows laptop , but Claude saved it from e - waste",
+      "url": "https://www.howtogeek.com/linux-alone-couldnt-save-old-windows-laptop-so-handed-to-claude-instead/",
+      "domain": "howtogeek.com",
+      "seendate": "20261224T160000Z"
+    },
+    {
+      "title": "Fanttik Slim V8 APEX Cordless Car Vacuum & Air Duster is 40 % off , with 19kPa max suction",
+      "url": "https://www.howtogeek.com/fanttik-slim-v8-apex-cordless-car-vacuum-air-duster-is-40-off-with-19kpa-max-suction/",
+      "domain": "howtogeek.com",
+      "seendate": "20261224T160000Z"
+    },
+    {
+      "title": "Why I dont trust Windows copy for big files and what I use instead now",
+      "url": "https://www.howtogeek.com/why-i-dont-trust-windows-copy-for-big-files-and-what-i-use-instead-now/",
+      "domain": "howtogeek.com",
+      "seendate": "20261224T160000Z"
     }
   ]
 }
