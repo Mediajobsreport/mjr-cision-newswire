@@ -58,7 +58,8 @@
         "2027-01-05": "Why do trees seem suspicious on sunny days? Dunno, they're just a bit shady.",
         "2027-01-06": "I'm not anti-social. I'm just not user friendly.",
         "2027-01-07": "What do you call a group of musical whales? An orca-stra.",
-        "2027-01-08": "Did you see they made round bails of hay illegal in Wisconsin? It’s because the cows weren’t getting a square meal."
+        "2027-01-08": "Did you see they made round bails of hay illegal in Wisconsin? It’s because the cows weren’t getting a square meal.",
+        "2027-01-09": "How do cows keep up with current events? They watch the moo-s."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -284,7 +285,12 @@
         "Why did the man fall down the well? Because he couldn’t see that well.",
         "I am such a good singer that people always ask me to sing solo. solo that they can’t hear me.",
         "How does a penguin build it’s house? Igloos it together.",
-        "What kind of shoes do ninjas wear? Sneakers."
+        "What kind of shoes do ninjas wear? Sneakers.",
+        "What’s a cat’s favorite color? Purr-ple.",
+        "Why did the cat sit on the computer? To keep an eye on the mouse.",
+        "I couldn’t figure out how to use the seat belt. Then it just clicked.",
+        "How do astronauts serve dinner? On flying saucers.",
+        "What’s an astronaut’s favorite part of a computer? The space bar."
       ]
     },
     "would-you-rather": {
@@ -344,7 +350,8 @@
         "2027-01-05": "Would you rather always arrive ten minutes early or always leave ten minutes late?",
         "2027-01-06": "Would you rather find something wonderful by accident or make something wonderful on purpose?",
         "2027-01-07": "Would you rather have a coat with endless pockets or have a bag that never feels heavy?",
-        "2027-01-08": "Would you rather live above your own shop or live beside your own workshop?"
+        "2027-01-08": "Would you rather live above your own shop or live beside your own workshop?",
+        "2027-01-09": "Would you rather have to announce every door you enter or have to applaud every meal you finish?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -563,7 +570,12 @@
         "Would you rather live in a house with a courtyard or live in a house with a tower?",
         "Would you rather be unable to whistle or be unable to snap your fingers?",
         "Would you rather only watch films at the cinema or only watch films at home?",
-        "Would you rather only travel on roads you've never used or only travel on routes you know by heart?"
+        "Would you rather only travel on roads you've never used or only travel on routes you know by heart?",
+        "Would you rather always catch the green light or always catch the last good croissant?",
+        "Would you rather be great at winning prizes at a fair or be great at finding bargains at an auction?",
+        "Would you rather have to introduce yourself in rhyme or have to say goodbye in song?",
+        "Would you rather learn something new very quickly or remember everything you learn slowly?",
+        "Would you rather be the quiz team's geography expert or be the quiz team's music expert?"
       ]
     },
     "excuse": {
@@ -2360,7 +2372,10 @@
         "I got stuck in a car park designed as a riddle.",
         "I was trying to decide whether the email needed a greeting.",
         "I had to separate two nesting bowls that had made a pact.",
-        "I put the reminder in the wrong decade."
+        "I put the reminder in the wrong decade.",
+        "I was comparing train times from two different days.",
+        "I had to find the matching earring under improbable furniture.",
+        "I couldn't find the instruction manual for the instruction manual."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -3153,7 +3168,8 @@
         "2027-01-05": "Jupiter's neighboring cloud bands often blow in opposite directions.",
         "2027-01-06": "Red pandas can rotate their ankles to climb down trees headfirst.",
         "2027-01-07": "NASA's Stardust mission brought particles from Comet Wild 2 back to Earth in 2006.",
-        "2027-01-08": "The Moon's far side gets sunlight too; it is not permanently dark."
+        "2027-01-08": "The Moon's far side gets sunlight too; it is not permanently dark.",
+        "2027-01-09": "Wood frogs retain urea during winter, helping their bodies tolerate freezing."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3384,7 +3400,12 @@
         "Pluto's surface ice can turn directly into gas and replenish its thin atmosphere.",
         "In ancient Egypt, the dung beetle symbolized eternal rebirth and the Sun God Khepri.",
         "Flamingos get their pink coloring from pigments in their food.",
-        "Io's internal heat comes largely from being stretched by the gravity of Jupiter and neighboring moons."
+        "Io's internal heat comes largely from being stretched by the gravity of Jupiter and neighboring moons.",
+        "Mexico's Paricutin volcano began erupting in a farmer's field in 1943.",
+        "Saturn's rings are mostly water ice, mixed with rock and dust.",
+        "Jupiter's Great Red Spot extends hundreds of kilometers beneath the cloud tops.",
+        "An anaconda's eyes and nostrils sit high on its head, letting it see and breathe while mostly submerged.",
+        "Scientists can estimate the age of some baleen whales by counting layers in their earwax plugs."
       ]
     },
     "fortune": {
@@ -8072,5 +8093,5 @@
       }
     }
   },
-  "updated": "2026-12-25T12:26:18.409Z"
+  "updated": "2026-12-26T11:48:46.350Z"
 }
