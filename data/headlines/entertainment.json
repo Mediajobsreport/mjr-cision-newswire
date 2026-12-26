@@ -1,325 +1,139 @@
 {
-  "updated": "2026-12-26T10:53:25.347Z",
-  "source": "Google News RSS fallback",
+  "updated": "2026-12-26T16:44:33.199Z",
+  "source": "GDELT",
   "category": "entertainment",
   "articles": [
     {
-      "title": "Fresh Air Weekend: Actor Carrie Coon; Jazz singer Cécile McLorin Salvant",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaUd0QWEtRW00ZVJoZFVhcU5LQWpoNHpiYkc1Wi1jZFdkWkZCYWM2UnJCc1Y1Q2FKekZkTGpWb3NoVEtVWTRpSnEyMjg5UjI0cGs5dU5TcVJicGJPYTRnM1I2Q0k0UDdiMWVfT1ZDenQwbG9hWWVSenczeTZ5TVpMTC1zTVNpem9FNUlMY2NwaFR4b2U0ME5aMHZ5aWtfR3BNYmt1WHAxTGp1cmtPSzJQVFpXT3Fudw?oc=5",
-      "domain": "npr.org",
-      "seendate": "20261226100000"
+      "title": "J . K . Rowling Praises New Harry Potter Series With Apparent Dig at Films",
+      "url": "https://www.newsweek.com/entertainment/j-k-rowling-praises-new-harry-potter-series-with-apparent-dig-at-films-12874660",
+      "domain": "newsweek.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "Arts Vanity: A Love letter to My Favorite Music Software",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa192bzF4NHR2SE8zU3FrdjhtNHZhRjZpVUFGVkVyVXBZTVZDUjVJYnJRTXFHSTZlbEtIcVdVbWlnZUpnblk0UFloV3BKVElHc2hIU1d6MkhQMWJmRWp3eUJHdjRRRUU0blZ2ZTM2VzdJZXNldlhzX0FPMVdkU3NyUTBtcElCNzdsZWc1ZXAxLUdyUQ?oc=5",
-      "domain": "thecrimson.com",
-      "seendate": "20261226032022"
+      "title": "Comedians serve community at annual Laugh Factory Christmas Day feast & show",
+      "url": "https://www.foxla.com/news/comedians-serve-community-annual-laugh-factory-christmas-day-feast-show",
+      "domain": "foxla.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "Am I Obsolete? ChatGPT Struts its Music-Critic’s Chops",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQTDlld1BncHFTTHpjUXlPY0Q4WW03ZUhJTDhnNVl2b1hrZUhaV2t0U0FwOWFldkdLQ2UzRXVxR3lYcGxfR1Baem5seXhScGpfemdVTkRmWjJPcWNOcXpoaVZPRQ?oc=5",
-      "domain": "classical-scene.com",
-      "seendate": "20261225201245"
+      "title": "This Is U Ends Episode with Plug for Bloomberg Everytown for Gun Safety",
+      "url": "https://newsbusters.org/blogs/culture/annie-piper/2018/10/31/us-ends-episode-plug-bloombergs-everytown-gun-safety",
+      "domain": "newsbusters.org",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "Pop music is booming in Saudi Arabia — but is it supporting the 'Saudi regime'?",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjBhWnUtQTNEWldPZEdGNGpid3JoNkd2R2toZnR6dEpPcnlDc1BmbWd0dDdTNFhreFdLSzhrNWxmYWc1WUlkMmNLemQwM1ZVTXg5ZUMxRWFUamhvWVVib0tEd0RBQW1NZVZuc3hVY1JNU1Zwd0RFOW1jaGFiSU1GcXBURjRNOGdxU1Q0NTNzQdIBjwFBVV95cUxQVlIzcnBoY0tSdEI5RERDZXlhQld4Y1RnZUJjUTdMcUdSMmFvVG1tUGtzLUFwNElhaG85TTNSUFVYNUpBcm9HTDBlSkNzd0hWTGJablE0S1NHSUdaM2hNc2F5Zmc1T0g5UkpwaEFsN3VycWdMUDVjeFdUWkgtQlk5ZGxpSkVnODZkX0MzaElBMA?oc=5",
-      "domain": "dw.com",
-      "seendate": "20261226033837"
+      "title": "12 - Episode Netflix Masterpiece Is A Rare Zombie Show Where Characters Have Watched Zombie Movies",
+      "url": "https://screenrant.com/all-of-us-are-dead-characters-watch-zombie-movies/",
+      "domain": "screenrant.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "The most shocking celebrity deaths of 2026",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zczFhNXNuVl92S0hhU2x4VWJJem5OR2dtUlVMeFhkdng2WE9mQWRkREZ3WmJxRFRNcU9XUTFESEJibVFNUUJjWlJTcjJBdVZ0MGpETlBFeHJNOHRDSGRkU1dXS3UzR0FNNTJV?oc=5",
-      "domain": "ew.com",
-      "seendate": "20261226000428"
+      "title": "Hilary Swank Welcomes Third Child At Age 52 | Newsradio 970 KFBX - AM",
+      "url": "https://970kfbx.iheart.com/content/2026-12-26-hilary-swank-welcomes-third-child-at-age-52/",
+      "domain": "970kfbx.iheart.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "Punk rock band reunites with original singer for first time in 15 years",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUElxeVlnVWxYWk8wN2E0d0tDS0puU2RGZHdMcnlVc3ZPUFoyeHVocHlqc3VSUlB2M0pDaEVGcVp2MDV2RDYyQnJxTDR3TVJXRE91UGw4a1hiZUxiYmczRjl3X005aTVYOWZOeGZHc1FBSEs4Mng4WVpwb2c0OE1pNVBIQnNIYmxUZ1dwRjFSSVdfV3NFbXZzc0cxSG94MVM2QXVxd0ZPTm5YTzVJNERsb2RZNmdCbkhuRFl6RElYVnHSAdQBQVVfeXFMT01mQTNxemxiSmZfWVU0QU5ZVkZiUWJYYTJ3VHlpbHhPeHB0SHRtU3pmclRPYVRqSE1XMEN2VFpNajJaaXk4S3FxQlBHZDQ2LWhfZ2FPUTJON1VHbU1ETHpJU1QwRk5SSTBDWFRzQ05kdlBra0dVQUZWRFdELTZFUzc3Q0E4T3hBRi1mckJSVmtYMVd0N01IS01oT0VsWWd5UEdVc0wtR3I0VFQ2ZTNzZ3VNcnN4d1o4UEUxOFdVQlY0Yzltcy1xV1NSVEhEYXBBWlpvRC0?oc=5",
-      "domain": "syracuse.com",
-      "seendate": "20261226102600"
+      "title": "Hilary Swank Welcomes Third Child At Age 52",
+      "url": "https://newsradio540.iheart.com/content/2026-12-26-hilary-swank-welcomes-third-child-at-age-52/",
+      "domain": "newsradio540.iheart.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "Double album showdown: “Day and Night”",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeWtEZjg5S1RweUtKVklyUV82YmkyaEZpZ084SlR6cUtCTzVJZVBxYlVrQWoyMVBHTW1pNm93dFdDVGd4dVItYXRFMDE0S3FTUVNVR3ozYTROeHJzVDUzUXhCY0w1R29Ga1dTSEtvdUN4MWRzeC1ROEg3c1RoVnZjQWd3RnN2WFU?oc=5",
-      "domain": "vnhsmirror.com",
-      "seendate": "20261226070915"
+      "title": "Hilary Swank Welcomes Third Child At Age 52 | Twin Cities News Talk",
+      "url": "https://twincitiesnewstalk.iheart.com/content/2026-12-26-hilary-swank-welcomes-third-child-at-age-52/",
+      "domain": "twincitiesnewstalk.iheart.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "'Jaws' Actor Ted Grossman Dead at 95",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QbzJzSUdaWFFHbzZiRVNWQVYtcW1pRW5NN2Z3N1hDa3hrMXE5dWl1Y19RYkJZVzJCMVZ4ZTQzMHM5MldBeGpMY3dFNUtrUVlfZV9lajdkTnlYdTlCRVE?oc=5",
-      "domain": "tmz.com",
-      "seendate": "20261225193409"
+      "title": "Jaguars vs . Cowboys Week 16 Predictions , Odds and Stats",
+      "url": "https://ticket760.iheart.com/content/2026-12-26-jaguars-vs-cowboys-week-16-predictions-odds-and-stats/",
+      "domain": "ticket760.iheart.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU1N4RzZhak9VSEp3NkU5cUhXaXpYanFSSDVMcDJ5bGVhaWJUdjlTc0lZRXFQbklwVFhZTktmaTc2ZWdBYWIwRWtnMzZZM21aWmloVk9mc01Pc2dUQ3EzRDhnem5hdl9FbWNGLWtRZEVqeTBfZ2JoMkdzOTlob0EtczF3RU11dk9XM1E?oc=5",
-      "domain": "deadline.com",
-      "seendate": "20261225213300"
+      "title": "The Cargo Cult is Carrying the Third World",
+      "url": "https://newswithviews.com/the-cargo-cult-is-carrying-the-third-world/",
+      "domain": "newswithviews.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "At Fordham, Jesuit artist finds saints in Hollywood stars and ordinary lives",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNEZwNWJIeWNlcjdTMi1oaV96LXpQYk92TUZuUkJuWV9NV3dLUEpSVWhVMExyV0tyRFNMNTlGV2tnX3ZpalEwQ2JRWEZJUnFCQ2VNWG45VlRyc2phSnpaUjRveG5fZzZUekNfQVRZNTc5OVBybDJqUkVEQTNhWnRPa3hLQzFpeTlUVEMxMjNxMlI5RXRPS3B5X2RYZDcyTF9QX3lqek1n?oc=5",
-      "domain": "ncronline.org",
-      "seendate": "20261226053200"
+      "title": "Hilary Swank announces the birth of her third child",
+      "url": "https://www.kcci.com/article/hilary-swank-birth-third-child/74795356",
+      "domain": "kcci.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching Instagram post. Read more below.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPa1FiQWd6dXEtWFpKUWtxT2ZCWFZsNklwZC1aUmhHc2xJWTU4Ukg2elg4Z1ZVMnJGNGp6N05NM0dNZGVnQXRyRFlkN3drbWNzSjFmRDhOcWtYbnJRZkhxM3BlbFg4cllrc3cwdDctQ3lMckthajNCYnJrSk1SS2I0T05aWUU5NWNUZTY4clVKOS1kMGp6WnYxN3VTY1BHeXVxeU5hSzRTUzhkaHBrTXVwNHRhV1ZvVkNUSmdneXdRSVpYSmRoX0swbk5lTXAtMy1sMmIxT0JB?oc=5",
-      "domain": "facebook.com",
-      "seendate": "20261226090005"
+      "title": "Top 10 Stories of 2026 : Local rap group signs with Roc Nation",
+      "url": "https://www.timesleaderonline.com/news/local-news/2026/12/top-10-stories-of-2026-local-rap-group-signs-with-roc-nation/",
+      "domain": "timesleaderonline.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "Harry Potter and the Philosopher’s Stone (2026) - film-authority.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRG0xOFdVMEtXbkdxQ1BJeFRGTDI0X3dNZE5KUFRJbGJTZEp2YnAxRGVBbW9lQURzT091RFFMN25VcFJ2YWp5QnRCWEJkdFZtdy1XVk5odFhxcjRTVmRVWnIwX3lEV0JUbDZBc0tmRmh0c294MWZMSmkwLTl1S21JcEt6a01QMDF2RERn?oc=5",
-      "domain": "film-authority.com",
-      "seendate": "20261226090056"
+      "title": "MSNBC Ruhle : Yeah , I Scream Curses at Trump in the Shower",
+      "url": "https://newsbusters.org/blogs/nb/scott-whitlock/2018/06/11/msnbcs-ruhle-yeah-i-scream-curses-trump-shower",
+      "domain": "newsbusters.org",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "2027 Wild & Scenic Film Festival Art Exhibition announces 100+ juried artworks from local and regional artists",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbXpGclk2WDU0UzdOUTVCZE1ZNVJjczZHWmlPcExydjhudzl3emdVRjY1YmJtbEFSaHp3MlAweDFBX0FYSmN0UlV2LXVyUGR2Q3JmcENpaFIyY0dWc011ZzhQeE9FVnFIdm5nSlI3YmlmN2JoUzZwMTZnMXBPbjF6YmVvUV8zbUNnblhUYmVjUzBpVmhlcUFfOTdQMnQyRkpJTWNVS1hselVrdFhWNnFVOWszMFV2OHhIZUlMZDYyWW8wQ2lHZFB6XzB0a2EwbmthZzduSDFJcXlCbm1mcVNocUJIdm1jZUhseW50NS1ibm9veExWU09yeXFsWXMtdUpmTkNoVy1IX2MwWGc?oc=5",
-      "domain": "theunion.com",
-      "seendate": "20261226100000"
+      "title": "Saturday December 26th - Open Thread - The Last Refuge",
+      "url": "https://theconservativetreehouse.com/blog/2026/12/26/saturday-december-26th-open-thread-2/",
+      "domain": "theconservativetreehouse.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "Streaming Christmas Movie Filmed in Cornelius",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPblhHU2diam8xUG9QWW1TRUF1MFZJaUdMemdrVWtPRDFIZ2hhQ3ByUzNlaUoteWFReDFIMDZLM01CYTd5UkJ4OUEycEJhQ2lHbF9kUV9abTVWT19pMHFfZkVWOGtEQXc4RjdsX0FraUFRR2tmb0M4dFFrdTdfN2dlWE9wWQ?oc=5",
-      "domain": "corneliustoday.com",
-      "seendate": "20261225221746"
+      "title": "Weekend Update : December 26 - 27 , 2026 | Maine Crime Writers",
+      "url": "https://mainecrimewriters.com/2026/12/26/weekend-update-december-26-27-2026/",
+      "domain": "mainecrimewriters.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "16 Fake Movies Hollywood Made For Real Films, From Home Alone To Tropic Thunder",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZQXMyOTU0cjRJSk82ZVRBdzBjQ0RaMEdSbEtacDNmZEVpY0djdnlKTUk0aDBqVzZvZ18tc3JSU3h1RXowQXBfSTBLamF3N0V2eWdnbVd1Q1l5SHUyYTZ6OEx1OFdLZ2VkMEhYWVVHejRESm9o?oc=5",
-      "domain": "thepinknews.com",
-      "seendate": "20261226103827"
+      "title": "Central Iowans enjoy a rare white Christmas",
+      "url": "https://www.kcci.com/article/central-iowans-enjoy-a-rare-white-christmas/74795184",
+      "domain": "kcci.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "Faith, Film And The Movies That Moved Us In 2026",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTWtNZWpOLXJ2a21JLUJpZm5EejV2anc0OEpqQ1ozUm4zU2NtUHctYjRQaU1GZGRQb1FoRkFYUEVtWjd2aWJMV3R1elJoNVhUdXhYaG1jSzUzdWNxTm9XNkVFYzhOUzlTZzZTc2pSaGMyOHVYUHpDOGNfWjVHVnZyZm1LSTM?oc=5",
-      "domain": "religionunplugged.com",
-      "seendate": "20261226050100"
+      "title": "Gundam : Blazing Fist TCG Launches January 2027",
+      "url": "https://screenrant.com/gundam-blazing-fist-tcg-january-2027-release/",
+      "domain": "screenrant.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "Fifth Third Bank announces partnerships with CARS Tour, Roush Yates Engines",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY1F0bTIwYlMzSUpvYWJITTdrNzZzNlNNTkxxejJjMkJUTkUxaGg3clB0bWEweHBmWHh3RjA1WnZIQkdhQ2RjeGNrek9DVEZhVFpMOVpuOHpRenFabEJaTnpidTNHZXkwcnBjVWJFbTVDTUxQM0thY0cxUFRlVVBzUDktRVNpMHppdTRHZ3Z4MmlRTUVNTlc3VDRuUzlQT2R5b1JOVTF2aUlMU2drRWc?oc=5",
-      "domain": "jayski.com",
-      "seendate": "20261226093046"
+      "title": "Knick Christmas Day loss ironically proves why it not time for panic yet",
+      "url": "https://dailyknicks.com/knicks-christmas-loss-proves-not-panic",
+      "domain": "dailyknicks.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "‘Jaws’ actor and ‘Indiana Jones’ stuntman Ted Grossman dies at 95",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PbF9GWU1Cd2RoVHBCS0U2VEFhWkVCS05sRUhXLWF3YUYwRDZsMXBIcS1FQnRnbkc1RVMzNlc3a0ZlX2hzTFlqSDhwd0hBV0Y0bTIwLXlORVc5UnFoc3Q5elQzS2JOcWxmN2ptOWMtNVp4dw?oc=5",
-      "domain": "ew.com",
-      "seendate": "20261225222415"
+      "title": "AP News in Brief at 11 : 04 p . m . EST",
+      "url": "http://www.thegazette.com/news/national/ap-news-in-brief-at-11-04-p-m-est/article_29aca3cb-0cf5-52b7-a9ad-7c1ded080c85.html",
+      "domain": "thegazette.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "Audience gathers to watch old footage at Leeds Found Film Club",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16dDZEeXVwRExqa21TendJSUc3dXYtRjhDYXdTbkY0YjJfWXdHWDVnX1dQbklFMTNMcnRXYzNGZk1ncXRNbTZJYWRSSmJpRGJXVlVGR2x4RGVtRjg?oc=5",
-      "domain": "bbc.com",
-      "seendate": "20261226094238"
+      "title": "AP News in Brief at 12 : 04 a . m . EST",
+      "url": "http://www.thegazette.com/news/national/ap-news-in-brief-at-12-04-a-m-est/article_664a0377-d79e-5d61-b6d8-cf8607bc52ce.html",
+      "domain": "thegazette.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging For",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMnFodXhVR1ZXOFhMeXhDcE1CM1QyM2hoZzBHODR5cXBaRkNOcm82Z2NaWTFyNjNrQmNhU2NKNk9yS1hoa0FfMkFnRmhaUHE3WjdHR05CVEVoRzRTdTBDZ0x4UkVyWVMyeGFlZlhrZkhwN2tDNmw1MDZwMkZISnhzbnJQV3VGeUF6cWh3X3k1WGY2cjJyMHJ6Qmd2YUFaQjJtdDhR?oc=5",
-      "domain": "hollywoodreporter.com",
-      "seendate": "20261226071532"
+      "title": "The Black Watch Talks Avengers : Doomsday",
+      "url": "https://92q.com/5923612/the-black-watch-avengers-doomsday/",
+      "domain": "92q.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "Are You a Jirai Girl, Chihara-san? Anime Music Project Releases 6th Music Video \"Sayonara Princess\"",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZzcwSU5DdlhvcWYzd2t4ZUlib2xhUEFna3BQaEU5VGRSMURPYmQtSldrM05ta3VmcWJwSTBLVERkY1psU251LU1vcTJQcHdVb0NoQ1JvZW1wN1ZublNKQ05OVDRsMWhCRm4xcEF5bTNQTjRONXVYSDVyejZkQ2h5cFRCa3dJZnllVHJLVzVLM3d3YVVrRjVybC1nNW05Yk4zWjBSZFU5SDRaOWdPOEZQSWl3bnMxcnk4S0I5VjU1NEtBd25qa2w2T3hGb1M3UDVWNzNN?oc=5",
-      "domain": "crunchyroll.com",
-      "seendate": "20261226003400"
+      "title": "Escape the Everyday and Discover Treasure Camp Restaurant on the Historic Suwannee River",
+      "url": "https://www.wcjb.com/sponsored/treasure-camp-restaurant-lodging/escape-everyday-discover-treasure-camp-restaurant-historic-suwannee-river/",
+      "domain": "wcjb.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "Utah native, 'High School Musical' actress nominated for London theater award",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQngwbV9NWVZneUJ5Y21vblRYR256aUJDeUdCaEloNU9kd3lHcXpVb3pTODRjM0ItR1VWUjlwMXBxLU8wWmNDdWdhTGk3cGlZT01lQ1JKUUpOZlpveGVXa01KZV9UMXpyMXRZWThFMlJYWm13QjNzeXhLNDRfM0xQSV9iQlN0U3BwTUdQVWx6bjh2UUU0aldPWDBhZWtlaTJNaUpjbGtxVWlpLWlLel9Rbw?oc=5",
-      "domain": "ksl.com",
-      "seendate": "20261226052900"
-    },
-    {
-      "title": "A Chichester composer's journey to making Minecraft music",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jUTgwOVBpYk1uNHNadXJOaUZmYm5nMmJyVURmZWtQVEd0elRQdnY4dS1CbzhPcTlnTE10eE1nRHh2VVI3eDRYZTdleGR6N3oyQ0tPRVphclRUc28?oc=5",
-      "domain": "bbc.com",
-      "seendate": "20261226072751"
-    },
-    {
-      "title": "89 Of The Most Surprising Movie Details You Probably Never Noticed (New Pics)",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XUGFrQ0hhN0lyYVBDVHpCNmhSXzVyaThnejgxdllWbDQxS1dXQ01CVVVQNWNMcV9vVFBoQWFXUUlHZTF0S3FSeENJazJDb1I4SmRsT1hWbTBBc0N0dFkyd3JQYzVRZjlXQXZlWA?oc=5",
-      "domain": "boredpanda.com",
-      "seendate": "20261226035107"
-    },
-    {
-      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEZsLXVZX2w0ZUFJMlRNWjBKV1c0aXNtb2JUU0pTTmZZZF9NWV90ZDR3NXlHSVJSRUs5Y3NIaXpQTklDWVpRUXFGcW1YdTZjRlhDOVJXZkp5Tm1TbnE3T2trY3NtY1JMMno2YXp5NWhERjJpTXB4MVRhNERkV3NDNmVvWTAzZmNNNVo4bkJHdDJ0cnMteU1KaWlYbkl6blkyWXB0aDJPSXEyLTNGM0NOby1VV1VEM00?oc=5",
-      "domain": "the-decoder.com",
-      "seendate": "20261226101936"
-    },
-    {
-      "title": "2026 film festivals and markets calendar: latest dates",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZkE0MTRabzdEUTJEbGxOQWd3dVVIS25BVlhYRlg5U2hXbGRQSk9ibi1iaUNLemwzMC1VRFhiRUN4VWZCajRMLXJlZU9sdkt4VG9PUXM0RUJBTnQweUszU0pGbzZxUlMwTDBIUXJkQjVPLW1kTjd6NHcwQUZLOWJ5dEZrMzdMMUx4SjFvQTZLVWRlb2xLVFEtbWtXWUk1UWtKeFNXYQ?oc=5",
-      "domain": "screendaily.com",
-      "seendate": "20261226091443"
-    },
-    {
-      "title": "A Soft-Spoken Actor Embraces His Inner Bad Guy",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzdlVGQ5SjdxYzJDY0d4R2toRERyaXFRdmRkcFpYeU9PSlJaUVBqV1ZwMFV4OF83NUREQVhycHBQcUNfWE82azZaRExwTkxiTzRZQm9JdUMzbVNtS3F2LVZwdTQ1RS1qSGZjdmUwOVQ5UENCNUJ5T1E2aG95ZkQyVXJOUDQxbnJHM2JqQXpNc2pyZjFWRGVDUA?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261226100057"
-    },
-    {
-      "title": "How Yorkshire helped shape the history of television",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUb2k4UXdQaHprYXRmRUU5WHlCdkgyRHFuNjRCRnRoU0FMd0M4VEc0SndvclJVbUpEd1I3a3FQV1pQNlprWm5LME1zZWZoRC1wN2xsbTlKTi1NckE?oc=5",
-      "domain": "bbc.com",
-      "seendate": "20261226071910"
-    },
-    {
-      "title": "‘Jaws’ and ‘Indiana Jones’ actor dead at 95: ‘He lived a long, adventure-filled life’",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1hxQWdNRnlfZUJ4TTNRMzdQelVENUt1T0ZBdXM0NWcxVTVrS29Tbzk3enlreW9YSHFuWmZGUGlkaGpLM0NNcHdtdVktWFppMkpDaEJXekZLTnR1ellXWFZ5Y3prNTUyN1ZPNy0xd1k1UVBnUEhPQXEyZ3JISHJ5YkJFTlBQUTkyeVpyVDFzVlFQNmhEV09ZbHlBal9IaDVB?oc=5",
-      "domain": "pagesix.com",
-      "seendate": "20261225211800"
-    },
-    {
-      "title": "Ulster County Film Summit draws hundreds",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZXhYb0VZUFFad0pNVGV4VkczWjliRVZtZlBkYV9vdmRuaEkyRlF2U3YyOWtXSU5JTmVscE5xazhxTmJzMjlUdEsya01idjdJeXRJeDUyQ1VCUXE4cUNwRlFCa2FKbmlieTA2ZTRMdmRKalc3RWNNLVVVZG9XS2tueW9NMFU?oc=5",
-      "domain": "midhudsonnews.com",
-      "seendate": "20261226090027"
-    },
-    {
-      "title": "Historic Wilmington fire station hits the market. Take a virtual tour",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeTQySGRHcDhhZURWVEpubFoySTd2VVhVRzd5R2RBMWxTdTZZajdkOWFUY0p1bS1PYW1EZEh0X0htSXVqM0pRUk4tUDNyV0d6cnRkSFVVU3ZiNm55cmxrLXRCWERsSmJ3LU1Sb043NC0tUnQ2RURRbHpGb2pIdnlqUWF3?oc=5",
-      "domain": "heraldonline.com",
-      "seendate": "20261226100300"
-    },
-    {
-      "title": "Interview: 'Your Mother Your Mother Your Mother' Filmmaker Bassam Tariq on the Miracle of His Movie",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZUJCMVNXTWhQbjY1Uk8wTU5PdXloUDZ5bUp1N0xFSEtiUzlpRG5nOTBBTnBycmlnd0dEV19uWHI5cnlLdnFtXzBraGEzTm9xckg5U0VPTkhsWWpTeXNKQTh2aTRCMUdWUHE5clhGOTZvTXFidk5WSWxuazBrVFdUTnVDdzBvY2lJVDdIalVEb1lwQlRmYkVwT0F5bzdqeFNXY1JLNWNTdXh3aXpTd1k1OUdmU1FTbVZwNHZwSDRTcTBJQ3BzRl9CMlUtanI?oc=5",
-      "domain": "awardsradar.com",
-      "seendate": "20261226070115"
-    },
-    {
-      "title": "The Gay Sisters, from Chicago's South Side, shaped gospel music alongside legends",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMjBjQ0pwTkpRUlVkSmp2ZmstRDdvenUyeEtQTHhFZjZLUi11VXVKem9xVTE0S2YyU0otT3FjQkN3RS13TC15eWNoUUpmWGR6RVYxbi1qVXprZGpaRThkMGdIcUxLMi1ib09uUml1d1BqOXlTeERPbi1MdV9JSUphS1gwZWpLV2cwa1E?oc=5",
-      "domain": "cbsnews.com",
-      "seendate": "20261226043254"
-    },
-    {
-      "title": "His Previous Movie Was a Surprise Blockbuster. His New Movie Is Going to Leave Audiences Furious.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHZqUmFlN2wtWWJGTU9TaUN4dnctZ2g4NFowOWJaZmJUTG9DNUI1YTJzY0prNTNfNUhPek11dkdFQlFFYThKSFNhS2VIZUI1by1wZHBiNC1DMlIwRGxSRkVOLVlWTUUyNVB1YlQ2bm9CM3dqMjFBVnFaMG5RTVVWNlJxbTlTbno3Z3pNdDhLY2pLQ2tRb1VzSUkwTEY2eHRVR0FPcUFn?oc=5",
-      "domain": "slate.com",
-      "seendate": "20261225150000"
-    },
-    {
-      "title": "Kansas City families celebrates Christmas with movie theater traditions",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVV9qRm1CWHF6b3B1MVdOU0s1T3FDSHFXMm4tZ1FFV2U3OGl4TVpPbUJvOXBsemJfWGJ3TktCajZkUGZaRVIwOWlwTG1tOGhFeHhuRUc4djdsWjlYR05VaTR3OUNicXZ1VzlCNThCT0VXdW5MZ3VZWHM2U0JOYkxxZFV4cnBMRC0zSVFXaXI2QWlpc1FuR04yR2dkY2QxMjdINHfSAbYBQVVfeXFMUEVfeUltVktEaUtBZ09CdXp4RXl0UE9aZ0ZkMlB2eGNVTXRNbUlvamhLMHJVZW1sQWN1STVsZXZpLXdERjBubFBpLXI4T0szbDdJbG1wYWw0d3lGbDFLcDkteHpYcWdBTGo1aEhmUmdyQThUY3lpdmlQbE5GTEtDRWpPTTVRWlV1dUp2YkFUamt0YXQybWdpZDFTbEFja3E1WERiZEQxUm16Zmw1UmVoaVZpSU0yZHc?oc=5",
-      "domain": "kctv5.com",
-      "seendate": "20261226001900"
-    },
-    {
-      "title": "MARY releases 'In Venus' goth post-punk album - SIDE-LINE",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zN2xXVmd3dmJIMWZkLWhtODRVU25vaWx2QUVkdmdiSGNrM2JSWU1HcHlRNjh6R09CbXB0VXpMNm5kZkdnVGZES3JDS3BwSzdFdXVUQWM3ampDQQ?oc=5",
-      "domain": "side-line.com",
-      "seendate": "20261226075204"
-    },
-    {
-      "title": "Movie screening, monster trucks and more on tap",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnFBOS1EMmV3Z0s3OG1lcXZxdlVYc2QwX1pHdjV3VF82NzR4aVlGQmViQUNFU1VlbHFzZWtieEc4Um4zQ21Vc1VFazlnTTZqRXotZUhjczF2Q2VZWUpYQmIzckRHN0hMX2ZUZG45c20zN3ZReXB4NmhNbGw3Z1k1LTIySUVIemNIQWJHLVVScXYzZS13RlpqbA?oc=5",
-      "domain": "vindy.com",
-      "seendate": "20261226082625"
-    },
-    {
-      "title": "Rockin’ New Year’s: Plethora of live music options to ring in 2027",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOHR4ZTFRWXRmdXFzRWlRbGdJeTdlWDZIWUFXN3VtWU9GWTk2dTRtNzdBSng2Zm1aYUxvRlpCLVFNSDhaLW9vX25ITGpuUDVkb0FvZUtWSzFUanpjYkREdHprUHZnRVV4VHZGTUFBX05vUFNPbjlncEstOFpzeFcxT3dDWnEwdEJaMGpYUlpQbmN4Mk5XQXNHdm5jRXVIUXNpeE43UmQ3UWpMemV6LUVGTXpyMkwtOFFhSnlpc3gzYjFwYmxxTTN2bEpDV1pnNkg2ZG92c3pBc1BHOHNqUUlHamZLaUFGOXBDMmlMREVYbVUySTcxUS11RU9B?oc=5",
-      "domain": "rutlandherald.com",
-      "seendate": "20261226050000"
-    },
-    {
-      "title": "Voice Actor Hina Aoki Drops New Music Video \"Arena A5\"",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOHcyVHlFbFoyTklvc1FiVlVSYzdXbDh2R1BwRHVmbHZJM0tTTFhTRlF4dnBBR0wwVHZWUFlBcXNCMldTaEVfeFMzS0xkTjdIdjgtLUxtVUctUkJnYWNLQWdHLVhpbk5YQkxBVVJwTFRqOGdXTEd4OVV0d3pUX2M0aVVqTEFrQ3picFNTeERBSWZOaG12Rjg0MENadU1uUQ?oc=5",
-      "domain": "crunchyroll.com",
-      "seendate": "20261226011600"
-    },
-    {
-      "title": "What To Watch Saturday: Weeds Vet's Lifetime Movie, Family Film & TV Awards, And More",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd01CTnJYZG12dHVWM1YwVkNOTG1HUllOOWJuaVFUWXlLOGxBSzI0SEVFZWZKYTlSV1l6RFloM1ZMS3IwV1N6RWNaM05QV2tXRGRmMnlvdDlpR0hBVk05cGJaM0NIQzhwVFFSQzBBYUR1QUROR3pCa3JCSFJpdTJkZzFYbjF2bGtZZnBsdkphQWx6UQ?oc=5",
-      "domain": "tvline.com",
-      "seendate": "20261226080000"
-    },
-    {
-      "title": "January 2027 Streaming Guide: What’s New on Netflix, Hulu & More",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONnQ4bzRseDlGb1NIY3BSS3RlbzNBWWpzbGFnWUJOaGY1WjJIODhWci1ScHFkTDl4M2pRR3BwU3A2bmNKeXJsVzhYQkFKVUFmdGlBVEgwYlhnSF85bmtCdENCY0NGcXFaMzFQaW0zZTlTMW1EQl9nSTQtd2dvTlNSN0JiZmphNDBkdlBFM05hLXFscUluQ3c?oc=5",
-      "domain": "tvinsider.com",
-      "seendate": "20261225220018"
-    },
-    {
-      "title": "Just 17 Really, Really Great Movies You've Probably Never Seen Before That Are Streaming For Free Right Now",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONnpHdlc1OURwVlJRMG40N0VlYnllQ253OXFKZEwyQ0dHdFdpSDZncDZMejk3RHNiZGJYM0FzVjlXQXNlLUZCLWhtbVdvRE1KaFN4eXI5d2tTSXV4QkNGeHNLdUwzYlU1NmJIbmU3bEZJbElYZTItcVlIUHVqX1BpU1IwSQ?oc=5",
-      "domain": "buzzfeed.com",
-      "seendate": "20261226021806"
-    },
-    {
-      "title": "Tom Cruise’s \"Digger\" Arrives On Streaming This Week",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaHpoMmFOa0dEcVFwdWRpZjZLMzBBbS1jc3RPUlhsaDNlSFdIVjhuS2c3dTZCQWhkMWFJcEhNaUE0UWYzcmxodXRsU0xta0lpdjZTYkc5TWNnaE1wS1pyeTdqTW1QRmRsclp2bWJ1WEZfc1RLVTc4eW5pMldKY0JVWW83ZGVXZWJEQ0VBOFE4WkZib2lUSmRQTWN4WnVTd1g2dFUwQXlsTTA5d1FJZGN2aUJqaUVqaUFkb2NXNGp3?oc=5",
-      "domain": "forbes.com",
-      "seendate": "20261226100000"
-    },
-    {
-      "title": "‘It was psychological warfare’: AJ Odudu on her I’m a Celebrity jungle nightmare",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMDhUS1VuejlCelg1aUxvTHVMMWwyOTRpWFYyU2RRdzNQZjlCMGZJM3ZRUjlTb2tDWmtkOTdKZG4wSmQ0dnpkQkNiT2JBMzJUWnhKcnExWkV2MEpUaS1tMlYxcWc3X2lpRVFSelhwS2FoTEdqdE4zbll1R29oS1ZITUpxRzZhUlY0R1RmQ016aVFPa1hwT1BzZldyTkZIc2t0dURuZm84Qnl6YUtWS3Y4d0Z6YmFVdGVZRkE?oc=5",
-      "domain": "theguardian.com",
-      "seendate": "20261226080000"
-    },
-    {
-      "title": "The 52-year-old “Yellowjackets” actor shared photos on Instagram of her holding the baby in bed and in front of a Christmas tree.",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNb0FLX2JHNEV4Y1NHS0FaV0pVYUphVWhqVFE3NjFMVXhFc2FOUnU1QWh4SkQxQ1pZd2locE1vX05odjdSVEFCTi1FTWs0cFhDSzAwTW05akp0NHQwU1JEOVhvbl9qcjNXNHNYbmdSc0s2RFhiM3Z6R0lISFpaZmQ0TWh6eDJuaDAyUDUtOGxmWF9BWFNLRkpZSGlUaFpEVWxES0lKT1hIY1ZMUjdmSEI3eVVLLWJtTEtFbGRwejl1T0NoNzlTWEpzVjF2aFppWGR1X3lLcTBhOEg2S0VibC1F?oc=5",
-      "domain": "facebook.com",
-      "seendate": "20261226073507"
-    },
-    {
-      "title": "Gemini Joins Masked Singer UK: 9 Videos, 6 Integrations",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObTFyekxBQmZTWF9IN1kwMXJkbDNqTFBva2xxYWE1Y1FPNDBGVDRZWUdEZXBKYmFMSzdfQmg4R3RkMHNRU2J0Z0E3SzJNZTJvS2hOY0tGTDFOenNkZzlyQzRaMzFYYzFJYTQ3SUZ4Q1FfT1ZibWI2NDNTR1lzSVpGY3JsazlwYzJoQXlJNnVFWU5aemFuenc?oc=5",
-      "domain": "shattered.io",
-      "seendate": "20261226051339"
-    },
-    {
-      "title": "Earworms stuck in holiday music heads",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYVFrTkI4V0lVeGFWVmhWNnF2dEVMZjVpOFljTkRrNjdEV25nVVo1ZnNNeUxqZHhELWh3NXJlMlRGbXlxdjYxOThoN3JQVXhlRXdqM3ZaWmRqaTZqbkMzQ1E3YXVOWVFLWTNSVG9uN3IxRFZVZWF0bFlOSmhCbTdjVDVmQ2NDdkM5dDhrUzlnT1NUWXFEXzhKanRHcGNYckRqWmlXRjZWQnlDYnpMdDZiMG9NdG1pSUI2UlUyb05FbGxQLUhhTWc?oc=5",
-      "domain": "11alive.com",
-      "seendate": "20261226092200"
-    },
-    {
-      "title": "‘Jaws’ Actor and Roy Scheider’s Stunt Double Ted Grossman Dies at 95",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOEhfSHZrdGJDdnpiLW9KeDRfVWo1bzhyTVlIQXZRUk5MRXBYZ2lnTlJTUDRSdFBZMElJcmhzU0dNTmdvYTBYVnhtQnZzN2x4eHZiNVRqY3JxWWQ3V0ZtcnFLOHQxaFdVWXNJdll2MDdqM3JiY05iRUhVbDlHTHUzdQ?oc=5",
-      "domain": "people.com",
-      "seendate": "20261225212315"
-    },
-    {
-      "title": "Watch Animal Oddballs TV Show - Streaming Online | Nat Geo TV",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVJGYTJheHVEZmdMSC1VLUNKUVFQbzVZUlZtOE5XLUloNDRNSUdGUzRTV042MnpzdE1fVnBoeGtqQklYcDdrMUlNcXZyNThEU2JEVGxCb2k2TmRvLXNvLURQTjJGVW9rNGNBemhqREEyTTBlQTBpaTJpUGZ0OTllUGlRUE1UQQ?oc=5",
-      "domain": "nationalgeographic.com",
-      "seendate": "20261226081021"
-    },
-    {
-      "title": "Christmas music, Christmas-adjacent music, and plenty of great jazz too.",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1md3VMQ3QwU2ZIcGtoR3BfMzNndzg4OHRycW5fdjlpVHQ4YXdMVHBlSGZ6X0ROdDNudEJaVVVtTFM2czJiaU5UVGR2aTd6dW01bXlUTU1lSmJreHBORGFz?oc=5",
-      "domain": "substack.com",
-      "seendate": "20261226102032"
-    },
-    {
-      "title": "Television and radio – Dec. 26, 2026 - Honolulu Star-Advertiser",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQTVPZERnbjllS0hRd1FkQ1Y4ZjU3UERURlZfUzkxSld5SjlSLXJjMVBrb2NVY2FkalpWd2d5UTdicDdTQmhVQUpjTTlKNjRubjVweDcySkF0ZTlVZzJySzFYSTZ1SkpQLVV4YnJjUVNDclB0aTFTQkVnUWh1dlM0dl9HX0l4SV9UcGc?oc=5",
-      "domain": "staradvertiser.com",
-      "seendate": "20261226101222"
-    },
-    {
-      "title": "‘After a panic attack, I turn to music’: How Oct. 7 survivors turn trauma into song",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vdFRqWWNsNjZnd3F6SjRBZmRrSHZRTkc4MFdRUjZIcWdsWFJKNThKNkJKcFJHMlJ3TlNucGh3OEpqVENaQzFPZHNBbER0Vldnc2ZrTEUzZnRVYXJxUWZzcw?oc=5",
-      "domain": "ynetnews.com",
-      "seendate": "20261226100827"
-    },
-    {
-      "title": "Celebrity deaths in 2026: Remembering the stars who died this year",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTGtSS1NHUDAwNUVxMEsxYlBkMG1kSVR4blZtZk9SbTlveTRVajNfaEhlekFRalc0R1RlSHVZeXRQVmZUZGVhYmNudmtzd2g1aGMtR1ZpZUVTN2pfcWlrYjZlOXNqcVIwTUVwZGQ5U29FU1ozbElMWmRMbmRxeE9oNlZhR25ORmpwcDNOWk1GOFZZZ1E2bFl6VU1fNThxZjd0TWNpR2x6Z0FOaHgzVTZIZQ?oc=5",
-      "domain": "standard.co.uk",
-      "seendate": "20261226082832"
+      "title": "Christmas cold doesnt stop celebrations at Orlando ICON Park",
+      "url": "https://www.fox35orlando.com/news/christmas-cold-doesnt-stop-celebrations-orlandos-icon-park",
+      "domain": "fox35orlando.com",
+      "seendate": "20261226T063000Z"
     }
   ]
 }
