@@ -1,19 +1,25 @@
 {
-  "updated": "2026-12-27T22:44:37.134Z",
+  "updated": "2026-12-28T02:34:30.894Z",
   "source": "Google News RSS fallback",
   "category": "entertainment",
   "articles": [
-    {
-      "title": "Hollywood’s New King Wants You to Have a Good Cry",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMDh0WWVKa0dkTlJkeHV1VjFXNzdlQUU4MUlKd0JlcExjVld6RGo3YUR5UGZDeHRVZmdkLWxpVnFuVFpWdUJYRDBTN3dYRm81X0o5R0lzMEdOSlFLT20yMGh3LVQ5UmRNblZPdE1pMWdfaV9SNUc1azNObzFVLXI2bzFiRWlDUlZuUUZFTlNn?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261227200639"
-    },
     {
       "title": "Dune 3 Puts All of Hollywood’s Hottest New Stars in One Movie. One Towers Above the Rest.",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOWZ4ZEljRFZPbmIwdW1iM0dLVFdRMWYtQzgtQnpUYkVSb0ZHekpqN09yVEh2bFo1TGlBYnk4cDJ1NVpRcW9UU01FYXRZdzRLaEEySUhWQTBvQlYxMmdzRUduYXNDNnQxczBGSm9YUnM4bDFCTDducFhsT1d6MU9fRzdxN3RhWWg2U1lzQWFsNVJjODJSRVlBVllDRThWMlBtVExlTA?oc=5",
       "domain": "slate.com",
       "seendate": "20261227105000"
+    },
+    {
+      "title": "HBO’s ‘Harry Potter’ Debuts to Very Magical Streaming Numbers",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaRXRESjVzdFJQV1N2RW1BMnM1Vl9ieEZQaThTcTB3VzlVZ2ZmUmZIaGNaSDhyQ3NOTU9vck9CV1g2NnBOSXd3aFJyNDRDZWdOZVY3YjFLYVB2YWYwdUl3T0FJb0dxQVVKczN5X1FJWnhDdlhpdVVCQ0xB?oc=5",
+      "domain": "collider.com",
+      "seendate": "20261228004500"
+    },
+    {
+      "title": "The joys of discovering a movie that's 'new' to you even if it came out years ago",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSXV2RU5RdlZYaUtQbHFYZHVGalAwbGNLSkVYMTRoc3Vlb1A1Z2M3a05JYUh6cFg2MWRqTTZ4SlJoRXFnQ2Ytd0Q4N3JUOC13dHlNYm1qUUF0WUxHcHF2TGhNcjdFYkMyTlBCY0RVM2FoREg2V0NtYk93WUxMTVdXRENOeXcxTEhqa1VzOS1GSkxMRFQ2NXJyNlE3TUY1TWwyUWVVVUNDeTRkVklLYmtBWmFvNE1CQVVOZy1lTnI5X0U?oc=5",
+      "domain": "npr.org",
+      "seendate": "20261227220118"
     },
     {
       "title": "Why a country music singer is retiring at 51: ‘I gotta get out’",
@@ -28,118 +34,40 @@
       "seendate": "20261227200912"
     },
     {
-      "title": "The joys of discovering a movie that's 'new' to you even if it came out years ago",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSXV2RU5RdlZYaUtQbHFYZHVGalAwbGNLSkVYMTRoc3Vlb1A1Z2M3a05JYUh6cFg2MWRqTTZ4SlJoRXFnQ2Ytd0Q4N3JUOC13dHlNYm1qUUF0WUxHcHF2TGhNcjdFYkMyTlBCY0RVM2FoREg2V0NtYk93WUxMTVdXRENOeXcxTEhqa1VzOS1GSkxMRFQ2NXJyNlE3TUY1TWwyUWVVVUNDeTRkVklLYmtBWmFvNE1CQVVOZy1lTnI5X0U?oc=5",
-      "domain": "npr.org",
-      "seendate": "20261227220118"
+      "title": "2027 film festivals and markets calendar: latest dates",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb0N2elVnb2c5SEZCWTZSc3ZZWkZZR2ItVURYUXg3Nzh1VkllcGMweFp0SllucVp2RlBaaHduSkJHN0d6LUZxallVeUV4X2F2WGRsZE80QU1rZG9ieXFvV0owdGhQTGx5cVJWQkhBMHY0UmQ5djVWVC1YRXliZzVhQTJJSWdMTlNyYzF4T2V4R3ppOWNnNnNzXzM5bGUtYVlaZmVVWQ?oc=5",
+      "domain": "screendaily.com",
+      "seendate": "20261228001059"
     },
     {
-      "title": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaEdPeEZsck9xTnVRVF9YZUUyNjNvZmpFVFdsOE9PbXEzc19qTWptUEVhT1J3VmRDdWM2RnJaazJNQVZfQzBfTS0zSmo5S2k2N183Q25teXlBTEV4QmZRUWgyVkxrTHpKU0ZQU1FQRkZ5dmktTzFJeVdFMm5CWUVydGR2ZHR6X293VWU5b2d2aGZQd2ZmNFVfU0hnWTFtWjlQSmRmdTRRWjYxUWJiQzBYdnc3TkZCaHhHRW44QXZnYm9KdEhyMS1HN0tBVFktcXU1RnZSbkFLLTN4ejRkYkVPMUpmWjhyYmZnUHNXc1FDVQ?oc=5",
-      "domain": "forbes.com",
-      "seendate": "20261227173600"
+      "title": "Celebrity Row: Sunday, December 27 vs. Brooklyn Nets",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY2ROUVhqOUhsbmVlUmpLaEIzSk9oR3RQTUh3Unl0U19rbDB3WFphWXZTOElfOEJVa0owdkl1ME5JenB6Q1NlSlZsaDFxRFVFWTZSZUZYd09ieVBBQ1d6cDFpZHhXWm0xUXA4VUFRMTF5OWpEMG51SnYzazI4WHMwaG12SzZXTTNhVU13?oc=5",
+      "domain": "nba.com",
+      "seendate": "20261228004911"
+    },
+    {
+      "title": "Bing Crosby Earns First No. 1 Album Since 1958 With ‘Ultimate Christmas’",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMHQ5cmtWSHdWZlpsYkMzSFVuNExla1hCX0FqczhuNHMtWm9IcU00ODgzbGRDakhKWkRBcU1IQzVsREZUaVhpYkNpU3RJTVZHX3diTVI3LXFFTjJOc3NNczhrMnZ4UkxBb3cyOERueU1iT1RqZ2JNbEdBZi1rXzIybUoxa3hleTRuTWNWbWJJVUh5Z3A0U0paaE51cGtISm5MeUZmeEJqM2RET2RXYlUzbUdtN2VGVUlfeWRaSzBB?oc=5",
+      "domain": "hollywoodreporter.com",
+      "seendate": "20261228010137"
+    },
+    {
+      "title": "F**k the Controversy, \"Werwulf\" is Great (Movie Review)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTlpQSHM5VkxDb1lGc2g0b2JGXzRaQ0FQZjdXRVZzNUJXZmd6enR5ZmRyTXc0MlVOeDdVd3ozSU1Vb1Bzbk9ucVdZRW1oYjRrX09UaXp0RkZkaW5naGFXcFBlMVdJUV9ZdEViYWVzS3J1X0VnZ0VGaU95ZmlHc2E4MEVVUmVDTUFTOV91TUhkcHhHaEplSVE?oc=5",
+      "domain": "ratingsgamemusic.com",
+      "seendate": "20261228014902"
+    },
+    {
+      "title": "Everett teacher makes connections through music, film",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZzdWZnVyUjhlVzFTay1QN0xxaHRkcFBBMHhXQ1JZeXFqQ2RiUC16aWExUWtmVklHTU5Xbk1WN2JiZHpMdG5TUDdoMVFQY3FGa2RWRE14RnpMYS1Nc0F2VEliYy1ua0RrRm5BRkZNeWhHR2MwaWdLM0x6Nk9DRy1fUG9XS3dJZ1dtQkhDRFlRRmZhSXcyejNsTkg5ejNBMm1kMGRGTTAyVXNua1E4YzVzRXRtWE9zTnNjSUVaQQ?oc=5",
+      "domain": "altoonamirror.com",
+      "seendate": "20261228012050"
     },
     {
       "title": "Porchella turns porches in this Virginia city's neighborhood into a music festival",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVURrRWdHZzN3VnhGdk9Bcm5tOThfaW1vSVhDWXR4QWItVHJyUHZ4YUVJcWM1ZWoxd3lKd0NIVXNNMWkwLURSX0I3NHhDUUlYeTV5TzRGTXd0V3BhRGtFc0FwUjV5bVdDaTZVYnV5NmVyOXhFS2J6UFNBN2hRNWppbXFyYmRqOGNORUlZc2xLeHB4QUpRLXZLSG9n?oc=5",
       "domain": "wtvr.com",
-      "seendate": "20261227220529"
-    },
-    {
-      "title": "‘Avengers: Doomsday,’ ‘Dune: Part Three’ drive record movie ticket sales in San Antonio, across U.S.",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb284WEhUNlpMNF9MTWlXVWFKWTRzNjROUGJwaFJDQl9fd0U4WXpMOHNzclRCN3ZOYmszS0ZxN1cwS1hDREgzRkZVYzFrUGh2dF9hMXJSMG5sdzJRZmdHVVRFUWRvcVVtejNKRG8tZmtBNGdNNFp3aXNqcWxqRjNfUWZtai1HR291VUt0OVFMYnZkVVhuNUxGQ1I4OGtuLU9mUkRvTmp3bWRfTjBCcnE3XzdjclBqZmdOTS1OZ3kya1NqQ25NWUdDVFN1R2Z1SWM?oc=5",
-      "domain": "ksat.com",
-      "seendate": "20261227222930"
-    },
-    {
-      "title": "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFExN1RvOWtaaEppMVdVVzZlZlZFczV0VEdzbDFMczNwUmQ1Y0xDcnZDcWdCU0RQbFI4ai1KMG1sM3VwdkxlWU9sSEc0Q2I4dURlTW5CWHVhRXpEMUtJNlYzMVRXZlpDenVNbmxPa0szdENBMnAzdE9WenpIYkt1T0ZXWE9feWVxX3lJcU9MMHY5Y3V3ejR3VlJCZVd4UHJVeEpTag?oc=5",
-      "domain": "variety.com",
-      "seendate": "20261227205300"
-    },
-    {
-      "title": "2027 film festivals and markets calendar: latest dates",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb0N2elVnb2c5SEZCWTZSc3ZZWkZZR2ItVURYUXg3Nzh1VkllcGMweFp0SllucVp2RlBaaHduSkJHN0d6LUZxallVeUV4X2F2WGRsZE80QU1rZG9ieXFvV0owdGhQTGx5cVJWQkhBMHY0UmQ5djVWVC1YRXliZzVhQTJJSWdMTlNyYzF4T2V4R3ppOWNnNnNzXzM5bGUtYVlaZmVVWQ?oc=5",
-      "domain": "screendaily.com",
-      "seendate": "20261227184945"
-    },
-    {
-      "title": "Beloved singer and songwriter dies at 50 after cancer battle. Here’s the latest",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQai1Ya1RUY3RSSjk5aU9oajNMMDRJNFZRU01JY09ZcThXTC1WajlfZ0pKVld2dWEzeUZFQm1JeHEySHJWR1hZaFB1UDJsbWFzUGJ2LWF2aEJoWS0zSm9uTU5SblZtM1R2MmY4WjJQMVpSSFRKcGFaTlZtUExfeHRYQ0Nvc3k5NGdzMTZHdUJsd0ptU25tLVZGN05TS0NkcHNuUzQ0dV9GZ3Nhb1JFX19jb0Q4RFA3VmNpMEZ6VmV1SUpuY2NmWl8yVNIB3AFBVV95cUxNLXFjekQtblU5RnZ3eFVTdU9Od3paSkd3OGhlZ0QzTWhvekhpOTJMbF9sUlE2VVBrUEFMbm9MeDJZX05tS09KR1ZOeEhzbm00XzRMdFgxZGNSTlBDeG9Hd3lXVDNqREhHOElrR2UxclJ0OHBNV1hLbTlkNDN3RlQwb0Juamg3RHI3ZUlVNmRya09wTGdkT3YwU2lqTE5jN1ZUcmZ3a2txenZVSzNzekhtN0Q0d3RDTE51b3lXdlluaWxHQ3ZPbmtuOU5aWm9OVndvVGlEZ2dWdkk4ZkhN?oc=5",
-      "domain": "pennlive.com",
-      "seendate": "20261227113000"
-    },
-    {
-      "title": "How to watch Titans vs. Raiders: TV channel and streaming options for December 27 - The Athletic",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd204eTNaYWlQVThUdE1jZExQZEtxWWZoamJOWmRpNGRud0s2UzlsVWNaQS1WRUhfWXF4N3NFeFI5bEE0bHZ1WHBOYmtBaVB6UXpMR2VMa3NOUWFhalRFU1JGQUUwUGlFLWEtMlJ1WjBsSVpxaVhYbTFhVU5yck9HTXRPbEF6RTdsN3BhZFNNU2VWQWpfeDRTcVVhWHNmZw?oc=5",
-      "domain": "nytimes.com",
-      "seendate": "20261227183435"
-    },
-    {
-      "title": "The Unlikely Candidates discuss their new album, early success, and being independent",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObXRrc0I2WkpJOGZ4YUUzNjRkSHFCTnBQOW5ZQUNZZ3dnX0wtTEJZdHh1SlFUdHAxamdJUWlxc0NlRkhBVnRCMTJUdTlIR21mQTZpMHE2SGtLcXFpZWJzaU5pUkFrQmMzSEJCTElEX1AzcHFWcGpBeWlrc190V0VjSEhKcmQweEtjWi1mbDJBT0d6WmNORng3LUNYTlZjY2cyazlsZ2FEUG1BOEdZM3phVDBXNGNBVzlBaFIyUjBQdjdlekhOZzBv?oc=5",
-      "domain": "npr.org",
-      "seendate": "20261227130115"
-    },
-    {
-      "title": "Streaming Christmas Movie Filmed in Cornelius",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPblhHU2diam8xUG9QWW1TRUF1MFZJaUdMemdrVWtPRDFIZ2hhQ3ByUzNlaUoteWFReDFIMDZLM01CYTd5UkJ4OUEycEJhQ2lHbF9kUV9abTVWT19pMHFfZkVWOGtEQXc4RjdsX0FraUFRR2tmb0M4dFFrdTdfN2dlWE9wWQ?oc=5",
-      "domain": "corneliustoday.com",
-      "seendate": "20261227142447"
-    },
-    {
-      "title": "Reclusive musician fuels new album rumors after posting cryptic message",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN013bzMwaG5hZjZmLUZfbkE5Wnhka2xaT1Q3cVpNcC02endCc0VVWWxKcFVlTXdpZXNFb0dWR0FSc2ZjSjlYQWVYUTRMcnpOOHFYN1RYNFRZYTRoNHFuVl9hbTJMQllMbmMzTGY5RnZ6UHlZQTRqUEpsU0FKUjJaZmhQYjFUcWdqMzhvajBILUZSemdpaU5tZHdB?oc=5",
-      "domain": "pagesix.com",
-      "seendate": "20261227145500"
-    },
-    {
-      "title": "Bestial Mouths interview: ‘I want my music to make people feel something’ - SIDE-LINE",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaFplbjBvUE9HNkQzS182OU1kZTVsdlk2VGVBajBTUkZ4SEl5UXpPMU9sd2Z2YkV5Y2UwemRWTHVUV19EWUhLMmpTQlFYQ0RfcU5GVG5URE1VN0gybjlOem41RERmXzJtb3lnQTh4U1NRMW15ZXBPb1kwTVo2TnF5NUtTZFRwb3VXYXctWno2cjBNNm5FTW9hZUN1d05tUQ?oc=5",
-      "domain": "side-line.com",
-      "seendate": "20261227180000"
-    },
-    {
-      "title": "Bing Crosby Scores First Number One Album Since 1958 With ‘Ultimate Christmas’",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbnFoV1l2d2g5aXdTRnlZb0tIZC1heUJyZnBjb29zSlFqY2s2SFE1T0l4aVZKNHFpOVdVbUx2dEdXS3gzMGhOZ2lDT2FhNVUxb0pxelZ1eVFZV29uMWJRTjBiNm1GdVIwOGswRnVVY0NSMXM3dk1JWDBuRFlGUFpuam1hU29PS0tpMEZOUVhmZFM4Tjk0LXE0SWxYN3ZGNUhpN05vRlpoakhqS2lFZ0R4QXl1dFhJOWc?oc=5",
-      "domain": "rollingstone.com",
-      "seendate": "20261227212036"
-    },
-    {
-      "title": "Former Fievel Is Glauque Singer Ma Clément Launches New Project Oriental Ghost",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHowSlZiSmtha0xoemw0TlVXTkhwUzRoWVczdjI5VmpzVnk5dzlvSzhBWXVWZVpEd2x2Y09XZmppaWhpT1B5ckZSbGxQeVdfdFdBeEdMbEItN0o3UGxJazZXOTZQQktfYWZlSzNZcG1VQkJrTVV3Vmx1OHE3RE8wSFhfSVJyaFY4MkVYbDNkRkRIaVpZRlpZeDhCZVN5ZXB6U0FqZGxTdW9QMmFVQzVjdHFjQQ?oc=5",
-      "domain": "stereogum.com",
-      "seendate": "20261227174100"
-    },
-    {
-      "title": "Music Reviews: John Wesley Harding, John Stewart, the Weavers, and Bunny Berigan",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVE92b01NYWVKY29MT3hYV2FQUVJfUVRYeXp1NUZLUWRyV1g2TnZSaU1hRVd0eGEzX3JlbkpiaGVLa1hNN21tVHk1aGF4Q1RBUkJibTd1d0NNTEJ6eTZWdG5LSjJuYmpZMm9xSkpxY3NtSTJjUmRjN0V3azdhZnc2dTlFMFpubW5LNU5OUFlOaGjSAZYBQVVfeXFMTlZnN0VQUEhqNlNqU3d1U1lxMGFvcXNWWmpNeHNwRFZwaFRjNVpEX00wc0FGS0dKV2RjWkh4RnVncDZiWkJycjRnYUx5RmM0czR6aUtudmlQLV8wY3A1QlNEV3F2TWN6c1NGUUVWcUcxYmZCOS1PMGdiWElJNU1CNjBOTmVEalJYNFhPRDRRUGNKcFg4YUpB?oc=5",
-      "domain": "americanahighways.org",
-      "seendate": "20261227161529"
-    },
-    {
-      "title": "'The Rebirth of the West': CAM's 'It's My Christmas' Hit Music Video Gets Nearly 25 Million Views in Under a Week",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUk0RUctYk83d0VjX3ctZUtqRTdOdW1rWmRMWXNia1VTXzRVU0lZZVhGSWdZcjBEZnYxRjZoNHF2WV8tU2JIUFAzX2dObHFmOW5iaHV3ckJWVnZpWGZiNU5SbWMxOXJpRENxbmszb0pOSmp3SHRHNDU1UEV1dHh5MERMOFpCWTl4MzBNcmlnMUtsLUhSU3paaGd2YUVNY0I0ZGN4Z0hQUDFJcFRZaEluRXJ2YWFfS2tkaVhpRVN6MUlNdEk5aDR5OVhHa0doVkVzYTFIa0ZFSGVjMzQ?oc=5",
-      "domain": "combatantisemitism.org",
-      "seendate": "20261227142215"
-    },
-    {
-      "title": "Avengers: Doomsday – Movie Review",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkVGREt6SkhoVFBva0ZhRzE2N2lGdzdDWUJwWWRRYUZrRU1iaUFOTHJLQTJGaXIzLUcyUlE2UG50RkhSa3NnU2NUZG9LVzNfMXlwZ1FfNktJMlhkMk1ZSlg5ckE5cHM0aE0wWDJBZW9mb1RLTmFHUGRNcmFHNDdFZ2tR?oc=5",
-      "domain": "pacechronicle.com",
-      "seendate": "20261227174514"
-    },
-    {
-      "title": "Country music singer, actress have split up: ‘It just didn’t work out’",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVFFPTWZocXdkZXl0bVFRM29xQms3SGJQY3FNSXFDSkZjNlN6NWFadURiR0dTdTVpejBPZWVkT1p6OWE1ZWNaUzQ5MEZmREZDeUZJQnhmWkhnMlcyMktCQm8yU1oyU1FZaGxyVUc4Wmo0UEw1SmVLd3o3dEc4YkhIRXdpQXo4MDhnc3Bfa0pKOVVCeU55SnhndWR5bmlZd2l4ZGhHbW1mR2wzLXFjRzk0a1hXWlI2Sk1C0gHMAUFVX3lxTFBaTWl1a04ta3hLZzlnX3JSaXY5YzZVWnExRXVPUHhWUDgydm1wVER2UU9YODVSUFFETllwUzR3N09mWjlnR0xVNGFxYzJaOGtKdnVZUVU4ZkFIQmdfc2pLaHBxSVNmMHFrSnFBWHJpQ3F3a0NKX0UzOTAwN2oxelVlVzNnSWtlZ0dUZWNwUFhXbk5kdVRjN0ZQdEF0Uk1QNG1QVERMZlh5OUduSEI4cWJPTE1YclFfQ1Zhc2FmYnA5Mno2Q25abnhCazg3Sw?oc=5",
-      "domain": "pennlive.com",
-      "seendate": "20261227150000"
-    },
-    {
-      "title": "7 Transformers Movie Scenes That Have Aged Like Milk",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlZyTklad3dsQkU0YUpvNmU3MDRKS0s2a0hnV2pHSG5iVzhJZTR5cnBKazMzd2E3OXBxN3RpNnE1SjBFUHhOSUxYVG5uVkVYTE03UWdpSlVLbGNqcEN1MlRWbjAzVkF3T2wzUUhR?oc=5",
-      "domain": "screenrant.com",
-      "seendate": "20261227220118"
+      "seendate": "20261227233032"
     },
     {
       "title": "‘Artificial’ Models A Top Limited Opening, Sold-Out Screenings; ‘The Debut’ Sings In Wide Release — Specialty Box Office",
@@ -148,100 +76,52 @@
       "seendate": "20261227180900"
     },
     {
-      "title": "Spafford Expands 2027 Winter Tour With Nine Northeast Dates",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2FLTUtSQ2dsMnU5NFNieUx2RXJhVHRjQ1FsbjlrdGNUblVDNEpfbU9hQTVXYkRTOFZQZFdCdkRKTFlWWmtLMXp4bzBWQk9PVVJXVDQtMnlmYzJEYTdhM2c5bkVKYzVQYnpVV3pUNFVNM1V4UENXOE9YSWlNOWZ5V2h5VEEyaENDRGQ5RG1Xb2NLVUdnM1o1dFN5STBhZw?oc=5",
-      "domain": "gratefulweb.com",
-      "seendate": "20261227220729"
+      "title": "‘Avengers: Doomsday,’ ‘Dune: Part Three’ drive record movie ticket sales in San Antonio, across U.S.",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb284WEhUNlpMNF9MTWlXVWFKWTRzNjROUGJwaFJDQl9fd0U4WXpMOHNzclRCN3ZOYmszS0ZxN1cwS1hDREgzRkZVYzFrUGh2dF9hMXJSMG5sdzJRZmdHVVRFUWRvcVVtejNKRG8tZmtBNGdNNFp3aXNqcWxqRjNfUWZtai1HR291VUt0OVFMYnZkVVhuNUxGQ1I4OGtuLU9mUkRvTmp3bWRfTjBCcnE3XzdjclBqZmdOTS1OZ3kya1NqQ25NWUdDVFN1R2Z1SWM?oc=5",
+      "domain": "ksat.com",
+      "seendate": "20261227222930"
     },
     {
-      "title": "Actor Kate O'Flynn discusses her role in 'Tender Loving Care'",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYlgwY3Y5WWtUci1YYkNTNFBSZm1EZDF2SmNqcWtGMHd6RkRuN2Fxa0tNUGxiNkdVckxWQ19hWlNvdXkxS21HSGNuRVNCbEw5cXJLaHpqamNxU0lGUF9vZnVWWXI5RlQ5ZTg2WmFCZG9pZGRJT0c3UWlON0RIRVgtcVIyN1NBRFNFNjV5c2tleTAxdFlUNG5SeXQ2emhsbS1Cd3l3T0d3?oc=5",
-      "domain": "npr.org",
-      "seendate": "20261227130942"
+      "title": "Horror Movies’ Next Wave: What’s Coming In 2027, From Auteur Nightmares To Indie Breakouts",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wRFBXbEp3Z1VYakRESERPcy1xYTlLel9PZmNQMUpZN1RSSHFmUjhmOF9CX0ZldVM1Z09DYm5sZy1ldXVHZjVnLUJrTmZqTzAwZ1ZSUWdOb0c2cGFjeVcxTnh6SlF6dVVqZVVIeDU4d3hReWtOYndiUGxGSmcwdw?oc=5",
+      "domain": "deadline.com",
+      "seendate": "20261227213000"
     },
     {
-      "title": "I Was At The 'Doomsday' Premiere. It Changed How I Saw The Movie.",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWW4tcUYwV0FBcWs0WTdGZGpRVnRaUG1URFE3cl9BT3VBTWZVUW9oQ3ZlSkRwVkZDRlRWN1pLRzVoVDVnSEpSdE1HTXZpSDJ4dVgzSnVEUnN0VFhEcjN6SEJBRkNSYjBTZEwyTXEwTzFNM1QwaXFaY3pqNE9Zd3pxVWtB?oc=5",
-      "domain": "inverse.com",
-      "seendate": "20261227210025"
+      "title": "Hollywood’s New King Wants You to Have a Good Cry",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMDh0WWVKa0dkTlJkeHV1VjFXNzdlQUU4MUlKd0JlcExjVld6RGo3YUR5UGZDeHRVZmdkLWxpVnFuVFpWdUJYRDBTN3dYRm81X0o5R0lzMEdOSlFLT20yMGh3LVQ5UmRNblZPdE1pMWdfaV9SNUc1azNObzFVLXI2bzFiRWlDUlZuUUZFTlNn?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261227151900"
+    },
+    {
+      "title": "'Rough-and-tumble' cowboy actor Boots Southerland dies in Moriarty at 80",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDlBczlxM25WRl9rWko0RnFuSnNXd3JMMWZpZUx6YkpSbXp3TG82Wi0yLXBEd2QtNjVFYnJMWDF1dElrRGZFUXpCS0hSTVU0cEtFdXl6RE9vVXZINUstVXZlY01WTHc3S2FIdUsxdmF1LW9TZ09HQWMtYUFzY0gtRHc0dmpkSlhrYnJQQ2tWNkNoNmFjQ2VVN3R5V2xyMXVvR2tLOXRlZ3pmRVo3?oc=5",
+      "domain": "koat.com",
+      "seendate": "20261227235400"
+    },
+    {
+      "title": "Disney Channel, 'A Goofy Movie,' and Snack Pants Arrive at Walt Disney World",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGl6cjdGVmZPWjBhZ2JhUXozS3ljWVBXdjN0OTRrM3RueDR1Nl9LT0N0Sko0QkdncWR0UzFiNzBwcE01LXpacU1KYlc0b0ZBbERDLXU4U3Rsek1jeEM3WlFkc1A0WWFsVy1Fa25WYXNfYzlpbzFVTEhGaGtydG16LXZodElSTEZxdDNtX2M5STh2QVpOTHhJOHFqNEJzbWdI?oc=5",
+      "domain": "wdwnt.com",
+      "seendate": "20261228000327"
+    },
+    {
+      "title": "Beloved singer and songwriter dies at 50 after cancer battle. Here’s the latest",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQai1Ya1RUY3RSSjk5aU9oajNMMDRJNFZRU01JY09ZcThXTC1WajlfZ0pKVld2dWEzeUZFQm1JeHEySHJWR1hZaFB1UDJsbWFzUGJ2LWF2aEJoWS0zSm9uTU5SblZtM1R2MmY4WjJQMVpSSFRKcGFaTlZtUExfeHRYQ0Nvc3k5NGdzMTZHdUJsd0ptU25tLVZGN05TS0NkcHNuUzQ0dV9GZ3Nhb1JFX19jb0Q4RFA3VmNpMEZ6VmV1SUpuY2NmWl8yVNIB3AFBVV95cUxNLXFjekQtblU5RnZ3eFVTdU9Od3paSkd3OGhlZ0QzTWhvekhpOTJMbF9sUlE2VVBrUEFMbm9MeDJZX05tS09KR1ZOeEhzbm00XzRMdFgxZGNSTlBDeG9Hd3lXVDNqREhHOElrR2UxclJ0OHBNV1hLbTlkNDN3RlQwb0Juamg3RHI3ZUlVNmRya09wTGdkT3YwU2lqTE5jN1ZUcmZ3a2txenZVSzNzekhtN0Q0d3RDTE51b3lXdlluaWxHQ3ZPbmtuOU5aWm9OVndvVGlEZ2dWdkk4ZkhN?oc=5",
+      "domain": "pennlive.com",
+      "seendate": "20261227113000"
+    },
+    {
+      "title": "I tested a vibe-coded music video app that plays genre channels on a schedule, like old-school cable TV - How-To Geek",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbUtCcWloZW1zZWhRVjA0Y3E2UGw2WFd6VXBhU1B2RHA2NF9GdGRjcWJFQ1FSOFNBRTZkTDY5TUtHMWhoa19aZU10Q016VFEzWHlXRENXTEdaRFh4NVZsMmxSSXQzZnh5V2pnelFqcDBHZ3JMeFlrRGlCSnRrcHNqRGNDUmREUlNVMllJRGFBV2ZCZjBfSGtKQUtfLWE?oc=5",
+      "domain": "howtogeek.com",
+      "seendate": "20261228010000"
     },
     {
       "title": "How to watch 49ers vs. Chiefs: TV channel and streaming options for December 27 - The Athletic",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZlBaVHJ1VDktVEhhNGVBOXZlbEZlV0hIWTNyMEp6ajE0U3hYTmI4R0ZSUkU4eEMtUHdoM2FKSlJldFBnd1NMaXBJdUJiVmhiZzhCQkVLQl9DcjRGVHlBTk1yc0xSNUtIeXo5ajhHSzRpdDJmdy1hVExTTUI1eU0xZ0JhUkRYY2I3c3dpOUZacU84RUpFZ0tmX1Q3Yw?oc=5",
       "domain": "nytimes.com",
-      "seendate": "20261227183535"
-    },
-    {
-      "title": "Clarksville-Montgomery County Public Library Plans Tween Movie Night, Cardboard Creations and Snowball Olympics",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPU29uU080aThUTXg3OEZpQmpkVVRjQVpYdjR0V2tnelZIOFZOb3FITUwxaHdxS3lmSWpPWjR1TXY5Z2x0NXE0OEVueE9EZmRMd3RCdUstdk92b1E4c1ZwNk5TVTFhUG44ekpGVGJMbmxxUlF3UHFoQ0pReHhkTlhkVDljVEZLWEhReTdXMjgxYlJYSDMtZVhoSE1tVVd3RXktbFV0YVFrT1VnVU9zeXJvdDNCbGdMR0w1VENLclhoNVhhcGtOcUtQMTJ4ZWVNa2NtZlVtSUxEUTZhcUNyeGNsTzM3WVlYb2JrcDBqTQ?oc=5",
-      "domain": "clarksvilleonline.com",
-      "seendate": "20261227220000"
-    },
-    {
-      "title": "Mon Rovîa Announces 2027 Appalachia Tour and Live Album",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUgyZ0IyT0FmTldTTGVSMnB2M0ZLb0pNa2lSRzZqN1hpY2NvQW1BMHBoZ3VDTXNqTmlRd0NmYUhsay1KNHI1cXNROFdJQmppbzFmU1pTajN3X3dNaUFRZ3ktT3UyNnhXdGxnLWhyTHJZZzRaSkxteXVLclhfMTV1cDZtSlFLdzM5UzRtaEJFWmVrWnhvc1BnNw?oc=5",
-      "domain": "gratefulweb.com",
-      "seendate": "20261227203539"
-    },
-    {
-      "title": "Morgan Wallen Extends His Country Music Record With an 8-Year-Old Song From His Debut Album",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNy1hWWNMYlZGbXo5cmZLVmtPd05iOUYxQVR4cnZWSGtheGVGT1B6MFNuQjNjY09PSnNSSC1FOFVCOENoakVUWlBxbmFKTk5xVGwwZlZMSGVSbks4ZDNHMkdxUUZoOEI5b3J0azVQbjFmbmoxTWp5OW1LMmxQa3J6bDRraERZQ1pMdzZlQTNDaWZtM1RjTmxobFVuN2VFNEYySjFFZEhmT1BkTkRvdlZneUwwOFRzWU16WUctelgzVWo?oc=5",
-      "domain": "americansongwriter.com",
-      "seendate": "20261227190941"
-    },
-    {
-      "title": "Jerry O’Connell reveals where his famous friends are fleeing LA for ‘the new Hollywood’",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYVNnLU15a3pnTVpOaU9HQWJ4MW04NDIyb2JSaUNsM0dBRGNvX3Z3S3FpN2RPY196Mk5wV1BXYkdmWHJRM3lQdE05QmF4aDc1OTNGUmIwTUFKcU4xNkRRYXVMUVg3S1dFQ0YtNExEMzI0dVBkMjBjZU9KZ3N5cTYyaXQ2c0diRVZZVkw4YkRhSEZPSUxkR3Bn?oc=5",
-      "domain": "foxnews.com",
-      "seendate": "20261227204142"
-    },
-    {
-      "title": "'Werwulf' Box Office: Robert Eggers' Film Earns Impressive $20 Million",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY3g0ZlU2YkZIaEdpLUwzVjBUWld4aW9idVpyMlM2alhKYXU5cl9fN3p1NjlXTmlIbHUyRDNocExFcmVMdXB2N0c0X2FuRXJqU2xzWkdHZVVTOGFaMTg2UlFQV2NaNUhVVE1PQ2pBa2htYmUxcWgzT0ZJazBVb1JRTXRsMExLZUc2WEw0UmRYTU9BbF9Qd1h5LUcxLWoySFRXZ2xlajMzNmd0VFNaWHVhag?oc=5",
-      "domain": "indiewire.com",
-      "seendate": "20261227174413"
-    },
-    {
-      "title": "The New Zelda Movie Looks Like ‘Breath Of The Ocarina,’ But I Wanted Something Else",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbWVORkxhWlc2UVNVRlF0SHMyNzZVVW5neG10ZWZHM2ZKM1ZZd1liSnpLbzk3akZXUnBSbWJqWFNkMmpTQmtQSW05dUVkWExQbEZFVW00NFNmNWNtcDZqb0dibUVNVTlDNy1Mam1zUVRGM1FET08wNDc5VDBkMldKNHFEX2NpQnQ2NFJSSGd4ZEdwclBZUmNIS3UxejhZSnpLWnUteHF4LThHcDJM?oc=5",
-      "domain": "yahoo.com",
-      "seendate": "20261227190500"
-    },
-    {
-      "title": "Lance Heard is practicing with Kentucky ahead of Music City Bowl",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanVFWTNpNXc3S1loQ1F1OVppZG9pRDdvenEtZk1kbWlnWWFUYjVuVHBuODgteTc4dUZ3eTdwTHE1YnFIdDZuNWJaa1UzTHNUSnJuNGFsS2N0emh4aU43YjJkQmJpeXVma3hSNEg1LXFxdWVkX2w2SU9NUkxtS0lXYnhJOG5mR01ocEktX0JVVmFZSlVTdzk0UlppLVJmdjNINHM1WGI1eDAtRmMyNkVoQlBTLVk?oc=5",
-      "domain": "on3.com",
-      "seendate": "20261227200308"
-    },
-    {
-      "title": "Denosh Bennett, 'Making the Band' singer who shared stages with music's biggest stars, dies at 50",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fLWs0UE9EQnc0MDd6SkpFRFFwdkxsWGE2Qk9OTVRrMFdWYzRJeURJWlZlY0dnZHNJaUpGVGdhc3pPbFJwd1dHenhwdjQ4NzkxZ2tkOVhPenRROGhkelVOSElpemxlOHhxelQ1TFdUM1g2T3FXZWlCTWJHOUM2QQ?oc=5",
-      "domain": "thegrio.com",
-      "seendate": "20261227174214"
-    },
-    {
-      "title": "Computerwife Shares New Singles \"Strength\" & \"Film Scan\": Listen",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EeFd3R216LVFGNFpESHZwQWVNNWZ3N19GY2FKOEhPQVBvUEFOcGNKNHNRMklHa2FSMFg1dExBOWJ6RnVfTDllWkpNTzcwYnhOaVJLaVkxZGZKZEZGY09BSVI4UmlGWUNSQ1hkclhEc19fZXZ4V0E?oc=5",
-      "domain": "stereogum.com",
-      "seendate": "20261227183100"
-    },
-    {
-      "title": "Why Metallica Refused to Make a Music Video for One of Their Early Songs: 'Why Do We Have To?'",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSWd2NXB6dGx6RExOMEYzT0RYX3VEbjFjYUxxOFdpX2lXYkMzQ2VvNklnRFZPQlhJSTZ5LUNnRm1KNEZldHRnTE13U0otcVZZdXNGZDV2LVRoZTliRGVfN092c2lwa1prOEYxUUhOeVEyemRWTzZVblNwdnBGcDRScDJKNnFLYmdpa2EwZC0tejNrd3AycnFpcldyYkI3Vy04SVA4YzVWZ3hMenpOa3ZMQnVtVHc4WUo2WlNmbHhoU2lIZE1MUlhnV0JBNG1hU21jRnV5VHhadWo?oc=5",
-      "domain": "ultimate-guitar.com",
-      "seendate": "20261227125658"
-    },
-    {
-      "title": "I've Eaten at Every Fast Food Restaurant in Hollywood Studios and This Is the One Thing to Order at Each",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaGJER0lZRTNPU1REc1FiRWxiNU5aV1gxS3pqdkFGODNQRlZPb0tjVWhjR2p5QXZWenh3MnNVeWFoN2g2UERSUEllMWFmQ2pNN3FEMUtRVWN6dFM2TXFueW96V3ZXbW1RTEFkYS1xcmVZeHdHZzh1YkRDY3llbUxCVDhOLUk0cHp2QWltaU1PbTN3RmNIbUQ4eVo0V2VuTXg0a1FhNF9yZG9WeWVIckFBNHk1b3p5MU9IZWN2dkFCV2lvQkNKR1NJUG92NGFNZU9tSjl5RnR6X2NpYndoSVpR?oc=5",
-      "domain": "disneyfoodblog.com",
-      "seendate": "20261227160721"
-    },
-    {
-      "title": "Frank Ocean finally dropped new music, and you’ll have to go to Instagram to hear it",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNExtY1VScEdOQ3RsWHQyeEtiUXlidEdYc2owSG1vQ3ZTY1hab1l1ME9DVHIxMERZRU1qdGlPR0czVk9WN1pjajFvZldFb1BScnBTMEc2RkNPVVpISm12WFYySE1zT1JRM0hmb0hkN3BJbkI0NTZPWVdxRk5hRkNJRWxGcw?oc=5",
-      "domain": "thegrio.com",
-      "seendate": "20261227153714"
+      "seendate": "20261227223744"
     },
     {
       "title": "Singer-Songwriter Belle Frantz Is Country to Her Core",
@@ -250,40 +130,166 @@
       "seendate": "20261227210000"
     },
     {
-      "title": "4 Film Songs From 1971 That Will Teleport Any Baby Boomer Back to the Movie Theater",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbm5kS25hb29vRC1pQ002OV9RRUxDcEdzODYtYjk0eVJvTFMwbTRQYkVVMXpRX0Z5R00tRl9nNk50UjNHSEdEaFVkaks0Wm85WTVPMElldVV3NWRtMk1KazFkTFBRdG9JNS1US1VFU05TTkNQSDJ3UUp2MHlfZk1YdjU4aVdWUTRmbVJobUVRd2dNdGpkUlQ4cklRRk1xZ2xVT28xLXBvd0NPOUhXalpvQlFTZHRyQQ?oc=5",
-      "domain": "americansongwriter.com",
-      "seendate": "20261227213000"
+      "title": "WATCH: Music City Bowl open practice highlights, interviews with a pair of Wildcats",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT2E3OXQzYmt3U0thVlVseVpkQklZaVd4bjBxLUNLQXJpOHp0Sm0ySUJqdDJVNlVINlZPLTFZRWtFYS1Bb0ItemZzRl85S2xvd1BlQmowOHFWX2FRcko1SF9zWjZSdFdCbWNkM205R29CU2JKQ2ItVTVONkc3R21ER3kxS1hnc1RrY1NhUy03V0lxUTBIZC1KVDI5TDZaUVhkUVBveVlsbE0yeThQck83VXg3ci1vUndFWmhkdjBn?oc=5",
+      "domain": "on3.com",
+      "seendate": "20261227224808"
     },
     {
-      "title": "6 options to save you money on streaming TV",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdDRfWEV2NHNQTWw5LVFWZ19mcy1INGM4Q09GeG94dlhrN3ZRSUwzelNRNmFvZHg4X0tQSGtMWnExdU1ISFpOMlE2WGtZQzMySmprVGZYTzBCUmVvZXZ2ejcwYkhkbnFMY0ttd25jVHo5djlwdUpLT0FfRUVheWhOVjNmZ2wzaWROMTh5MUtxVQ?oc=5",
-      "domain": "washingtonpost.com",
-      "seendate": "20261227180117"
+      "title": "The Best Video Game Movie Ever Made Is a Streaming Smash Hit",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBieVNfQ0w0bXAyeF9UYlpDVmg0NThxX2I5Ri1VVEJ3eWZKQ0lKM1lQRkFJQm05UGJqRWxUc1VZRTViMjZJUWNQTWc0dURyRnVpTXBJeWNzTFh5WEhIZ3lfNHh6cjA2SnFYRTRlN3E3S1pQVHhyNTByZ3VrTUsyOVk?oc=5",
+      "domain": "collider.com",
+      "seendate": "20261228014500"
     },
     {
-      "title": "Tiakola cancels African tour after Cameroon concert stampede kills 21",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Obzk2V0Y4alVmRDJ0SlZNNWI2Y3RPNDJNRGdONkl5VzdIc2pWNUdRVjAxZkk0UEtXaWI4ZEZGd3Qxd3YwNjMwUzhNUlRmRXRJMGRXTzlodzA0Q0tSWTdUaE1YcXg3UFF5WjVkbFg4MEhhdW9Pay1NRHVHVWN4Zw?oc=5",
-      "domain": "thegrio.com",
-      "seendate": "20261227223218"
+      "title": "Hollywood inches towards acceptance of AI",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRVhPbHBxaTRfc09HeFJjOU1mLTY4bzFVWXE1M2NSVW1HS2ZZbElFTEs5amY2dVZpa3VWTDRJaVFNOFI2S0xjd3JRdUZZaTk5RHZpUEN5ZndtNE1jM3ZHZF9xc2NCLXR0Yk9hZU5JS2tnVnRmS3FtYkYtX3FZUmtsSGkwSEpoeGl6c3Vib2FwdGlrbndOb3hXN0ZLUkc0NFpKaDlSWjNVM0VEc2ZOVnF2d1ZNWGM2eUJWYVZScVFOdGdST2QwLWMxa2IwaGFIUzQ?oc=5",
+      "domain": "fox26medford.com",
+      "seendate": "20261228012609"
     },
     {
-      "title": "Yellow Rose Film Screening",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd1dkNzZJMnFzZnB6WTRETjdEVXprQ0xPa0ZZNGhOS2VlSUk2ZjlRMEZQOVZXZDFMbEVqU0RxeHJVU25pYVA4YnMxLVpFeW9icC1TdC1sc0xlMTFjNUNtdzJlck1GdHZUOEVvMVhicGRUOW81d1kxX0RzLVNBMTBMQ2FXS1I0cUtiemZENndMSVEzQk9JV2RBNnJXSk5sRGpIZFJsd3NPYkV4VnRFdnNTcXNHN2ZlNUFCLVRF?oc=5",
-      "domain": "newbernlive.org",
-      "seendate": "20261227215958"
+      "title": "Hollywood Sign tourists overwhelm neighborhood, prompting safety concerns from residents",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTXh5cG5hejkwRG9GNVNjajB2b0Y0ckJjUE85TW42ZXZaWkYyZVMxS1JvRWhpeXAtcGJqaTJteUlUZnpXWUcwNmlPdTBuVGsxa0ttSWpRc3MzT2pibHRHTjlmSk1DVmVSbXMyLW5TbVRrZ1FURDkxVHBQdU1aYnhqeGhVaWIyeGdiQkZDTlIxbUNFSXM4MklMeFpFRTA?oc=5",
+      "domain": "abc7.com",
+      "seendate": "20261227232323"
     },
     {
-      "title": "Miami Dolphins vs. Green Bay Packers film review",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON1NxeE5iMDhZQUQ1eFJ0RkE2N2hYT1pIcTd1TG9FbnA3LU5yR1lnRFJnWTFhbHNXZ2ZlUnpZUnpwbEh4V0hwdUVOSnRNUUNTYVl1S3Z6aU9vZ2d3RmNuaS05V2FVSzJPZHc3bkxLd3BVQTkySHdJSDdXUUdxdy0xX05wOTRWWVhPX3JsZVpwOHJvQTBzanhleHRFaXdDSDVBd3lLTDRQaDVuT2M?oc=5",
-      "domain": "thephinsider.com",
-      "seendate": "20261227133607"
+      "title": "Bing Crosby Scores First Number One Album Since 1958 With ‘Ultimate Christmas’",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbnFoV1l2d2g5aXdTRnlZb0tIZC1heUJyZnBjb29zSlFqY2s2SFE1T0l4aVZKNHFpOVdVbUx2dEdXS3gzMGhOZ2lDT2FhNVUxb0pxelZ1eVFZV29uMWJRTjBiNm1GdVIwOGswRnVVY0NSMXM3dk1JWDBuRFlGUFpuam1hU29PS0tpMEZOUVhmZFM4Tjk0LXE0SWxYN3ZGNUhpN05vRlpoakhqS2lFZ0R4QXl1dFhJOWc?oc=5",
+      "domain": "rollingstone.com",
+      "seendate": "20261227212036"
     },
     {
-      "title": "Brad Pitt's New Movie Is Officially the No. 1 Movie on Netflix in the World Days After Its Release",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbzRCZUh0ekgzYzNnYXE5amlSM0thS2M1dk44UkpYQXVUdFBEVmwtSGdCWG1yd1RiWmlKWFZOVWtZOFFlVTlxMDVJdllwSFdoR0swdk05RmVlVzE5Vk1vR1dqSGdzZEJUMVlfVU5aSFpMbnYzdEt6eGVZMVIyWlRweDhCTnNuTjZRWFBESWtIcndiaTQ0Tjk0?oc=5",
-      "domain": "mensjournal.com",
-      "seendate": "20261227120725"
+      "title": "50+ last-minute Amazon Super Sunday deals on Apple, Kindles, streaming, and more",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcGxDVVlBTVBGMTczcVpsYk9EM0ZSdUhVdE91dXM3empMN0VocXBpYUsyYVNTZENJZVlIRHZGem42aXZaODRla0k1VkZ6QTd3bndaSXEtUW54bWJNeGtKek5oWG9nWmJSQ3dVN25HV1ZkQTJLZDVNRVJzWUlrZHFlQ0EwZHRPYzhZeGNWVk9TNUJ4ZU5D?oc=5",
+      "domain": "mashable.com",
+      "seendate": "20261227223735"
+    },
+    {
+      "title": "Avengers: Doomsday – Movie Review",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkVGREt6SkhoVFBva0ZhRzE2N2lGdzdDWUJwWWRRYUZrRU1iaUFOTHJLQTJGaXIzLUcyUlE2UG50RkhSa3NnU2NUZG9LVzNfMXlwZ1FfNktJMlhkMk1ZSlg5ckE5cHM0aE0wWDJBZW9mb1RLTmFHUGRNcmFHNDdFZ2tR?oc=5",
+      "domain": "pacechronicle.com",
+      "seendate": "20261227194340"
+    },
+    {
+      "title": "Rory McIlroy Hints He Knew About Brooks Koepka's PGA Tour Return Long Before He Left LIV Golf",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yOTVjNzYzNnNfN3FWbHNLYkRWSWJuRTRJR05hYjFsRHZ3ZW5lOTRZUEVFMFRvQ0tFUWNnaDNwSzN4eHBWQ2hKMVBvLWFpNDJMM2xBUnZyamhDTktSZnBsU19Jb0VPbWVvQlJ3ZVVldXY3cHF1Z3Z0QQ?oc=5",
+      "domain": "ziregolf.com",
+      "seendate": "20261227233925"
+    },
+    {
+      "title": "Quentin Tarantino’s ‘Once Upon a Time in Hollywood’ Sequel Is a No. 1 Streaming Hit",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVGdXOGp2d2pXeGdLSHlfNlRXQUpfN0dEX1IyRjZ2dHVKOXRTcUh4R3RUNVZIZnBwQk1PZElYVlFkbTBMejNqc0lYZ1BTTlNXQUY5MDhONFk2a01PazJZLU84Tm5xUktCOEVjSkVhQUtVOWRSSzJWZkpiMDQyelpNR0ZYVXFpUnBJdUV6U0VJRE1TWGZhY0ZRRFY2QzBqUEFoOHhYWWg4cEFUUFZHZzFLdExCalFSVDRl?oc=5",
+      "domain": "collider.com",
+      "seendate": "20261228011500"
+    },
+    {
+      "title": "Computerwife Shares New Singles \"Strength\" & \"Film Scan\": Listen",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EeFd3R216LVFGNFpESHZwQWVNNWZ3N19GY2FKOEhPQVBvUEFOcGNKNHNRMklHa2FSMFg1dExBOWJ6RnVfTDllWkpNTzcwYnhOaVJLaVkxZGZKZEZGY09BSVI4UmlGWUNSQ1hkclhEc19fZXZ4V0E?oc=5",
+      "domain": "stereogum.com",
+      "seendate": "20261227183100"
+    },
+    {
+      "title": "Streaming Christmas Movie Filmed in Cornelius",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPblhHU2diam8xUG9QWW1TRUF1MFZJaUdMemdrVWtPRDFIZ2hhQ3ByUzNlaUoteWFReDFIMDZLM01CYTd5UkJ4OUEycEJhQ2lHbF9kUV9abTVWT19pMHFfZkVWOGtEQXc4RjdsX0FraUFRR2tmb0M4dFFrdTdfN2dlWE9wWQ?oc=5",
+      "domain": "corneliustoday.com",
+      "seendate": "20261227142447"
+    },
+    {
+      "title": "Film Review: Dune: Part Three",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNUhrRXVPcWNtVnhWMmRPR0N3elUwMmZieHZuN2NpSm9wdGZ1QXhPeDhucWY1VzhIaWxTS2hsX0RYQjRCTjgxS2haRldfVENUZ2JoRFkzWkxCNS1tTTBLeWdjVHFKZWg5V2pHbzNPV0Jra1RaaUlVMTNVeTl3RGFPZi1RWURJVmc?oc=5",
+      "domain": "newjerseystage.com",
+      "seendate": "20261228001831"
+    },
+    {
+      "title": "7 Transformers Movie Scenes That Have Aged Like Milk",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdlZyTklad3dsQkU0YUpvNmU3MDRKS0s2a0hnV2pHSG5iVzhJZTR5cnBKazMzd2E3OXBxN3RpNnE1SjBFUHhOSUxYVG5uVkVYTE03UWdpSlVLbGNqcEN1MlRWbjAzVkF3T2wzUUhR?oc=5",
+      "domain": "screenrant.com",
+      "seendate": "20261227220118"
+    },
+    {
+      "title": "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFExN1RvOWtaaEppMVdVVzZlZlZFczV0VEdzbDFMczNwUmQ1Y0xDcnZDcWdCU0RQbFI4ai1KMG1sM3VwdkxlWU9sSEc0Q2I4dURlTW5CWHVhRXpEMUtJNlYzMVRXZlpDenVNbmxPa0szdENBMnAzdE9WenpIYkt1T0ZXWE9feWVxX3lJcU9MMHY5Y3V3ejR3VlJCZVd4UHJVeEpTag?oc=5",
+      "domain": "variety.com",
+      "seendate": "20261227205300"
+    },
+    {
+      "title": "Reclusive musician fuels new album rumors after posting cryptic message",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN013bzMwaG5hZjZmLUZfbkE5Wnhka2xaT1Q3cVpNcC02endCc0VVWWxKcFVlTXdpZXNFb0dWR0FSc2ZjSjlYQWVYUTRMcnpOOHFYN1RYNFRZYTRoNHFuVl9hbTJMQllMbmMzTGY5RnZ6UHlZQTRqUEpsU0FKUjJaZmhQYjFUcWdqMzhvajBILUZSemdpaU5tZHdB?oc=5",
+      "domain": "pagesix.com",
+      "seendate": "20261227145500"
+    },
+    {
+      "title": "Peter Jackson’s (Very) Scary Monster Movie Leaves Netflix Ahead of Lord of the Rings Spin-Off",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ScmFrelZaVzRXSi1nMEw5ZGNOb0llZThlRHdYYjdpS3ZkZUFsNVlpNURTUDRlRFJOTGNqaXJTUU1vMWJjTTJPblVoQVJjUFNyNG1FbTRBLTlWNWE5MjhTVXc0dVdvWURnYjlYT0xTYXNBNVdsUWw5bEdPQzZFem8?oc=5",
+      "domain": "collider.com",
+      "seendate": "20261228020100"
+    },
+    {
+      "title": "I Was At The 'Doomsday' Premiere. It Changed How I Saw The Movie.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWW4tcUYwV0FBcWs0WTdGZGpRVnRaUG1URFE3cl9BT3VBTWZVUW9oQ3ZlSkRwVkZDRlRWN1pLRzVoVDVnSEpSdE1HTXZpSDJ4dVgzSnVEUnN0VFhEcjN6SEJBRkNSYjBTZEwyTXEwTzFNM1QwaXFaY3pqNE9Zd3pxVWtB?oc=5",
+      "domain": "inverse.com",
+      "seendate": "20261227210025"
+    },
+    {
+      "title": "Albuquerque theater holds screening for local film studio showcasing student talent",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcTh0NTZFQllnR2VaU3ZneUhQREtMandza3BoM2tzdmVxMWg4YVVpNUdWbFpHUUlHVWgwOV9pd3J3VXBvd25faVRVZGZncG1ZNmRpOXNhSFgyUEE1aEFIQ3AzcjVwdzNLalE5Y2hOSWJXOXRzWnJpV1Z2YUdMbF9nNTg0Q3E2OXBTc21mWE5INGNQeHFIM2RXV0ZDZXdIT0luejJPMDFyQTFFY0Jjd1hWVVNfdXJsZFVLWHloaW5R0gHDAUFVX3lxTE5IdTdjQVBBZVExUkFEV1ctSWNiZGJmMGtnOVdqODNSeTRzLXB4d2pOT1ZsbUFfLUNDZVZLcVBteWNVYjZVcWVrQm9YLWFHQnV3MWMwTHh3WGt5V3FVMkR1eGlEZEtvblIxUmxFeFdMdkRPdUVreElpOWpEcGdaVENSMkZGYmlldndkQWoxNm5ORVQtMGRDQ3FZUHF3MUwxS0xFNmdRdktEQjBQc0RVR1ZvSWYxYm5IeTFhcnVBUGJDR3B1NA?oc=5",
+      "domain": "krqe.com",
+      "seendate": "20261227225849"
+    },
+    {
+      "title": "Music Reviews: John Wesley Harding, John Stewart, the Weavers, and Bunny Berigan",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVE92b01NYWVKY29MT3hYV2FQUVJfUVRYeXp1NUZLUWRyV1g2TnZSaU1hRVd0eGEzX3JlbkpiaGVLa1hNN21tVHk1aGF4Q1RBUkJibTd1d0NNTEJ6eTZWdG5LSjJuYmpZMm9xSkpxY3NtSTJjUmRjN0V3azdhZnc2dTlFMFpubW5LNU5OUFlOaGjSAZYBQVVfeXFMTlZnN0VQUEhqNlNqU3d1U1lxMGFvcXNWWmpNeHNwRFZwaFRjNVpEX00wc0FGS0dKV2RjWkh4RnVncDZiWkJycjRnYUx5RmM0czR6aUtudmlQLV8wY3A1QlNEV3F2TWN6c1NGUUVWcUcxYmZCOS1PMGdiWElJNU1CNjBOTmVEalJYNFhPRDRRUGNKcFg4YUpB?oc=5",
+      "domain": "americanahighways.org",
+      "seendate": "20261227161529"
+    },
+    {
+      "title": "'Werwulf' Box Office: Robert Eggers' Film Earns Impressive $20 Million",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY3g0ZlU2YkZIaEdpLUwzVjBUWld4aW9idVpyMlM2alhKYXU5cl9fN3p1NjlXTmlIbHUyRDNocExFcmVMdXB2N0c0X2FuRXJqU2xzWkdHZVVTOGFaMTg2UlFQV2NaNUhVVE1PQ2pBa2htYmUxcWgzT0ZJazBVb1JRTXRsMExLZUc2WEw0UmRYTU9BbF9Qd1h5LUcxLWoySFRXZ2xlajMzNmd0VFNaWHVhag?oc=5",
+      "domain": "indiewire.com",
+      "seendate": "20261227174413"
+    },
+    {
+      "title": "Darrell Mansfield, Christian Music Pioneer Who Brought Blues-Rock Sounds Into CCM in the 1970s, Dies at 76",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYXhxRGstUkw3NE9vRDd0X0RBMTU0QzhaZmhYZ2hDbVNPak9CUS04eXBDS2ZtQmJMVUNBU0s0dDV0T3dHY3JPRjhEcS1zeEY2V2xSZnZWTnRidThPTlFBck84T2dpa3k5OHZMWVd1Q0g5R0x6NlpQdVI1NllzSmFZbVQzNll3eGZpS3lMWnE4bi1PUzlOZjNVUGs0STllUmFXVGNDWktoeHRGdkZkOTliQ19vcmtJT1N4UDZ3V2kzeEM?oc=5",
+      "domain": "variety.com",
+      "seendate": "20261227234700"
+    },
+    {
+      "title": "Pirates ace Paul Skenes and gymnast turned actress/influencer Livvy Dunne announce their engagement",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPbUxFOHZ2LUZOZFFzNnlkN0tpTDROREFna182UWpMZTY0N2lvSWY2SDdvRWF3Sk90ZjhuUFE0U3JfQ1RvZkNIYlM0TTFmWUY4SjdBSThUeGFJY1BTajRQQXVQMEh0SGM0X3VCWUdnT0FWWVQyUk1Idk9Fck9ORFBrOGs5RGp6eWJRR2hLZHNENTRjS2pKY3dqMEY2SXFhVmFtWl9CNmdoY3BvYTYyMk9xVDZmcVhVSXN1anJMWXd0N3pIbElDWDlQdFozRHhia000QTRWTHBZQnMwYmN5TE9RSXlibERVd0MxQXFXTk43VmpTbEtpbFJsWGQ5SEhHcVN6dlVUUV9OVzl6bVZucEV6aEl1TWZSUHc2QncxRzQya3ROVFlq?oc=5",
+      "domain": "oskaloosa.com",
+      "seendate": "20261228003210"
+    },
+    {
+      "title": "The year in review: 2026's most popular movies, music, and more",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNzM0bVFBVjVBX3FNVlFuWVdFT3RJeWpIdDdfQ3ZSclhseWQyZXFXZzJYa0VRVnBBX0UtX1Fna043SHVIUndiSUhseHdNNzJKektwTnJOUXFNNzM3Uy11d3dqbHNiN2w2RFFPQzB2U1VPVzBtQlRlMGt6cDBpYUxBcVBiTE14UWFJeWRNZ1kxMEk0dw?oc=5",
+      "domain": "cbsnews.com",
+      "seendate": "20261227144626"
+    },
+    {
+      "title": "Norbert Putnam, Guitarist and Country Music Producer, Dies at 84",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVNUdqRUVoMkJYT3lacXA2MTl6Qks0c0JhQVc2T0RydDdkUzYzNkhnR050MWdGTkFYdlJwc3hXekUteW13R1ViU2NjRnQ1Q0FFeU5EaEZmMGhsdGtrdnpwUXNnbWR0Y0tIRUNhRXF6UlFnNUtiTWhDamZR?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261227220730"
+    },
+    {
+      "title": "EXCLUSIVE: Burberry Names Buzzy Chinese Actress Sun Qian Global Brand Ambassador",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXNzWXRuMzZlOVZfRU9maDlURkpaSTJoQlRGMl9iX0FlbFE3aXAxdEk5eF9HMlFkZEcxQ2F5RjU2OF9hZ3dKeFJjUndxTnpody0zaVU4YmVKdUFZSXpTd0VYV2s3Yk9sNC1Ea0lQTmFsZUVHWWZfUkxhaUxucnIwSGxMRFE0U0dpVVllMzJrQmg3SU0wU0E4ZUdLQUtHZFd2T2ZrN3pYLVV2c2g0dW9iRlgwTW9EM1k?oc=5",
+      "domain": "yahoo.com",
+      "seendate": "20261228015500"
+    },
+    {
+      "title": "Former Fievel Is Glauque Singer Ma Clément Launches New Project Oriental Ghost",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHowSlZiSmtha0xoemw0TlVXTkhwUzRoWVczdjI5VmpzVnk5dzlvSzhBWXVWZVpEd2x2Y09XZmppaWhpT1B5ckZSbGxQeVdfdFdBeEdMbEItN0o3UGxJazZXOTZQQktfYWZlSzNZcG1VQkJrTVV3Vmx1OHE3RE8wSFhfSVJyaFY4MkVYbDNkRkRIaVpZRlpZeDhCZVN5ZXB6U0FqZGxTdW9QMmFVQzVjdHFjQQ?oc=5",
+      "domain": "stereogum.com",
+      "seendate": "20261227174100"
+    },
+    {
+      "title": "Ann and Nancy Wilson Released Heart's First Album in 1975. 51 Years Later, Ann Says the Biggest Reward Is 'Just Getting to Be With Her'",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ1NrQm9FbHpNRVJVOEI4MEF5ZEhHUzNaVDJPQ09lTEZWUzRRMENXZXhBbXJWZlR1NnNCR3l3ekk2ak44bFZBakF1aC1sNkdnQkROcVpvLUw1amhnUS1vTXJ3cjZNSzBwQnhQTFFaLWduWnV4emFzYzdlYWlIZERrRWNlYl81Z2p0Vk9rc2pycnRFQnYzWjRZbTFjbUVCMkZVamN0NF9ERXlWN01pUUp1UzBEbzdTaW1ldzJoOQ?oc=5",
+      "domain": "graziamagazine.com",
+      "seendate": "20261228002841"
     }
   ]
 }
