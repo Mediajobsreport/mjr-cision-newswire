@@ -1,11 +1,93 @@
 {
-  "generated_at": "2026-12-28T08:14:21.021Z",
+  "generated_at": "2026-12-28T19:13:35.341Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "ai",
   "page_url": "https://www.mediajobsreport.com/ai_news",
-  "count": 11,
+  "count": 12,
   "releases": [
+    {
+      "company": [
+        "Higgsfield Inc."
+      ],
+      "date": "20261228T180000+0000",
+      "dateline": "SAN FRANCISCO, Dec. 28, 2026",
+      "feed": [
+        "prncom_prnj",
+        "PRNUS",
+        "PRNUS_NO_ELD",
+        "PRNUS_ONLY",
+        "APPLE_NEWS"
+      ],
+      "geography": [
+        "CLF",
+        "UWS",
+        "USA",
+        "NAM"
+      ],
+      "industry": [
+        "CPR",
+        "MLM"
+      ],
+      "language": "en-US",
+      "multimedia": [
+        {
+          "caption": "Higgsfield Logo",
+          "seq": "1",
+          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1710259/Higgsfield-Logo.jpg?id=OA3144911&p=thumbnail",
+          "type": "photo",
+          "url": "https://mmx.prnewswire.com/media/MS1710259/Higgsfield-Logo.jpg?id=OA3144911&p=publish"
+        }
+      ],
+      "release_id": "20261228NY27072",
+      "status": "PUBLISHED",
+      "subject": [
+        "PDT"
+      ],
+      "summary": "<p><i>New video model turns a prompt and up to 30 references into four to 30 seconds of video with native audio, and edits or extends existing footage instead of starting over</i></p><p><span class=\"legendSpanClass\">SAN FRANCISCO</span>, <span class=\"legendSpanClass\">Dec. 28, 2026</span> /PRNewswire/ -- Higgsfield, the world's leading AI platform for creative and video production, today made Meta Muse Video 2, Meta's new video model, available to creators and teams at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851101-1&amp;h=2425505328&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fmeta-muse%2Fvideo-2&amp;a=Meta+Muse+Video+2+on+Higgsfield\" target=\"_blank\" rel=\"nofollow\">Meta Muse Video 2 on Higgsfield</a>. The model generates four to 30 seconds of video with native audio from a text prompt. Creators can direct it with up to 20 images for visual direction, five video clips for motion and camera movement and five audio clips for sound. It can also edit or extend footage creators already have.</p>\n    ",
+      "ticker": [],
+      "title": "Higgsfield Launches Meta Muse Video 2: AI Video With Native Audio, Directed by Image, Video and Audio References",
+      "url": "https://contentapi.cision.com/api/v1.0/releases/20261228NY27072",
+      "body": "\n<p><i>New video model turns a prompt and up to 30 references into four to 30 seconds of video with native audio, and edits or extends existing footage instead of starting over</i></p><p><span class=\"legendSpanClass\">SAN FRANCISCO</span>, <span class=\"legendSpanClass\">Dec. 28, 2026</span> /PRNewswire/ -- Higgsfield, the world's leading AI platform for creative and video production, today made Meta Muse Video 2, Meta's new video model, available to creators and teams at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851101-1&amp;h=2425505328&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fmeta-muse%2Fvideo-2&amp;a=Meta+Muse+Video+2+on+Higgsfield\" target=\"_blank\" rel=\"nofollow\">Meta Muse Video 2 on Higgsfield</a>. The model generates four to 30 seconds of video with native audio from a text prompt. Creators can direct it with up to 20 images for visual direction, five video clips for motion and camera movement and five audio clips for sound. It can also edit or extend footage creators already have.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1710259/Higgsfield-Logo.jpg?id=OA3144911\" title=\"Higgsfield Logo\" alt=\"Higgsfield Logo\"></img>\n                </p>\n    </div>\n<p>Most AI video models start from a blank prompt, so matching a real product, a recurring character or a specific voice means regenerating repeatedly. Meta Muse Video 2 starts from what creators already have: Reference images, clips and audio guide the new video; a prompt of up to 32,000 characters describes the scene in detail; and Edit and Extend change or continue an existing clip instead of starting over.</p><p><b>What Meta Muse Video 2 does</b></p><ul type=\"disc\"><li><b>Direct scenes with references:</b> Up to 20 images for visual direction, five video clips for motion and camera movement and five audio clips for sound.</li><li><b>Four to 30 seconds per generation:</b> From a quick five-second test to a 30-second scene.</li><li><b>Native sound:</b> Describe the music, room tone and sound effects, and the model generates them together with the picture.</li><li><b>Edit and Extend:</b> Change an existing video with a prompt and optional images, or continue it past its last frame.</li><li><b>Detailed prompts and formats:</b> Prompts of up to 32,000 characters, in formats from vertical 9:16 to ultra-wide 21:9.</li></ul><p><b>What Meta Muse Video 2 is best for</b></p><p>Meta Muse Video 2 is built for directed scenes. For performances, prompts can direct facial expressions, gestures, emotional tone and line delivery, which changes how the same line lands. For cinematography, push-ins, tracking shots, handheld movement and orbiting perspectives can be described in the prompt or guided by a video reference. For marketing, product references become videos in the style of user-generated content, from unboxings and product demos to tutorials, so teams can test different angles, messages and styles. Edit and Extend refine footage a team already has, and ready-made presets turn a single photo or prompt into a trending video format.</p><p><b>Where and how to use Meta Muse Video 2: four ways on Higgsfield</b></p><ul type=\"disc\"><li><b>Text to video:</b> A detailed prompt becomes a 4- to 30-second Meta Muse Video 2 clip with sound. <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851101-1&amp;h=751692736&amp;u=https%3A%2F%2Fhiggsfield.ai%2Ftext-to-video-ai&amp;a=Higgsfield+text+to+video\" target=\"_blank\" rel=\"nofollow\">Higgsfield text to video</a></li><li><b>From references:</b> Images, video clips and audio guide the look, motion and sound of a new video. <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851101-1&amp;h=2425505328&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fmeta-muse%2Fvideo-2&amp;a=Meta+Muse+Video+2+on+Higgsfield\" target=\"_blank\" rel=\"nofollow\">Meta Muse Video 2 on Higgsfield</a></li><li><b>Edit:</b> Upload one video, describe the change and optionally add images.</li><li><b>Extend:</b> Upload one video and continue it past its last frame.</li></ul><p>Every option renders 720p video with sound and opens in the Higgsfield video generator with Meta Muse Video 2 selected. The cost of each generation is shown on the Generate button before it starts. For best results, describe the scene, camera and sound in detail, and add the references that matter most.</p><p><b>Availability</b></p><p>Meta Muse Video 2 is available today on Higgsfield at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851101-1&amp;h=1068465220&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fmeta-muse%2Fvideo-2&amp;a=higgsfield.ai%2Fmeta-muse%2Fvideo-2\" target=\"_blank\" rel=\"nofollow\">higgsfield.ai/meta-muse/video-2</a>. Plan details are on the <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851101-1&amp;h=1300964448&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fpricing&amp;a=Higgsfield+pricing+page\" target=\"_blank\" rel=\"nofollow\">Higgsfield pricing page</a>.</p><p><b>Meta Muse Video 2: Questions and answers</b></p><ul type=\"disc\"><li><b>Where can I use Meta Muse Video 2?</b> Meta Muse Video 2 is available on Higgsfield.</li><li><b>How long can Meta Muse Video 2 videos be?</b> Meta Muse Video 2 videos can be four to 30 seconds long in a single generation, five seconds by default.</li><li><b>Does Meta Muse Video 2 generate sound?</b> Yes. It generates music, room tone and sound effects together with the picture.</li><li><b>Can Meta Muse Video 2 use my own images, videos and audio?</b> Yes. It takes up to 20 images for visual direction, five video clips for motion and camera movement and five audio clips for sound.</li><li><b>Can Meta Muse Video 2 edit or extend a video?</b> Yes. Edit changes one video with a prompt and optional images; Extend continues one video past its last frame.</li></ul><p><b>Additional Resources</b></p><ul type=\"disc\"><li><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851101-1&amp;h=1179574409&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fblog%2Fhiggsfield-chatgpt-for-marketing&amp;a=Higgsfield+Joins+OpenAI+as+a+Launch+Partner+of+ChatGPT+for+Marketing\" target=\"_blank\" rel=\"nofollow\"><b>Higgsfield Joins OpenAI as a Launch Partner of ChatGPT for Marketing</b></a></li><li><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851101-1&amp;h=858868469&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fblog%2Fhiggsfield-1-5b-annualized-revenue-run-rate&amp;a=Higgsfield+Surpasses+%241.5+Billion+in+Annualized+Revenue\" target=\"_blank\" rel=\"nofollow\"><b>Higgsfield Surpasses $1.5 Billion in Annualized Revenue</b></a></li><li><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851101-1&amp;h=954581722&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fblog%2Fhiggsfield-anthropic-linked-billing&amp;a=Higgsfield+Joins+Anthropic+as+a+Launch+Partner+for+LinkedIn+Billing\" target=\"_blank\" rel=\"nofollow\"><b>Higgsfield Joins Anthropic as a Launch Partner for LinkedIn Billing</b></a></li></ul><p><b>About Higgsfield</b></p><p>Higgsfield is the world's leading AI platform for creative and video production used by more than 40 million people. Brands, agencies, creators and global enterprises, including Ramp, Monks, NVIDIA, Vibe.co and VM Groupe, trust Higgsfield to transform ideas into high-performing campaigns, films, and social content.</p><p>Built by professional filmmakers and AI engineers working side by side, Higgsfield combines its own agentic and cinematic controls with 40+ models, giving creative teams the quality and consistency to produce video and images at scale.</p><p>Launched in 2025 and headquartered in San Francisco, Higgsfield is one of the fastest-growing companies in AI and is backed by Accel, DST Global, Growth Equity at Goldman Sachs Alternatives, Intel Capital, Menlo Ventures, Nvidia and TCV. Higgsfield is the new standard for creative and video production in the age of AI.</p><p>Learn more at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851101-1&amp;h=1162952608&amp;u=https%3A%2F%2Fhiggsfield.ai%2Fenterprise&amp;a=higgsfield.ai%2Fenterprise\" target=\"_blank\" rel=\"nofollow\">higgsfield.ai/enterprise</a>.</p><p><b>Media Contacts</b></p><p>Amanda Coffee <br></br>Head of Public Relations, Higgsfield <br></br><a href=\"mailto:amanda.c@higgsfield.ai\" target=\"_blank\" rel=\"nofollow\">amanda.c@higgsfield.ai</a> <br></br><a href=\"mailto:press@higgsfield.ai\" target=\"_blank\" rel=\"nofollow\">press@higgsfield.ai</a></p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=NY27072&amp;sd=2026-12-28\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/higgsfield-launches-meta-muse-video-2-ai-video-with-native-audio-directed-by-image-video-and-audio-references-302975416.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/higgsfield-launches-meta-muse-video-2-ai-video-with-native-audio-directed-by-image-video-and-audio-references-302975416.html</a></p><p>SOURCE Higgsfield Inc.</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=NY27072&amp;Transmission_Id=202612281300PR_NEWS_USPR_____NY27072&amp;DateId=20261228\" style=\"border:0px; width:1px; height:1px;\"></img>",
+      "source_company": "Higgsfield Inc.",
+      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
+      "sub_title": [],
+      "websiteurl": [],
+      "mjr_categories": [
+        "ai"
+      ],
+      "mjr_review": false,
+      "mjr_classification": {
+        "categories": [
+          "ai"
+        ],
+        "review": false,
+        "scores": {
+          "college": 0,
+          "advertising": 0,
+          "digital": 2,
+          "engineering": 0,
+          "entertainment": 0,
+          "management": 0,
+          "radio": 0,
+          "television": 0,
+          "podcast": 0,
+          "tradeshow": 0,
+          "ai": 5
+        },
+        "reasons": {
+          "digital": [
+            "industry:MLM"
+          ],
+          "ai": [
+            "lead: AI and media application"
+          ]
+        },
+        "news_score": 1,
+        "excluded": false
+      },
+      "imported_at": "2026-12-28T19:13:36.946Z"
+    },
     {
       "company": [
         "Higgsfield Inc."
