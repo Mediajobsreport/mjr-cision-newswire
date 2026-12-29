@@ -61,7 +61,8 @@
         "2027-01-08": "Did you see they made round bails of hay illegal in Wisconsin? It’s because the cows weren’t getting a square meal.",
         "2027-01-09": "How do cows keep up with current events? They watch the moo-s.",
         "2027-01-10": "Why did the computer have no money left? Someone cleaned out its cache!",
-        "2027-01-11": "Have you ever heard of a music group called Cellophane? They mostly wrap."
+        "2027-01-11": "Have you ever heard of a music group called Cellophane? They mostly wrap.",
+        "2027-01-12": "Why are mummys scared of vacation? They're afraid to unwind."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -300,7 +301,9 @@
         "I used to be addicted to soap... but I'm clean now.",
         "Why did the barber win the race? Because he knew all the shortcuts.",
         "Why did the melon jump into the lake? Because it wanted to be a watermelon.",
-        "I burned 2000 calories today. I left my food in the oven for too long."
+        "I burned 2000 calories today. I left my food in the oven for too long.",
+        "Why did the golfer bring two pairs of pants? In case he got a hole in one.",
+        "What creature is smarter than a talking parrot? A spelling bee."
       ]
     },
     "would-you-rather": {
@@ -363,7 +366,8 @@
         "2027-01-08": "Would you rather live above your own shop or live beside your own workshop?",
         "2027-01-09": "Would you rather have to announce every door you enter or have to applaud every meal you finish?",
         "2027-01-10": "Would you rather have perfect handwriting or have a perfect singing voice?",
-        "2027-01-11": "Would you rather have a new hobby every year or become an expert in one hobby over ten years?"
+        "2027-01-11": "Would you rather have a new hobby every year or become an expert in one hobby over ten years?",
+        "2027-01-12": "Would you rather have a kitchen full of natural light or have a bedroom that is perfectly dark?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -594,7 +598,11 @@
         "Would you rather never need to replace a light bulb or never need to sharpen a knife?",
         "Would you rather have a coat that dries instantly or have shoes that never get muddy?",
         "Would you rather always have room for dessert or never need a snack between meals?",
-        "Would you rather be famous for one perfect song or write a book that a few people deeply love?"
+        "Would you rather be famous for one perfect song or write a book that a few people deeply love?",
+        "Would you rather find a rare book at a jumble sale or find a forgotten painting in your attic?",
+        "Would you rather have a quiet neighbor who plays the drums or have a chatty neighbor who plays nothing?",
+        "Would you rather receive one large present or receive ten small surprises?",
+        "Would you rather have an enormous desk or have an enormous bed?"
       ]
     },
     "excuse": {
@@ -2402,7 +2410,12 @@
         "I had to sort the recycling into increasingly specific categories.",
         "I accidentally alphabetized something that didn't need it.",
         "I was ready to leave, but my keys weren't.",
-        "I saved it as final, then got suspicious."
+        "I saved it as final, then got suspicious.",
+        "I dropped a screw and it entered another dimension.",
+        "I got distracted by a particularly complicated roundabout.",
+        "I was investigating a mysterious fridge noise.",
+        "I needed to bring in the washing before the dramatic bit of the sky arrived.",
+        "I had to check whether the oven was off. Twice."
       ],
       "days": {
         "2026-11-19": "I was ready to start, but the alarm clock asked for a five-minute extension.",
@@ -3198,7 +3211,8 @@
         "2027-01-08": "The Moon's far side gets sunlight too; it is not permanently dark.",
         "2027-01-09": "Wood frogs retain urea during winter, helping their bodies tolerate freezing.",
         "2027-01-10": "An April Fools' prank in 1974 used burning tires to make Alaska's Mount Edgecumbe look as if it were erupting.",
-        "2027-01-11": "Friedrich Miescher isolated DNA in 1869, long before its role in heredity was understood."
+        "2027-01-11": "Friedrich Miescher isolated DNA in 1869, long before its role in heredity was understood.",
+        "2027-01-12": "Clouded leopards have the longest canine teeth relative to skull size of any living wild cat."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3440,7 +3454,8 @@
         "Giant anteaters tend to shift toward nighttime activity in areas with more people.",
         "Poison frogs carry their tadpoles on their backs to water.",
         "Mars's seasons have different lengths because its orbit is noticeably elliptical.",
-        "Pluto and Charon always show the same faces to each other, so Charon does not rise or set in Pluto's sky."
+        "Pluto and Charon always show the same faces to each other, so Charon does not rise or set in Pluto's sky.",
+        "Space shuttle Discovery carried fertilized chicken eggs into orbit for an experiment in 1989."
       ]
     },
     "fortune": {
@@ -8128,5 +8143,5 @@
       }
     }
   },
-  "updated": "2026-12-28T14:37:54.928Z"
+  "updated": "2026-12-29T13:46:36.348Z"
 }
