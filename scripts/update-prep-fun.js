@@ -1,10 +1,31 @@
 import fs from "node:fs";
 const file="data/prep-fun.json";
-const config={"dad-joke":"joke","would-you-rather":"question",excuse:"excuse",fact:"fact"};
+const config={"dad-joke":"joke","would-you-rather":"question",fact:"fact"};
 const key=s=>s.toLowerCase().replace(/[^a-z0-9]/g,"");
 const valid=s=>typeof s==="string"&&s.length>=8&&s.length<=600&&!/\b(fuck|fucking|shit|bitch|asshole|suicide)\b/i.test(s)&&!s.includes("http");
 const select=(date,days,pool)=>{const used=new Set(Object.entries(days).filter(([d])=>Math.abs(Date.parse(d)-Date.parse(date))<=366*86400000).map(([,v])=>key(v)));return pool.find(v=>!used.has(key(v)))||"";};
-export {key,valid,select};
+// Curated excuses rotate through their fixed, unique pool in calendar order.
+// Never request or append external excuses, even when the dated schedule runs out.
+const excuseAnchor="2026-11-19";
+const curatedExcuse=(date,pool)=>{
+ const offset=(Date.parse(date+"T12:00:00Z")-Date.parse(excuseAnchor+"T12:00:00Z"))/86400000;
+ if(!Number.isInteger(offset)||offset<0||!Array.isArray(pool)||pool.length!==731)return "";
+ return pool[offset%pool.length]||"";
+};
+const scheduleCuratedExcuses=(state,start)=>{
+ if(!state||!Array.isArray(state.pool)||state.pool.length!==731||
+    !state.pool.every(valid)||new Set(state.pool.map(key)).size!==731||!state.days){
+  console.warn("Curated excuse library invalid; leaving existing selections unchanged");
+  return;
+ }
+ for(let i=0;i<=14;i++){
+  const date=new Date(start+i*86400000).toISOString().slice(0,10);
+  if(state.days[date])continue;
+  const chosen=curatedExcuse(date,state.pool);
+  if(chosen)state.days[date]=chosen;
+ }
+};
+export {key,valid,select,curatedExcuse,scheduleCuratedExcuses};
 async function draw(endpoint,field){
  await new Promise(r=>setTimeout(r,850));
  const r=await fetch("https://dumbapis.com/"+endpoint,{signal:AbortSignal.timeout(10000)});
@@ -31,6 +52,7 @@ async function main(){
    state.days[date]=chosen;
   }
  }
+ scheduleCuratedExcuses(data.categories.excuse,start);
  data.updated=new Date().toISOString();fs.mkdirSync("data",{recursive:true});fs.writeFileSync(file,JSON.stringify(data,null,2)+"\n");
 }
 if(process.argv[1]&&import.meta.url.endsWith(process.argv[1].replaceAll("\\","/")))await main();
