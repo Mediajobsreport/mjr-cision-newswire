@@ -1,11 +1,181 @@
 {
-  "generated_at": "2026-12-30T11:39:46.459Z",
+  "generated_at": "2026-12-30T18:43:37.067Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "entertainment",
   "page_url": "https://www.mediajobsreport.com/entertainment_news",
-  "count": 97,
+  "count": 99,
   "releases": [
+    {
+      "company": [
+        "Netease Cloud Music"
+      ],
+      "date": "20261230T140000+0000",
+      "dateline": "HANGZHOU, China, Dec. 30, 2026",
+      "feed": [
+        "prncom_prnj",
+        "APPLE_NEWS",
+        "PRNUS",
+        "PRNUS_NO_ELD",
+        "PRNUS_ONLY"
+      ],
+      "geography": [
+        "CHN",
+        "ASA",
+        "NYK",
+        "UNE",
+        "USA",
+        "NAM"
+      ],
+      "industry": [
+        "CPR",
+        "ENT",
+        "STW",
+        "MEN",
+        "MLM",
+        "TLS",
+        "MUS"
+      ],
+      "language": "en-US",
+      "multimedia": [],
+      "release_id": "20261230CN27755",
+      "status": "PUBLISHED",
+      "subject": [
+        "PDT",
+        "LIC"
+      ],
+      "summary": "<p><span class=\"legendSpanClass\">HANGZHOU, China</span>, <span class=\"legendSpanClass\">Dec. 30, 2026</span> /PRNewswire/ -- JOSHUA of SEVENTEEN has released a new Digital Single, \"24hours,\" in collaboration with NetEase Cloud Music, a leading music streaming service provider in China. Unveiled on his birthday, the track arrives as a special gift for fans, CARAT.</p>\n<p>\"24hours\" is an airy acoustic pop ballad built around clean guitar sounds and soft harmonies, complementing JOSHUA's clear, delicate vocals for an intimate, close-up listen.</p><p>Known for his distinctive tone and gentle vocal presence within SEVENTEEN, JOSHUA spotlights a calmer, more focused side of his solo artistry through \"24hours.\"</p>",
+      "ticker": [
+        "Nasdaq:NTES",
+        "HongKong:9999",
+        "HongKong:9899",
+        "NASDAQ:NTES"
+      ],
+      "title": "In Collaboration with NetEase Cloud Music, JOSHUA of SEVENTEEN Releases New Digital Single \"24hours\" on His Birthday",
+      "url": "https://contentapi.cision.com/api/v1.0/releases/20261230CN27755",
+      "body": "\n<p><span class=\"legendSpanClass\">HANGZHOU, China</span>, <span class=\"legendSpanClass\">Dec. 30, 2026</span> /PRNewswire/ -- JOSHUA of SEVENTEEN has released a new Digital Single, \"24hours,\" in collaboration with NetEase Cloud Music, a leading music streaming service provider in China. Unveiled on his birthday, the track arrives as a special gift for fans, CARAT.</p>\n<p>\"24hours\" is an airy acoustic pop ballad built around clean guitar sounds and soft harmonies, complementing JOSHUA's clear, delicate vocals for an intimate, close-up listen.</p><p>Known for his distinctive tone and gentle vocal presence within SEVENTEEN, JOSHUA spotlights a calmer, more focused side of his solo artistry through \"24hours.\"</p><p>Together with NetEase Cloud Music, JOSHUA brings fans a different musical experience through this heartfelt release.</p><p>As a music platform favored by younger generations, NetEase Cloud Music continues to enrich its Korean music catalog. The platform has successively entered into strategic partnerships with a number of Korean music companies, including Kakao Entertainment, STARSHIP Entertainment, RBW, Most Contents, SHOFAR ENT., DSP Media, and STONE MUSIC, while new releases from popular artists such as IU, Jay Park, LNGSHOT, 82MAJOR, KISS OF LIFE, and STAYC have also been unveiled on NetEase Cloud Music.</p><p><b>About NetEase Cloud Music</b></p><p>NetEase Cloud Music (\"Cloud Music Inc.,\" HKEX: 9899) is one of the leading online music platforms in China with over 200 million monthly active users, featuring an interactive content community for music enthusiasts in terms of user scale and engagement. NetEase Cloud Music is also the leading original music platform in China, hosting more than 1.25 million independent musicians. NetEase Cloud Music has built a large-scale, robust and rapidly growing business to provide community-centric online music services to its users. NetEase Cloud Music empowers music enthusiasts with a wide variety of technology-driven tools to discover, enjoy, share and create diverse music and music-inspired content and to interact with each other.</p><p> </p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=CN27755&amp;sd=2026-12-30\"></img> View original content:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/in-collaboration-with-netease-cloud-music-joshua-of-seventeen-releases-new-digital-single-24hours-on-his-birthday-302976317.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/in-collaboration-with-netease-cloud-music-joshua-of-seventeen-releases-new-digital-single-24hours-on-his-birthday-302976317.html</a></p><p>SOURCE NetEase Cloud Music</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=CN27755&amp;Transmission_Id=202612300900PR_NEWS_USPR_____CN27755&amp;DateId=20261230\" style=\"border:0px; width:1px; height:1px;\"></img>",
+      "source_company": "NetEase Cloud Music",
+      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
+      "sub_title": [],
+      "websiteurl": [],
+      "mjr_categories": [
+        "entertainment"
+      ],
+      "mjr_review": false,
+      "mjr_classification": {
+        "categories": [
+          "entertainment"
+        ],
+        "review": false,
+        "scores": {
+          "college": 0,
+          "advertising": 0,
+          "digital": 2,
+          "engineering": 0,
+          "entertainment": 6,
+          "management": 0,
+          "radio": 0,
+          "television": 0,
+          "podcast": 0,
+          "tradeshow": 0,
+          "ai": 0
+        },
+        "reasons": {
+          "digital": [
+            "industry:MLM"
+          ],
+          "entertainment": [
+            "music",
+            "industry:ENT",
+            "industry:MUS"
+          ]
+        },
+        "news_score": 0,
+        "excluded": false
+      },
+      "imported_at": "2026-12-30T18:43:38.977Z"
+    },
+    {
+      "company": [
+        "Silver Sail Entertainment"
+      ],
+      "date": "20261230T130000+0000",
+      "dateline": "LOS ANGELES, Dec. 30, 2026",
+      "feed": [
+        "prncom_prnj",
+        "APPLE_NEWS",
+        "PRNUS",
+        "PRNUS_NO_ELD",
+        "PRNUS_ONLY"
+      ],
+      "geography": [
+        "CLF",
+        "UWS",
+        "USA",
+        "NAM"
+      ],
+      "industry": [
+        "FLM",
+        "ENT"
+      ],
+      "language": "en-US",
+      "multimedia": [
+        {
+          "caption": "“BLOOD BEHIND US” LAUNCHES $100,000 CHALLENGE TO BRING AUDIENCES BACK TO THE BIG SCREEN",
+          "seq": "1",
+          "thumbnailurl": "https://mmx.prnewswire.com/media/MS2059282/SILVER-SAIL-ENTERTAINMENT-Blood-Behind-Us-Challenge.jpg?id=OA3146138&p=thumbnail",
+          "type": "photo",
+          "url": "https://mmx.prnewswire.com/media/MS2059282/SILVER-SAIL-ENTERTAINMENT-Blood-Behind-Us-Challenge.jpg?id=OA3146138&p=publish"
+        }
+      ],
+      "release_id": "20261230SF27719",
+      "status": "PUBLISHED",
+      "subject": [],
+      "summary": "<p class=\"prntac\"><i>In a bold move for independent film, the action thriller starring Tanner Beard, Jaime King and Michael Madsen, in his final on screen performance, kicks off the 22-day Ultimate Moviegoer Challenge on January 7, 2027. One randomly drawn fan could win the $100,000 cash prize. </i></p><p class=\"prntac\"><b><i>Embed Announcement Video </i></b><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851719-1&amp;h=3786202857&amp;u=https%3A%2F%2Fwww.instagram.com%2Freel%2FDhWDW-SC0ok%2F%3Futm_source%3Dig_web_copy_link%26gwpx%3DMzRlODBiNWFlZA%3D%3D%26avpt%3DMzRlODBiNWFlZA%3D%3D&amp;a=HERE\" target=\"_blank\" rel=\"nofollow\"><b><i>HERE</i></b></a> <br></br><b><i>Embed \"Tag Your Friends\" Video </i></b><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851719-1&amp;h=869799269&amp;u=https%3A%2F%2Fwww.instagram.com%2Freel%2FDhWYz8xPz8I%2F%3Futm_source%3Dig_web_copy_link%26cnvx%3DMzRlODBiNWFlZA%3D%3D%26avpt%3DMzRlODBiNWFlZA%3D%3D&amp;a=HERE\" target=\"_blank\" rel=\"nofollow\"><b><i>HERE</i></b></a><br></br><b><i>Stills and Assets Available </i></b><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851719-1&amp;h=2673556914&amp;u=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F11-8NsQ1x9HMck21PD4-5pM4cRtNDiOdA%3Fusp%3Dsharing&amp;a=HERE+\" target=\"_blank\" rel=\"nofollow\"><b><i>HERE </i></b></a></p><p><span class=\"legendSpanClass\">LOS ANGELES</span>, <span class=\"legendSpanClass\">Dec. 30, 2026</span> /PRNewswire/ -- The independent filmmakers behind <b>BLOOD BEHIND US</b> are kicking things up a notch by doing things their way and celebrating fans by putting up $100,000 to make getting back to the movies fun and exciting. <b>Silver Sail Entertainment</b> today announced the<b> $100,000 Ultimate Moviegoer Challenge</b>, in which one randomly drawn fan could win the cash prize. Every ticket to the film counts as an entry, so the more times you see it, the more chances you have to win and be the Ultimate Moviegoer.</p>\n    ",
+      "ticker": [],
+      "title": "IT SOUNDS CRAZY, BUT IT'S REAL: \"BLOOD BEHIND US\" LAUNCHES $100,000 CHALLENGE TO BRING AUDIENCES BACK TO THE BIG SCREEN",
+      "url": "https://contentapi.cision.com/api/v1.0/releases/20261230SF27719",
+      "body": "\n<p class=\"prntac\"><i>In a bold move for independent film, the action thriller starring Tanner Beard, Jaime King and Michael Madsen, in his final on screen performance, kicks off the 22-day Ultimate Moviegoer Challenge on January 7, 2027. One randomly drawn fan could win the $100,000 cash prize. </i></p><p class=\"prntac\"><b><i>Embed Announcement Video </i></b><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851719-1&amp;h=3786202857&amp;u=https%3A%2F%2Fwww.instagram.com%2Freel%2FDhWDW-SC0ok%2F%3Futm_source%3Dig_web_copy_link%26gwpx%3DMzRlODBiNWFlZA%3D%3D%26avpt%3DMzRlODBiNWFlZA%3D%3D&amp;a=HERE\" target=\"_blank\" rel=\"nofollow\"><b><i>HERE</i></b></a> <br></br><b><i>Embed \"Tag Your Friends\" Video </i></b><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851719-1&amp;h=869799269&amp;u=https%3A%2F%2Fwww.instagram.com%2Freel%2FDhWYz8xPz8I%2F%3Futm_source%3Dig_web_copy_link%26cnvx%3DMzRlODBiNWFlZA%3D%3D%26avpt%3DMzRlODBiNWFlZA%3D%3D&amp;a=HERE\" target=\"_blank\" rel=\"nofollow\"><b><i>HERE</i></b></a><br></br><b><i>Stills and Assets Available </i></b><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851719-1&amp;h=2673556914&amp;u=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F11-8NsQ1x9HMck21PD4-5pM4cRtNDiOdA%3Fusp%3Dsharing&amp;a=HERE+\" target=\"_blank\" rel=\"nofollow\"><b><i>HERE </i></b></a></p><p><span class=\"legendSpanClass\">LOS ANGELES</span>, <span class=\"legendSpanClass\">Dec. 30, 2026</span> /PRNewswire/ -- The independent filmmakers behind <b>BLOOD BEHIND US</b> are kicking things up a notch by doing things their way and celebrating fans by putting up $100,000 to make getting back to the movies fun and exciting. <b>Silver Sail Entertainment</b> today announced the<b> $100,000 Ultimate Moviegoer Challenge</b>, in which one randomly drawn fan could win the cash prize. Every ticket to the film counts as an entry, so the more times you see it, the more chances you have to win and be the Ultimate Moviegoer.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS2059282/SILVER-SAIL-ENTERTAINMENT-Blood-Behind-Us-Challenge.jpg?id=OA3146138\" title=\"“BLOOD BEHIND US” LAUNCHES $100,000 CHALLENGE TO BRING AUDIENCES BACK TO THE BIG SCREEN\" alt=\"“BLOOD BEHIND US” LAUNCHES $100,000 CHALLENGE TO BRING AUDIENCES BACK TO THE BIG SCREEN\"></img>\n                </p>\n    </div>\n<p>Fans can register for free, see BLOOD BEHIND US at any participating theater from January 7–28, 2027, and upload a photo of their ticket stub after each show. Every repeat viewing counts. To register, find a theater and review the Official Rules, including how to enter without a ticket stub, visit <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851719-1&amp;h=21810962&amp;u=https%3A%2F%2Fbloodbehindus.com%2F&amp;a=https%3A%2F%2FBloodBehindUs.com\" target=\"_blank\" rel=\"nofollow\">https://BloodBehindUs.com</a>.</p><p>The challenge begins the day the film opens in select theaters across 50 markets, including <b>AMC Empire 25</b> in New York and <b>Laemmle NoHo 7</b> in Los Angeles. Additional markets include Atlanta, Baton Rouge, Boston, Chattanooga, Chicago, Cincinnati, Columbus, Corpus Christi, Dallas/Fort Worth, Denver, Detroit, El Paso, Evansville, Fort Myers, Grand Rapids, Hartford/New Haven, Houston, Huntsville, Jacksonville, Kansas City, Las Vegas, Louisville, Madison, Miami/Fort Lauderdale, Milwaukee, Minneapolis/St. Paul, Montgomery, Nashville, New Orleans, Norfolk, Oklahoma City, Omaha, Orlando, Pensacola, Peoria, Philadelphia, Phoenix, Pittsburgh, Portland, the Rio Grande Valley, Rockford, Seattle/Tacoma, South Bend, Spokane, Tallahassee, Tampa/St. Petersburg, Tulsa and Washington, D.C. and more. The full list of theatres can be found on the film's website.</p><p>\"Let's give something back to the moviegoers,\" said <b>Tanner Beard,</b> star and producer of the film. \"We're challenging America to get back to the theaters so Silver Sail Entertainment is giving away $100,000 to celebrate the theatrical experience, and we're encouraging everyone to get out and support their local movie theater and independent filmmaking. We want to see who is going to be the Ultimate Moviegoer.\"</p><p>Directed by <i>Tim Burton Visionary Award Winner</i> <b>Brendan Gabriel Murphy</b>, BLOOD BEHIND US follows Casey Hatfield (Beard), a former soldier trying to earn back his place as a father. When a ruthless contract killer (<b>Michael Aaron Milligan</b>) comes after him, Casey must face the violent past he left behind to protect his family. Reed (<b>Michael Madsen)</b> plays Casey's estranged father in his triumphant final on-screen performance.</p><p>\"We'd love you to go see BLOOD BEHIND US starting January 7th in theaters,\" added Beard. \"Bring your friends, bring your family, see it as many times as you want. We're really proud of this movie and we're trying to lead by example to keep independent films alive at the theaters and Silver Sail Entertainment is giving it back to The Ultimate Moviegoer, which could be you!\"</p><p><b>INTERVIEW OPPORTUNITY:</b> Tanner Beard is available for interviews to discuss the challenge, the making of BLOOD BEHIND US, working with Michael Madsen, and distributing an independent film theatrically.</p><p><b><u>HOW TO ENTER THE BLOOD BEHIND US $100,000 MOVIEGOER CHALLENGE</u></b></p><p><b>Enter with a movie ticket:</b> Buy a ticket to BLOOD BEHIND US, then upload a clear, complete image of the ticket or receipt at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851719-1&amp;h=322480645&amp;u=http%3A%2F%2Fwww.bloodbehindus.com%2Fchallenge&amp;a=www.bloodbehindus.com%2Fchallenge\" target=\"_blank\" rel=\"nofollow\">www.bloodbehindus.com/challenge</a> by 11:59 p.m. CT on January 28. Each ticket earns one entry, with no limit on the number of tickets entered.</p><p><b>Enter for free by mail:</b> Handwrite your full name, home address, phone number and email address on a postcard (no larger than 5\" x 7\") and mail it to Blood Behind Us $100,000 Moviegoer Challenge, P.O. Box 6429, Burbank, CA 91510. Postcards must be mailed separately, postmarked by January 28 and received by February 4. There is no limit on mail entries.</p><p>NO PURCHASE NECESSARY. A purchase will not improve chances of winning. Open to U.S. citizens and lawful permanent residents, 18 or older, who are physically located in and legal residents of the 50 U.S. states or D.C., and who have a valid Social Security number or ITIN. Minors under their state's law need parent or guardian consent (under 19 in AL and NE; under 21 in MS). Odds depend on the number of eligible entries received. Winner must have a valid bank account and is responsible for all taxes. Void where prohibited. Sponsor: TB Privateer, LLC. Other restrictions apply; see Official Rules at <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4851719-1&amp;h=322480645&amp;u=http%3A%2F%2Fwww.bloodbehindus.com%2Fchallenge&amp;a=www.bloodbehindus.com%2Fchallenge\" target=\"_blank\" rel=\"nofollow\">www.bloodbehindus.com/challenge</a>.</p><p> <i>\"This is our challenge. AMC Theatres nor any other movie theatre circuit or individually owned theatre is a sponsor of this challenge\". - Silver Sail Entertainment</i></p><p> </p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=SF27719&amp;sd=2026-12-30\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/it-sounds-crazy-but-its-real-blood-behind-us-launches-100-000-challenge-to-bring-audiences-back-to-the-big-screen-302976351.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/it-sounds-crazy-but-its-real-blood-behind-us-launches-100-000-challenge-to-bring-audiences-back-to-the-big-screen-302976351.html</a></p><p>SOURCE Silver Sail Entertainment</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=SF27719&amp;Transmission_Id=202612300800PR_NEWS_USPR_____SF27719&amp;DateId=20261230\" style=\"border:0px; width:1px; height:1px;\"></img>",
+      "source_company": "Silver Sail Entertainment",
+      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prntac{\nTEXT-ALIGN: CENTER\n}\n\n",
+      "sub_title": [],
+      "websiteurl": [],
+      "mjr_categories": [
+        "entertainment"
+      ],
+      "mjr_review": false,
+      "mjr_classification": {
+        "categories": [
+          "entertainment"
+        ],
+        "review": false,
+        "scores": {
+          "college": 0,
+          "advertising": 0,
+          "digital": 0,
+          "engineering": 0,
+          "entertainment": 8,
+          "management": 0,
+          "radio": 0,
+          "television": 0,
+          "podcast": 0,
+          "tradeshow": 0,
+          "ai": 0
+        },
+        "reasons": {
+          "entertainment": [
+            "entertainment",
+            "summary:film",
+            "summary:movie",
+            "industry:ENT",
+            "industry:FLM"
+          ]
+        },
+        "news_score": 2,
+        "excluded": false
+      },
+      "imported_at": "2026-12-30T18:43:39.132Z"
+    },
     {
       "company": [
         "Tencent Music Entertainment"
