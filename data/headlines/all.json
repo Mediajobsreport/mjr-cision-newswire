@@ -1,367 +1,235 @@
 {
-  "updated": "2026-12-30T15:42:17.343Z",
-  "source": "GDELT",
+  "updated": "2026-12-30T21:45:05.543Z",
+  "source": "Google News RSS fallback",
   "category": "all",
   "articles": [
     {
-      "title": "Treasury Secretary : 4 million newly claimed Trump Accounts will receive SpaceX stock Wednesday",
-      "url": "https://finance.yahoo.com/technology/article/treasury-secretary-4-million-newly-claimed-trump-accounts-will-receive-spacex-stock-wednesday-123936788.html",
+      "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTFp1ZkRZcHprZzVqZkViTDZFX0hrQlFnWEJIeWdLbVZCejl2dHpGQjhaMTRQNVY3a0dOTGp4WDJheEQ0TXlxcXl5cjRMNWFid0l4RWdScU9EUVhtS3NZLWw1QUx3dHlJY2hsVlpSN2J0Rk5OYm1Ud1pnaHVsazJwQ0Q1dEZTNzhfQ2Zza2g1NFZ0cFFPZmhOY2M1ZjJpUVdLYUdfcmlR?oc=5",
+      "domain": "nbcnews.com",
+      "seendate": "20261230191800"
+    },
+    {
+      "title": "US-Cuba strikes latest: Trump waging ‘psychological war’ against island country, official says",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTWctem10WEdpNHN4MlpRRm4xVFR5UzdZTW12UmNubG1wcm5zd1g2ZTR2blhqXzhpMk9SUEc1OFUxLWhEclRlSzM2VnRBTE9fR0tpRVctSWgzOEY0TmdnbGRacl8tT19iZHVfLVVwQ19SVnhaZ1Ata2tJUGhWWkNGNGhIZ3MwS0YzeWI2MGRoejh2QTlBclJkR05TSl90SldFNnJBb2wtdWlycVJFRGV6Tk9n?oc=5",
+      "domain": "independent.co.uk",
+      "seendate": "20261230194600"
+    },
+    {
+      "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2x5T1hHVUZtSjh0SkhhenVtTGIxc2tReUNiSnZwYlRRWldmeUJyMFVpTEU1VkNIZ2l3dW5wZk1DSDBnbk15SkhValhhVUFlTHlsbGJkZlVfaW5jX0IwVzAxMGRMVUFkcGlJTXdYUmFJYmQ4UlRvWWF5NVRJQ2gwQnM4ekNfRm05bGc?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261230154815"
+    },
+    {
+      "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMC1wZVFOWVlGLWpXZGFJYWM4bUZQZ1luMEt3eHFja3NObmZIZ2VzRFAtUlE2N2ttR0h5NTdTVWctbVhHS2hoQ3gxX1Y3YThIWDlOeWhwVGNicmY0dFJFRXhMNERrdVlFcFI4cnpwZ0R1MnRDVnRlbl9VV1o5c3ZQZEoteTZDMktpcU5MamF3?oc=5",
+      "domain": "cnn.com",
+      "seendate": "20261230165840"
+    },
+    {
+      "title": "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmg3MVB5VTVtLVBMVWNNb1NCWlBJRi1EeVN5c1pVR3h3MnhRTzNKQWNkRm1wZVctVXNsbU9rYnpYYnN3VU10VldhTk5jWjV6SE9EV05raGJHZmRidmJrajhGa09qalBiR1BlcVNVdDBrd0ppaVZEMkpORnFSZWcxcWkwU19fVktQTmNQY2U2VkNBbWthak9YNEw2cUNhMUhfaXRyaWYtdDdqMXRP?oc=5",
+      "domain": "apnews.com",
+      "seendate": "20261230144400"
+    },
+    {
+      "title": "Whitmer opts Michigan into federal education tax credit program",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQzFnQ3Zma2taT3VLcEVycUhzSjYyaWEyQXdUTkNoY2ZvdDRGaUN3ak1ZZW1qYjhCQVRlRzZVSUpQWGdULW5ZazNFeThXaGxnUkZnelZralBlR1RDb1l4TDFnSGNORnJuUHBjdzdpNFdoUVB4XzVDSVN6RDBEOXJUcVB2WlZiLW5qVlI0dVBQTVhPNW1MWXVybERwbHQ4V3M2YUJN?oc=5",
+      "domain": "crainsdetroit.com",
+      "seendate": "20261229200000"
+    },
+    {
+      "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes, sources say",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsNktCOGs1STdUMlV5Rld6dU1JM3RJOTZwVHFrUjZpMl95UjdJYVljZWFFNlJrOEE1RE1pVEIzX2lLdDRSQS11VXJ3Tk9hSXhtcGFYazF2TGhUWG1KalhYS1E2RDdERHBlMEFQQnVhd3g1SktFT1RYWXV6X24?oc=5",
+      "domain": "cbsnews.com",
+      "seendate": "20261230164500"
+    },
+    {
+      "title": "Trump has few paths to victory in Cuba",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2UxaFJkZVlScThaU1V2TlY3Sk1leFl4aVRqTllKS05rV3ZyRHJHYjhGa1pucXhWR0t5bEtLZkRacThLZWdveTh1d3VLQkhnVi1lNVQycS1NeGlhcDBXcENuZzR2NnMxd05IVzNnalItVGZHQTl1VWZQOGUwUE1hRDhoay1JT3p2cEVnWDU4LUdKVGdSdFE?oc=5",
+      "domain": "politico.com",
+      "seendate": "20261230120000"
+    },
+    {
+      "title": "Ro Khanna and Andy Beshear plan to announce presidential runs in January",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLWVjZXlLYjhFVEhPQThCQTJ0U0s3eklmMEtBLWNhcEZHUkJfZWZVLThsZ0hsd2xBdEt5NHBDR3BUZXZMTFFZdTJONkJ5eHRWZlZtTlBUT2NOWW1oY3Uwd2hvRzgzcUJqWmFIU3RKdzBKOE10RXFRdnBfVHRNd3NQUDE2Y2JoVEh6b0FoLXpUZW8yaG41WWJr?oc=5",
+      "domain": "politico.com",
+      "seendate": "20261230195400"
+    },
+    {
+      "title": "Lindsay Clancy heads to court as attorneys prepare for a second trial",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWm1jNkJaS3NRbHZMQmgtM1J6RWs1RDJZQ1Jmd21hMkQzTDBDZVdvU1dDZXpLZFcxSG40bk13ZEc4dUkxR3JIa3N4X21WV3BjZlRVQllUWDlWX1hIT3lxTVhoeGJIcjZMejlnMG4tX2lncFhYZ2Y3aHJjZE4zOFE5V0hMSkNTZnh0VFFRc0JwaUZGb3dvTER3Vkdsak1xdkx1ZjdGU2tkTQ?oc=5",
+      "domain": "wbur.org",
+      "seendate": "20261230130203"
+    },
+    {
+      "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
+      "domain": "theguardian.com",
+      "seendate": "20261230162526"
+    },
+    {
+      "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdTV4enNsSEpqRGl2ZGVoMHlJSFZGWXVWb0I5WmJtQUxjMy1sRzBwOURlYU5SWG85NmllQnlwODd1OEthWmJwZXZzb1g0UzFPMWF1VUltalk1SlFhbGpOTDlvbUZVbE5kNWMteXkwWVN0Z2djSFg2alhPQTMzNUpBdXJXNG1mYmhPMHVEalFR?oc=5",
+      "domain": "npr.org",
+      "seendate": "20261230121932"
+    },
+    {
+      "title": "Mozambique confirms attacks on \"religious communities\" after reported beheadings of 34 Christians",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3BwdXotZy1WUWh0TFpNaWVlWmN0TU1iT1Vxc3QxWGFTMFdwSVBBWVJRUzRLQW42RXBiWDNmQ0UtS3lMaU05LTRiVnRKYTFsbVl6enFuNmtzY3k1RDJzOEJxNjdvNVRTLXdkNG45ZU5nSXNaOVNmMGF2VmNRNUo4UzBXbmtreG1rV0FDdFRQd1dIZw?oc=5",
+      "domain": "cbsnews.com",
+      "seendate": "20261230130917"
+    },
+    {
+      "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+      "domain": "reuters.com",
+      "seendate": "20261230192152"
+    },
+    {
+      "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+      "domain": "cnbc.com",
+      "seendate": "20261230213300"
+    },
+    {
+      "title": "Meta AI Chief Alexandr Wang Reportedly Called Humans ‘Retards’—Said AI Will Replace Us",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcWJ1eXByOGx0UXkzMFl0WG9ISmpyc3pIQWJvaWliVWpmMF9fNWRHcmhpWVpLT1Z4WDIzU212am13RU8xdXZ1ekprRXVlWTdvSVVaX0J3ckdGeDJoZkQtRzZBZkhuMEJxUlFtRUdvQmRwZmdleFpqSXFoOG9KY0pOM1dWT1FrZG1zTDRWNFcwZXVOUmlLdW5aLW9FRGZDLW9leU5ETWtoTHgzb0lpY3psQTV5NHpZT1pfYzdnTkJxYWVWSk1kWXVjYlM2V2ZHZ2o3QWc?oc=5",
+      "domain": "forbes.com",
+      "seendate": "20261230160400"
+    },
+    {
+      "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTVxdzFQYmphdllaUHB6b2xDWDU0MTN6a29CUzZZTWhvZm1kaU4tZkpxTkJ2bE9CcncxNkJ6emluT1RUZl85YXhJb0xCdkhHaEp4UjZQb0VqSUsyWDdERC15eFZqcHpqRXNnNmNDaVMweXktRHhXWnZDUFJTRnpQd0JSRzEwSXM1aGFIWV93R0h1dmlUcG9rZWRaSnBScUw0UWY0dFFSTjFXdlFx?oc=5",
+      "domain": "npr.org",
+      "seendate": "20261230171654"
+    },
+    {
+      "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMks4NmpJbFZZMW5td0VfQVdXNmZONlNHeG1PZm9wV3U5Y05BaE9rcnA1Rm5qcE5YMkFVazZwblAzR2JqRHo1eUwtQy0xTWNVVUhfSjBMaXJfTFZZRVI1QmxwVDcwcVplX0xtWnV6MmhvT2pRUHJsOEgybkFfYkxLZlViNEE1eHo0enJlOEFJXzZZRzZTZHJoTjBHYnpjOGo2UXFmeFVfRXpsV29HbFc2Vm10elYzUktoQ2YwQWJFckhoLTFiaFhnYm1lVktoc0pSMGZxcGw5NW16aWxZdGppek1sVkZGNU5ITDlNNy02TGU3UjdBTXc?oc=5",
       "domain": "finance.yahoo.com",
-      "seendate": "20261229T164500Z"
+      "seendate": "20261230185059"
     },
     {
-      "title": "An unrelenting series of storms begins to pound the West Coast as millions prepare for days of heavy rain and snow",
-      "url": "https://www.yahoo.com/news/weather-news/article/an-unrelenting-series-of-storms-begins-to-pound-the-west-coast-as-millions-prepare-for-days-of-heavy-rain-and-snow-181636316.html",
-      "domain": "yahoo.com",
-      "seendate": "20261229T220000Z"
+      "title": "Sony can now use PlayStation players' personal data to train AI. Here's what you can do about it",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUFgydEhKa3NQSHZXYy1GRlFMb0ZUdHdzaHRNN3VtdmlVTzIxSlJ1T2VaSkV5b3VWd1dNZ181V0VxcjRtV3JRaTJ0dnhCWmN5dlNhandXWURYRlh0QlZJYUY4bUxZR09vSWl0TklhU1NMN1FPRC1fTDBVUU01X0Iwb1BBU2U?oc=5",
+      "domain": "eurogamer.net",
+      "seendate": "20261230161420"
     },
     {
-      "title": "Judge temporarily halts stock perpetuals , finding Trump CFTC likely overstepped",
-      "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
-      "domain": "finance.yahoo.com",
-      "seendate": "20261229T220000Z"
+      "title": "Grado GW200 Review: Open-Back Sound That Sizzles, With The Usual Caveats",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QX3ZwRjEyUXdEWGc1MnkzZ0h0NEhwcjlJdUoyb2k5bkU2UTFFUDVRVmhGTFVlNHE0TXp5WVcxdjNBQTRDcXdvUWY5VU5PMzRDSERTWmMydDRxc1pOYTBYLU9R?oc=5",
+      "domain": "engadget.com",
+      "seendate": "20261230130000"
     },
     {
-      "title": "Elon Musk , Sam Altman , Mark Zuckerberg and other tech CEOs will testify before Congress in February about AI safety",
-      "url": "https://tech.yahoo.com/ai/breaking-news/article/elon-musk-sam-altman-mark-zuckerberg-and-other-tech-ceos-will-testify-before-congress-in-february-about-ai-safety-162059265.html",
-      "domain": "tech.yahoo.com",
-      "seendate": "20261229T183000Z"
+      "title": "Microsoft Developer Is 'Done With Software' Thanks to AI",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdGRQWUtsVUljM0RNTVVVanoyanFiSnNkOVRqeDNVdnhHMnhyT0xDc2dlZ2ljUUhfaTdvdmMwRWNTelVYWDAtbVJKSlBfdW40WlFEZHF1eHhBVkhQZFdnRkxJSFdsZ1l0R3MwUzZBWkFtWk43dEhsXzJXaXJud1NyT05B?oc=5",
+      "domain": "businessinsider.com",
+      "seendate": "20261230154800"
     },
     {
-      "title": "Google says hacker stole code from 2 Gemini AI models",
-      "url": "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html",
-      "domain": "finance.yahoo.com",
-      "seendate": "20261229T183000Z"
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnFkMkRGeGJQS29KcExyVWVmaU5JZ1ZzYmN2clBubzVSZXFqcnFMX3lOU3lOMGUtUVg2RjJqMlBLdmk1UXNyU1B3elRwdjJXYW14ZTFxLUM4M0RiNUlpUEpDN0tXNUUyaDBrRGViNkc3YjFDbHNnakJnWW5IU005VzBuRlJ6SWxkdlhEM2FlY2FMSjRQUlQ0dG1iWTVBbm5iUlpQenpRSkN2aTNQWTI1WWM0WDc?oc=5",
+      "domain": "techcrunch.com",
+      "seendate": "20261230154318"
     },
     {
-      "title": "What changing for retirees in Medicare , Social Security , and more in 2027",
-      "url": "https://finance.yahoo.com/economy/article/whats-changing-for-retirees-in-medicare-social-security-and-more-in-2027-110000546.html",
-      "domain": "finance.yahoo.com",
-      "seendate": "20261229T194500Z"
+      "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMzBNVGFwQW5MZE5DQ0xwUGpTdG9yN0w2T1N1UU9MX1hpSUxuVU93cXYwVEdJcy1hSW0yQXZVVlNoelhKN1lGcG5yLW5CNlYxRm9yM2xLbG4zaElUbTgzaktESHdvVl9RZ2d3cHJ6T0txNGlkWjhnLUNjMTZFSVJxbzNrMVZoaTA0Z3JvOFFzZnQxSVhSeGVoSEwtTER4a1NZNHQtZ0RELUY3S0ZtbDUtdVBKRjBsT2ZsYWtvdExhWmw4UQ?oc=5",
+      "domain": "cnbc.com",
+      "seendate": "20261230193830"
     },
     {
-      "title": "Democratic lawmakers say Israel should release Palestinian US citizen Hatem Mohtaseb",
-      "url": "https://www.yahoo.com/news/us/articles/democratic-lawmakers-israel-release-palestinian-234909985.html",
-      "domain": "yahoo.com",
-      "seendate": "20261230T011500Z"
+      "title": "Travis Kelce reveals 'sweet' Christmas gifts he and Taylor Swift received",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM0x1eVJyTzZpVlJGQndKZjNKckhHSXc2eEFhNk5PbTU0SU5lUjVjUzNnXzNtSW5KQWplc2t1NFBRbEdZdnpERG5adjZyRk9sVE1qdUw2WDVHcE01VGh3S01oNTZmNEs5S2F0R0FvY1pHZjlETmp5bUppRnZBZHQ0RXZmcDhMMzE4dHJmRDM3TW83dEFuUnhrdWJFZ1FqLTZOeFNBLVdDck5MdDFwcTZCbVIyTUJSM3NXb2c1aUNlczBReEVMOF8wbnFaTzU5RlU?oc=5",
+      "domain": "usatoday.com",
+      "seendate": "20261230182400"
     },
     {
-      "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
-      "url": "https://www.yahoo.com/news/weather-news/articles/massive-storm-moves-california-blizzard-030421587.html",
-      "domain": "yahoo.com",
-      "seendate": "20261230T094500Z"
+      "title": "The 100 Best Phish Songs",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjIzSzZsNnV1d2lJVFpaWEZpMXRlbFZ3NDkwZXdUbWR4c3FhcXF2MXFaQV9EcnZEQTJhXzZDRHVfLWZVaGRiZndKYjB2VXFWRkJ1TnlZVDhjc2V4ZmZjb2VPb3BpWUVuVlU4NHFZM29RM2ctNFBKZDdMSV9yckNtUQ?oc=5",
+      "domain": "rollingstone.com",
+      "seendate": "20261230150151"
     },
     {
-      "title": "It teaches you patience : the identical twins taking over the US Senate in 2027",
-      "url": "https://www.yahoo.com/news/politics/articles/teaches-patience-identical-twins-taking-150002836.html",
-      "domain": "yahoo.com",
-      "seendate": "20261230T094500Z"
+      "title": "Denise Richards compares Charlie Sheen divorce to Aaron Phypers breakup",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSkgzZVpSR0laYXJTZ3puVW9kcEpibFN0WnN0dGVWVkluVEp1b3ZPeGxkMng1RENKTWM2U3A5X1pKeHdmTEZ0Q2J5UjV1aGUxTTdNMTRrWDI0cWdFUlNqbi1OZlRsRnU3MVlYZUlvcmlDSHVWRVZ1OTJoOURXNWJFYkVEelhsZXNRR24ySw?oc=5",
+      "domain": "ew.com",
+      "seendate": "20261230155405"
     },
     {
-      "title": "What Claude hidden Umber Finch scanner collected , and why Anthropic pulled it",
-      "url": "https://tech.yahoo.com/ai/claude/breaking-news/article/what-claudes-hidden-umber-finch-scanner-collected-and-why-anthropic-pulled-it-153738227.html",
-      "domain": "tech.yahoo.com",
-      "seendate": "20261230T094500Z"
+      "title": "Steph Curry is still defying age. Draymond Green wasn’t, and the Warriors had to act - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRHlMaGx5eEZ1ajB0bWZKSmY2czkzb0pMQTJoX19weU5CcEozbnVFX0FEN3VRMHZMUjNMdXVOZEZvMExYaEpYN2trN2oxMVJzQlZhVjI3QWFFeTJFSGlEbjR0Y3lkdjk3T1NDTm52SFJGbHJSckpESkZJQ1BzM0hxSU1ITlJIMTBmSjB1ZTlqenUwZw?oc=5",
+      "domain": "nytimes.com",
+      "seendate": "20261230191458"
     },
     {
-      "title": "Clavicular fuels John McEntee 2028 buzz with attack on JD Vance looks",
-      "url": "https://www.yahoo.com/news/politics/articles/clavicular-fuels-john-mcentee-2028-040507258.html",
-      "domain": "yahoo.com",
-      "seendate": "20261229T163000Z"
+      "title": "Packers' Zaire Franklin fined by NFL, not suspended for Kyle Monangai leg grab",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQk5acTc2ZGNjc0hwSVBtMHY3ZEtFRUhBSFpXRnU4dzFBOUthNmJuUkJZN0RnR1VteEJCZ1VyUnNDSmQwVGRGd1FncEoxZ1RZVUU5MHRrNzhLaXQ0X2hWUnVzejhFN3ItbmRPNlRZck5POGp0TWFYZE1RTDNOZDFmcmpUcm5UOVR1N0tpRFc3Tm9ocWZkd250Y1JjcDVaaHc?oc=5",
+      "domain": "espn.com",
+      "seendate": "20261230202000"
     },
     {
-      "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps",
-      "url": "https://www.yahoo.com/news/politics/articles/trump-faces-mounting-questions-over-060329456.html",
-      "domain": "yahoo.com",
-      "seendate": "20261229T163000Z"
+      "title": "NFL Week 17 picks, best bets: Bills cover monster spread en route to No. 1 seed, Bears edge Lions",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMTlqNVhYbThLZ2ZpZlRoOEhfb21zWUxfMEhDYV9GY3ozdTAybXFCeC1Nd2hkRXdFTzZNS0JtWEZvVmNnY3hTMlJaRXEtVHhlM0Uxcmhwd2xCVTR2M3dKTzhkZ3ZfMVYwNm5TTnZnbml3MXZOejJDWVpPeWUyVTlndzhUYjVQZ0gzWXJZMWJremZZbUFSOGxoRk55YWppYTJQNmYteXV1YUpEN0E?oc=5",
+      "domain": "cbssports.com",
+      "seendate": "20261230160115"
     },
     {
-      "title": "HBO Harry Potter recast Ginny Weasley after one season . Here what we know .",
-      "url": "https://www.yahoo.com/entertainment/tv/article/hbos-harry-potter-recast-ginny-weasley-after-one-season-heres-what-we-know-103842287.html",
-      "domain": "yahoo.com",
-      "seendate": "20261230T124500Z"
+      "title": "Eli Manning’s latest Hall of Fame snub misses his pivotal role in NFL history",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXFfbGUxNmpfZHlBM0hwWUR3NkZ2M3dCUVhTNmZOQUt2VWZHdGV5QzZ2N3NWREgwNDcwcEFwZHFGM2ZoMllVcHJ1NVJKMVU5Y2FaLWxEVUp3T0RPU0s1NUFUVXR3QkZwSmhQMERtd1cxNEdzaF9vZVFWSmRIWmM4dEpTUDBNbEhwaXM2d2RRLWVTblNVWHg2T2tVVl8wVkJJOGNkRVFB?oc=5",
+      "domain": "nypost.com",
+      "seendate": "20261230124000"
     },
     {
-      "title": "Factbox - How Turkey disposal of its Russian S - 400 defence systems can reshape ties with the US",
-      "url": "https://uk.news.yahoo.com/factbox-turkeys-disposal-russian-400-110915143.html",
-      "domain": "uk.news.yahoo.com",
-      "seendate": "20261230T124500Z"
+      "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CcHNpckFVMHRZR0MxSEI1OFk2YlZpaDU3SDFsVmVmZ0V4WS1ocnBzWHpWZzlZeEhLM2Fscl9kNU91MWluaFJ5bUl6Y25HLUR1eDhnVW1fNFlkRHpybFFGX20wOEZ1TDA3M1N5TUt0a0RPcXVZT09zeQ?oc=5",
+      "domain": "phys.org",
+      "seendate": "20261230170001"
     },
     {
-      "title": "Russia pounds Ukraine on eve of US - backed New Year truce",
-      "url": "https://www.yahoo.com/news/articles/russian-air-attack-strikes-buildings-231211811.html",
-      "domain": "yahoo.com",
-      "seendate": "20261230T124500Z"
+      "title": "Beetles, spiders and flies, oh my! Scientists find 2,000 critter species sharing our homes",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMUswUnhEZVZpMjE1VmEwRzdKajJlQXdZdE5XQWlNdW0tNzFNQVA5bU5iSTJ0VHg2YWNHVEMxRVQ3NGZjNjNzRmJDc1hwWmJyMEdjTUdhNTZCNkhjSk9sdm1xMm9hb2VhTGhEQ2dGZHJnaVlrWmdqZDBheTBlQVFEaUlCSGptbXNVWkw1NjZSeE1qZTdiTnRaeW5vbnV5STdnbHBYcUZiaVlCM3cyUG90N2RGYU5XcTR3djk0a1h2TWg?oc=5",
+      "domain": "pbs.org",
+      "seendate": "20261229214813"
     },
     {
-      "title": "Right - wing violence after Netanyahu - backed rallies echoes dark Israel episodes",
-      "url": "https://www.yahoo.com/news/world/articles/wing-violence-netanyahu-backed-rallies-131220997.html",
-      "domain": "yahoo.com",
-      "seendate": "20261230T143000Z"
+      "title": "Birds of a different feather photo of the day for Dec. 29, 2026",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSlgyY3ZSX0pLclIzaFhpcmp2STc1Z1NQZ2M5c1J0V0p4Sy1QazFrVzhkdzRsQlFzcUhrYnVJejRHM3hoQWx1Snl1dmJraS1nTGtvQ05jRkJZS25saHNIaWdwcUFBc2MtOGFxV3FSODhsVGhSc01ieHZVclZ5RV9ncGVzSWJvVG5CSjNQTGZZd1FONlN3VE50aFo0TjFOUElvaDhpMWlfeDNzREQtUUxQVUVvTGRvZw?oc=5",
+      "domain": "space.com",
+      "seendate": "20261229144707"
     },
     {
-      "title": "Relentles El Niño storms saturating hillsides , creating a recipe for disaster",
-      "url": "https://www.yahoo.com/news/weather-news/articles/relentless-el-ni-o-storms-110000834.html",
-      "domain": "yahoo.com",
-      "seendate": "20261230T143000Z"
+      "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSjF1Sm5BVGJMcGR4cHZjYlh0S3ZPaVFVZmtnN2RjTldXOHkwR0FyODZlVEVNX3dTMHFtRjVQQ3pXazBzS3l0S0VsX0U1a29qTENib2xDWnRZc2lXWUZDOVBTUFhZbnVUVEVlRkk0TGdHUGcwM2RheG1tMWhGejFQbXRLQ0x3NVFGd19aZ044RDRVbEVGWFl3Yg?oc=5",
+      "domain": "theguardian.com",
+      "seendate": "20261229210300"
     },
     {
-      "title": "wild shores of singapore : Sharing Pasir Ris mangroves with inspiring moms",
-      "url": "https://wildshores.blogspot.com/2026/12/sharing-pasir-ris-mangroves-with.html",
-      "domain": "wildshores.blogspot.com",
-      "seendate": "20261230T080000Z"
+      "title": "Rates of respiratory viruses are high, but there's no \"mystery illness\" this winter, doctors say",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NUjVsNktQdFZsUU43RW50QVo2aUExb1BmcUhVSVNmN01KWDJBTFJyYlVmR0F3ME9xUV90LVdzS1ZPa3hVRV9KUTJ3Q0YxQzNwaVBGRW95UFJiWjdjcm5vczdiMlZaQzBuQ1ZqZGZLRTV5dzlySXZOM2pn?oc=5",
+      "domain": "cbsnews.com",
+      "seendate": "20261230190203"
     },
     {
-      "title": "On the footsteps of Hannibal ?",
-      "url": "https://adonis49.wordpress.com/2026/12/30/on-the-footsteps-of-hannibal/",
-      "domain": "adonis49.wordpress.com",
-      "seendate": "20261230T150000Z"
+      "title": "Henry County infant death brings Indiana’s measles death toll to 4",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVXlyRjBRXzhlRmhDQTJPbllHdTcxNEVvOHJCOUliVkFFNF9ONk5Ja29OM1dvUldJMlJIYWEteXBnZXJWMVpzcklXY1BrWUNyNFFMVnV4V3MtZDUzdDU0VUF6MnEzMkJINUlOeVdRN2poWjhZeG5DTm91ZjFCRXVRRTdMS1A3Q0w0V1gwMWlaZVJEaG1uNndJMDBOU19SbUxY0gGmAUFVX3lxTE1yQ2VrMEI5ajhnd3FaZW82X3JBRUM4UGVSd0VPcFloUklHdVI3cEV6bk5QS1hBbGFlYjFBVUQzQ2VkWUVFQ1NNd0MxQVgwNl94X29Za2pwcWlTM2NscE9JTUk5Y2FSTzQzUE0xUzJ6clpSdlhkRXZqdTJZT2VESHB2WjVzU3RNT1RQN2xWd2Jocl9IX3NYTEF4U1lraG5VdTVDU0o1SGc?oc=5",
+      "domain": "wane.com",
+      "seendate": "20261230154511"
     },
     {
-      "title": "GitHub - colombo - 77 / Trapman : Endless honeypot maze for AI attack agents",
-      "url": "https://github.com/colombo-77/trapman",
-      "domain": "github.com",
-      "seendate": "20261230T004500Z"
+      "title": "Flu Activity Remains High as CDC Reports More Pediatric Deaths",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRzF6NF92c1pkR0VnRjFBVTRaNGRfTFpGRkQ1SFk3ZzBBMTFzY281NXVUeWR1ZUVZSlVjcndCOEo1OGVmOTZPUVhWT2lwSHFvQVlhT2xxQlZNeDVMT3RSZFZyVEdqTm1QOVVYeFpOWUVjRERic014NjlUYUlDLXNrOHJmNGR1NWRUZTJvMmJnTGpRT3RVdWVjNEdhN0lwTVZzZWRmd1F3WV9zUQ?oc=5",
+      "domain": "gizmodo.com",
+      "seendate": "20261230163556"
     },
     {
-      "title": "GitHub - everettjf / PocketNT : Run Windows programs on Android without a virtual machine : ARM64 natively , x64 and 32 - bit x86 with Window own translator . A user - mode NT kernel .",
-      "url": "https://github.com/everettjf/PocketNT",
-      "domain": "github.com",
-      "seendate": "20261229T183000Z"
-    },
-    {
-      "title": "Brush fire forces evacuations on Hawaii Big Island",
-      "url": "https://weather.com/2026/12/29/news/weather/brush-fire-evacuations-hawaii-big-island",
-      "domain": "weather.com",
-      "seendate": "20261229T220000Z"
-    },
-    {
-      "title": "California storms : Flooding rain , feet of Sierra snow",
-      "url": "https://weather.com/2026/12/29/forecast/regional/wet-new-year-california-pacific-storms-sierra-snow",
-      "domain": "weather.com",
-      "seendate": "20261230T040000Z"
-    },
-    {
-      "title": "Peak Ready | Mountain Weather for Skiers and Snowboarders",
-      "url": "https://weather.com/peak-ready",
-      "domain": "weather.com",
-      "seendate": "20261229T174500Z"
-    },
-    {
-      "title": "GloRilla Blames Cancel Culture as The Reason She Doesnt Put Out More Music : Everyone is So Sensitive",
-      "url": "https://www.vice.com/en/article/glorilla-blames-cancel-culture-as-the-reason-she-doesnt-put-out-more-music-everyone-is-so-sensitive/",
-      "domain": "vice.com",
-      "seendate": "20261229T170000Z"
-    },
-    {
-      "title": "4 Ways to Make the Most of the Weird Week Between Christmas and New Year",
-      "url": "https://www.vice.com/en/article/4-ways-to-make-the-most-of-the-weird-week-between-christmas-and-new-years/",
-      "domain": "vice.com",
-      "seendate": "20261229T170000Z"
-    },
-    {
-      "title": "Fortnite Infinite Voted Worst Season of All Time by Players",
-      "url": "https://www.vice.com/en/article/fortnite-infinite-voted-worst-season-of-all-time/",
-      "domain": "vice.com",
-      "seendate": "20261229T170000Z"
-    },
-    {
-      "title": "GTA 6 Hot Dog Glitch – How to Do the New Money Exploit",
-      "url": "https://www.vice.com/en/article/gta-6-hot-dog-glitch/",
-      "domain": "vice.com",
-      "seendate": "20261229T170000Z"
-    },
-    {
-      "title": "Grammy Winner Behind Some of Beyoncé and Christina Aguilera Biggest Hits Dies at 79",
-      "url": "https://www.vice.com/en/article/grammy-winner-behind-some-of-beyonce-and-christina-aguileras-biggest-hits-dies-at-79/",
-      "domain": "vice.com",
-      "seendate": "20261229T213000Z"
-    },
-    {
-      "title": "There a Reason You Keep Ending Up in Situationships ( and It Might Be Your App )",
-      "url": "https://www.vice.com/en/via/theres-a-reason-you-keep-ending-up-in-situationships-and-it-might-be-your-app/",
-      "domain": "vice.com",
-      "seendate": "20261229T213000Z"
-    },
-    {
-      "title": "Ethel Cain Calls Out Rival Lana Del Rey Over Alleged Diss Track : I Pray for Her Sake This Song is AI",
-      "url": "https://www.vice.com/en/article/ethel-cain-calls-out-rival-lana-del-rey-over-alleged-diss-track-i-pray-for-her-sake-this-song-is-ai/",
-      "domain": "vice.com",
-      "seendate": "20261229T213000Z"
-    },
-    {
-      "title": "One Metal Guitarist Says Youve Been Sold a Lie About Outgrowing Heavy Metal",
-      "url": "https://www.vice.com/en/article/one-metal-guitarist-says-youve-been-sold-a-lie-about-outgrowing-heavy-metal/",
-      "domain": "vice.com",
-      "seendate": "20261229T213000Z"
-    },
-    {
-      "title": "Robbie Williams Admits He Was Genuinely Embarrassed by His Own Abilities While Performing With Late Singer",
-      "url": "https://www.vice.com/en/article/robbie-williams-admits-he-was-genuinely-embarrassed-by-his-own-abilities-while-performing-with-late-singer/",
-      "domain": "vice.com",
-      "seendate": "20261229T203000Z"
-    },
-    {
-      "title": "Spotted Lanternflies Have a Built - In Catapult for Pee . Here How It Works .",
-      "url": "https://www.vice.com/en/article/spotted-lanternflies-have-a-built-in-catapult-for-pee-heres-how-it-works/",
-      "domain": "vice.com",
-      "seendate": "20261230T021500Z"
-    },
-    {
-      "title": "Why Silicon Valley Tech Executives Are Reportedly Hiring Witches and Astrologers",
-      "url": "https://www.vice.com/en/article/silicon-valley-tech-executives-are-reportedly-hiring-witches-and-astrologers/",
-      "domain": "vice.com",
-      "seendate": "20261230T021500Z"
-    },
-    {
-      "title": "When Is Slime Rancher 2 Coming to Nintendo Switch 2 ?",
-      "url": "https://www.vice.com/en/article/when-is-slime-rancher-2-coming-to-nintendo-switch-2/",
-      "domain": "vice.com",
-      "seendate": "20261230T021500Z"
-    },
-    {
-      "title": "Assassin Creed Black Flag Resynced Nightmare Mode , Explained",
-      "url": "https://www.vice.com/en/article/assassins-creed-black-flag-resynced-nightmare-mode-explained/",
-      "domain": "vice.com",
-      "seendate": "20261230T021500Z"
-    },
-    {
-      "title": "People With Depression Have Brains That Look Two Years Older , New Study Finds",
-      "url": "https://www.vice.com/en/article/people-with-depression-have-brains-that-look-two-years-older-new-study-finds/",
-      "domain": "vice.com",
-      "seendate": "20261230T021500Z"
-    },
-    {
-      "title": "Can You Marry Multiple People in Fable ? Here What the Developer Says .",
-      "url": "https://www.vice.com/en/article/can-you-marry-multiple-people-in-fable-heres-what-the-developer-says/",
-      "domain": "vice.com",
-      "seendate": "20261230T021500Z"
-    },
-    {
-      "title": "Texas Hip - Hop Artist Announces Retirement At 30 : Im Not Going Into 2027 Chasing a Rap Career",
-      "url": "https://www.vice.com/en/article/texas-hip-hop-artist-announces-retirement-at-30-im-not-going-into-2027-chasing-a-rap-career/",
-      "domain": "vice.com",
-      "seendate": "20261230T061500Z"
-    },
-    {
-      "title": "Founding Member of 90s Rock Band Behind Fade Into You Dies at 66",
-      "url": "https://www.vice.com/en/article/founding-member-of-90s-rock-band-behind-fade-into-you-dies-at-66/",
-      "domain": "vice.com",
-      "seendate": "20261229T154500Z"
-    },
-    {
-      "title": "The Lord of the Ring Is in Fortnite . Here Everything in the Item Shop .",
-      "url": "https://www.vice.com/en/article/the-lord-of-the-rings-is-in-fortnite-heres-everything-in-the-item-shop/",
-      "domain": "vice.com",
-      "seendate": "20261229T154500Z"
-    },
-    {
-      "title": "Late Rapper Family Issues Warning About Unauthorized Fundraisers Following His Death",
-      "url": "https://www.vice.com/en/article/late-rappers-family-issues-warning-about-unauthorized-fundraisers-following-his-death/",
-      "domain": "vice.com",
-      "seendate": "20261229T154500Z"
-    },
-    {
-      "title": "Solar Generators for Home Backup in 2027",
-      "url": "https://www.vice.com/en/via/solar-generators-home-backup/",
-      "domain": "vice.com",
-      "seendate": "20261229T154500Z"
-    },
-    {
-      "title": "Stefan Anderson accused of setting girlfriend on fire in Eureka , police say",
-      "url": "https://www.foxnews.com/us/mother-coma-boyfriend-doused-kerosene-set-fire-christmas-police",
-      "domain": "foxnews.com",
-      "seendate": "20261229T174500Z"
-    },
-    {
-      "title": "Hershey Kisses wont melt properly , holiday bakers claim on TikTok",
-      "url": "https://www.foxnews.com/food-drink/i-miss-old-hersheys-kisses-bakers-say-holiday-staple-wont-melt-anymore",
-      "domain": "foxnews.com",
-      "seendate": "20261229T174500Z"
-    },
-    {
-      "title": "Idaho detective says Bryan Kohberger motive was obsession with killing",
-      "url": "https://www.foxnews.com/us/michael-ruiz-lead-detective-describes-bryan-kohberger-motive",
-      "domain": "foxnews.com",
-      "seendate": "20261229T174500Z"
-    },
-    {
-      "title": "University of Michigan clinician Kristin Carnahan shot dead in Georgia",
-      "url": "https://www.foxnews.com/us/university-michigan-clinician-killed-apparently-random-shooting-visiting-family-christmas",
-      "domain": "foxnews.com",
-      "seendate": "20261229T174500Z"
-    },
-    {
-      "title": "UN Guterres condemns US strikes on Cuba as violation of international law",
-      "url": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense",
-      "domain": "foxnews.com",
-      "seendate": "20261229T174500Z"
-    },
-    {
-      "title": "5 pilots , crew members fail drug tests at Soekarno - Hatta airport in Indonesia",
-      "url": "https://www.foxnews.com/travel/5-airline-crew-members-flagged-surprise-airport-drug-screening",
-      "domain": "foxnews.com",
-      "seendate": "20261229T221500Z"
-    },
-    {
-      "title": "Putin admits Russian missile breached Finland airspace , blames malfunction",
-      "url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning",
-      "domain": "foxnews.com",
-      "seendate": "20261230T034500Z"
-    },
-    {
-      "title": "Chevy Chase misses National Lampoon roast over small heart issue",
-      "url": "https://www.foxnews.com/entertainment/chevy-chase-apologizes-missing-national-lampoon-live-show-mend-still",
-      "domain": "foxnews.com",
-      "seendate": "20261230T034500Z"
-    },
-    {
-      "title": "34 Christians abducted , beheaded in jihadist attack on church in Mozambique",
-      "url": "https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service",
-      "domain": "foxnews.com",
-      "seendate": "20261230T030000Z"
-    },
-    {
-      "title": "State Department declares Cuba a global hub for communist ideology",
-      "url": "https://www.foxnews.com/politics/asra-nomani-white-house-invokes-report-cubas-decades-long-political-terrorism-against-us",
-      "domain": "foxnews.com",
-      "seendate": "20261230T034500Z"
-    },
-    {
-      "title": "DSA accuses Trump of committing genocide against Cuba after strikes",
-      "url": "https://www.foxnews.com/media/democratic-socialists-america-accuses-trump-committing-genocide-cuba-military-strikes",
-      "domain": "foxnews.com",
-      "seendate": "20261230T030000Z"
-    },
-    {
-      "title": "Trump Cuba strike aimed to stop drone blockade , drone CEO claims",
-      "url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says",
-      "domain": "foxnews.com",
-      "seendate": "20261230T030000Z"
-    },
-    {
-      "title": "Rep . Adam Smith says Iran posed no imminent threat before Trump war",
-      "url": "https://www.foxnews.com/media/dem-guest-pushback-ms-now-host-claims-iran-not-imminent-threat-us",
-      "domain": "foxnews.com",
-      "seendate": "20261230T030000Z"
-    },
-    {
-      "title": "Lions to face Bears for the NFC North",
-      "url": "https://radio.foxnews.com/2026/12/29/lions-to-face-bears-for-the-nfc-north/",
-      "domain": "radio.foxnews.com",
-      "seendate": "20261229T211500Z"
-    },
-    {
-      "title": "The Ridiculous Snub of Sophie Cunningham and Caitlin Clark | The Riley Gaines Show",
-      "url": "https://radio.foxnews.com/2026/12/29/the-ridiculous-snub-of-sophie-cunningham-and-caitlin-clark-the-riley-gaines-show/",
-      "domain": "radio.foxnews.com",
-      "seendate": "20261229T211500Z"
-    },
-    {
-      "title": "Why Trump Praises His Adversaries : An FBI Negotiator Explains",
-      "url": "https://radio.foxnews.com/2026/12/29/why-trump-praises-his-adversaries-an-fbi-negotiator-explains/",
-      "domain": "radio.foxnews.com",
-      "seendate": "20261229T211500Z"
+      "title": "Worried about GLP-1 blindness? People with little-known eye trait are 4,600% more likely to develop the condition",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWJZUzFNUDFIWTJYanlFZlR3d0ZrSGZnaFI5QXduSTVSOUFxcENweXh2MjJHam0wTlpfZV9Wb01NUkUyYjg4TzhXMkIxWEZWN2p5anZPdHQzV05iWTlaOEdqeFRqVndKdWtJOF9nT0xtVWxzSTBUbTJNR29KTUlEYnNnWXJFcEhuTHVHZHQzR2lwbnJNZENkQ0NQa21ybHc?oc=5",
+      "domain": "nypost.com",
+      "seendate": "20261230152400"
     }
   ]
 }
