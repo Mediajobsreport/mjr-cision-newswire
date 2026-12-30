@@ -62,7 +62,8 @@
         "2027-01-09": "How do cows keep up with current events? They watch the moo-s.",
         "2027-01-10": "Why did the computer have no money left? Someone cleaned out its cache!",
         "2027-01-11": "Have you ever heard of a music group called Cellophane? They mostly wrap.",
-        "2027-01-12": "Why are mummys scared of vacation? They're afraid to unwind."
+        "2027-01-12": "Why are mummys scared of vacation? They're afraid to unwind.",
+        "2027-01-13": "The wedding was so beautiful. even the cake was in tiers."
       },
       "pool": [
         "Why don’t skeletons like the cold? They can’t handle the chills.",
@@ -306,7 +307,9 @@
         "What creature is smarter than a talking parrot? A spelling bee.",
         "If you see a robbery at an Apple Store what re you? An iWitness?",
         "Why did the skeleton go to the party alone? Because he had no body to go with.",
-        "Why do bicycles fall over? Because they are two-tired!"
+        "Why do bicycles fall over? Because they are two-tired!",
+        "Why did the broom get promoted? Because it swept the competition.",
+        "What kind of dinosaur loves to sleep? A stega-snore-us."
       ]
     },
     "would-you-rather": {
@@ -370,7 +373,8 @@
         "2027-01-09": "Would you rather have to announce every door you enter or have to applaud every meal you finish?",
         "2027-01-10": "Would you rather have perfect handwriting or have a perfect singing voice?",
         "2027-01-11": "Would you rather have a new hobby every year or become an expert in one hobby over ten years?",
-        "2027-01-12": "Would you rather have a kitchen full of natural light or have a bedroom that is perfectly dark?"
+        "2027-01-12": "Would you rather have a kitchen full of natural light or have a bedroom that is perfectly dark?",
+        "2027-01-13": "Would you rather have a cupboard full of excellent mugs or have a drawer full of excellent socks?"
       },
       "pool": [
         "Would you rather wear a cape to work or wear tap shoes to the supermarket?",
@@ -607,7 +611,12 @@
         "Would you rather receive one large present or receive ten small surprises?",
         "Would you rather have an enormous desk or have an enormous bed?",
         "Would you rather have a personal tailor or have a personal hairdresser?",
-        "Would you rather live above a bakery or live beside a bookshop?"
+        "Would you rather live above a bakery or live beside a bookshop?",
+        "Would you rather find a five-dollar note in every old coat or find a forgotten chocolate bar in every old bag?",
+        "Would you rather be known for being funny or be known for being thoughtful?",
+        "Would you rather win a cooking contest with a sandwich or win a costume contest in your normal clothes?",
+        "Would you rather have a fridge that makes shopping lists or have a wardrobe that chooses outfits?",
+        "Would you rather be able to sketch what you imagine or be able to play what you hear in your head?"
       ]
     },
     "excuse": {
@@ -2893,7 +2902,8 @@
         "2027-01-09": "Wood frogs retain urea during winter, helping their bodies tolerate freezing.",
         "2027-01-10": "An April Fools' prank in 1974 used burning tires to make Alaska's Mount Edgecumbe look as if it were erupting.",
         "2027-01-11": "Friedrich Miescher isolated DNA in 1869, long before its role in heredity was understood.",
-        "2027-01-12": "Clouded leopards have the longest canine teeth relative to skull size of any living wild cat."
+        "2027-01-12": "Clouded leopards have the longest canine teeth relative to skull size of any living wild cat.",
+        "2027-01-13": "Mary Anderson patented a hand-operated windshield cleaner in 1903."
       },
       "pool": [
         "Titan has a cycle of methane clouds, rain, rivers, and evaporation resembling Earth's water cycle.",
@@ -3137,7 +3147,9 @@
         "Mars's seasons have different lengths because its orbit is noticeably elliptical.",
         "Pluto and Charon always show the same faces to each other, so Charon does not rise or set in Pluto's sky.",
         "Space shuttle Discovery carried fertilized chicken eggs into orbit for an experiment in 1989.",
-        "Pluto has mountains made of water ice and plains made of nitrogen ice."
+        "Pluto has mountains made of water ice and plains made of nitrogen ice.",
+        "Red pandas can lower their metabolic rate in cold weather, waking periodically to eat.",
+        "Enceladus's water jets emerge from warm cracks nicknamed tiger stripes."
       ]
     },
     "fortune": {
@@ -7705,5 +7717,5 @@
       }
     }
   },
-  "updated": "2026-12-30T01:08:34.836Z"
+  "updated": "2026-12-30T12:59:15.106Z"
 }
