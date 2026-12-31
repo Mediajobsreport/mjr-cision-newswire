@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T06:28:40.345Z",
+  "generated_at": "2026-12-31T14:51:08.519Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "ai",
   "page_url": "https://www.mediajobsreport.com/ai_news",
-  "count": 13,
+  "count": 12,
   "releases": [
     {
       "company": [
@@ -1098,87 +1098,6 @@
         "excluded": false
       },
       "imported_at": "2026-11-17T17:48:01.863Z"
-    },
-    {
-      "company": [
-        "Pollo AI"
-      ],
-      "date": "20261116T100000+0000",
-      "dateline": "SINGAPORE, Nov. 16, 2026",
-      "feed": [
-        "APPLE_NEWS",
-        "PRNUS",
-        "prncom_prnj",
-        "PRNUS_NO_ELD",
-        "PRNUS_ONLY"
-      ],
-      "geography": [
-        "NYK",
-        "UNE",
-        "USA",
-        "NAM",
-        "SGP",
-        "ASA"
-      ],
-      "industry": [
-        "AFI",
-        "STW",
-        "CPR",
-        "SMD"
-      ],
-      "language": "en-US",
-      "multimedia": [],
-      "release_id": "20261116CN96070",
-      "status": "PUBLISHED",
-      "subject": [
-        "PDT"
-      ],
-      "summary": "<p><span class=\"legendSpanClass\">SINGAPORE</span>, <span class=\"legendSpanClass\">Nov. 16, 2026</span> /PRNewswire/ -- <a href=\"https://pollo.ai/?utm_source=PRnewswire&amp;utm_medium=PR&amp;utm_campaign=yorkai261116&amp;utm_content=york.ai\" target=\"_blank\" rel=\"nofollow\">Pollo AI</a> just launched <a href=\"https://york.ai/?utm_source=PRnewswire&amp;utm_medium=PR&amp;utm_campaign=yorkai261116&amp;utm_content=york.ai\" target=\"_blank\" rel=\"nofollow\">York AI</a>, an AI social media employee built to help solopreneurs, creators, agencies, and growth teams automate posting, engage with trends, and drive consistent social media growth.</p>\n<p>Designed as a full-time social media teammate, York AI writes in a user's voice, recommends niche-relevant topics, and schedules posts. Using brand information, it also creates content like images, carousels, and short videos, with revisions handled through natural-language conversations.</p>",
-      "ticker": [],
-      "title": "Pollo AI Launched York AI, an AI Social Media Employee to Put Audience Growth on Autopilot",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20261116CN96070",
-      "body": "\n<p><span class=\"legendSpanClass\">SINGAPORE</span>, <span class=\"legendSpanClass\">Nov. 16, 2026</span> /PRNewswire/ -- <a href=\"https://pollo.ai/?utm_source=PRnewswire&amp;utm_medium=PR&amp;utm_campaign=yorkai261116&amp;utm_content=york.ai\" target=\"_blank\" rel=\"nofollow\">Pollo AI</a> just launched <a href=\"https://york.ai/?utm_source=PRnewswire&amp;utm_medium=PR&amp;utm_campaign=yorkai261116&amp;utm_content=york.ai\" target=\"_blank\" rel=\"nofollow\">York AI</a>, an AI social media employee built to help solopreneurs, creators, agencies, and growth teams automate posting, engage with trends, and drive consistent social media growth.</p>\n<p>Designed as a full-time social media teammate, York AI writes in a user's voice, recommends niche-relevant topics, and schedules posts. Using brand information, it also creates content like images, carousels, and short videos, with revisions handled through natural-language conversations.</p><p>A key differentiator is <b>York AI's integration with Slack, Discord, WhatsApp, Telegram, and Lark</b>. Alongside its web workspace, these messaging channels let users review drafts, approve content, receive alerts, and access reports.</p><p>The platform discovers relevant trends and high-performing content to generate timely post ideas. It also helps users identify conversations and draft contextual replies, connecting content discovery with creation, engagement, and publishing.</p><p>Users can<b> set recurring tasks through natural language</b>, from daily topic research to weekly content planning. York AI executes these tasks on schedule and delivers results through the web workspace or connected messaging apps.</p><p>York AI currently supports <b>publishing to X, LinkedIn, Instagram, Facebook, TikTok, and YouTube Shorts</b>. Morning briefings and performance analytics highlight priorities and recommend next steps, helping users plan future content.</p><p>Built with enterprise-grade encryption, York AI ensures total security and GDPR compliance. The platform never sells user data and allows users to control how content is reviewed and published.</p><p>\"Most teams know consistency drives social media growth, but maintaining it every day is difficult,\" said Bill Zhu, CEO of Pollo AI. \"York AI was built as a full-time AI employee that helps users create, engage, and grow continuously.\"</p><p>York AI plans to continue expanding platform integrations, content adaptation capabilities, and workflow automation features to support long-term social media growth.</p><p>York AI is now available at <a href=\"https://york.ai/?utm_source=PRnewswire&amp;utm_medium=PR&amp;utm_campaign=yorkai261116&amp;utm_content=york.ai\" target=\"_blank\" rel=\"nofollow\">york.ai</a>.</p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=CN96070&amp;sd=2026-11-16\"></img> View original content:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/pollo-ai-launched-york-ai-an-ai-social-media-employee-to-put-audience-growth-on-autopilot-302940232.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/pollo-ai-launched-york-ai-an-ai-social-media-employee-to-put-audience-growth-on-autopilot-302940232.html</a></p><p>SOURCE Pollo AI</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=CN96070&amp;Transmission_Id=202611160500PR_NEWS_USPR_____CN96070&amp;DateId=20261116\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "Pollo AI",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "ai",
-        "digital"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "ai",
-          "digital"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 0,
-          "digital": 4,
-          "engineering": 0,
-          "entertainment": 0,
-          "management": 0,
-          "radio": 0,
-          "television": 0,
-          "podcast": 0,
-          "tradeshow": 0,
-          "ai": 5
-        },
-        "reasons": {
-          "digital": [
-            "social media",
-            "industry:SMD"
-          ],
-          "ai": [
-            "headline: AI and media application"
-          ]
-        },
-        "news_score": 2,
-        "excluded": false
-      },
-      "imported_at": "2026-11-16T16:28:12.779Z"
     }
   ]
 }
