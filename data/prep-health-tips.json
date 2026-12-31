@@ -1,0 +1,3438 @@
+{
+  "version": 1,
+  "description": "MJR Prep Health Tip of the Day: original, general educational lifestyle tips; not personalized medical advice. Themes recur in different practical applications. Sources are retained for editorial review.",
+  "updated": "2026-12-31",
+  "start_date": "2026-12-31",
+  "end_date": "2028-12-30",
+  "sources": {
+    "eat": "https://www.cdc.gov/healthy-weight-growth/healthy-eating/meals-snacks.html",
+    "water": "https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html",
+    "sleep": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+    "sleep2": "https://www.cdc.gov/sleep/about/index.html",
+    "move": "https://www.cdc.gov/physical-activity-basics/adding-adults/index.html",
+    "move2": "https://www.cdc.gov/physical-activity-basics/health-benefits/adults.html",
+    "heart": "https://www.heart.org/en/healthy-living/healthy-lifestyle/lifes-essential-8",
+    "foodheart": "https://www.heart.org/en/healthy-living/healthy-eating/healthy-food-facts",
+    "sodium": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/sodium/how-much-sodium-should-i-eat-per-day",
+    "mind": "https://www.nih.gov/health-information/your-healthiest-self-wellness-toolkits/emotional-wellness-toolkit",
+    "social": "https://www.nih.gov/health-information/your-healthiest-self-wellness-toolkits/social-wellness-toolkit",
+    "brain": "https://www.nia.nih.gov/health/10-myths-about-aging",
+    "age": "https://www.nia.nih.gov/health/caregiving/healthy-aging-tips-older-adults-your-life",
+    "balance": "https://www.nia.nih.gov/health/exercise-and-physical-activity/three-types-exercise-can-improve-your-health-and-physical",
+    "prevent": "https://odphp.health.gov/myhealthfinder/doctor-visits/doctor-visits/find-and-access-preventive-services",
+    "clean": "https://www.cdc.gov/clean-hands/about/index.html",
+    "safefood": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
+    "sun": "https://www.cdc.gov/skin-cancer/sun-safety/index.html",
+    "ear": "https://www.cdc.gov/hearing-loss/prevention/index.html",
+    "dehyd": "https://www.medlineplus.gov/dehydration.html",
+    "stress": "https://www.heart.org/en/healthy-living/healthy-lifestyle/stress-management/stress-less-with-healthy-habits-infographic"
+  },
+  "themes": {
+    "t01": {
+      "category": "Nutrition",
+      "theme": "Colorful produce",
+      "detail": "A mix of vegetables and fruit supplies different nutrients and makes an everyday meal more interesting without a complicated recipe.",
+      "source": "eat"
+    },
+    "t02": {
+      "category": "Nutrition",
+      "theme": "Whole grains",
+      "detail": "Whole grains are one way to get dietary fiber. Experiment with familiar dishes so the change feels enjoyable rather than like homework.",
+      "source": "eat"
+    },
+    "t03": {
+      "category": "Nutrition",
+      "theme": "Plant protein",
+      "detail": "Beans, peas, lentils and other plant foods can contribute protein and fiber. Keep a few easy options available for meals you already enjoy.",
+      "source": "eat"
+    },
+    "t04": {
+      "category": "Nutrition",
+      "theme": "Convenient choices",
+      "detail": "Nutritious foods don't have to be fresh from the market. Convenient pantry and freezer choices can make home meals easier on hectic days.",
+      "source": "eat"
+    },
+    "t05": {
+      "category": "Nutrition",
+      "theme": "Meal planning",
+      "detail": "A little preparation can make it easier to enjoy regular, balanced meals when you're busy. Start with a simple plan that fits your schedule.",
+      "source": "eat"
+    },
+    "t06": {
+      "category": "Nutrition",
+      "theme": "Flavor and variety",
+      "detail": "Eating a variety of foods is a practical way to get nutrients and find flavors you enjoy. Small experiments can become familiar favorites.",
+      "source": "eat"
+    },
+    "t07": {
+      "category": "Nutrition",
+      "theme": "Everyday snacks",
+      "detail": "A satisfying snack can help you bridge the gap between meals. Pairing different food groups is an easy way to bring variety into your day.",
+      "source": "eat"
+    },
+    "t08": {
+      "category": "Nutrition",
+      "theme": "Balanced meals",
+      "detail": "Rather than focusing on a single ingredient, try bringing several food groups together. An appealing meal can be flexible, filling and nourishing.",
+      "source": "eat"
+    },
+    "t09": {
+      "category": "Sleep",
+      "theme": "A consistent clock",
+      "detail": "Keeping sleep and wake times reasonably steady helps your internal clock anticipate when to rest and when to be alert.",
+      "source": "sleep"
+    },
+    "t10": {
+      "category": "Sleep",
+      "theme": "Light and darkness",
+      "detail": "Bright light can send your body an alerting signal. A dark, comfortable bedroom and a quieter evening can support your normal sleep rhythm.",
+      "source": "sleep"
+    },
+    "t11": {
+      "category": "Sleep",
+      "theme": "A calmer bedroom",
+      "detail": "A bedroom with fewer distractions can make it easier to settle in at night. Aim for a space that's dark, quiet and comfortably cool.",
+      "source": "sleep"
+    },
+    "t12": {
+      "category": "Sleep",
+      "theme": "Caffeine and evening choices",
+      "detail": "Caffeine can interfere with sleep long after you drink it. Evening habits that leave you comfortable and relaxed may support a more restful night.",
+      "source": "sleep"
+    },
+    "t13": {
+      "category": "Sleep",
+      "theme": "Wind-down ritual",
+      "detail": "A predictable low-key activity can signal that your day is ending. Give yourself space to shift out of work mode and into rest mode.",
+      "source": "sleep"
+    },
+    "t14": {
+      "category": "Sleep",
+      "theme": "Shift and travel routines",
+      "detail": "Irregular work or travel can make maintaining a routine harder. Plan for adequate rest and reduce distractions during the hours available for sleeping.",
+      "source": "sleep"
+    },
+    "t15": {
+      "category": "Sleep",
+      "theme": "Notice your sleep",
+      "detail": "Sleep quality matters as well as time in bed. Paying attention to recurring problems can help you decide when to change habits or seek care.",
+      "source": "sleep2"
+    },
+    "t16": {
+      "category": "Sleep",
+      "theme": "Rest is part of health",
+      "detail": "Adequate sleep supports attention, mood and overall well-being. Protecting your rest is a worthwhile health habit, not something to save for a less busy week.",
+      "source": "sleep2"
+    },
+    "t17": {
+      "category": "Fitness",
+      "theme": "Movement in daily life",
+      "detail": "Activity doesn't have to happen in a gym. Small opportunities for movement throughout a normal day can contribute toward a more active lifestyle.",
+      "source": "move"
+    },
+    "t18": {
+      "category": "Fitness",
+      "theme": "Make it social",
+      "detail": "Physical activity can feel less like a chore when it's shared. Pick an activity and pace that suit your abilities and your companion's.",
+      "source": "move"
+    },
+    "t19": {
+      "category": "Fitness",
+      "theme": "Build the habit",
+      "detail": "A realistic activity plan is easier to keep than an ambitious one that doesn't fit your day. Begin at your own comfortable level.",
+      "source": "move"
+    },
+    "t20": {
+      "category": "Fitness",
+      "theme": "Strength and function",
+      "detail": "Muscle-strengthening activities complement aerobic movement and help with daily tasks. Choose exercises that fit your abilities and learn proper technique before increasing resistance.",
+      "source": "move"
+    },
+    "t21": {
+      "category": "Fitness",
+      "theme": "Break up sitting",
+      "detail": "Regular movement benefits both body and mind. When your day involves long periods at a desk or on the couch, build in comfortable activity breaks.",
+      "source": "move2"
+    },
+    "t22": {
+      "category": "Fitness",
+      "theme": "Activities you enjoy",
+      "detail": "Movement can take many forms, and choosing something enjoyable may make it more sustainable. Adapt the intensity and setting to your needs.",
+      "source": "move"
+    },
+    "t23": {
+      "category": "Fitness",
+      "theme": "Plan for comfort",
+      "detail": "A little planning can remove practical barriers to activity. Start gradually, adapt movements as needed and avoid pushing through discomfort or unusual symptoms.",
+      "source": "move"
+    },
+    "t24": {
+      "category": "Fitness",
+      "theme": "Make movement manageable",
+      "detail": "An activity session needn't be long or intense to count. Build gradually from something manageable and choose options you can realistically return to.",
+      "source": "move"
+    },
+    "t25": {
+      "category": "Hydration",
+      "theme": "Make water convenient",
+      "detail": "Having water within easy reach makes regular drinking simpler. Your individual fluid needs depend on activity, environment, health and other personal factors.",
+      "source": "water"
+    },
+    "t26": {
+      "category": "Hydration",
+      "theme": "Food contributes fluids",
+      "detail": "Food can contribute to daily fluid intake, too, especially produce with plenty of water. Enjoy these alongside the beverages that meet your individual needs.",
+      "source": "water"
+    },
+    "t27": {
+      "category": "Hydration",
+      "theme": "Interesting water",
+      "detail": "Plain water is a useful beverage, and a little flavor or a preferred temperature can make it more appealing without adding much sugar.",
+      "source": "water"
+    },
+    "t28": {
+      "category": "Hydration",
+      "theme": "Flexible beverage choices",
+      "detail": "Different beverages can fit within a nourishing eating pattern. Check ingredients, consider what you enjoy and choose drinks that suit your own needs.",
+      "source": "water"
+    },
+    "t29": {
+      "category": "Hydration",
+      "theme": "Activity and weather",
+      "detail": "Fluid requirements can change with exertion and temperature. Make drinking water accessible, respond to your needs and follow any fluid limits prescribed by your clinician.",
+      "source": "dehyd"
+    },
+    "t30": {
+      "category": "Hydration",
+      "theme": "Routines and reminders",
+      "detail": "An ordinary routine can be a helpful cue to check whether you're thirsty and have enough fluid available. There is no one-size-fits-all amount.",
+      "source": "water"
+    },
+    "t31": {
+      "category": "Hydration",
+      "theme": "Know your needs",
+      "detail": "Hydration needs vary from person to person. People with health conditions or instructions to restrict fluids should follow their own healthcare professional's advice.",
+      "source": "dehyd"
+    },
+    "t32": {
+      "category": "Hydration",
+      "theme": "Practical drink habits",
+      "detail": "Making drinks readily available and choosing options you enjoy can help you meet everyday fluid needs, which differ by health, activity and weather.",
+      "source": "water"
+    },
+    "t33": {
+      "category": "Heart Health",
+      "theme": "Check the label",
+      "detail": "Packaged foods can contain quite different amounts of sodium even when they look similar. Comparing labels is a practical way to make informed choices.",
+      "source": "sodium"
+    },
+    "t34": {
+      "category": "Heart Health",
+      "theme": "Cook with flavor",
+      "detail": "Preparing food at home offers more control over the ingredients. Herbs, spices and acidic flavors can add variety as part of a heart-conscious eating pattern.",
+      "source": "foodheart"
+    },
+    "t35": {
+      "category": "Heart Health",
+      "theme": "Unsaturated fats",
+      "detail": "Foods such as fish, nuts, seeds, avocado and plant oils can fit into a heart-supportive eating pattern. Focus on variety and meals you enjoy.",
+      "source": "foodheart"
+    },
+    "t36": {
+      "category": "Heart Health",
+      "theme": "Keep tabs on health",
+      "detail": "Knowing your cardiovascular health measures can help you have informed conversations with your healthcare team. Personal targets and treatment decisions should come from that team.",
+      "source": "heart"
+    },
+    "t37": {
+      "category": "Heart Health",
+      "theme": "A smoke-free environment",
+      "detail": "Avoiding tobacco smoke supports cardiovascular health. If you use tobacco, help and practical support are available through a qualified healthcare professional.",
+      "source": "heart"
+    },
+    "t38": {
+      "category": "Heart Health",
+      "theme": "Heart-friendly routines",
+      "detail": "Cardiovascular health reflects interconnected habits, not one perfect meal or one workout. A gradual, sustainable approach can be more manageable than chasing quick fixes.",
+      "source": "heart"
+    },
+    "t39": {
+      "category": "Heart Health",
+      "theme": "Nourishing meals out",
+      "detail": "Meals away from home can fit into an overall heart-supporting pattern. Look for options that suit your preferences and combine different food groups.",
+      "source": "foodheart"
+    },
+    "t40": {
+      "category": "Heart Health",
+      "theme": "Practical prevention",
+      "detail": "Heart health is supported by everyday choices along with professional preventive care. Keep that care connected to your individual needs rather than a generic target.",
+      "source": "heart"
+    },
+    "t41": {
+      "category": "Mental Wellness",
+      "theme": "Small pauses",
+      "detail": "A brief, low-pressure pause can create space to notice how you're feeling. It's one simple coping tool, not a replacement for mental health care.",
+      "source": "mind"
+    },
+    "t42": {
+      "category": "Mental Wellness",
+      "theme": "Manage the to-do list",
+      "detail": "Stressful tasks can feel more approachable when broken into smaller steps. Choose a practical next action and give yourself permission to leave some items for later.",
+      "source": "stress"
+    },
+    "t43": {
+      "category": "Mental Wellness",
+      "theme": "Restorative interests",
+      "detail": "Making time for an enjoyable interest can provide a welcome change of focus. Pick something you genuinely like rather than treating relaxation as another obligation.",
+      "source": "mind"
+    },
+    "t44": {
+      "category": "Mental Wellness",
+      "theme": "Social connection",
+      "detail": "Relationships can be a valuable source of comfort and support. Reach out in a way that feels manageable and respect your own social needs.",
+      "source": "social"
+    },
+    "t45": {
+      "category": "Mental Wellness",
+      "theme": "Reflection",
+      "detail": "Recognizing your feelings and everyday successes may help you respond to stress more thoughtfully. Be honest with yourself without demanding that you always feel positive.",
+      "source": "mind"
+    },
+    "t46": {
+      "category": "Mental Wellness",
+      "theme": "Support when needed",
+      "detail": "Coping skills are useful, but nobody has to manage every problem alone. Reaching out to a trusted person or qualified professional is a meaningful step.",
+      "source": "mind"
+    },
+    "t47": {
+      "category": "Mental Wellness",
+      "theme": "Digital breathing room",
+      "detail": "Technology can help us connect, but it can also bring constant demands on attention. Set reasonable boundaries that fit your responsibilities and protect relaxation time.",
+      "source": "mind"
+    },
+    "t48": {
+      "category": "Mental Wellness",
+      "theme": "Self-kindness",
+      "detail": "Emotional wellness isn't about eliminating difficult emotions. Treat yourself with the same patience you would offer someone you care about while making room for support.",
+      "source": "mind"
+    },
+    "t49": {
+      "category": "Brain Health",
+      "theme": "Keep learning",
+      "detail": "Your brain can continue adapting as you age. Learning a skill provides mental engagement and enjoyment, though no individual hobby guarantees protection against cognitive decline.",
+      "source": "brain"
+    },
+    "t50": {
+      "category": "Brain Health",
+      "theme": "Reading and exploring",
+      "detail": "Activities that spark curiosity give you opportunities to think, remember and make connections. Follow an interest for enjoyment without treating it as a medical exercise.",
+      "source": "brain"
+    },
+    "t51": {
+      "category": "Brain Health",
+      "theme": "Creative projects",
+      "detail": "Creative pursuits can be stimulating and satisfying. They offer a chance to practice skills, experiment and approach familiar tasks in new ways over time.",
+      "source": "brain"
+    },
+    "t52": {
+      "category": "Brain Health",
+      "theme": "Connect through ideas",
+      "detail": "Sharing ideas and participating in social activities can help keep your mind engaged. Choose conversations and groups that interest you and fit your comfort level.",
+      "source": "brain"
+    },
+    "t53": {
+      "category": "Brain Health",
+      "theme": "Sleep and attention",
+      "detail": "Quality sleep supports the ability to focus, remember and make decisions. Good rest is an important part of overall brain health, not wasted time.",
+      "source": "sleep2"
+    },
+    "t54": {
+      "category": "Brain Health",
+      "theme": "Move for your mind",
+      "detail": "Regular physical activity is associated with benefits for thinking and emotional well-being. Pick movement you enjoy and adapt it to your own abilities rather than chasing a score.",
+      "source": "move2"
+    },
+    "t55": {
+      "category": "Brain Health",
+      "theme": "Everyday organization",
+      "detail": "Learning and adapting can continue throughout life. Simple tools for organizing daily information can make tasks more manageable without relying entirely on memory.",
+      "source": "brain"
+    },
+    "t56": {
+      "category": "Brain Health",
+      "theme": "Stay curious",
+      "detail": "Mental engagement can take many enjoyable forms. Trying something unfamiliar offers opportunities to practice thinking and learning without promising any particular health result.",
+      "source": "brain"
+    },
+    "t57": {
+      "category": "Healthy Aging",
+      "theme": "Staying connected",
+      "detail": "Regular social contact can help older adults maintain meaningful relationships and well-being. Make plans that take into account transportation, mobility and individual preferences.",
+      "source": "age"
+    },
+    "t58": {
+      "category": "Healthy Aging",
+      "theme": "Strength and balance",
+      "detail": "Strength and balance activities can support mobility and independence over time. Older adults should choose suitable exercises and ask for guidance when needed to stay safe.",
+      "source": "balance"
+    },
+    "t59": {
+      "category": "Healthy Aging",
+      "theme": "Daily movement",
+      "detail": "Staying active as abilities allow can support health, independence and quality of life. There are many ways to make comfortable movement part of an ordinary day.",
+      "source": "age"
+    },
+    "t60": {
+      "category": "Healthy Aging",
+      "theme": "Meals and independence",
+      "detail": "Regular meals with a variety of nourishing foods can help support strength and well-being as people age. Offer support while respecting personal choices.",
+      "source": "age"
+    },
+    "t61": {
+      "category": "Healthy Aging",
+      "theme": "Preventive conversations",
+      "detail": "Regular healthcare and questions about changing needs can help older adults make informed decisions. Offer practical support while allowing each person to direct their own care.",
+      "source": "age"
+    },
+    "t62": {
+      "category": "Healthy Aging",
+      "theme": "Practical access",
+      "detail": "Supporting independence often means removing practical obstacles rather than taking over. Ask first what assistance is wanted and adapt your plans to the person's needs.",
+      "source": "age"
+    },
+    "t63": {
+      "category": "Healthy Aging",
+      "theme": "Purpose and participation",
+      "detail": "Meaningful roles and social participation can contribute to well-being throughout life. Find activities that fit a person's interests, preferences and abilities without assuming what they want.",
+      "source": "social"
+    },
+    "t64": {
+      "category": "Healthy Aging",
+      "theme": "Aging with autonomy",
+      "detail": "Healthy aging is about supporting quality of life as well as physical health. Respect someone's independence, listen to their preferences and offer meaningful choices.",
+      "source": "age"
+    },
+    "t65": {
+      "category": "Preventive Care",
+      "theme": "Prepare for checkups",
+      "detail": "Preventive care can identify health concerns before symptoms appear. Ask a qualified healthcare professional which services are appropriate for your age, history and circumstances.",
+      "source": "prevent"
+    },
+    "t66": {
+      "category": "Preventive Care",
+      "theme": "Appointment follow-through",
+      "detail": "Planning ahead can make preventive services easier to access. A recommended screening or vaccination schedule depends on individual factors, so confirm details with your healthcare team.",
+      "source": "prevent"
+    },
+    "t67": {
+      "category": "Preventive Care",
+      "theme": "Vaccines and records",
+      "detail": "Vaccines and other preventive services are tailored to individual needs. Checking with your provider is better than assuming everyone should follow the same schedule.",
+      "source": "prevent"
+    },
+    "t68": {
+      "category": "Preventive Care",
+      "theme": "Protect your skin",
+      "detail": "Reducing excessive ultraviolet exposure helps protect your skin. Combine shade, appropriate clothing and sunscreen when outdoor conditions call for sun protection.",
+      "source": "sun"
+    },
+    "t69": {
+      "category": "Preventive Care",
+      "theme": "Look after your hearing",
+      "detail": "Loud sound can damage hearing over time. Reducing exposure, stepping away from noise and using suitable hearing protection when needed are practical protective habits.",
+      "source": "ear"
+    },
+    "t70": {
+      "category": "Preventive Care",
+      "theme": "Make healthcare accessible",
+      "detail": "Preventive care can help people stay informed about their health. If access is difficult, ask about practical options and contact trusted local health resources.",
+      "source": "prevent"
+    },
+    "t71": {
+      "category": "Preventive Care",
+      "theme": "Reliable information",
+      "detail": "Good preventive decisions rely on trustworthy information and individual circumstances. Use established health organizations and qualified healthcare professionals rather than relying on viral claims.",
+      "source": "prevent"
+    },
+    "t72": {
+      "category": "Preventive Care",
+      "theme": "Make prevention personal",
+      "detail": "Screening, vaccination and checkup recommendations differ across individuals. Professional advice can help you focus on useful preventive services without unnecessary testing or worry.",
+      "source": "prevent"
+    },
+    "t73": {
+      "category": "Everyday Habits",
+      "theme": "Hand hygiene",
+      "detail": "Clean hands are a simple way to reduce the spread of many germs. Wash with soap and clean running water, especially at appropriate key times.",
+      "source": "clean"
+    },
+    "t74": {
+      "category": "Everyday Habits",
+      "theme": "Handwashing details",
+      "detail": "Thorough handwashing is more useful than a quick rinse. Scrub with soap for about twenty seconds, including areas that are easy to overlook.",
+      "source": "clean"
+    },
+    "t75": {
+      "category": "Everyday Habits",
+      "theme": "Prevent cross-contamination",
+      "detail": "Raw animal foods can transfer harmful germs to foods that are ready to eat. Separating ingredients and cleaning equipment helps reduce this risk in the kitchen.",
+      "source": "safefood"
+    },
+    "t76": {
+      "category": "Everyday Habits",
+      "theme": "Keeping food safely cool",
+      "detail": "Perishable food needs appropriate cold storage. Planning ahead and refrigerating leftovers promptly can help prevent foodborne illness when cooking, traveling or hosting guests.",
+      "source": "safefood"
+    },
+    "t77": {
+      "category": "Everyday Habits",
+      "theme": "Food preparation",
+      "detail": "A few simple kitchen habits make safe cooking easier. Follow food-specific storage and cooking recommendations and use clean equipment during meal preparation.",
+      "source": "safefood"
+    },
+    "t78": {
+      "category": "Everyday Habits",
+      "theme": "Everyday noise awareness",
+      "detail": "Protecting hearing is part of everyday wellness, especially in noisy settings. Consider turning down sound, increasing distance or choosing an appropriate quieter option.",
+      "source": "ear"
+    },
+    "t79": {
+      "category": "Everyday Habits",
+      "theme": "Relationship habits",
+      "detail": "Positive relationships and community engagement can support everyday wellness. Small acts of connection often matter, even when schedules are full or people live far apart.",
+      "source": "social"
+    },
+    "t80": {
+      "category": "Everyday Habits",
+      "theme": "Healthier habits made simple",
+      "detail": "Small routines can help make daily life feel more manageable. Choose habits that fit your own circumstances and make adjustments as your needs change.",
+      "source": "mind"
+    }
+  },
+  "days": {
+    "2026-12-31": [
+      "t01",
+      "Fold chopped spinach into your scrambled eggs."
+    ],
+    "2027-01-01": [
+      "t09",
+      "Choose a realistic wake-up time even on days off."
+    ],
+    "2027-01-02": [
+      "t17",
+      "Walk to the mailbox instead of driving there if the route is safe."
+    ],
+    "2027-01-03": [
+      "t25",
+      "Keep a clean water glass near your breakfast plate."
+    ],
+    "2027-01-04": [
+      "t33",
+      "Compare sodium per serving in two brands of canned soup."
+    ],
+    "2027-01-05": [
+      "t41",
+      "Take a few quiet minutes before responding to a frustrating message."
+    ],
+    "2027-01-06": [
+      "t49",
+      "Try learning a few words in a language that interests you."
+    ],
+    "2027-01-07": [
+      "t57",
+      "Arrange a regular call with an older family member."
+    ],
+    "2027-01-08": [
+      "t65",
+      "Write down your top three questions before a routine health visit."
+    ],
+    "2027-01-09": [
+      "t73",
+      "Wash your hands before preparing a packed lunch."
+    ],
+    "2027-01-10": [
+      "t02",
+      "Try brown rice in a homemade grain bowl."
+    ],
+    "2027-01-11": [
+      "t10",
+      "Dim your living-room lamps as the evening winds down."
+    ],
+    "2027-01-12": [
+      "t18",
+      "Invite a colleague to walk during a lunch break."
+    ],
+    "2027-01-13": [
+      "t26",
+      "Add juicy watermelon to a summer picnic when it's safely chilled."
+    ],
+    "2027-01-14": [
+      "t34",
+      "Try lemon juice and cracked pepper on steamed green beans."
+    ],
+    "2027-01-15": [
+      "t42",
+      "Write down the next step for a project that's been weighing on you."
+    ],
+    "2027-01-16": [
+      "t50",
+      "Borrow a book from a genre you don't normally read."
+    ],
+    "2027-01-17": [
+      "t58",
+      "Ask a clinician whether a supervised balance class is appropriate."
+    ],
+    "2027-01-18": [
+      "t66",
+      "Set a reminder for a routine appointment that's already scheduled."
+    ],
+    "2027-01-19": [
+      "t74",
+      "Remember to lather the backs of your hands when washing up."
+    ],
+    "2027-01-20": [
+      "t03",
+      "Blend chickpeas into hummus for a vegetable plate."
+    ],
+    "2027-01-21": [
+      "t11",
+      "Turn down a noisy television in the next room before bed."
+    ],
+    "2027-01-22": [
+      "t19",
+      "Put two movement breaks on tomorrow's calendar."
+    ],
+    "2027-01-23": [
+      "t27",
+      "Add washed lemon slices to a glass of cold water."
+    ],
+    "2027-01-24": [
+      "t35",
+      "Use olive oil in a homemade vinaigrette."
+    ],
+    "2027-01-25": [
+      "t43",
+      "Spend a few minutes sketching something in your home."
+    ],
+    "2027-01-26": [
+      "t51",
+      "Learn a simple origami fold at your own pace."
+    ],
+    "2027-01-27": [
+      "t59",
+      "Arrange a walk together at a pace your older companion chooses."
+    ],
+    "2027-01-28": [
+      "t67",
+      "Locate your vaccination record before your next medical visit."
+    ],
+    "2027-01-29": [
+      "t75",
+      "Use separate clean cutting boards for raw meat and salad vegetables."
+    ],
+    "2027-01-30": [
+      "t04",
+      "Keep plain frozen peas ready to add to soup."
+    ],
+    "2027-01-31": [
+      "t12",
+      "Check the label of an evening tea to see whether it contains caffeine."
+    ],
+    "2027-02-01": [
+      "t20",
+      "Ask a qualified instructor to demonstrate a beginner strength routine."
+    ],
+    "2027-02-02": [
+      "t28",
+      "Try unsweetened iced tea with a meal if caffeine suits you."
+    ],
+    "2027-02-03": [
+      "t36",
+      "Ask at your next visit when your blood pressure should be checked."
+    ],
+    "2027-02-04": [
+      "t44",
+      "Send a thoughtful message to a friend you haven't seen recently."
+    ],
+    "2027-02-05": [
+      "t52",
+      "Join a book discussion about a story you enjoyed."
+    ],
+    "2027-02-06": [
+      "t60",
+      "Ask an older loved one which easy meals they'd enjoy preparing."
+    ],
+    "2027-02-07": [
+      "t68",
+      "Check the UV index before planning a midday outdoor activity."
+    ],
+    "2027-02-08": [
+      "t76",
+      "Carry a cooler with ice packs for a perishable picnic lunch."
+    ],
+    "2027-02-09": [
+      "t05",
+      "Write down three dinners you already know how to make."
+    ],
+    "2027-02-10": [
+      "t13",
+      "Read a few pages of a relaxing book before bed."
+    ],
+    "2027-02-11": [
+      "t21",
+      "Walk to refill your glass during a natural work break."
+    ],
+    "2027-02-12": [
+      "t29",
+      "Bring water when planning a long outdoor garden session."
+    ],
+    "2027-02-13": [
+      "t37",
+      "Choose a smoke-free place when meeting friends for lunch."
+    ],
+    "2027-02-14": [
+      "t45",
+      "Write down one thing that went well during a difficult day."
+    ],
+    "2027-02-15": [
+      "t53",
+      "Protect the night before an important presentation from unnecessary distractions."
+    ],
+    "2027-02-16": [
+      "t61",
+      "Ask whether an older loved one wants help organizing health appointments."
+    ],
+    "2027-02-17": [
+      "t69",
+      "Turn your headphone volume down if it feels uncomfortably loud."
+    ],
+    "2027-02-18": [
+      "t77",
+      "Use a food thermometer instead of judging doneness by color alone."
+    ],
+    "2027-02-19": [
+      "t06",
+      "Add fresh dill to a homemade cucumber and yogurt dip."
+    ],
+    "2027-02-20": [
+      "t14",
+      "Tell family when you'll be sleeping after an unusual work shift."
+    ],
+    "2027-02-21": [
+      "t22",
+      "Try a beginner tai chi class suited to your level."
+    ],
+    "2027-02-22": [
+      "t30",
+      "Pour yourself a drink when setting the table for breakfast."
+    ],
+    "2027-02-23": [
+      "t38",
+      "Choose a new vegetable side for a family dinner."
+    ],
+    "2027-02-24": [
+      "t46",
+      "Ask your healthcare provider where to find mental health support."
+    ],
+    "2027-02-25": [
+      "t54",
+      "Take a comfortable walk before beginning an afternoon writing task."
+    ],
+    "2027-02-26": [
+      "t62",
+      "Choose a gathering space with seating your older guests can use comfortably."
+    ],
+    "2027-02-27": [
+      "t70",
+      "Ask your clinic about accessibility arrangements before an appointment."
+    ],
+    "2027-02-28": [
+      "t78",
+      "Choose a quieter appliance setting when one is available."
+    ],
+    "2027-03-01": [
+      "t07",
+      "Pack apple slices and a favorite nut or seed butter."
+    ],
+    "2027-03-02": [
+      "t15",
+      "Record when you go to bed and wake up for a few days."
+    ],
+    "2027-03-03": [
+      "t23",
+      "Choose comfortable footwear appropriate for your planned activity."
+    ],
+    "2027-03-04": [
+      "t31",
+      "Ask your clinician about your fluid needs if you have been given fluid restrictions."
+    ],
+    "2027-03-05": [
+      "t39",
+      "Ask for dressings on the side when you want control over the flavor."
+    ],
+    "2027-03-06": [
+      "t47",
+      "Mute a nonessential group chat during a planned break."
+    ],
+    "2027-03-07": [
+      "t55",
+      "Keep your keys in a consistent place that is easy to reach."
+    ],
+    "2027-03-08": [
+      "t63",
+      "Invite an older relative to teach a family recipe they enjoy."
+    ],
+    "2027-03-09": [
+      "t71",
+      "Check who published an unfamiliar health recommendation before sharing it."
+    ],
+    "2027-03-10": [
+      "t79",
+      "Introduce yourself to a new neighbor when the opportunity feels natural."
+    ],
+    "2027-03-11": [
+      "t08",
+      "Serve salmon with roasted vegetables and brown rice."
+    ],
+    "2027-03-12": [
+      "t16",
+      "Decline a nonessential late evening task when you need to rest."
+    ],
+    "2027-03-13": [
+      "t24",
+      "Start with one comfortable activity during a normally inactive part of your day."
+    ],
+    "2027-03-14": [
+      "t32",
+      "Check that your travel destination has safe drinking water before departure."
+    ],
+    "2027-03-15": [
+      "t40",
+      "Add a reminder to review your heart-health questions at your next checkup."
+    ],
+    "2027-03-16": [
+      "t48",
+      "Replace harsh self-talk with a more balanced description of a mistake."
+    ],
+    "2027-03-17": [
+      "t56",
+      "Learn the meaning of a new word and use it in a sentence."
+    ],
+    "2027-03-18": [
+      "t64",
+      "Ask an older loved one how they prefer to receive assistance."
+    ],
+    "2027-03-19": [
+      "t72",
+      "Ask your clinician how often routine preventive visits are appropriate for you."
+    ],
+    "2027-03-20": [
+      "t80",
+      "Choose one recurring chore to share fairly with someone in your household."
+    ],
+    "2027-03-21": [
+      "t01",
+      "Add diced tomatoes and bell peppers to a breakfast burrito."
+    ],
+    "2027-03-22": [
+      "t09",
+      "Set a gentle reminder when it's time to start winding down."
+    ],
+    "2027-03-23": [
+      "t17",
+      "Take an enjoyable stroll around your block after lunch."
+    ],
+    "2027-03-24": [
+      "t25",
+      "Fill your reusable bottle before leaving for class or work."
+    ],
+    "2027-03-25": [
+      "t33",
+      "Check the serving size before comparing frozen dinners."
+    ],
+    "2027-03-26": [
+      "t41",
+      "Sit in a comfortable spot and notice the sounds around you."
+    ],
+    "2027-03-27": [
+      "t49",
+      "Sign up for an introductory photography workshop."
+    ],
+    "2027-03-28": [
+      "t57",
+      "Invite an older neighbor to join a comfortable community outing."
+    ],
+    "2027-03-29": [
+      "t65",
+      "Bring an updated list of your medications and supplements to your appointment."
+    ],
+    "2027-03-30": [
+      "t73",
+      "Clean your hands after returning from the restroom."
+    ],
+    "2027-03-31": [
+      "t02",
+      "Make a sandwich with whole-grain bread and your favorite filling."
+    ],
+    "2027-04-01": [
+      "t10",
+      "Draw the bedroom curtains before getting ready for bed."
+    ],
+    "2027-04-02": [
+      "t18",
+      "Ask a neighbor to explore a nearby walking trail with you."
+    ],
+    "2027-04-03": [
+      "t26",
+      "Enjoy oranges as part of a morning snack."
+    ],
+    "2027-04-04": [
+      "t34",
+      "Make a simple tomato sauce with garlic and oregano."
+    ],
+    "2027-04-05": [
+      "t42",
+      "Pick three realistic priorities for a busy morning."
+    ],
+    "2027-04-06": [
+      "t50",
+      "Look up the history of a building in your neighborhood."
+    ],
+    "2027-04-07": [
+      "t58",
+      "Explore adaptive strength exercises offered by a qualified instructor."
+    ],
+    "2027-04-08": [
+      "t66",
+      "Check which preventive services your clinician has recommended."
+    ],
+    "2027-04-09": [
+      "t74",
+      "Clean between your fingers instead of focusing only on your palms."
+    ],
+    "2027-04-10": [
+      "t03",
+      "Add white beans to a rosemary potato soup."
+    ],
+    "2027-04-11": [
+      "t11",
+      "Adjust the room temperature to a comfortable sleeping level."
+    ],
+    "2027-04-12": [
+      "t19",
+      "Lay out comfortable walking shoes the night before."
+    ],
+    "2027-04-13": [
+      "t27",
+      "Try a few clean mint leaves in your water pitcher."
+    ],
+    "2027-04-14": [
+      "t35",
+      "Add avocado slices to a favorite sandwich."
+    ],
+    "2027-04-15": [
+      "t43",
+      "Make a playlist of music you enjoy for a quiet afternoon."
+    ],
+    "2027-04-16": [
+      "t51",
+      "Make a collage from old magazines or photographs."
+    ],
+    "2027-04-17": [
+      "t59",
+      "Find a flat accessible park path with benches for rest."
+    ],
+    "2027-04-18": [
+      "t67",
+      "Ask about recommended vaccinations for your own age and circumstances."
+    ],
+    "2027-04-19": [
+      "t75",
+      "Keep packaged raw poultry away from fresh produce in your shopping cart."
+    ],
+    "2027-04-20": [
+      "t04",
+      "Choose canned peaches packed in water or their own juice."
+    ],
+    "2027-04-21": [
+      "t12",
+      "Try a caffeine-free drink during your late-afternoon break."
+    ],
+    "2027-04-22": [
+      "t20",
+      "Practice safely lifting everyday objects with good technique."
+    ],
+    "2027-04-23": [
+      "t28",
+      "Order plain water alongside your favorite restaurant meal."
+    ],
+    "2027-04-24": [
+      "t36",
+      "Write down questions about cholesterol before a health appointment."
+    ],
+    "2027-04-25": [
+      "t44",
+      "Invite someone you trust to catch up over a favorite drink."
+    ],
+    "2027-04-26": [
+      "t52",
+      "Ask a relative to share a memory about their childhood."
+    ],
+    "2027-04-27": [
+      "t60",
+      "Offer to shop together for ingredients needed for favorite recipes."
+    ],
+    "2027-04-28": [
+      "t68",
+      "Choose a shady spot to watch an outdoor sports event."
+    ],
+    "2027-04-29": [
+      "t76",
+      "Refrigerate leftovers promptly after a family dinner."
+    ],
+    "2027-04-30": [
+      "t05",
+      "Keep a grocery list on the refrigerator for missing ingredients."
+    ],
+    "2027-05-01": [
+      "t13",
+      "Play calming music quietly while getting ready to sleep."
+    ],
+    "2027-05-02": [
+      "t21",
+      "Move around during television commercials rather than staying on the couch."
+    ],
+    "2027-05-03": [
+      "t29",
+      "Locate a refill station before attending an outdoor festival."
+    ],
+    "2027-05-04": [
+      "t37",
+      "Ask your healthcare provider about quitting tobacco if you smoke."
+    ],
+    "2027-05-05": [
+      "t45",
+      "Name the emotion you're feeling before deciding what to do next."
+    ],
+    "2027-05-06": [
+      "t53",
+      "Avoid doing optional late-night work when rest is more important."
+    ],
+    "2027-05-07": [
+      "t61",
+      "Offer to help prepare questions for a routine medical visit."
+    ],
+    "2027-05-08": [
+      "t69",
+      "Bring appropriate hearing protection to a noisy concert."
+    ],
+    "2027-05-09": [
+      "t77",
+      "Rinse fresh produce under clean running water before preparing it."
+    ],
+    "2027-05-10": [
+      "t06",
+      "Season roasted carrots with cumin and a little olive oil."
+    ],
+    "2027-05-11": [
+      "t14",
+      "Choose lodging with curtains that block unwanted outdoor light."
+    ],
+    "2027-05-12": [
+      "t22",
+      "Explore a gentle yoga class that offers modifications."
+    ],
+    "2027-05-13": [
+      "t30",
+      "Check whether your reusable bottle needs refilling before a meeting."
+    ],
+    "2027-05-14": [
+      "t38",
+      "Plan an active outing that matches your physical ability."
+    ],
+    "2027-05-15": [
+      "t46",
+      "Write down questions before an appointment about emotional well-being."
+    ],
+    "2027-05-16": [
+      "t54",
+      "Explore an accessible trail where you can notice your surroundings."
+    ],
+    "2027-05-17": [
+      "t62",
+      "Ask an older visitor which entrance is easiest for them."
+    ],
+    "2027-05-18": [
+      "t70",
+      "Find out whether your clinician offers preventive visits at convenient times."
+    ],
+    "2027-05-19": [
+      "t78",
+      "Take breaks from loud sound while working in an audio editing environment."
+    ],
+    "2027-05-20": [
+      "t07",
+      "Try plain yogurt with diced mango and pumpkin seeds."
+    ],
+    "2027-05-21": [
+      "t15",
+      "Write down whether you feel rested when you get up."
+    ],
+    "2027-05-22": [
+      "t23",
+      "Check the weather before scheduling an outdoor exercise session."
+    ],
+    "2027-05-23": [
+      "t31",
+      "Discuss hydration before beginning a new demanding activity if you have a medical condition."
+    ],
+    "2027-05-24": [
+      "t39",
+      "Choose a vegetable side that you enjoy with a restaurant meal."
+    ],
+    "2027-05-25": [
+      "t47",
+      "Turn off promotional alerts that interrupt your focused time."
+    ],
+    "2027-05-26": [
+      "t55",
+      "Use a written checklist for a complicated errand."
+    ],
+    "2027-05-27": [
+      "t63",
+      "Ask an experienced neighbor to share a favorite gardening tip."
+    ],
+    "2027-05-28": [
+      "t71",
+      "Look for a medical source and publication date on a health article."
+    ],
+    "2027-05-29": [
+      "t79",
+      "Ask a coworker about a shared interest during a break."
+    ],
+    "2027-05-30": [
+      "t08",
+      "Make a colorful bowl of beans, grains and your favorite vegetables."
+    ],
+    "2027-05-31": [
+      "t16",
+      "Leave a little extra time in tonight's schedule for sleep."
+    ],
+    "2027-06-01": [
+      "t24",
+      "Break a longer planned outing into shorter manageable sessions."
+    ],
+    "2027-06-02": [
+      "t32",
+      "Offer guests both water and other beverage options."
+    ],
+    "2027-06-03": [
+      "t40",
+      "Ask your provider where to find trustworthy cardiovascular information."
+    ],
+    "2027-06-04": [
+      "t48",
+      "Give yourself permission to take a break from a task that can wait."
+    ],
+    "2027-06-05": [
+      "t56",
+      "Try solving an unfamiliar type of logic puzzle for enjoyment."
+    ],
+    "2027-06-06": [
+      "t64",
+      "Give an older person time to explain what they want before offering advice."
+    ],
+    "2027-06-07": [
+      "t72",
+      "Review a trustworthy preventive care checklist before talking with your provider."
+    ],
+    "2027-06-08": [
+      "t80",
+      "Put a short pause between the end of work and your evening responsibilities."
+    ],
+    "2027-06-09": [
+      "t01",
+      "Top your oatmeal with sliced pears and cinnamon."
+    ],
+    "2027-06-10": [
+      "t09",
+      "Plan tomorrow's clothes before your evening sleep routine."
+    ],
+    "2027-06-11": [
+      "t17",
+      "Use a short break to move around your workplace."
+    ],
+    "2027-06-12": [
+      "t25",
+      "Place a pitcher of cold water where visitors can find it."
+    ],
+    "2027-06-13": [
+      "t33",
+      "Look for a no-salt-added option when buying canned tomatoes."
+    ],
+    "2027-06-14": [
+      "t41",
+      "Pause between tasks and let your shoulders relax if comfortable."
+    ],
+    "2027-06-15": [
+      "t49",
+      "Learn a new card game with patient instruction from a friend."
+    ],
+    "2027-06-16": [
+      "t57",
+      "Ask a loved one which activities they'd like to share with you."
+    ],
+    "2027-06-17": [
+      "t65",
+      "Ask your provider whether any recommended screening is overdue."
+    ],
+    "2027-06-18": [
+      "t73",
+      "Wash your hands before sitting down to eat."
+    ],
+    "2027-06-19": [
+      "t02",
+      "Cook barley into a hearty vegetable soup."
+    ],
+    "2027-06-20": [
+      "t10",
+      "Try a comfortable eye mask if outside light bothers you."
+    ],
+    "2027-06-21": [
+      "t18",
+      "Meet a friend for a comfortable-paced walk instead of sitting indoors."
+    ],
+    "2027-06-22": [
+      "t26",
+      "Serve cucumber slices alongside a sandwich."
+    ],
+    "2027-06-23": [
+      "t34",
+      "Season roasted chicken with rosemary and lemon."
+    ],
+    "2027-06-24": [
+      "t42",
+      "Ask which deadline is most important when assignments are competing."
+    ],
+    "2027-06-25": [
+      "t50",
+      "Visit a museum exhibit on an unfamiliar topic."
+    ],
+    "2027-06-26": [
+      "t58",
+      "Choose a stable support when practicing an approved balance exercise."
+    ],
+    "2027-06-27": [
+      "t66",
+      "Call your clinic to clarify whether an upcoming screening requires preparation."
+    ],
+    "2027-06-28": [
+      "t74",
+      "Pay attention to the area around your fingernails when washing."
+    ],
+    "2027-06-29": [
+      "t03",
+      "Scatter unsalted sunflower seeds over a salad."
+    ],
+    "2027-06-30": [
+      "t11",
+      "Keep spare blankets handy so you can adjust your bedding."
+    ],
+    "2027-07-01": [
+      "t19",
+      "Make a list of three activities you actually enjoy."
+    ],
+    "2027-07-02": [
+      "t27",
+      "Serve sparkling water with a squeeze of fresh lime."
+    ],
+    "2027-07-03": [
+      "t35",
+      "Try unsalted walnuts with a bowl of oatmeal if safe for you."
+    ],
+    "2027-07-04": [
+      "t43",
+      "Try an easy puzzle purely for fun without timing yourself."
+    ],
+    "2027-07-05": [
+      "t51",
+      "Create a short family recipe collection with personal notes."
+    ],
+    "2027-07-06": [
+      "t59",
+      "Explore indoor walking opportunities when the weather is unpleasant."
+    ],
+    "2027-07-07": [
+      "t67",
+      "Ask a clinician about vaccines before undertaking international travel."
+    ],
+    "2027-07-08": [
+      "t75",
+      "Store raw meat in a leak-resistant container below ready-to-eat foods."
+    ],
+    "2027-07-09": [
+      "t04",
+      "Stock a bag of plain frozen berries for breakfast."
+    ],
+    "2027-07-10": [
+      "t12",
+      "Move your usual afternoon coffee to an earlier part of the day."
+    ],
+    "2027-07-11": [
+      "t20",
+      "Explore a gentle resistance-band class with a trained instructor."
+    ],
+    "2027-07-12": [
+      "t28",
+      "Check the ingredients of a flavored sparkling water."
+    ],
+    "2027-07-13": [
+      "t36",
+      "Ask your clinician which heart-health measurements are relevant to you."
+    ],
+    "2027-07-14": [
+      "t44",
+      "Ask a family member how their week is really going."
+    ],
+    "2027-07-15": [
+      "t52",
+      "Discuss a documentary with a friend over lunch."
+    ],
+    "2027-07-16": [
+      "t60",
+      "Help a relative find grocery delivery if they have difficulty getting to the store."
+    ],
+    "2027-07-17": [
+      "t68",
+      "Pack a brimmed hat when spending a day outdoors."
+    ],
+    "2027-07-18": [
+      "t76",
+      "Use shallow covered containers when storing appropriate cooked leftovers."
+    ],
+    "2027-07-19": [
+      "t05",
+      "Plan a lunch that uses yesterday's safely refrigerated leftovers."
+    ],
+    "2027-07-20": [
+      "t13",
+      "Take a comfortable warm shower as part of your evening routine."
+    ],
+    "2027-07-21": [
+      "t21",
+      "Take a comfortable standing or seated movement break between meetings."
+    ],
+    "2027-07-22": [
+      "t29",
+      "Pack a beverage for a safe hike along with appropriate supplies."
+    ],
+    "2027-07-23": [
+      "t37",
+      "Make a smoke-free plan for a shared vehicle."
+    ],
+    "2027-07-24": [
+      "t45",
+      "Think of one challenge you handled better than you expected."
+    ],
+    "2027-07-25": [
+      "t53",
+      "Allow enough time for sleep before a demanding learning activity."
+    ],
+    "2027-07-26": [
+      "t61",
+      "Ask whether transportation to a preventive visit would be helpful."
+    ],
+    "2027-07-27": [
+      "t69",
+      "Choose seating farther away from loudspeakers at an event."
+    ],
+    "2027-07-28": [
+      "t77",
+      "Wash dishes and utensils after preparing raw ingredients."
+    ],
+    "2027-07-29": [
+      "t06",
+      "Make a breakfast bowl with yogurt and toasted oats."
+    ],
+    "2027-07-30": [
+      "t14",
+      "Pack comfortable sleep essentials for an overnight work trip."
+    ],
+    "2027-07-31": [
+      "t22",
+      "Try an accessible nature trail with places to rest."
+    ],
+    "2027-08-01": [
+      "t30",
+      "Include drinking water on your packing checklist for a trip."
+    ],
+    "2027-08-02": [
+      "t38",
+      "Make a favorite homemade lunch with beans or lentils."
+    ],
+    "2027-08-03": [
+      "t46",
+      "Ask your workplace about confidential wellness resources if you need them."
+    ],
+    "2027-08-04": [
+      "t54",
+      "Try a beginner dance lesson that teaches a simple sequence."
+    ],
+    "2027-08-05": [
+      "t62",
+      "Allow extra time for an outing so nobody needs to rush."
+    ],
+    "2027-08-06": [
+      "t70",
+      "Ask about low-cost preventive services if you lack health coverage."
+    ],
+    "2027-08-07": [
+      "t78",
+      "Turn down your car stereo to a comfortable listening level."
+    ],
+    "2027-08-08": [
+      "t07",
+      "Pair a banana with a glass of milk or fortified soy milk."
+    ],
+    "2027-08-09": [
+      "t15",
+      "Note any recurring noise that wakes you during the night."
+    ],
+    "2027-08-10": [
+      "t23",
+      "Pick a well-lit walking route during darker months."
+    ],
+    "2027-08-11": [
+      "t31",
+      "Ask a pharmacist whether a medicine can affect hydration."
+    ],
+    "2027-08-12": [
+      "t39",
+      "Look for whole-grain bread options at a sandwich shop."
+    ],
+    "2027-08-13": [
+      "t47",
+      "Choose a time to finish reading the day's headlines."
+    ],
+    "2027-08-14": [
+      "t55",
+      "Label folders for important papers so information is easier to find."
+    ],
+    "2027-08-15": [
+      "t63",
+      "Explore a volunteer role at a library that matches your abilities."
+    ],
+    "2027-08-16": [
+      "t71",
+      "Ask your clinician about a preventive claim you heard in an advertisement."
+    ],
+    "2027-08-17": [
+      "t79",
+      "Offer to volunteer at a community event you genuinely care about."
+    ],
+    "2027-08-18": [
+      "t08",
+      "Pair a turkey sandwich with a piece of fruit."
+    ],
+    "2027-08-19": [
+      "t16",
+      "Tell your household that your planned sleep time is a priority."
+    ],
+    "2027-08-20": [
+      "t24",
+      "Review what worked about your activity routine this week and adjust."
+    ],
+    "2027-08-21": [
+      "t32",
+      "Choose a reusable drink container that you can wash thoroughly."
+    ],
+    "2027-08-22": [
+      "t40",
+      "Discuss an achievable activity plan with your healthcare professional if you need guidance."
+    ],
+    "2027-08-23": [
+      "t48",
+      "Ask for a realistic amount of help instead of trying to do everything alone."
+    ],
+    "2027-08-24": [
+      "t56",
+      "Ask a knowledgeable person to explain a topic you've always been curious about."
+    ],
+    "2027-08-25": [
+      "t64",
+      "Plan a family activity with input from every generation."
+    ],
+    "2027-08-26": [
+      "t72",
+      "Ask which health questions are worth bringing to your next appointment."
+    ],
+    "2027-08-27": [
+      "t80",
+      "Make time to check in with yourself before adding another obligation."
+    ],
+    "2027-08-28": [
+      "t01",
+      "Stir shredded carrots into your favorite homemade pasta sauce."
+    ],
+    "2027-08-29": [
+      "t09",
+      "Move a recurring late-evening chore to an earlier time."
+    ],
+    "2027-08-30": [
+      "t17",
+      "Walk to a nearby errand when the route is accessible."
+    ],
+    "2027-08-31": [
+      "t25",
+      "Set up a clean cup near your usual workspace."
+    ],
+    "2027-09-01": [
+      "t33",
+      "Compare sodium labels on tortilla wraps at the store."
+    ],
+    "2027-09-02": [
+      "t41",
+      "Step away from nonurgent notifications for a moment."
+    ],
+    "2027-09-03": [
+      "t49",
+      "Explore a beginner music class without worrying about performance."
+    ],
+    "2027-09-04": [
+      "t57",
+      "Offer transportation to a local club meeting if they need it."
+    ],
+    "2027-09-05": [
+      "t65",
+      "Keep a note of unfamiliar medical terms to ask about at your checkup."
+    ],
+    "2027-09-06": [
+      "t73",
+      "Wash after blowing your nose or coughing into your hands."
+    ],
+    "2027-09-07": [
+      "t02",
+      "Try whole-wheat pasta with roasted tomatoes."
+    ],
+    "2027-09-08": [
+      "t10",
+      "Turn off the television before beginning your evening routine."
+    ],
+    "2027-09-09": [
+      "t18",
+      "Try a beginner dance class with someone you know."
+    ],
+    "2027-09-10": [
+      "t26",
+      "Add chopped tomatoes to a lunchtime salad."
+    ],
+    "2027-09-11": [
+      "t34",
+      "Add fresh ginger to a homemade vegetable stir-fry."
+    ],
+    "2027-09-12": [
+      "t42",
+      "Make a list of what can wait until another day."
+    ],
+    "2027-09-13": [
+      "t50",
+      "Read about the origin of a familiar expression."
+    ],
+    "2027-09-14": [
+      "t58",
+      "Ask a physical therapist about safe movements for everyday tasks."
+    ],
+    "2027-09-15": [
+      "t66",
+      "Ask about the best way to arrange a recommended vaccine appointment."
+    ],
+    "2027-09-16": [
+      "t74",
+      "Make sure soap is available at the sink before preparing food."
+    ],
+    "2027-09-17": [
+      "t03",
+      "Try tofu with ginger and vegetables in a stir-fry."
+    ],
+    "2027-09-18": [
+      "t11",
+      "Close the bedroom door if household noise is disruptive."
+    ],
+    "2027-09-19": [
+      "t19",
+      "Check the hours of your nearest community recreation center."
+    ],
+    "2027-09-20": [
+      "t27",
+      "Try chilled water with washed sliced strawberries."
+    ],
+    "2027-09-21": [
+      "t35",
+      "Top a salad with pumpkin seeds for a little crunch."
+    ],
+    "2027-09-22": [
+      "t43",
+      "Spend some time caring for a favorite houseplant."
+    ],
+    "2027-09-23": [
+      "t51",
+      "Try writing a few lines of an original poem."
+    ],
+    "2027-09-24": [
+      "t59",
+      "Plan a shared gardening activity at a comfortable working height."
+    ],
+    "2027-09-25": [
+      "t67",
+      "Bring questions about vaccine eligibility to your routine checkup."
+    ],
+    "2027-09-26": [
+      "t75",
+      "Wash the knife used on raw meat before using it for bread."
+    ],
+    "2027-09-27": [
+      "t04",
+      "Keep no-salt-added canned tomatoes for a quick sauce."
+    ],
+    "2027-09-28": [
+      "t12",
+      "Plan a satisfying dinner with time to digest before bed."
+    ],
+    "2027-09-29": [
+      "t20",
+      "Try a supported wall push-up if it is comfortable for you."
+    ],
+    "2027-09-30": [
+      "t28",
+      "Serve milk or an unsweetened fortified alternative with breakfast if suitable."
+    ],
+    "2027-10-01": [
+      "t36",
+      "Bring a list of medications to your next routine checkup."
+    ],
+    "2027-10-02": [
+      "t44",
+      "Make plans for a shared hobby with an old friend."
+    ],
+    "2027-10-03": [
+      "t52",
+      "Teach someone a practical skill you've learned over the years."
+    ],
+    "2027-10-04": [
+      "t60",
+      "Choose a cooking session where each person can contribute comfortably."
+    ],
+    "2027-10-05": [
+      "t68",
+      "Bring sun-protective clothing for an outdoor festival."
+    ],
+    "2027-10-06": [
+      "t76",
+      "Make the grocery store your final stop when buying perishable items."
+    ],
+    "2027-10-07": [
+      "t05",
+      "Choose a flexible recipe using vegetables already in the fridge."
+    ],
+    "2027-10-08": [
+      "t13",
+      "Write tomorrow's priorities down so they're waiting on paper."
+    ],
+    "2027-10-09": [
+      "t21",
+      "Walk to speak with a colleague when an in-person conversation makes sense."
+    ],
+    "2027-10-10": [
+      "t29",
+      "Keep drinking water available during outdoor spectator events."
+    ],
+    "2027-10-11": [
+      "t37",
+      "Choose a smoke-free space during an outdoor gathering."
+    ],
+    "2027-10-12": [
+      "t45",
+      "Keep a private journal entry about what you need right now."
+    ],
+    "2027-10-13": [
+      "t53",
+      "Take note of whether poor sleep affects your daytime concentration."
+    ],
+    "2027-10-14": [
+      "t61",
+      "Encourage a loved one to tell their clinician about changes they notice."
+    ],
+    "2027-10-15": [
+      "t69",
+      "Take a quiet break during a long noisy festival."
+    ],
+    "2027-10-16": [
+      "t77",
+      "Check the safe cooking temperature for the type of meat you're preparing."
+    ],
+    "2027-10-17": [
+      "t06",
+      "Try oven-roasted Brussels sprouts with balsamic vinegar."
+    ],
+    "2027-10-18": [
+      "t14",
+      "Build enough time for rest into a long travel itinerary."
+    ],
+    "2027-10-19": [
+      "t22",
+      "Do some light gardening at a pace that feels comfortable."
+    ],
+    "2027-10-20": [
+      "t30",
+      "Ask for water when you sit down for dinner out."
+    ],
+    "2027-10-21": [
+      "t38",
+      "Keep a heart-health question ready for your next checkup."
+    ],
+    "2027-10-22": [
+      "t46",
+      "Talk with a trusted friend when a difficult situation feels isolating."
+    ],
+    "2027-10-23": [
+      "t54",
+      "Enjoy light gardening while learning about different plants."
+    ],
+    "2027-10-24": [
+      "t62",
+      "Offer large-print instructions for a shared activity if helpful."
+    ],
+    "2027-10-25": [
+      "t70",
+      "Ask whether an interpreter can be arranged for a medical visit."
+    ],
+    "2027-10-26": [
+      "t78",
+      "Use suitable hearing protection at a noisy trackside event."
+    ],
+    "2027-10-27": [
+      "t07",
+      "Enjoy whole-grain crackers with hummus and sliced peppers."
+    ],
+    "2027-10-28": [
+      "t15",
+      "Keep track of late caffeine when you have trouble sleeping."
+    ],
+    "2027-10-29": [
+      "t23",
+      "Bring your usual mobility aid on an outdoor outing."
+    ],
+    "2027-10-30": [
+      "t31",
+      "Notice how your thirst changes with unusually warm weather."
+    ],
+    "2027-10-31": [
+      "t39",
+      "Try a bean-based soup at a cafe if suitable for your needs."
+    ],
+    "2027-11-01": [
+      "t47",
+      "Keep your device out of reach during a restful hobby."
+    ],
+    "2027-11-02": [
+      "t55",
+      "Keep a calendar of important dates in one reliable place."
+    ],
+    "2027-11-03": [
+      "t63",
+      "Invite a loved one to help choose music for a family gathering."
+    ],
+    "2027-11-04": [
+      "t71",
+      "Check whether a health headline matches the underlying health organization guidance."
+    ],
+    "2027-11-05": [
+      "t79",
+      "Make time to thank someone who helped you recently."
+    ],
+    "2027-11-06": [
+      "t08",
+      "Try scrambled eggs with whole-grain toast and sliced tomatoes."
+    ],
+    "2027-11-07": [
+      "t09",
+      "Put your bedtime on your calendar like any other appointment."
+    ],
+    "2027-11-08": [
+      "t17",
+      "Put on a favorite upbeat song and dance around the room."
+    ],
+    "2027-11-09": [
+      "t25",
+      "Bring drinking water on longer errands away from home."
+    ],
+    "2027-11-10": [
+      "t33",
+      "Read the Nutrition Facts panel on a jar of pasta sauce."
+    ],
+    "2027-11-11": [
+      "t41",
+      "Take a few natural unhurried breaths while waiting in a safe place."
+    ],
+    "2027-11-12": [
+      "t49",
+      "Follow a short tutorial on a craft you've always wanted to try."
+    ],
+    "2027-11-13": [
+      "t57",
+      "Find out whether the local library hosts programs accessible to older adults."
+    ],
+    "2027-11-14": [
+      "t65",
+      "Ask for a plain-language explanation of a test's purpose."
+    ],
+    "2027-11-15": [
+      "t73",
+      "Clean your hands after handling pet food or treats."
+    ],
+    "2027-11-16": [
+      "t01",
+      "Add a handful of rinsed berries to plain yogurt."
+    ],
+    "2027-11-17": [
+      "t10",
+      "Put away your tablet instead of browsing in bed."
+    ],
+    "2027-11-18": [
+      "t18",
+      "Join an accessible community walking group."
+    ],
+    "2027-11-19": [
+      "t26",
+      "Try chilled cantaloupe with breakfast on a warm day."
+    ],
+    "2027-11-20": [
+      "t34",
+      "Try lime juice and cilantro on corn and black bean salad."
+    ],
+    "2027-11-21": [
+      "t42",
+      "Schedule a little breathing room between two appointments."
+    ],
+    "2027-11-22": [
+      "t50",
+      "Look up how an everyday appliance was invented."
+    ],
+    "2027-11-23": [
+      "t58",
+      "Consider a beginner tai chi program explicitly designed for older adults."
+    ],
+    "2027-11-24": [
+      "t66",
+      "Verify the location of an upcoming health visit before leaving home."
+    ],
+    "2027-11-25": [
+      "t74",
+      "Dry freshly washed hands with a clean towel or hand dryer."
+    ],
+    "2027-11-26": [
+      "t02",
+      "Mix rolled oats into homemade breakfast muffins."
+    ],
+    "2027-11-27": [
+      "t11",
+      "Experiment with earplugs if safe for your living situation."
+    ],
+    "2027-11-28": [
+      "t19",
+      "Choose a simple indoor backup activity for rainy days."
+    ],
+    "2027-11-29": [
+      "t27",
+      "Add a few pieces of orange to your water bottle."
+    ],
+    "2027-11-30": [
+      "t35",
+      "Make a dinner with baked fish if seafood suits you."
+    ],
+    "2027-12-01": [
+      "t43",
+      "Look through old photos that bring pleasant memories."
+    ],
+    "2027-12-02": [
+      "t51",
+      "Learn to frame a photograph from a different perspective."
+    ],
+    "2027-12-03": [
+      "t59",
+      "Ask an older relative if they'd like to try a beginner movement class together."
+    ],
+    "2027-12-04": [
+      "t67",
+      "Ask how to obtain a copy of your immunization records."
+    ],
+    "2027-12-05": [
+      "t75",
+      "Use a fresh serving plate for cooked burgers rather than the raw-meat plate."
+    ],
+    "2027-12-06": [
+      "t03",
+      "Fold black beans into a cheese quesadilla."
+    ],
+    "2027-12-07": [
+      "t12",
+      "Choose an alcohol-free evening drink when you want something special."
+    ],
+    "2027-12-08": [
+      "t20",
+      "Check whether your recreation center offers adaptive strength classes."
+    ],
+    "2027-12-09": [
+      "t28",
+      "Choose a glass of plain water alongside coffee on a busy morning."
+    ],
+    "2027-12-10": [
+      "t36",
+      "Ask for an explanation of any unfamiliar heart-health lab result."
+    ],
+    "2027-12-11": [
+      "t44",
+      "Set aside time to listen without multitasking during a conversation."
+    ],
+    "2027-12-12": [
+      "t52",
+      "Join a local history group or online discussion community."
+    ],
+    "2027-12-13": [
+      "t60",
+      "Make a shared meal with vegetables, grains and a protein source."
+    ],
+    "2027-12-14": [
+      "t68",
+      "Remember sunscreen when packing supplies for a beach outing."
+    ],
+    "2027-12-15": [
+      "t76",
+      "Check that the refrigerator is maintaining a safe temperature with a thermometer."
+    ],
+    "2027-12-16": [
+      "t04",
+      "Pick plain frozen mixed vegetables for a skillet dinner."
+    ],
+    "2027-12-17": [
+      "t13",
+      "Put your work notifications on a scheduled bedtime quiet mode."
+    ],
+    "2027-12-18": [
+      "t21",
+      "Plan safe movement stops on a long car journey."
+    ],
+    "2027-12-19": [
+      "t29",
+      "Make a water stop part of an outdoor walking route."
+    ],
+    "2027-12-20": [
+      "t37",
+      "Ask a clinician about support for a family member trying to quit tobacco."
+    ],
+    "2027-12-21": [
+      "t45",
+      "Reflect on a boundary that would make your week more manageable."
+    ],
+    "2027-12-22": [
+      "t53",
+      "Plan travel to allow rest before a day of intensive meetings."
+    ],
+    "2027-12-23": [
+      "t61",
+      "Ask a clinic about accessible seating or entrances before a visit."
+    ],
+    "2027-12-24": [
+      "t69",
+      "Use appropriate hearing protection during loud yard equipment operation."
+    ],
+    "2027-12-25": [
+      "t77",
+      "Keep clean tongs available for removing cooked food from a grill."
+    ],
+    "2027-12-26": [
+      "t05",
+      "Prepare a balanced packed lunch the evening before work."
+    ],
+    "2027-12-27": [
+      "t14",
+      "Avoid scheduling optional errands during your planned recovery sleep."
+    ],
+    "2027-12-28": [
+      "t22",
+      "Explore a beginner swimming class at a supervised pool."
+    ],
+    "2027-12-29": [
+      "t30",
+      "Bring a drink to your planned afternoon reading break."
+    ],
+    "2027-12-30": [
+      "t38",
+      "Invite a friend on a regular comfortable-paced walk."
+    ],
+    "2027-12-31": [
+      "t46",
+      "Seek professional support if ongoing stress interferes with daily life."
+    ],
+    "2028-01-01": [
+      "t54",
+      "Practice a gentle movement routine using safely modified instructions."
+    ],
+    "2028-01-02": [
+      "t62",
+      "Select a venue with accessible restrooms for a family celebration."
+    ],
+    "2028-01-03": [
+      "t70",
+      "Request a larger-print copy of health instructions if you need it."
+    ],
+    "2028-01-04": [
+      "t78",
+      "Move away from speakers when a restaurant or party feels too loud."
+    ],
+    "2028-01-05": [
+      "t06",
+      "Add fresh cilantro and lime to a rice and vegetable bowl."
+    ],
+    "2028-01-06": [
+      "t15",
+      "Notice whether late-night screen use makes settling down difficult."
+    ],
+    "2028-01-07": [
+      "t23",
+      "Make space free of trip hazards before an at-home workout."
+    ],
+    "2028-01-08": [
+      "t31",
+      "Keep a simple note of beverages if your clinician asks you to track fluids."
+    ],
+    "2028-01-09": [
+      "t39",
+      "Ask how a fish dish is prepared before ordering."
+    ],
+    "2028-01-10": [
+      "t47",
+      "Let people know when you're unavailable for nonurgent replies."
+    ],
+    "2028-01-11": [
+      "t55",
+      "Write the names of unfamiliar people after a meeting if appropriate."
+    ],
+    "2028-01-12": [
+      "t63",
+      "Ask an older friend if they'd enjoy participating in a local arts group."
+    ],
+    "2028-01-13": [
+      "t71",
+      "Discuss questions about a test with the provider who recommended it."
+    ],
+    "2028-01-14": [
+      "t79",
+      "Ask a friend how you can support a project that matters to them."
+    ],
+    "2028-01-15": [
+      "t07",
+      "Bring a washed nectarine and a cheese stick to work."
+    ],
+    "2028-01-16": [
+      "t09",
+      "Leave room in tomorrow's schedule for a full night's sleep."
+    ],
+    "2028-01-17": [
+      "t17",
+      "Make time for a gentle walk with your dog."
+    ],
+    "2028-01-18": [
+      "t25",
+      "Keep a reusable bottle in your gym bag for your next workout."
+    ],
+    "2028-01-19": [
+      "t33",
+      "Compare the sodium in two types of crackers you enjoy."
+    ],
+    "2028-01-20": [
+      "t41",
+      "Notice the feeling of your feet against the floor while seated."
+    ],
+    "2028-01-21": [
+      "t49",
+      "Learn the names of a few local birds on your next outing."
+    ],
+    "2028-01-22": [
+      "t57",
+      "Ask an older relative if they would enjoy a shared meal."
+    ],
+    "2028-01-23": [
+      "t65",
+      "Prepare a list of family health history that you are comfortable sharing."
+    ],
+    "2028-01-24": [
+      "t73",
+      "Wash after disposing of household garbage."
+    ],
+    "2028-01-25": [
+      "t01",
+      "Serve roasted cauliflower alongside tonight's main dish."
+    ],
+    "2028-01-26": [
+      "t10",
+      "Position a digital clock so its bright display doesn't face you."
+    ],
+    "2028-01-27": [
+      "t18",
+      "Ask your family to try a walk-and-talk outing this weekend."
+    ],
+    "2028-01-28": [
+      "t26",
+      "Enjoy a bowl of vegetable soup with lunch."
+    ],
+    "2028-01-29": [
+      "t34",
+      "Use smoked paprika to add flavor to roasted potatoes."
+    ],
+    "2028-01-30": [
+      "t42",
+      "Break a complicated household project into manageable pieces."
+    ],
+    "2028-01-31": [
+      "t50",
+      "Explore a library's nonfiction section and choose a new topic."
+    ],
+    "2028-02-01": [
+      "t58",
+      "Find a community center offering modified chair-based activities."
+    ],
+    "2028-02-02": [
+      "t66",
+      "Ask whether appointment reminders can be sent in an accessible format."
+    ],
+    "2028-02-03": [
+      "t74",
+      "Use clean running water rather than a shared bowl of standing water."
+    ],
+    "2028-02-04": [
+      "t02",
+      "Spoon cooked quinoa into a bean salad."
+    ],
+    "2028-02-05": [
+      "t11",
+      "Move distracting work papers off your bedside table."
+    ],
+    "2028-02-06": [
+      "t19",
+      "Schedule a regular appointment with yourself to walk."
+    ],
+    "2028-02-07": [
+      "t27",
+      "Enjoy unsweetened seltzer in a favorite glass."
+    ],
+    "2028-02-08": [
+      "t35",
+      "Try chopped almonds in a grain salad if nuts are safe for you."
+    ],
+    "2028-02-09": [
+      "t43",
+      "Work on a small craft without worrying about the finished product."
+    ],
+    "2028-02-10": [
+      "t51",
+      "Try a new embroidery stitch using an accessible tutorial."
+    ],
+    "2028-02-11": [
+      "t59",
+      "Include short and comfortable activity breaks in a long afternoon visit."
+    ],
+    "2028-02-12": [
+      "t67",
+      "Check with your healthcare professional about preventive needs before a move."
+    ],
+    "2028-02-13": [
+      "t75",
+      "Keep raw seafood separate from a ready-to-eat picnic salad."
+    ],
+    "2028-02-14": [
+      "t03",
+      "Stir edamame into a rice salad."
+    ],
+    "2028-02-15": [
+      "t12",
+      "Notice whether chocolate late in the evening affects your sleep."
+    ],
+    "2028-02-16": [
+      "t20",
+      "Ask a trainer how to adjust light weights for your ability."
+    ],
+    "2028-02-17": [
+      "t28",
+      "Compare bottled tea labels for added sugars."
+    ],
+    "2028-02-18": [
+      "t36",
+      "Discuss your family heart-health history with your provider."
+    ],
+    "2028-02-19": [
+      "t44",
+      "Check in with someone who has been handling a difficult change."
+    ],
+    "2028-02-20": [
+      "t52",
+      "Trade favorite recipes and the stories behind them with a friend."
+    ],
+    "2028-02-21": [
+      "t60",
+      "Ask whether an older friend would enjoy company at lunch."
+    ],
+    "2028-02-22": [
+      "t68",
+      "Choose a shaded lunch spot at an outdoor market."
+    ],
+    "2028-02-23": [
+      "t76",
+      "Pack a chilled lunch in an insulated bag with cold packs."
+    ],
+    "2028-02-24": [
+      "t04",
+      "Choose canned beans with less sodium when shopping."
+    ],
+    "2028-02-25": [
+      "t13",
+      "Practice a few comfortable stretches during your evening routine."
+    ],
+    "2028-02-26": [
+      "t21",
+      "Change positions regularly while working on a long project."
+    ],
+    "2028-02-27": [
+      "t29",
+      "Check whether a sports venue allows refillable bottles before you go."
+    ],
+    "2028-02-28": [
+      "t37",
+      "Look for smoke-free lodging when planning a trip."
+    ],
+    "2028-02-29": [
+      "t45",
+      "Notice something kind another person did for you today."
+    ],
+    "2028-03-01": [
+      "t53",
+      "Give yourself a reasonable bedtime before a morning class."
+    ],
+    "2028-03-02": [
+      "t61",
+      "Help an older relative make a list of concerns they wish to discuss."
+    ],
+    "2028-03-03": [
+      "t69",
+      "Avoid turning up earbud volume just to compete with background noise."
+    ],
+    "2028-03-04": [
+      "t77",
+      "Avoid washing raw poultry and splashing its juices around the sink."
+    ],
+    "2028-03-05": [
+      "t05",
+      "Make a list of your favorite easy-to-assemble breakfasts."
+    ],
+    "2028-03-06": [
+      "t14",
+      "Set a quiet-hours message for your team's nonurgent communications."
+    ],
+    "2028-03-07": [
+      "t22",
+      "Try a beginner dance video in a clear space at home."
+    ],
+    "2028-03-08": [
+      "t30",
+      "Put a pitcher of water out when hosting a group meal."
+    ],
+    "2028-03-09": [
+      "t38",
+      "Give yourself time to sleep on a particularly busy week."
+    ],
+    "2028-03-10": [
+      "t46",
+      "Ask a counselor how to build coping skills for a recurring worry."
+    ],
+    "2028-03-11": [
+      "t54",
+      "Schedule an activity break during a day of learning at home."
+    ],
+    "2028-03-12": [
+      "t62",
+      "Check whether an event provides hearing accommodations before purchasing tickets."
+    ],
+    "2028-03-13": [
+      "t70",
+      "Check whether your provider offers a patient portal for recommended follow-up."
+    ],
+    "2028-03-14": [
+      "t78",
+      "Choose a quiet corner to talk during a crowded celebration."
+    ],
+    "2028-03-15": [
+      "t06",
+      "Try a vegetable you've never bought from the produce aisle."
+    ],
+    "2028-03-16": [
+      "t15",
+      "Keep a note of naps if they're interfering with your nighttime routine."
+    ],
+    "2028-03-17": [
+      "t23",
+      "Ask a healthcare professional about activity options for a chronic condition."
+    ],
+    "2028-03-18": [
+      "t31",
+      "Make drinking water available when caring for an older relative who can safely drink."
+    ],
+    "2028-03-19": [
+      "t39",
+      "Select a satisfying salad with a source of protein and grains."
+    ],
+    "2028-03-20": [
+      "t47",
+      "Try a meal with your phone put away and enjoy your surroundings."
+    ],
+    "2028-03-21": [
+      "t55",
+      "Break new instructions into short steps you can review."
+    ],
+    "2028-03-22": [
+      "t63",
+      "Create a small shared project based on a loved one's interests."
+    ],
+    "2028-03-23": [
+      "t71",
+      "Avoid assuming a celebrity endorsement means a screening is useful for you."
+    ],
+    "2028-03-24": [
+      "t79",
+      "Join a community activity centered on a hobby you enjoy."
+    ],
+    "2028-03-25": [
+      "t07",
+      "Prepare a small container of trail mix with nuts and dried fruit."
+    ],
+    "2028-03-26": [
+      "t09",
+      "Choose a weekend breakfast time close to your weekday routine."
+    ],
+    "2028-03-27": [
+      "t17",
+      "Take the stairs when they're safe and comfortable for you."
+    ],
+    "2028-03-28": [
+      "t25",
+      "Identify a drinking-water fountain at a new workplace."
+    ],
+    "2028-03-29": [
+      "t33",
+      "Check whether an unseasoned frozen vegetable has less sodium than a sauced version."
+    ],
+    "2028-03-30": [
+      "t41",
+      "Close your eyes briefly in a safe quiet space if that feels relaxing."
+    ],
+    "2028-03-31": [
+      "t49",
+      "Try a beginner lesson in drawing or painting."
+    ],
+    "2028-04-01": [
+      "t57",
+      "Help a loved one set up a video call if they want assistance."
+    ],
+    "2028-04-02": [
+      "t65",
+      "Make a note of changes you've noticed since your last visit."
+    ],
+    "2028-04-03": [
+      "t73",
+      "Wash your hands after handling raw eggs during breakfast preparation."
+    ],
+    "2028-04-04": [
+      "t01",
+      "Toss sliced cucumbers into a chickpea salad."
+    ],
+    "2028-04-05": [
+      "t10",
+      "Open your curtains in the morning to let daylight in."
+    ],
+    "2028-04-06": [
+      "t18",
+      "Plan a casual game of catch in the park."
+    ],
+    "2028-04-07": [
+      "t26",
+      "Add strawberries to a breakfast bowl."
+    ],
+    "2028-04-08": [
+      "t34",
+      "Mix a little olive oil and vinegar into a homemade salad dressing."
+    ],
+    "2028-04-09": [
+      "t42",
+      "Set a reasonable stopping point for a demanding evening task."
+    ],
+    "2028-04-10": [
+      "t50",
+      "Listen to an educational podcast and discuss one idea afterward."
+    ],
+    "2028-04-11": [
+      "t58",
+      "Ask your provider whether a mobility aid needs a fit review."
+    ],
+    "2028-04-12": [
+      "t66",
+      "Arrange transportation ahead of time for a scheduled screening."
+    ],
+    "2028-04-13": [
+      "t74",
+      "Help children learn a comfortable twenty-second handwashing routine."
+    ],
+    "2028-04-14": [
+      "t02",
+      "Serve a whole-grain tortilla with scrambled eggs."
+    ],
+    "2028-04-15": [
+      "t11",
+      "Change bedding when it's time to freshen up your sleeping space."
+    ],
+    "2028-04-16": [
+      "t19",
+      "Keep a light jacket near your walking shoes for cool mornings."
+    ],
+    "2028-04-17": [
+      "t27",
+      "Try water with washed cucumber and basil."
+    ],
+    "2028-04-18": [
+      "t35",
+      "Spread mashed avocado on whole-grain toast."
+    ],
+    "2028-04-19": [
+      "t43",
+      "Set aside a little time for a favorite comedy show."
+    ],
+    "2028-04-20": [
+      "t51",
+      "Organize a small collection of memories into a scrapbook."
+    ],
+    "2028-04-21": [
+      "t59",
+      "Choose a recreation program that accommodates mobility aids."
+    ],
+    "2028-04-22": [
+      "t67",
+      "Ask your clinician whether a vaccine recommendation has changed for you."
+    ],
+    "2028-04-23": [
+      "t75",
+      "Clean a kitchen surface after raw meat juices contact it."
+    ],
+    "2028-04-24": [
+      "t03",
+      "Add lentils to a vegetable stew."
+    ],
+    "2028-04-25": [
+      "t12",
+      "Check whether an evening soft drink contains caffeine."
+    ],
+    "2028-04-26": [
+      "t20",
+      "Build a short strengthening session into a manageable weekly plan."
+    ],
+    "2028-04-27": [
+      "t28",
+      "Try a warm caffeine-free herbal tea if the ingredients suit you."
+    ],
+    "2028-04-28": [
+      "t36",
+      "Ask how to use a home blood pressure monitor correctly if recommended."
+    ],
+    "2028-04-29": [
+      "t44",
+      "Arrange a phone call with a relative who lives far away."
+    ],
+    "2028-04-30": [
+      "t52",
+      "Attend a free public talk on a subject that interests you."
+    ],
+    "2028-05-01": [
+      "t60",
+      "Offer assistance opening food packages only if help is wanted."
+    ],
+    "2028-05-02": [
+      "t68",
+      "Keep sunscreen available for an appropriately planned outdoor walk."
+    ],
+    "2028-05-03": [
+      "t76",
+      "Keep a cooler closed when you're transporting chilled foods."
+    ],
+    "2028-05-04": [
+      "t04",
+      "Keep shelf-stable plain oats for a quick breakfast."
+    ],
+    "2028-05-05": [
+      "t13",
+      "Choose a calm hobby like knitting instead of a late-night work task."
+    ],
+    "2028-05-06": [
+      "t21",
+      "Take a short movement break before starting your next computer task."
+    ],
+    "2028-05-07": [
+      "t29",
+      "Bring a drink when spending time in an unfamiliar warm climate."
+    ],
+    "2028-05-08": [
+      "t37",
+      "Tell friends how they can support your effort to avoid tobacco."
+    ],
+    "2028-05-09": [
+      "t45",
+      "Write a reminder that a setback doesn't erase your progress."
+    ],
+    "2028-05-10": [
+      "t53",
+      "Ask for help with a nonurgent evening task when you need sleep."
+    ],
+    "2028-05-11": [
+      "t61",
+      "Offer to accompany a relative to an appointment if invited."
+    ],
+    "2028-05-12": [
+      "t69",
+      "Choose a quieter location for a conversation when voices are hard to hear."
+    ],
+    "2028-05-13": [
+      "t77",
+      "Read package cooking instructions for a frozen prepared food."
+    ],
+    "2028-05-14": [
+      "t05",
+      "Decide on tomorrow's grocery essentials before heading to bed."
+    ],
+    "2028-05-15": [
+      "t14",
+      "Ask about a quieter hotel room if nighttime noise disrupts your sleep."
+    ],
+    "2028-05-16": [
+      "t22",
+      "Look for a recreation center that offers adaptive activities."
+    ],
+    "2028-05-17": [
+      "t30",
+      "Use your lunch break to check whether drinking water is available."
+    ],
+    "2028-05-18": [
+      "t38",
+      "Try a nourishing breakfast that you can prepare without rushing."
+    ],
+    "2028-05-19": [
+      "t46",
+      "Consider a support group that fits a situation you're facing."
+    ],
+    "2028-05-20": [
+      "t54",
+      "Try a relaxed community movement class that offers social interaction."
+    ],
+    "2028-05-21": [
+      "t62",
+      "Plan a daytime meeting if an older friend prefers not to drive at night."
+    ],
+    "2028-05-22": [
+      "t70",
+      "Ask your clinic how to reach the care team with nonurgent questions."
+    ],
+    "2028-05-23": [
+      "t78",
+      "Keep hearing protection available for noisy household projects."
+    ],
+    "2028-05-24": [
+      "t06",
+      "Mix lemon zest into a homemade bean spread."
+    ],
+    "2028-05-25": [
+      "t15",
+      "Ask your healthcare provider about persistent daytime sleepiness."
+    ],
+    "2028-05-26": [
+      "t23",
+      "Obtain guidance before returning to activity after an injury."
+    ],
+    "2028-05-27": [
+      "t31",
+      "Ask your healthcare professional about repeated episodes of dehydration."
+    ],
+    "2028-05-28": [
+      "t39",
+      "Try a restaurant bowl with a variety of vegetables and beans."
+    ],
+    "2028-05-29": [
+      "t47",
+      "Pause before opening a work app during personal time."
+    ],
+    "2028-05-30": [
+      "t55",
+      "Practice a newly learned task again at a comfortable pace."
+    ],
+    "2028-05-31": [
+      "t63",
+      "Ask a retired colleague to join a professional alumni gathering."
+    ],
+    "2028-06-01": [
+      "t71",
+      "Ask your clinician how your personal risk affects a recommended test."
+    ],
+    "2028-06-02": [
+      "t79",
+      "Reach out to congratulate someone on a recent achievement."
+    ],
+    "2028-06-03": [
+      "t07",
+      "Make a snack plate with snap peas and hard-boiled eggs kept chilled."
+    ],
+    "2028-06-04": [
+      "t09",
+      "Make a short evening checklist so bedtime doesn't keep drifting later."
+    ],
+    "2028-06-05": [
+      "t17",
+      "Spend a few minutes sweeping the porch or patio."
+    ],
+    "2028-06-06": [
+      "t25",
+      "Pack a bottle of water in your day-trip bag."
+    ],
+    "2028-06-07": [
+      "t33",
+      "Look at sodium per serving before choosing a bottled salad dressing."
+    ],
+    "2028-06-08": [
+      "t41",
+      "Take a break from a difficult project and return when ready."
+    ],
+    "2028-06-09": [
+      "t49",
+      "Ask a friend to teach you an unfamiliar board game."
+    ],
+    "2028-06-10": [
+      "t57",
+      "Look for a local senior center with activities that match their interests."
+    ],
+    "2028-06-11": [
+      "t65",
+      "Ask whether there are preventive services to arrange before your next appointment."
+    ],
+    "2028-06-12": [
+      "t73",
+      "Wash after changing a diaper or helping someone use the bathroom."
+    ],
+    "2028-06-13": [
+      "t01",
+      "Add finely chopped broccoli to your baked potato."
+    ],
+    "2028-06-14": [
+      "t10",
+      "Use a softer lamp for evening reading rather than bright overhead lights."
+    ],
+    "2028-06-15": [
+      "t18",
+      "Try an introductory water exercise class with a friend."
+    ],
+    "2028-06-16": [
+      "t26",
+      "Serve lettuce and sliced cucumber with a favorite wrap."
+    ],
+    "2028-06-17": [
+      "t34",
+      "Add fresh thyme to a mushroom and vegetable dish."
+    ],
+    "2028-06-18": [
+      "t42",
+      "Ask a teammate to clarify what success looks like on a new project."
+    ],
+    "2028-06-19": [
+      "t50",
+      "Read the biography of someone whose work inspires you."
+    ],
+    "2028-06-20": [
+      "t58",
+      "Look for a supervised activity program that accommodates different abilities."
+    ],
+    "2028-06-21": [
+      "t66",
+      "Find out how results from a screening will be communicated."
+    ],
+    "2028-06-22": [
+      "t74",
+      "Replace an empty soap dispenser before a busy meal preparation session."
+    ],
+    "2028-06-23": [
+      "t02",
+      "Try bulgur with chopped parsley and cucumber."
+    ],
+    "2028-06-24": [
+      "t11",
+      "Choose sleepwear that feels comfortable in the current weather."
+    ],
+    "2028-06-25": [
+      "t19",
+      "Track activity by noting what you enjoyed rather than comparing yourself."
+    ],
+    "2028-06-26": [
+      "t27",
+      "Keep plain drinking water in the refrigerator if you prefer it cold."
+    ],
+    "2028-06-27": [
+      "t35",
+      "Use canola oil for an appropriate homemade stir-fry."
+    ],
+    "2028-06-28": [
+      "t43",
+      "Read a magazine or story just because it interests you."
+    ],
+    "2028-06-29": [
+      "t51",
+      "Design a homemade greeting card for someone."
+    ],
+    "2028-06-30": [
+      "t59",
+      "Enjoy a few minutes of gentle movement while listening to favorite music."
+    ],
+    "2028-07-01": [
+      "t67",
+      "Keep a secure record of vaccines that you have received."
+    ],
+    "2028-07-02": [
+      "t75",
+      "Avoid tasting a sauce with a spoon that touched raw meat."
+    ],
+    "2028-07-03": [
+      "t03",
+      "Spread peanut butter on whole-grain toast if nuts are safe for you."
+    ],
+    "2028-07-04": [
+      "t12",
+      "Order decaf when catching up with friends late in the day."
+    ],
+    "2028-07-05": [
+      "t20",
+      "Try standing up from a sturdy chair if this is safe for you."
+    ],
+    "2028-07-06": [
+      "t28",
+      "Bring a low-sugar beverage you enjoy to a potluck."
+    ],
+    "2028-07-07": [
+      "t36",
+      "Ask whether a preventive visit is due rather than waiting for symptoms."
+    ],
+    "2028-07-08": [
+      "t44",
+      "Tell a trusted person when you could use a listening ear."
+    ],
+    "2028-07-09": [
+      "t52",
+      "Ask a friend to recommend a book with a different perspective."
+    ],
+    "2028-07-10": [
+      "t60",
+      "Help a loved one find appropriate nutritious convenience foods they enjoy."
+    ],
+    "2028-07-11": [
+      "t68",
+      "Check the directions on your sunscreen before applying it."
+    ],
+    "2028-07-12": [
+      "t76",
+      "Thaw frozen meat safely in the refrigerator rather than on the counter."
+    ],
+    "2028-07-13": [
+      "t04",
+      "Buy frozen chopped spinach for soups and casseroles."
+    ],
+    "2028-07-14": [
+      "t13",
+      "Spend a few minutes reflecting on the best part of your day."
+    ],
+    "2028-07-15": [
+      "t21",
+      "Put frequently used materials where you can safely move to reach them."
+    ],
+    "2028-07-16": [
+      "t29",
+      "Have water ready for breaks during an active household project."
+    ],
+    "2028-07-17": [
+      "t37",
+      "Plan a different break activity if smoking is part of your routine."
+    ],
+    "2028-07-18": [
+      "t45",
+      "Think of a recent decision that aligned with your values."
+    ],
+    "2028-07-19": [
+      "t53",
+      "Avoid postponing all rest until an intensive work project ends."
+    ],
+    "2028-07-20": [
+      "t61",
+      "Ask your own clinician what preventive care is recommended as you age."
+    ],
+    "2028-07-21": [
+      "t69",
+      "Wear suitably fitted hearing protection when using noisy power tools."
+    ],
+    "2028-07-22": [
+      "t77",
+      "Check that a food thermometer is clean before using it."
+    ],
+    "2028-07-23": [
+      "t05",
+      "Plan one meal around an ingredient that needs using soon."
+    ],
+    "2028-07-24": [
+      "t14",
+      "Keep a familiar low-key bedtime routine while staying away from home."
+    ],
+    "2028-07-25": [
+      "t22",
+      "Play a relaxed game of badminton with a friend."
+    ],
+    "2028-07-26": [
+      "t30",
+      "Make a place for water in your carry bag before leaving home."
+    ],
+    "2028-07-27": [
+      "t38",
+      "Pick a cooking method you enjoy that doesn't require deep frying."
+    ],
+    "2028-07-28": [
+      "t46",
+      "Tell a trusted person when you're struggling rather than masking everything."
+    ],
+    "2028-07-29": [
+      "t54",
+      "Spend part of a free afternoon outdoors being active if conditions permit."
+    ],
+    "2028-07-30": [
+      "t62",
+      "Provide clear directions to a meeting location in an accessible format."
+    ],
+    "2028-07-31": [
+      "t70",
+      "Ask about community health centers if finding care is difficult."
+    ],
+    "2028-08-01": [
+      "t78",
+      "Use subtitles rather than increasing the television volume unnecessarily."
+    ],
+    "2028-08-02": [
+      "t06",
+      "Make a crunchy salad with radishes and leafy greens."
+    ],
+    "2028-08-03": [
+      "t15",
+      "Bring a brief sleep diary to an appointment about sleep problems."
+    ],
+    "2028-08-04": [
+      "t23",
+      "Use a warm-up with easy movements before more demanding exercise."
+    ],
+    "2028-08-05": [
+      "t31",
+      "Check your care plan before changing your fluid intake because of online advice."
+    ],
+    "2028-08-06": [
+      "t39",
+      "Ask for ingredient information when a menu description is unclear."
+    ],
+    "2028-08-07": [
+      "t47",
+      "Unfollow an account whose content repeatedly makes you feel overwhelmed."
+    ],
+    "2028-08-08": [
+      "t55",
+      "Use a favorite notebook to capture ideas you want to revisit."
+    ],
+    "2028-08-09": [
+      "t63",
+      "Offer an older relative the opportunity to record personal memories."
+    ],
+    "2028-08-10": [
+      "t71",
+      "Look for clear explanations of benefits and limitations when reading about screenings."
+    ],
+    "2028-08-11": [
+      "t79",
+      "Offer to run an errand for someone who would appreciate the help."
+    ],
+    "2028-08-12": [
+      "t07",
+      "Try cottage cheese and fresh pineapple if dairy suits you."
+    ],
+    "2028-08-13": [
+      "t09",
+      "Plan an early start by shifting your bedtime ahead gradually."
+    ],
+    "2028-08-14": [
+      "t17",
+      "Walk around a shopping mall during unpleasant outdoor weather."
+    ],
+    "2028-08-15": [
+      "t25",
+      "Keep a clean cup ready at the kitchen sink."
+    ],
+    "2028-08-16": [
+      "t33",
+      "Compare sodium in two varieties of canned beans."
+    ],
+    "2028-08-17": [
+      "t41",
+      "Find a quiet spot to enjoy a warm drink without rushing."
+    ],
+    "2028-08-18": [
+      "t49",
+      "Practice using a new feature on a device at your own pace."
+    ],
+    "2028-08-19": [
+      "t57",
+      "Schedule a visit with a friend who has difficulty traveling."
+    ],
+    "2028-08-20": [
+      "t65",
+      "Request written instructions for any follow-up your clinician recommends."
+    ],
+    "2028-08-21": [
+      "t73",
+      "Clean your hands before caring for someone who is sick."
+    ],
+    "2028-08-22": [
+      "t01",
+      "Try shredded red cabbage on your fish tacos."
+    ],
+    "2028-08-23": [
+      "t10",
+      "Set your phone aside during the last part of the evening."
+    ],
+    "2028-08-24": [
+      "t18",
+      "Organize a relaxed family bike ride on a safe route."
+    ],
+    "2028-08-25": [
+      "t26",
+      "Try a peach or nectarine alongside lunch."
+    ],
+    "2028-08-26": [
+      "t34",
+      "Flavor brown rice with parsley and toasted spices."
+    ],
+    "2028-08-27": [
+      "t42",
+      "Put a reminder somewhere reliable instead of trying to remember everything."
+    ],
+    "2028-08-28": [
+      "t50",
+      "Learn about a historical event associated with your hometown."
+    ],
+    "2028-08-29": [
+      "t58",
+      "Choose a gentle flexibility routine that avoids forcing painful movement."
+    ],
+    "2028-08-30": [
+      "t66",
+      "Ask your provider whom to contact with questions about a test result."
+    ],
+    "2028-08-31": [
+      "t74",
+      "Include soap in your supplies for a gathering with food."
+    ],
+    "2028-09-01": [
+      "t02",
+      "Pair whole-grain crackers with a favorite cheese."
+    ],
+    "2028-09-02": [
+      "t11",
+      "Check whether streetlight glare is sneaking in around your curtains."
+    ],
+    "2028-09-03": [
+      "t19",
+      "Try a new accessible route so your walks stay interesting."
+    ],
+    "2028-09-04": [
+      "t27",
+      "Enjoy a mug of warm water if cold drinks don't appeal."
+    ],
+    "2028-09-05": [
+      "t35",
+      "Try sesame seeds on roasted vegetables if safe for you."
+    ],
+    "2028-09-06": [
+      "t43",
+      "Try a simple creative writing prompt for your own enjoyment."
+    ],
+    "2028-09-07": [
+      "t51",
+      "Try a new technique in watercolor or colored pencil."
+    ],
+    "2028-09-08": [
+      "t59",
+      "Find a quiet walking route with accessible entrances and surfaces."
+    ],
+    "2028-09-09": [
+      "t67",
+      "Ask a provider about preventive care if your medical circumstances have changed."
+    ],
+    "2028-09-10": [
+      "t75",
+      "Use clean utensils for serving cooked chicken."
+    ],
+    "2028-09-11": [
+      "t03",
+      "Use mashed pinto beans as a taco filling."
+    ],
+    "2028-09-12": [
+      "t12",
+      "Keep caffeine-containing energy drinks away from bedtime."
+    ],
+    "2028-09-13": [
+      "t20",
+      "Use a resistance setting you can control when learning exercise equipment."
+    ],
+    "2028-09-14": [
+      "t28",
+      "Choose an unsweetened beverage at a self-serve drink station."
+    ],
+    "2028-09-15": [
+      "t36",
+      "Bring clinician-requested measurement records to your next appointment."
+    ],
+    "2028-09-16": [
+      "t44",
+      "Ask a neighbor if they'd like company at a community event."
+    ],
+    "2028-09-17": [
+      "t52",
+      "Share a curious fact with someone and invite them to research it."
+    ],
+    "2028-09-18": [
+      "t60",
+      "Ask an older relative what would make meal preparation easier."
+    ],
+    "2028-09-19": [
+      "t68",
+      "Plan for shade during an outdoor garden project."
+    ],
+    "2028-09-20": [
+      "t76",
+      "Refrigerate perishable party foods instead of leaving them on the buffet."
+    ],
+    "2028-09-21": [
+      "t04",
+      "Try unsweetened applesauce with your breakfast."
+    ],
+    "2028-09-22": [
+      "t13",
+      "Put a gentle clock or alarm in your bedroom instead of checking your phone."
+    ],
+    "2028-09-23": [
+      "t21",
+      "Explore seated movement options if standing is difficult for you."
+    ],
+    "2028-09-24": [
+      "t29",
+      "Plan an accessible place to drink and cool off at a picnic."
+    ],
+    "2028-09-25": [
+      "t37",
+      "Ask at your workplace about tobacco cessation resources."
+    ],
+    "2028-09-26": [
+      "t45",
+      "Acknowledge a feeling without judging yourself for having it."
+    ],
+    "2028-09-27": [
+      "t53",
+      "Tell your clinician if sleep trouble is regularly affecting your focus."
+    ],
+    "2028-09-28": [
+      "t61",
+      "Help locate patient resources in a format a loved one can comfortably read."
+    ],
+    "2028-09-29": [
+      "t69",
+      "Ask an audiologist about suitable hearing protection for your work."
+    ],
+    "2028-09-30": [
+      "t77",
+      "Clean the cutting board before moving on to a new ingredient."
+    ],
+    "2028-10-01": [
+      "t05",
+      "Keep a list of quick dinner ideas in your phone."
+    ],
+    "2028-10-02": [
+      "t14",
+      "Plan a safe alternative to driving when you're too sleepy."
+    ],
+    "2028-10-03": [
+      "t22",
+      "Try a short ride on a stationary bike if it suits your mobility."
+    ],
+    "2028-10-04": [
+      "t30",
+      "Offer water when a friend visits your home."
+    ],
+    "2028-10-05": [
+      "t38",
+      "Plan to have fresh or frozen produce available for meals."
+    ],
+    "2028-10-06": [
+      "t46",
+      "Make time to follow through on a mental health appointment."
+    ],
+    "2028-10-07": [
+      "t54",
+      "Ask a friend about their favorite easy physical activity and try it together."
+    ],
+    "2028-10-08": [
+      "t62",
+      "Choose a table with room for a mobility aid when dining together."
+    ],
+    "2028-10-09": [
+      "t70",
+      "Talk with a healthcare professional about practical barriers to recommended care."
+    ],
+    "2028-10-10": [
+      "t78",
+      "Ask about quiet areas at a large public gathering."
+    ],
+    "2028-10-11": [
+      "t06",
+      "Prepare a simple egg and vegetable omelet for dinner."
+    ],
+    "2028-10-12": [
+      "t15",
+      "Mention repeated nighttime awakenings at your next medical visit."
+    ],
+    "2028-10-13": [
+      "t23",
+      "Choose a pace you can comfortably maintain on an unfamiliar route."
+    ],
+    "2028-10-14": [
+      "t31",
+      "Ask your clinician what to do about fluids during illness."
+    ],
+    "2028-10-15": [
+      "t39",
+      "Share feedback with your workplace cafeteria about produce choices."
+    ],
+    "2028-10-16": [
+      "t47",
+      "Arrange a face-to-face catch-up instead of a long message exchange when possible."
+    ],
+    "2028-10-17": [
+      "t55",
+      "Choose one secure place to keep important household information."
+    ],
+    "2028-10-18": [
+      "t63",
+      "Visit a community event that celebrates skills across generations."
+    ],
+    "2028-10-19": [
+      "t71",
+      "Check whether a website identifies the organization responsible for its health information."
+    ],
+    "2028-10-20": [
+      "t79",
+      "Welcome a newcomer at a gathering where you feel comfortable."
+    ],
+    "2028-10-21": [
+      "t07",
+      "Pair a whole-grain pita with a bean dip."
+    ],
+    "2028-10-22": [
+      "t09",
+      "Finish your morning alarm setup before getting into bed."
+    ],
+    "2028-10-23": [
+      "t17",
+      "Move around during a hands-free phone conversation when it is safe."
+    ],
+    "2028-10-24": [
+      "t25",
+      "Choose a bottle that's easy for you to open and carry."
+    ],
+    "2028-10-25": [
+      "t33",
+      "Take a moment to check the serving size printed on a frozen pizza."
+    ],
+    "2028-10-26": [
+      "t41",
+      "Spend a moment noticing the colors and textures around you."
+    ],
+    "2028-10-27": [
+      "t49",
+      "Read a short article about a subject outside your usual interests."
+    ],
+    "2028-10-28": [
+      "t57",
+      "Invite a relative to share stories about family traditions."
+    ],
+    "2028-10-29": [
+      "t65",
+      "Bring your clinician-requested health records to a routine visit."
+    ],
+    "2028-10-30": [
+      "t73",
+      "Wash up after working with soil in the garden."
+    ],
+    "2028-10-31": [
+      "t01",
+      "Finish homemade pizza with mushrooms and fresh basil."
+    ],
+    "2028-11-01": [
+      "t10",
+      "Take a brief outdoor break during daylight if conditions are safe."
+    ],
+    "2028-11-02": [
+      "t18",
+      "Invite a neighbor to work together in a community garden."
+    ],
+    "2028-11-03": [
+      "t26",
+      "Add celery and bell pepper sticks to a snack plate."
+    ],
+    "2028-11-04": [
+      "t34",
+      "Try balsamic vinegar on a sliced tomato salad."
+    ],
+    "2028-11-05": [
+      "t42",
+      "Choose one simple task to complete before taking on a larger one."
+    ],
+    "2028-11-06": [
+      "t50",
+      "Explore a map of an unfamiliar place and learn about its culture."
+    ],
+    "2028-11-07": [
+      "t58",
+      "Ask an instructor how to modify an exercise that feels difficult."
+    ],
+    "2028-11-08": [
+      "t66",
+      "Schedule time for any clinician-recommended follow-up."
+    ],
+    "2028-11-09": [
+      "t74",
+      "Keep a simple handwashing reminder near an appropriate sink."
+    ],
+    "2028-11-10": [
+      "t02",
+      "Check that a cereal lists a whole grain among its first ingredients."
+    ],
+    "2028-11-11": [
+      "t11",
+      "Ask household members to keep evening conversations quieter near bedrooms."
+    ],
+    "2028-11-12": [
+      "t19",
+      "Celebrate completing a planned movement session without adding extra pressure."
+    ],
+    "2028-11-13": [
+      "t27",
+      "Try unsweetened sparkling water with a few crushed washed raspberries."
+    ],
+    "2028-11-14": [
+      "t35",
+      "Enjoy a small dish of olives alongside a Mediterranean-inspired meal."
+    ],
+    "2028-11-15": [
+      "t43",
+      "Make a small playlist of sounds that help you unwind."
+    ],
+    "2028-11-16": [
+      "t51",
+      "Learn a simple rhythm with an appropriate beginner music exercise."
+    ],
+    "2028-11-17": [
+      "t59",
+      "Make time for an older family member's preferred physical activity."
+    ],
+    "2028-11-18": [
+      "t67",
+      "Discuss questions about recommended vaccines with a qualified healthcare professional."
+    ],
+    "2028-11-19": [
+      "t75",
+      "Pack raw and ready-to-eat ingredients separately when grocery shopping."
+    ],
+    "2028-11-20": [
+      "t03",
+      "Top a baked sweet potato with seasoned chickpeas."
+    ],
+    "2028-11-21": [
+      "t12",
+      "Schedule your more vigorous exercise earlier if late workouts disrupt your sleep."
+    ],
+    "2028-11-22": [
+      "t20",
+      "Leave time for recovery between sessions that work the same muscles."
+    ],
+    "2028-11-23": [
+      "t28",
+      "Make a simple pitcher of chilled water for your family dinner."
+    ],
+    "2028-11-24": [
+      "t36",
+      "Ask your healthcare team to explain your personal heart-health goals in plain language."
+    ],
+    "2028-11-25": [
+      "t44",
+      "Make a calendar reminder to stay in contact with an important friend."
+    ],
+    "2028-11-26": [
+      "t52",
+      "Try a cooperative game that involves conversation and teamwork."
+    ],
+    "2028-11-27": [
+      "t60",
+      "Plan a shared dinner that accommodates everyone's dietary needs."
+    ],
+    "2028-11-28": [
+      "t68",
+      "Bring a suitable sun-protective cover-up when visiting the pool."
+    ],
+    "2028-11-29": [
+      "t76",
+      "Check package instructions for safe storage after opening a food product."
+    ],
+    "2028-11-30": [
+      "t04",
+      "Store plain frozen corn for your next vegetable chili."
+    ],
+    "2028-12-01": [
+      "t13",
+      "Plan a quiet conversation with your household before everyone turns in."
+    ],
+    "2028-12-02": [
+      "t21",
+      "End a long reading or writing session with a gentle movement break."
+    ],
+    "2028-12-03": [
+      "t29",
+      "Keep a drink within reach during appropriately paced exercise."
+    ],
+    "2028-12-04": [
+      "t37",
+      "Avoid lingering near smoke-filled entrances when another route is available."
+    ],
+    "2028-12-05": [
+      "t45",
+      "Give yourself credit for asking for help when you needed it."
+    ],
+    "2028-12-06": [
+      "t53",
+      "Choose a quiet evening activity when preparing for a busy mental task."
+    ],
+    "2028-12-07": [
+      "t61",
+      "Ask an older friend if they'd like help setting a reminder for a scheduled visit."
+    ],
+    "2028-12-08": [
+      "t69",
+      "Talk with a healthcare professional if you've noticed changes in hearing."
+    ],
+    "2028-12-09": [
+      "t77",
+      "Wash a melon under running water before slicing through its rind."
+    ],
+    "2028-12-10": [
+      "t05",
+      "Choose a picnic lunch that can be kept safely chilled."
+    ],
+    "2028-12-11": [
+      "t14",
+      "Talk with a clinician if a changing work schedule keeps disrupting your sleep."
+    ],
+    "2028-12-12": [
+      "t22",
+      "Find a safe outdoor route for a leisurely weekend stroll."
+    ],
+    "2028-12-13": [
+      "t30",
+      "Refill the communal water pitcher when you notice it's empty."
+    ],
+    "2028-12-14": [
+      "t38",
+      "Choose a realistic wellness goal that fits your present schedule."
+    ],
+    "2028-12-15": [
+      "t46",
+      "Ask a qualified professional about support for persistent changes in mood."
+    ],
+    "2028-12-16": [
+      "t54",
+      "Choose a hobby that incorporates comfortable movement and curiosity."
+    ],
+    "2028-12-17": [
+      "t62",
+      "Ask an older relative how you can make a planned outing more comfortable."
+    ],
+    "2028-12-18": [
+      "t70",
+      "Ask about alternative arrangements if a health appointment becomes difficult to attend."
+    ],
+    "2028-12-19": [
+      "t78",
+      "Plan a quiet break after spending time in a loud venue."
+    ],
+    "2028-12-20": [
+      "t06",
+      "Add rosemary and garlic to roasted root vegetables."
+    ],
+    "2028-12-21": [
+      "t15",
+      "Ask your clinician about frequent loud snoring or breathing pauses."
+    ],
+    "2028-12-22": [
+      "t23",
+      "Give yourself permission to modify an exercise that feels uncomfortable."
+    ],
+    "2028-12-23": [
+      "t31",
+      "Avoid treating a social media water challenge as a personal medical recommendation."
+    ],
+    "2028-12-24": [
+      "t39",
+      "Choose a meal with foods you find satisfying rather than relying on health buzzwords."
+    ],
+    "2028-12-25": [
+      "t47",
+      "Set aside a quiet period without work notifications if your responsibilities allow."
+    ],
+    "2028-12-26": [
+      "t55",
+      "Ask for written instructions when learning a complex new task."
+    ],
+    "2028-12-27": [
+      "t63",
+      "Ask an older family member about a cause they'd like to support."
+    ],
+    "2028-12-28": [
+      "t71",
+      "Bring a concerning online health claim to a qualified healthcare professional."
+    ],
+    "2028-12-29": [
+      "t79",
+      "Make a recurring plan to share a meal with someone important to you."
+    ],
+    "2028-12-30": [
+      "t07",
+      "Enjoy popcorn alongside a piece of fresh fruit."
+    ]
+  }
+}
