@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T09:49:52.977Z",
+  "generated_at": "2027-01-01T17:59:36.996Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "ai",
   "page_url": "https://www.mediajobsreport.com/ai_news",
-  "count": 12,
+  "count": 11,
   "releases": [
     {
       "company": [
@@ -1004,100 +1004,6 @@
         "excluded": false
       },
       "imported_at": "2026-11-18T17:28:13.750Z"
-    },
-    {
-      "company": [
-        "Dreamdata.io ApS"
-      ],
-      "date": "20261117T130000+0000",
-      "dateline": "COPENHAGEN, Denmark and NEW YORK, Nov. 17, 2026",
-      "feed": [
-        "APPLE_NEWS",
-        "PRNUS_ONLY",
-        "prncom_prnj",
-        "PRNUS",
-        "PRNUS_NO_ELD"
-      ],
-      "geography": [
-        "DMK",
-        "SCA",
-        "EUR",
-        "NYK",
-        "UNE",
-        "USA",
-        "NAM"
-      ],
-      "industry": [
-        "DTA",
-        "ADV",
-        "CPR"
-      ],
-      "language": "en-US",
-      "multimedia": [
-        {
-          "caption": "See Which ChatGPT Ads Drivbe Revenue With Dreamdata's New Integration",
-          "seq": "1",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS2036514/Blog-cover_Integration_OpenAI.jpg?id=OA3081587&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS2036514/Blog-cover_Integration_OpenAI.jpg?id=OA3081587&p=publish"
-        },
-        {
-          "caption": "Dreamdata logo",
-          "seq": "2",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1804275/Dreamdata-Logo.jpg?id=OA3081586&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS1804275/Dreamdata-Logo.jpg?id=OA3081586&p=publish"
-        }
-      ],
-      "release_id": "20261117LN98493",
-      "status": "PUBLISHED",
-      "subject": [
-        "PDT"
-      ],
-      "summary": "<p>The agentic B2B analytics platform feeds enriched pipeline data back into OpenAI Ads' bidding.</p><p><span class=\"legendSpanClass\">COPENHAGEN, Denmark and NEW YORK</span>, <span class=\"legendSpanClass\">Nov. 17, 2026</span> /PRNewswire/ -- Agentic B2B analytics platform <a href=\"https://dreamdata.io/\" target=\"_blank\" rel=\"nofollow\">Dreamdata</a> today launched an <a href=\"https://dreamdata.io/blog/openai-ads-integration\" target=\"_blank\" rel=\"nofollow\">OpenAI Ads integration and conversion syncs</a>, so B2B advertisers can see which companies click their ChatGPT ads and whether those clicks become pipeline and revenue. OpenAI Ads' bidding can then optimize for those outcomes instead of clicks.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS2036514/Blog-cover_Integration_OpenAI.jpg?id=OA3081587\" title=\"See Which ChatGPT Ads Drivbe Revenue With Dreamdata's New Integration\" alt=\"See Which ChatGPT Ads Drivbe Revenue With Dreamdata's New Integration\"></img>\n                </p>\n    </div>\n",
-      "ticker": [],
-      "title": "Dreamdata launches OpenAI Ads conversion syncs, letting B2B advertisers bid on pipeline instead of clicks",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20261117LN98493",
-      "body": "\n<p>The agentic B2B analytics platform feeds enriched pipeline data back into OpenAI Ads' bidding.</p><p><span class=\"legendSpanClass\">COPENHAGEN, Denmark and NEW YORK</span>, <span class=\"legendSpanClass\">Nov. 17, 2026</span> /PRNewswire/ -- Agentic B2B analytics platform <a href=\"https://dreamdata.io/\" target=\"_blank\" rel=\"nofollow\">Dreamdata</a> today launched an <a href=\"https://dreamdata.io/blog/openai-ads-integration\" target=\"_blank\" rel=\"nofollow\">OpenAI Ads integration and conversion syncs</a>, so B2B advertisers can see which companies click their ChatGPT ads and whether those clicks become pipeline and revenue. OpenAI Ads' bidding can then optimize for those outcomes instead of clicks.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS2036514/Blog-cover_Integration_OpenAI.jpg?id=OA3081587\" title=\"See Which ChatGPT Ads Drivbe Revenue With Dreamdata's New Integration\" alt=\"See Which ChatGPT Ads Drivbe Revenue With Dreamdata's New Integration\"></img>\n                </p>\n    </div>\n<p>OpenAI Ads Manager reports cost, clicks and cost per click, but not which companies clicked or whether a sales opportunity followed. B2B marketers can't target by job title, industry or company, so they can't tell whether they're reaching potential buyers. The bidding can only optimize toward what it can see, so without a way to connect each click to pipeline, it keeps buying more of the same clicks, whether or not they ever turn into customers.</p><p><b>What Dreamdata adds </b></p><ul type=\"disc\"><li><b>See which companies clicked</b>: Dreamdata identifies the company behind each ChatGPT ad click and places it on that company's customer journey next to every other ad network and GTM touchpoint.</li><li><b>See what ChatGPT ads are worth</b>: Each click is followed through to opportunities and closed deals, so B2B advertisers can see whether ChatGPT ads drive revenue.</li><li><b>Send pipeline back to OpenAI Ads</b>: Dreamdata sends that enriched pipeline data back to OpenAI Ads, so its bidding learns which clicks turn into pipeline, not just which ones fill in a form.</li></ul><p>\"Most B2B teams will spend their first ChatGPT ad budget on clicks from companies that will never buy, and the bidding will go looking for more of them,\" says Nick Turner, CEO at Dreamdata. \"That's how a promising channel gets written off. Conversion syncs tell OpenAI Ads which clicks became pipeline, so it can find more of them.\"</p><p>The OpenAI Ads integration and conversion syncs are available now.</p><p><b>About Dreamdata </b></p><p>Dreamdata is an Agentic B2B Marketing Analytics Platform that gives marketing teams the most complete view of their customer journey, so they can answer any question about marketing's impact and know where to invest next. Dreamdata unifies GTM data into one account-based data model, including the anonymous visits and ad impressions a CRM never sees, tied to revenue. Learn more at <a href=\"https://dreamdata.io/\" target=\"_blank\" rel=\"nofollow\">https://dreamdata.io</a>.</p>\n<div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder2\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1804275/Dreamdata-Logo.jpg?id=OA3081586\" title=\"Dreamdata logo\" alt=\"Dreamdata logo\"></img>\n                </p>\n</div>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=LN98493&amp;sd=2026-11-17\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/dreamdata-launches-openai-ads-conversion-syncs-letting-b2b-advertisers-bid-on-pipeline-instead-of-clicks-302941814.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/dreamdata-launches-openai-ads-conversion-syncs-letting-b2b-advertisers-bid-on-pipeline-instead-of-clicks-302941814.html</a></p><p>SOURCE Dreamdata.io ApS</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=LN98493&amp;Transmission_Id=202611170800PR_NEWS_USPR_____LN98493&amp;DateId=20261117\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "Dreamdata.io ApS",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "ai"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "ai"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 4,
-          "digital": 0,
-          "engineering": 0,
-          "entertainment": 0,
-          "management": 0,
-          "radio": 0,
-          "television": 0,
-          "podcast": 0,
-          "tradeshow": 0,
-          "ai": 5
-        },
-        "reasons": {
-          "advertising": [
-            "advertiser",
-            "industry:ADV"
-          ],
-          "ai": [
-            "headline: AI and media application"
-          ]
-        },
-        "news_score": 1,
-        "excluded": false
-      },
-      "imported_at": "2026-11-17T17:48:01.863Z"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "last_successful_poll": "2027-01-01T09:49:52.977Z",
-  "last_window_start": "2027-01-01T01:51:00.668Z",
-  "releases_seen": 16,
-  "full_releases_fetched": 0,
+  "last_successful_poll": "2027-01-01T17:59:36.996Z",
+  "last_window_start": "2027-01-01T09:39:52.977Z",
+  "releases_seen": 35,
+  "full_releases_fetched": 1,
   "releases_deleted": 0,
-  "releases_rejected": 16,
+  "releases_rejected": 34,
   "releases_failed": 0,
-  "releases_retained": 544
+  "releases_retained": 545
 }

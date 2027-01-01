@@ -1,11 +1,96 @@
 {
-  "generated_at": "2027-01-01T09:49:52.977Z",
+  "generated_at": "2027-01-01T17:59:36.996Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "advertising",
   "page_url": "https://www.mediajobsreport.com/advertising_news",
   "count": 14,
   "releases": [
+    {
+      "company": [
+        "Ecer Technology"
+      ],
+      "date": "20270101T123800+0000",
+      "dateline": "BEIJING, Dec. 31, 2026",
+      "feed": [
+        "prncom_prnj",
+        "PRNUS_NO_ELD",
+        "APPLE_NEWS",
+        "PRNUS",
+        "PRNUS_ONLY"
+      ],
+      "geography": [
+        "CHN",
+        "ASA",
+        "NYK",
+        "UNE",
+        "USA",
+        "NAM"
+      ],
+      "industry": [
+        "CPR",
+        "ECM",
+        "AFI",
+        "SCL",
+        "ADV"
+      ],
+      "language": "en-US",
+      "multimedia": [
+        {
+          "caption": "Ecer.com",
+          "seq": "1",
+          "thumbnailurl": "https://mmx.prnewswire.com/media/MS2052230/Ecer-logo.jpg?id=OA3147386&p=thumbnail",
+          "type": "photo",
+          "url": "https://mmx.prnewswire.com/media/MS2052230/Ecer-logo.jpg?id=OA3147386&p=publish"
+        }
+      ],
+      "release_id": "20270101CN28352",
+      "status": "PUBLISHED",
+      "subject": [
+        "SBS"
+      ],
+      "summary": "<p id=\"temp_ReleaseStart\"><span class=\"legendSpanClass\">BEIJING</span>, <span class=\"legendSpanClass\">Dec. 31, 2026</span> /PRNewswire/ -- Google Ads recently announced updates to its official blog in a post titled <i>Building Campaigns That Drive High-Performing, Sales-Ready Leads</i>, highlighting enhancements to first-party offline conversion imports through Google Ads Data Manager and journey-aware bidding for long-cycle B2B sales. These developments enable Google's advertising AI to learn from downstream lead progression and sales outcomes, allowing campaigns to optimize beyond initial clicks and form submissions.</p>\n    ",
+      "ticker": [],
+      "title": "Ecer.com Integrates AdsClaw with Google OCI to Optimize B2B Advertising Through Full-Funnel Lead Intelligence",
+      "url": "https://contentapi.cision.com/api/v1.0/releases/20270101CN28352",
+      "body": "\n<p id=\"temp_ReleaseStart\"><span class=\"legendSpanClass\">BEIJING</span>, <span class=\"legendSpanClass\">Dec. 31, 2026</span> /PRNewswire/ -- Google Ads recently announced updates to its official blog in a post titled <i>Building Campaigns That Drive High-Performing, Sales-Ready Leads</i>, highlighting enhancements to first-party offline conversion imports through Google Ads Data Manager and journey-aware bidding for long-cycle B2B sales. These developments enable Google's advertising AI to learn from downstream lead progression and sales outcomes, allowing campaigns to optimize beyond initial clicks and form submissions.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS2052230/Ecer-logo.jpg?id=OA3147386\" title=\"Ecer.com\" alt=\"Ecer.com\"></img>\n                </p>\n    </div>\n<p class=\"prntal\">For B2B exporters, connecting advertising interactions, inquiries submitted through independent websites, and downstream sales-qualified leads has become increasingly important to improving international campaign performance and customer acquisition efficiency.</p><p class=\"prntal\">Against this backdrop, Ecer Technology (<a href=\"https://www.ecer.com/\" target=\"_blank\" rel=\"nofollow\">https://www.ecer.com/</a>), a Google Global Excellence Partner for 10 consecutive years, has integrated its proprietary <b>AdsClaw intelligent advertising system</b>, officially recommended at the 2026 Google Singapore Summit, with Google's Offline Conversion Import (OCI) mechanism. The integration establishes a full-funnel optimization framework connecting advertising delivery, independent website engagement, lead qualification, and offline conversion feedback.</p><p class=\"prntal\">Ecer Technology's OCI and Value-Based Bidding (VBB) solution previously received the Overseas Expansion Technology Innovation Award at a Google Partners Summit, further demonstrating the company's technical capabilities in data-driven international advertising.</p><p class=\"prntal\"><b>Connecting the Entire B2B Lead Journey to Smarter Advertising Decisions</b></p><p class=\"prntal\">Powered by 17 years of international trade data insights, Ecer AdsClaw coordinates advertising strategies across global markets. When overseas buyers click on ads, visit an independent website, and submit inquiries, the system works with Ecer's marketing CRM to evaluate lead quality, identify follow-up engagement, and track each opportunity throughout the sales process.</p><p class=\"prntal\">Through Google's OCI mechanism, verified conversion signals from high-value leads are securely transmitted back to Google's advertising system. This enables bidding algorithms to learn from actual business outcomes rather than relying solely on front-end metrics such as clicks or inquiry submissions.</p><p class=\"prntal\">By continuously analyzing the characteristics of qualified buyers, including search keywords, geographic markets, and search intent, the advertising system can dynamically refine bidding strategies and audience targeting. This data-driven feedback loop helps improve traffic relevance and direct advertising budgets toward overseas buyers with stronger purchasing potential.</p><p class=\"prntal\"><b>Real-World Applications Across Export Manufacturing Industries</b></p><p class=\"prntal\">A growing number of Chinese manufacturers serving international B2B markets have adopted Ecer AdsClaw integrated with Google's OCI conversion feedback mechanism, applying downstream lead intelligence to improve independent website traffic quality and qualified inquiry generation.</p><p class=\"prntal\"><a href=\"https://www.excavatorgrabbucket.com/\" target=\"_blank\" rel=\"nofollow\"><span id=\"spanHghlt31bc\"><b>Dongguan Haide Machinery Co., Ltd.</b> </span></a>specializes in excavator attachments and heavy construction machinery components, including grapple attachments, rock buckets, extended booms, and hydraulic demolition shears.</p><p class=\"prntal\">After implementing Ecer AdsClaw and Google's OCI-based conversion feedback solution, the company began feeding CRM-qualified engineering and equipment procurement leads back into Google's advertising model. These signals help the system automatically refine niche keyword strategies and bidding across priority geographic markets. Since implementation, the company has seen improvements in independent website traffic relevance and a steady increase in high-intent inquiries from overseas construction equipment buyers, supporting the expansion of its international distribution and supply channels.</p><p class=\"prntal\"><a href=\"https://www.ricecrackersnacks.com/\" target=\"_blank\" rel=\"nofollow\"><b>Fujian Hanwei Foods Co., Ltd.</b></a> focuses on the development and export of snack foods, offering products such as rice crackers, coated peanuts, roasted legumes, and assorted healthy snack combinations.</p><p class=\"prntal\">By combining Ecer AdsClaw's intelligent campaign management with OCI conversion data feedback, the company has been able to optimize advertising strategies around high-value buyer profiles, particularly overseas supermarket operators and food wholesalers. The solution also works alongside the company's independent website presentation and intelligent customer engagement capabilities. Since adoption, the company has experienced continued growth in the share of relevant website visitors and high-intent inquiries from international food distributors, while improving the efficiency of its export sales team's follow-up process.</p><p class=\"prntal\"><a href=\"https://www.sinotercel.com/\" target=\"_blank\" rel=\"nofollow\"><b>CHINA NATIONAL HEAVY DUTY INDUSTRY GROUP LIMITED</b></a>, operating under the brand SINOTERCEL, specializes in heavy-duty commercial semi-trailers and specialized transport vehicles. Its product portfolio includes dump trailers, low-bed trailers, container trailers, and tank trailers.</p><p class=\"prntal\">Through the integration of Ecer AdsClaw and Google's OCI conversion feedback mechanism, the company has established a connected data process from overseas search advertising interactions to qualified lead identification. This allows the intelligent bidding model to continuously prioritize audiences with stronger alignment to its products, including fleet operators and engineering equipment procurement businesses. Since implementation, the company has improved the relevance of independent website traffic and the efficiency of qualified lead conversion, providing additional support for its international market expansion.</p><p class=\"prntal\"><b>Turning Real Business Outcomes into Sustainable Advertising Growth</b></p><p class=\"prntal\">As international B2B marketing moves toward more sophisticated targeting and full-funnel data integration, connecting front-end advertising performance with downstream lead qualification is becoming a key factor in improving overseas customer acquisition.</p><p class=\"prntal\">Rather than optimizing campaigns solely around clicks and initial inquiries, the integration of CRM-qualified lead data and offline conversion feedback allows advertising algorithms to learn from actual business opportunities. This creates a continuous optimization cycle in which real commercial signals inform bidding decisions, helping exporters make more effective use of their international marketing budgets.</p><p class=\"prntal\">Looking ahead, Ecer Technology will continue leveraging its 17 years of international trade data expertise and long-standing technical partnership with Google to advance intelligent advertising and full-funnel data integration. Through continued innovation in AI-powered marketing solutions, the company aims to help more Chinese exporters connect with qualified global buyers and achieve more efficient, data-driven international growth.</p><p class=\"prntal\"><b>About Ecer.com</b></p><p class=\"prntal\">Founded in 2009, Ecer.com is a mobile-first B2B marketplace dedicated to helping Chinese manufacturers and suppliers connect with buyers worldwide. With a mission to make international trade simpler, the company combines AI, big data, digital marketing, and trade services to help small and medium-sized enterprises (SMEs) overcome cross-border business challenges and expand their global reach.</p><p class=\"prntal\">Through its integrated digital solutions, Ecer.com supports businesses across customer acquisition, marketing, customer engagement, and sales management, helping them improve operational efficiency and unlock new opportunities in international markets.</p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=CN28352&amp;sd=2027-01-01\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/ecercom-integrates-adsclaw-with-google-oci-to-optimize-b2b-advertising-through-full-funnel-lead-intelligence-302977232.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/ecercom-integrates-adsclaw-with-google-oci-to-optimize-b2b-advertising-through-full-funnel-lead-intelligence-302977232.html</a></p><p>SOURCE Ecer Technology</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=CN28352&amp;Transmission_Id=202701010738PR_NEWS_USPR_____CN28352&amp;DateId=20270101\" style=\"border:0px; width:1px; height:1px;\"></img>",
+      "source_company": "Ecer Technology",
+      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prntal{\nTEXT-ALIGN: LEFT\n}\n\n",
+      "sub_title": [],
+      "websiteurl": [],
+      "mjr_categories": [
+        "advertising"
+      ],
+      "mjr_review": false,
+      "mjr_classification": {
+        "categories": [
+          "advertising"
+        ],
+        "review": false,
+        "scores": {
+          "college": 0,
+          "advertising": 4,
+          "digital": 0,
+          "engineering": 0,
+          "entertainment": 0,
+          "management": 0,
+          "radio": 0,
+          "television": 0,
+          "podcast": 0,
+          "tradeshow": 0,
+          "ai": 0
+        },
+        "reasons": {
+          "advertising": [
+            "advertising",
+            "industry:ADV"
+          ]
+        },
+        "news_score": 0,
+        "excluded": false
+      },
+      "imported_at": "2027-01-01T17:59:38.000Z"
+    },
     {
       "company": [
         "HelloNation"
@@ -1117,92 +1202,6 @@
         "excluded": false
       },
       "imported_at": "2026-11-18T17:28:15.028Z"
-    },
-    {
-      "company": [
-        "The Advertising Research Foundation"
-      ],
-      "date": "20261117T140400+0000",
-      "dateline": "NEW YORK, Nov. 17, 2026",
-      "feed": [
-        "PRNUS_ONLY",
-        "APPLE_NEWS",
-        "PRNUS",
-        "PRNUS_NO_ELD",
-        "prncom_prnj"
-      ],
-      "geography": [
-        "NYK",
-        "UNE",
-        "USA",
-        "NAM"
-      ],
-      "industry": [
-        "CPR",
-        "ADV"
-      ],
-      "language": "en-US",
-      "multimedia": [
-        {
-          "caption": "ARF Logo",
-          "seq": "1",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS1134640/the-arf-circle-logo.jpg?id=OA3075775&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS1134640/the-arf-circle-logo.jpg?id=OA3075775&p=publish"
-        }
-      ],
-      "release_id": "20261117DC96571",
-      "status": "PUBLISHED",
-      "subject": [
-        "AWD"
-      ],
-      "summary": "<p><i>Industry leader recognized for his lasting impact on media measurement and collaboration</i></p><p><span class=\"legendSpanClass\">NEW YORK</span>, <span class=\"legendSpanClass\">Nov. 17, 2026</span> /PRNewswire/ -- The Advertising Research Foundation (ARF) has posthumously honored Andy Brown, former chairman and chief executive at Kantar Media, with its highest distinction, the Erwin Ephron Demystification Award, recognizing his exceptional contributions to media measurement, thought leadership and industry collaboration. The award was presented at the ASI conference in Venice, Italy, marking the first time the honor has been awarded posthumously or presented outside an ARF event.</p>\n    ",
-      "ticker": [],
-      "title": "ARF Honors Andy Brown Posthumously with Prestigious Erwin Ephron Demystification Award",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20261117DC96571",
-      "body": "\n<p><i>Industry leader recognized for his lasting impact on media measurement and collaboration</i></p><p><span class=\"legendSpanClass\">NEW YORK</span>, <span class=\"legendSpanClass\">Nov. 17, 2026</span> /PRNewswire/ -- The Advertising Research Foundation (ARF) has posthumously honored Andy Brown, former chairman and chief executive at Kantar Media, with its highest distinction, the Erwin Ephron Demystification Award, recognizing his exceptional contributions to media measurement, thought leadership and industry collaboration. The award was presented at the ASI conference in Venice, Italy, marking the first time the honor has been awarded posthumously or presented outside an ARF event.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS1134640/the-arf-circle-logo.jpg?id=OA3075775\" title=\"ARF Logo\" alt=\"ARF Logo\"></img>\n                </p>\n    </div>\n<p>Throughout his distinguished career, Brown helped guide the media research industry through decades of transformation. His longstanding involvement with the Worldwide Readership Research Symposium (WRRS), later the Print and Digital Research Forum (PDRF), which he cosponsored on behalf of Kantar Media, reflected his commitment to advancing measurement practices and fostering dialogue among industry leaders.</p><p>Beyond his professional accomplishments, Brown was widely admired for his intellectual curiosity, generosity and ability to unite people across competing organizations and disciplines. Following his passing, the ARF hosted a memorial in New York City in July, drawing tributes from measurement competitors, agencies, broadcasters and digital platforms alike.</p><p>\"Andy believed that even in an industry filled with competing interests and differing perspectives, we could find common ground and work toward meaningful solutions,\" said Scott McDonald, President and CEO of the ARF. \"His greatest legacy is the community he helped build and the spirit of collaboration he inspired.\"</p><p>Named for pioneering advertising thinker Erwin Ephron, the award recognizes individuals who challenge conventional wisdom, simplify complex ideas and advance the scientific practice of advertising and marketing.</p><p>Brown is the award's 13th recipient, joining distinguished industry leaders including Howard Shimmel, Helen Katz, Artie Bulgrin, and inaugural recipient Bill Harvey.</p><p>Brown's children, Alex and Rory Brown, traveled from London to Venice to accept the award on his behalf.</p><p><b>About the ARF</b></p><p>Founded in 1936, the Advertising Research Foundation (ARF) is the leading organization dedicated to creating better advertising through research, standards and collaboration. With more than 400 member companies, the ARF advances the science and practice of advertising, media and marketing.</p><p>For more information, visit <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4821465-1&amp;h=3106011989&amp;u=https%3A%2F%2Fthearf.org%2F%3Fpost_type%3Dua_resource%26p%3D394867&amp;a=thearf.org\" target=\"_blank\" rel=\"nofollow\">thearf.org</a> or follow the ARF on <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4821465-1&amp;h=777506007&amp;u=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fthearf%2F&amp;a=LinkedIn\" target=\"_blank\" rel=\"nofollow\">LinkedIn</a>, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4821465-1&amp;h=3610730949&amp;u=https%3A%2F%2Fwww.youtube.com%2Fuser%2FTheARFvideos&amp;a=YouTube\" target=\"_blank\" rel=\"nofollow\">YouTube</a>, <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4821465-1&amp;h=866556517&amp;u=https%3A%2F%2Ftwitter.com%2FThe_ARF&amp;a=X\" target=\"_blank\" rel=\"nofollow\">X</a> and <a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4821465-1&amp;h=1416732761&amp;u=https%3A%2F%2Fwww.facebook.com%2FARF&amp;a=Facebook\" target=\"_blank\" rel=\"nofollow\">Facebook</a>.</p><p>Media Contact: Philip Perry | Senior Content &amp; Communications Manager | <a href=\"mailto:pperry@thearf.org\" rel=\"nofollow\">pperry@thearf.org</a> | (212) 751-5656 ext. 5757</p>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=DC96571&amp;sd=2026-11-17\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/arf-honors-andy-brown-posthumously-with-prestigious-erwin-ephron-demystification-award-302938648.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/arf-honors-andy-brown-posthumously-with-prestigious-erwin-ephron-demystification-award-302938648.html</a></p><p>SOURCE The Advertising Research Foundation</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=DC96571&amp;Transmission_Id=202611170904PR_NEWS_USPR_____DC96571&amp;DateId=20261117\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "The Advertising Research Foundation",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "advertising"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "advertising"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 4,
-          "digital": 0,
-          "engineering": 0,
-          "entertainment": 0,
-          "management": 1,
-          "radio": 0,
-          "television": 0,
-          "podcast": 0,
-          "tradeshow": 1,
-          "ai": 0
-        },
-        "reasons": {
-          "advertising": [
-            "advertising",
-            "industry:ADV"
-          ],
-          "management": [
-            "summary:executive"
-          ],
-          "tradeshow": [
-            "summary:conference"
-          ]
-        },
-        "news_score": 0,
-        "excluded": false
-      },
-      "imported_at": "2026-11-17T17:48:01.175Z"
     }
   ]
 }
