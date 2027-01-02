@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-02T10:52:42.044Z",
+  "generated_at": "2027-01-02T17:18:00.518Z",
   "source": "Cision Content API / PR Newswire",
   "content_policy": "Original release content is preserved; MJR fields are classification metadata only.",
   "category": "ai",
   "page_url": "https://www.mediajobsreport.com/ai_news",
-  "count": 11,
+  "count": 10,
   "releases": [
     {
       "company": [
@@ -903,107 +903,6 @@
         "excluded": false
       },
       "imported_at": "2026-11-27T18:28:21.964Z"
-    },
-    {
-      "company": [
-        "AI Inspo"
-      ],
-      "date": "20261118T150000+0000",
-      "dateline": "SAN FRANCISCO, Nov. 18, 2026",
-      "feed": [
-        "APPLE_NEWS",
-        "prncom_prnj",
-        "PRNUS",
-        "PRNUS_ONLY",
-        "PRNUS_NO_ELD"
-      ],
-      "geography": [
-        "NYK",
-        "UNE",
-        "USA",
-        "NAM",
-        "CLF",
-        "UWS"
-      ],
-      "industry": [
-        "AFI",
-        "CPR",
-        "ADV",
-        "ITE",
-        "SMD"
-      ],
-      "language": "en-US",
-      "multimedia": [
-        {
-          "caption": "AI Inspo introduces its all in one AI powered social media management platform for content creation, scheduling, account management, performance tracking, and social media growth.",
-          "seq": "1",
-          "thumbnailurl": "https://i.ytimg.com/vi/Rb-CFd_fSSM/hqdefault.jpg",
-          "type": "video",
-          "url": "https://www.youtube.com/watch?v=Rb-CFd_fSSM"
-        },
-        {
-          "caption": "AI Inspo dashboard",
-          "seq": "2",
-          "thumbnailurl": "https://mmx.prnewswire.com/media/MS2037442/20261116223840EST_image_1.jpg?id=OA3083894&p=thumbnail",
-          "type": "photo",
-          "url": "https://mmx.prnewswire.com/media/MS2037442/20261116223840EST_image_1.jpg?id=OA3083894&p=publish"
-        }
-      ],
-      "release_id": "20261118CN99710",
-      "status": "PUBLISHED",
-      "subject": [
-        "BFA",
-        "PDT"
-      ],
-      "summary": "<p><b>AI Inspo's AI agent unites personalized social media strategy, content creation, publishing, and performance analysis in one platform for creators, marketers, and businesses.</b></p><p><span class=\"legendSpanClass\">SAN FRANCISCO</span>, <span class=\"legendSpanClass\">Nov. 18, 2026</span> /PRNewswire/ -- AI Inspo today announced the official launch of its <b>AI-powered social media agent</b>, a connected platform that brings strategy, content creation, publishing, and performance review into a single workflow. Designed for creators, marketers, and businesses, the agent combines two core capabilities: social media strategy and creative content creation. Together, they help users set priorities, turn plans into content, and use performance insights to shape what comes next.</p>\n    ",
-      "ticker": [],
-      "title": "AI Inspo Unveils an All-in-One AI Social Media Agent That Bridges Strategy and Execution",
-      "url": "https://contentapi.cision.com/api/v1.0/releases/20261118CN99710",
-      "body": "\n<p><b>AI Inspo's AI agent unites personalized social media strategy, content creation, publishing, and performance analysis in one platform for creators, marketers, and businesses.</b></p><p><span class=\"legendSpanClass\">SAN FRANCISCO</span>, <span class=\"legendSpanClass\">Nov. 18, 2026</span> /PRNewswire/ -- AI Inspo today announced the official launch of its <b>AI-powered social media agent</b>, a connected platform that brings strategy, content creation, publishing, and performance review into a single workflow. Designed for creators, marketers, and businesses, the agent combines two core capabilities: social media strategy and creative content creation. Together, they help users set priorities, turn plans into content, and use performance insights to shape what comes next.</p>\n    <div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder1\">\n                <p title=\"AI Inspo introduces its all in one AI powered social media management platform for content creation, scheduling, account management, performance tracking, and social media growth.\"><iframe id=\"videoMedia_1\" width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/Rb-CFd_fSSM\" frameborder=\"0\"></iframe></p>\n    </div>\n<p>Managing multiple social platforms and accounts often requires moving among planning tools, creative software, publishing schedulers, and analytics dashboards. That fragmented process adds repetitive work and can make it difficult to turn insights into action. <a href=\"https://www.ai-inspo.com/\" target=\"_blank\" rel=\"nofollow\">AI Inspo</a> brings these activities into one workflow, allowing users to carry a strategy through publication and apply what they learn to the next round of content.</p><p>\"AI Inspo was built around the real-world needs of creators and marketers managing multiple accounts across social media platforms,\" said Dong Lin, CEO of QuVideo and Project Lead for AI Inspo. \"By bringing research, data analysis, and content creation together, we aim to reduce repetitive tasks and give users more time to focus on strategy, informed decision-making, and creativity.\"</p><p class=\"prntal\"><b>Two Core Capabilities Link Strategy to Creative Execution</b></p><p>The agent combines account analysis with trend discovery and content creation, helping users decide what to publish and develop ideas suited to their audience.</p><p>Its social media strategy capability assesses account performance and recommends next steps based on each user's goals and stage of account development. AI Inspo also finds trending topics relevant to the account and helps turn them into content ideas. This gives users a way to identify trends their audience may care about and connect those opportunities with their publishing plans.</p><p>Its creative capability helps users make trending ideas their own. Users choose a viral reference and add their topic; AI Inspo adapts the reference's format into ready-to-publish content built around that topic. By giving a new idea the structure of a high-performing post, the agent provides a concrete starting point for creation while keeping the user's subject at the center.</p><p>Users can take an idea from trend discovery through creation and publishing, then review how it performs. Those insights inform the next content brief and help users refine their choice of topics and formats over time.</p><p class=\"prntal\"><b>Personalized Guidance That Evolves with Each Account</b></p><p>An account's needs change as it develops. For a creator launching a new account, early priorities may include choosing a content direction and establishing a consistent production routine. As the account matures, attention may shift to refining formats or improving an existing strategy.</p><p>The agent remembers how users manage their accounts and create content, then tailors recommendations to their changing goals and workflows. That continuity lets users build on earlier work and receive guidance aligned with their current priorities.</p><p>Account context and performance insights help users judge which trends and formats deserve further creative effort.</p><p class=\"prntal\"><b>Ongoing Support for Consistent Content Production</b></p><p>Consistent social media activity calls for sustained planning, production, and review. Alongside its AI agent, AI Inspo provides ongoing user support and a <a href=\"https://discord.com/invite/44eqS9QgWr\" target=\"_blank\" rel=\"nofollow\">Discord community</a> where creators, marketers, and businesses can exchange ideas, seek guidance, and refine their social media workflows.</p><p>This combination supports AI Inspo's mission to make high-quality content easier and more affordable to produce. The workflow is designed to reduce routine work, leaving users more time for creative decisions and planning.</p><p>AI Inspo's AI-powered social media agent is now available. To learn more, visit the <a href=\"https://www.ai-inspo.com/\" target=\"_blank\" rel=\"nofollow\">official AI Inspo website</a>.</p><p class=\"prntal\"><b>About AI Inspo</b></p><p>AI Inspo is a flagship product from QuVideo for creators, marketers, and businesses. Its AI-powered social media agent combines personalized strategy, relevant trend discovery, content creation, publishing, and performance analysis in one platform. Users can adapt viral content formats to their own topics and refine their approach as their accounts develop.</p>\n<div class=\"PRN_ImbeddedAssetReference\" id=\"DivAssetPlaceHolder2\">\n                <p>\n                    <img src=\"https://mmx.prnewswire.com/media/MS2037442/20261116223840EST_image_1.jpg?id=OA3083894\" title=\"AI Inspo dashboard\" alt=\"AI Inspo dashboard\"></img>\n                </p>\n</div>\n\n\n\n<p id=\"PURL\"><img title=\"Cision\" width=\"12\" height=\"12\" alt=\"Cision\" src=\"https://edge.prnewswire.com/c/img/favicon.png?sn=CN99710&amp;sd=2026-11-18\"></img> View original content to download multimedia:<a id=\"PRNURL\" rel=\"nofollow\" href=\"https://www.prnewswire.com/news-releases/ai-inspo-unveils-an-all-in-one-ai-social-media-agent-that-bridges-strategy-and-execution-302943251.html\" target=\"_blank\">https://www.prnewswire.com/news-releases/ai-inspo-unveils-an-all-in-one-ai-social-media-agent-that-bridges-strategy-and-execution-302943251.html</a></p><p>SOURCE AI Inspo</p><img alt=\"\" src=\"https://rt.prnewswire.com/rt.gif?NewsItemId=CN99710&amp;Transmission_Id=202611181000PR_NEWS_USPR_____CN99710&amp;DateId=20261118\" style=\"border:0px; width:1px; height:1px;\"></img>",
-      "source_company": "AI Inspo",
-      "style": "\n/* Style Definitions */\nspan.prnews_span\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\na.prnews_a\n{\ncolor:blue;\n}\nli.prnews_li\n{\nfont-size:8pt;\nfont-family:\"Arial\";\ncolor:black;\n}\np.prnews_p\n{\nfont-size:0.62em;\nfont-family:\"Arial\";\ncolor:black;\nmargin:0in;\n}\n.prntal{\nTEXT-ALIGN: LEFT\n}\n\n",
-      "sub_title": [],
-      "websiteurl": [],
-      "mjr_categories": [
-        "ai",
-        "digital"
-      ],
-      "mjr_review": false,
-      "mjr_classification": {
-        "categories": [
-          "ai",
-          "digital"
-        ],
-        "review": false,
-        "scores": {
-          "college": 0,
-          "advertising": 2,
-          "digital": 4,
-          "engineering": 0,
-          "entertainment": 0,
-          "management": 0,
-          "radio": 0,
-          "television": 0,
-          "podcast": 0,
-          "tradeshow": 0,
-          "ai": 5
-        },
-        "reasons": {
-          "advertising": [
-            "industry:ADV"
-          ],
-          "digital": [
-            "social media",
-            "industry:SMD"
-          ],
-          "ai": [
-            "headline: AI and media application"
-          ]
-        },
-        "news_score": 0,
-        "excluded": false
-      },
-      "imported_at": "2026-11-18T17:28:13.750Z"
     }
   ]
 }
